@@ -1,0 +1,400 @@
+{
+ "so": 7,
+ "ten": "Truyền tin tế bào và đáp ứng",
+ "tom_tat": "Ba giai đoạn tiếp nhận – truyền tin – đáp ứng, các loại thụ thể, chuỗi phosphoryl hóa, chất truyền tin thứ hai, khuếch đại và tắt tín hiệu.",
+ "sinh10": [
+  {
+   "url": "10/bai-12/",
+   "ten": "Sinh học 10 · Bài 12. Truyền tin tế bào"
+  }
+ ],
+ "muc_tieu": [
+  "Xếp đúng trình tự **tiếp nhận – truyền tin – đáp ứng** cho một tình huống mới và chỉ ra phân tử tham gia ở từng giai đoạn.",
+  "Giải thích vì sao phân tử tín hiệu ưa nước cần thụ thể trên màng, còn hoocmôn steroid dùng thụ thể bên trong tế bào.",
+  "Trình bày các bước hoạt hóa thụ thể tyrosine kinase và dự đoán bước nào còn, bước nào mất khi vùng kinase hỏng.",
+  "Tính mức khuếch đại qua một chuỗi truyền tin và giải thích vai trò của phosphatase khi tắt tín hiệu.",
+  "Từ một bảng số liệu, chọn đúng cặp nhóm chỉ khác nhau một yếu tố để kết luận, và nêu điều dữ liệu chưa chứng minh được."
+ ],
+ "mo_dau": {
+  "tinh_huong": [
+   "Khi cơ thể căng thẳng, adrenalin làm tế bào gan phân giải glicogen thành glucôzơ. Enzim trực tiếp cắt glicogen là glicogen phosphorylase, nằm trong tế bào chất.",
+   "Nhóm nghiên cứu của Sutherland thử hai cách. **Cách 1:** thêm adrenalin vào các tế bào gan còn nguyên vẹn, glicogen bị phân giải. **Cách 2:** trộn adrenalin trực tiếp với enzim glicogen phosphorylase và glicogen trong ống nghiệm không có tế bào, glicogen không bị phân giải."
+  ],
+  "du_doan": "Vì sao adrenalin chỉ có tác dụng khi tế bào còn nguyên vẹn? Em viết dự đoán thành một câu có từ “vì”.",
+  "goi_mo": "Adrenalin không tác động trực tiếp lên enzim. Nó gắn vào thụ thể trên màng sinh chất, sau đó thông tin được chuyển qua một chuỗi phân tử trong tế bào chất rồi mới tới enzim. Khi không còn màng nguyên vẹn và các phân tử trung gian, chuỗi này đứt nên enzim không được hoạt hóa. Hai kết quả này chưa cho biết có bao nhiêu phân tử trung gian và đó là những phân tử nào.",
+  "nguon": "Campbell 13, tệp Ch11-12, trang tệp 5–6 (trang PDF gốc 254–255), mục 11.1; Chương 11. Truyền tin tế bào, tr. 1 và 6."
+ },
+ "cot_loi": [
+  {
+   "ma": "ba-giai-doan",
+   "td": "1. Ba giai đoạn của truyền tin",
+   "doan": [
+    "Mọi con đường truyền tin đều có thể đọc theo ba giai đoạn nối tiếp. Khi giải thích, em luôn chỉ ra bước trước gây ra bước sau như thế nào."
+   ],
+   "y": [
+    "**Tiếp nhận:** phân tử tín hiệu gắn đặc hiệu vào thụ thể và làm thụ thể đổi hình dạng.",
+    "**Truyền tin:** sự thay đổi ở thụ thể được chuyển qua một chuỗi phân tử trong tế bào, thường bằng cách hoạt hóa lần lượt các protein.",
+    "**Đáp ứng:** tế bào thay đổi hoạt động, ví dụ hoạt hóa một enzim trong tế bào chất hoặc bật, tắt gen trong nhân."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "ba-giai-doan.svg",
+      "td": "Hình 1. Ba giai đoạn truyền tin. Phân tử tín hiệu ưa nước ở lại bên ngoài, chỉ thông tin đi vào trong."
+     }
+    ]
+   },
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 5–6 (trang PDF gốc 254–255); Bài luyện Tế bào 0001, slide 3."
+  },
+  {
+   "ma": "thu-the",
+   "td": "2. Thụ thể nằm ở đâu là do tính chất của phân tử tín hiệu",
+   "doan": [
+    "Lõi của lớp kép phospholipid kị nước. Phân tử tín hiệu lớn, ưa nước khó tự khuếch tán qua lõi này nên gắn vào thụ thể xuyên màng. Phân tử nhỏ, kị nước như testosteron đi qua được màng và gắn với thụ thể bên trong tế bào."
+   ],
+   "dl": {
+    "bang": [
+     {
+      "td": "Bảng 1. Bốn kiểu thụ thể thường gặp",
+      "cot": [
+       "Kiểu thụ thể",
+       "Vị trí",
+       "Điều xảy ra khi gắn tín hiệu",
+       "Ví dụ trong tài liệu"
+      ],
+      "dong": [
+       [
+        "Thụ thể kết cặp G-protein",
+        "Màng sinh chất, 7 đoạn xoắn α xuyên màng",
+        "Hoạt hóa G-protein (gắn GTP); G-protein hoạt hóa enzim kế tiếp rồi tự thủy phân GTP thành GDP",
+        "Adrenalin ở tế bào gan"
+       ],
+       [
+        "Thụ thể tyrosine kinase",
+        "Màng sinh chất",
+        "Hai chuỗi ghép cặp, phosphoryl hóa chéo các gốc tyrosine; có thể khởi động nhiều con đường cùng lúc",
+        "Yếu tố tăng trưởng"
+       ],
+       [
+        "Kênh ion đóng mở bởi chất gắn",
+        "Màng sinh chất",
+        "Kênh mở hoặc đóng, ion như Na⁺ đi qua làm đổi điện thế màng",
+        "Truyền tin giữa các nơron"
+       ],
+       [
+        "Thụ thể nội bào",
+        "Tế bào chất hoặc nhân",
+        "Phức hợp hoocmôn – thụ thể hoạt động như yếu tố phiên mã, bật gen",
+        "Testosteron"
+       ]
+      ]
+     }
+    ]
+   },
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 1–4; Campbell 13, tệp Ch11-12, trang tệp 6–10 (trang PDF gốc 255–259), mục 11.2; Bài luyện Tế bào 0001, slide 2."
+  },
+  {
+   "ma": "rtk",
+   "td": "3. Thụ thể tyrosine kinase hoạt động theo bốn bước",
+   "y": [
+    "Khi chưa có tín hiệu, thụ thể là các chuỗi riêng lẻ, vùng kinase chưa hoạt động.",
+    "Phân tử tín hiệu gắn vào làm hai chuỗi **ghép cặp**.",
+    "Vùng kinase của mỗi chuỗi lấy nhóm phosphate từ ATP gắn vào các gốc **tyrosine** ở đuôi chuỗi kia (phosphoryl hóa chéo).",
+    "Các protein truyền tin nhận ra và gắn vào tyrosine đã phosphoryl hóa, được hoạt hóa và khởi động các con đường dẫn tới đáp ứng."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "rtk.svg",
+      "td": "Hình 2. Hoạt hóa thụ thể tyrosine kinase. Chấm tím là nhóm phosphate."
+     }
+    ]
+   },
+   "luu_y": "Thụ thể bất thường hoạt động cả khi không có phân tử tín hiệu có liên quan tới một số dạng ung thư. Không phải mọi thụ thể đều có hoạt tính kinase.",
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8; Bài luyện Tế bào 0001, slide 3–4."
+  },
+  {
+   "ma": "chuoi-phosphoryl",
+   "td": "4. Chuỗi phosphoryl hóa và công tắc phosphatase",
+   "doan": [
+    "**Kinase** là enzim chuyển nhóm phosphate từ ATP sang một protein. Trong chuỗi phosphoryl hóa, kinase đứng trước hoạt hóa kinase đứng sau. **Phosphatase** làm ngược lại: gỡ nhóm phosphate, đưa protein về dạng bất hoạt để dùng lại."
+   ],
+   "y": [
+    "Mức hoạt động của một protein trong chuỗi phụ thuộc vào cân bằng giữa kinase và phosphatase.",
+    "Khi tín hiệu bên ngoài hết, phosphatase chiếm ưu thế và con đường tắt dần."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "chuoi-phosphoryl.svg",
+      "td": "Hình 3. Chuỗi phosphoryl hóa. Mũi tên đỏ nét đứt là tác động của phosphatase."
+     }
+    ]
+   },
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 10–12 (trang PDF gốc 259–261), mục 11.3, Hình 11.10."
+  },
+  {
+   "ma": "truyen-tin-thu-hai",
+   "td": "5. Chất truyền tin thứ hai: cAMP và Ca²⁺",
+   "doan": [
+    "Chất truyền tin thứ hai là phân tử nhỏ hoặc ion, không phải protein, khuếch tán nhanh trong tế bào."
+   ],
+   "y": [
+    "**cAMP:** G-protein hoạt hóa adenylyl cyclase, enzim này chuyển ATP thành cAMP; cAMP hoạt hóa kinase A. Phosphodiesterase chuyển cAMP thành AMP để tắt tín hiệu.",
+    "**Ca²⁺ và IP₃:** một enzim trên màng cắt PIP₂ thành DAG và IP₃; IP₃ mở kênh trên lưới nội chất, Ca²⁺ đi ra tế bào chất và hoạt hóa các protein tiếp theo.",
+    "Độc tố của vi khuẩn tả làm G-protein mất khả năng thủy phân GTP, nên adenylyl cyclase hoạt động liên tục, cAMP luôn cao, tế bào ruột tiết nhiều muối và nước theo ra."
+   ],
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 5–6; Campbell 13, tệp Ch11-12, trang tệp 12–14 (trang PDF gốc 261–263)."
+  },
+  {
+   "ma": "dap-ung",
+   "td": "6. Đáp ứng: khuếch đại, đặc hiệu và kết thúc",
+   "y": [
+    "**Nơi đáp ứng:** trong nhân (bật, tắt phiên mã) hoặc trong tế bào chất (đổi hoạt tính enzim có sẵn).",
+    "**Khuếch đại:** ở mỗi bước xúc tác, một phân tử hoạt hóa được nhiều phân tử của bước sau, nên một ít adrenalin giải phóng được lượng rất lớn glucôzơ từ glicogen.",
+    "**Đặc hiệu:** cùng một tín hiệu có thể gây đáp ứng khác nhau vì mỗi loại tế bào có bộ thụ thể và protein truyền tin riêng.",
+    "**Kết thúc:** tín hiệu rời thụ thể, G-protein thủy phân GTP, phosphodiesterase phân giải cAMP, phosphatase gỡ nhóm phosphate. Nhờ vậy tế bào sẵn sàng nhận tín hiệu mới."
+   ],
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 6–8; Campbell 13, tệp Ch11-12, trang tệp 15–18 (trang PDF gốc 264–267), mục 11.4."
+  }
+ ],
+ "phan_tich": [
+  {
+   "ma": "khuech-dai",
+   "td": "Bảng 2. Một chuỗi truyền tin khuếch đại tín hiệu thế nào",
+   "dl": {
+    "van": "Một mô hình đơn giản: mỗi phân tử đã hoạt hóa ở bước trước hoạt hóa được một số phân tử ở bước sau trong thời gian xét.",
+    "bang": [
+     {
+      "cot": [
+       "Bước",
+       "Phân tử được hoạt hóa",
+       "Mỗi phân tử bước trước hoạt hóa được",
+       "Tổng số phân tử đang hoạt động"
+      ],
+      "dong": [
+       [
+        "1",
+        "Thụ thể",
+        "–",
+        "1"
+       ],
+       [
+        "2",
+        "Kinase 1",
+        "10",
+        "10"
+       ],
+       [
+        "3",
+        "Kinase 2",
+        "10",
+        "100"
+       ],
+       [
+        "4",
+        "Enzim đích",
+        "100",
+        "?"
+       ]
+      ]
+     }
+    ],
+    "mo_phong": true
+   },
+   "hoi": [
+    {
+     "hoi": "Điền ô còn trống. Từ 1 thụ thể, có bao nhiêu phân tử enzim đích được hoạt hóa?",
+     "dap": "100 phân tử kinase 2, mỗi phân tử hoạt hóa 100 enzim đích, nên có 100 × 100 = **10 000** phân tử enzim đích. Hệ số các bước **nhân** với nhau: 10 × 10 × 100."
+    },
+    {
+     "hoi": "Nếu một chất ức chế làm mỗi kinase 1 chỉ hoạt hóa được 5 kinase 2, số enzim đích hoạt động còn bao nhiêu?",
+     "dap": "10 × 5 × 100 = **5 000**, giảm một nửa. Thay đổi ở một bước giữa chuỗi được nhân lên ở các bước sau."
+    },
+    {
+     "hoi": "Mô hình này bỏ qua điều gì của tế bào thật?",
+     "dap": "Bỏ qua phosphatase luôn gỡ nhóm phosphate, bỏ qua thời gian và việc các phân tử phải gặp nhau. Vì vậy con số chỉ để hiểu nguyên tắc nhân hệ số, không phải số đo thật."
+    }
+   ],
+   "nguon": "Nguyên tắc khuếch đại: Chương 11. Truyền tin tế bào, tr. 6; Campbell 13, tệp Ch11-12, trang tệp 16 (trang PDF gốc 265), mục Signal Amplification. Số trong bảng là số mô phỏng."
+  },
+  {
+   "ma": "bang-kinase",
+   "td": "Bảng 3 và Hình 4. Gắn được tín hiệu đã đủ chưa?",
+   "dl": {
+    "van": "F là một yếu tố tăng trưởng giả định, gắn vào thụ thể tyrosine kinase. Sau 10 phút, người ta đo tỉ lệ protein đích T ở dạng đã phosphoryl hóa. Bốn nhóm tế bào có cùng mật độ, cùng môi trường và cùng thời gian. Chênh lệch không quá 3 điểm phần trăm nằm trong sai số đo.",
+    "bang": [
+     {
+      "cot": [
+       "Nhóm",
+       "Thụ thể",
+       "Có F",
+       "Protein T đã phosphoryl hóa sau 10 phút (%)"
+      ],
+      "dong": [
+       [
+        "1",
+        "Bình thường",
+        "Không",
+        "4"
+       ],
+       [
+        "2",
+        "Bình thường",
+        "Có",
+        "62"
+       ],
+       [
+        "3",
+        "Vùng kinase mất hoạt tính, vẫn gắn được F",
+        "Có",
+        "6"
+       ],
+       [
+        "4",
+        "Bất thường, hoạt động cả khi không có tín hiệu",
+        "Không",
+        "58"
+       ]
+      ]
+     }
+    ],
+    "hinh": [
+     {
+      "bieu_do": {
+       "loai": "cot",
+       "td": "Protein T đã phosphoryl hóa sau 10 phút",
+       "truc_x": "Nhóm tế bào",
+       "truc_y": "Protein T đã phosphoryl hóa (%)",
+       "nhan": [
+        "1|Bình thường|không F",
+        "2|Bình thường|có F",
+        "3|Mất kinase|có F",
+        "4|Bất thường|không F"
+       ],
+       "day": [
+        {
+         "gt": [
+          4,
+          62,
+          6,
+          58
+         ],
+         "ss": [
+          3,
+          3,
+          3,
+          3
+         ]
+        }
+       ],
+       "max": 80,
+       "buoc": 20
+      },
+      "td": "Hình 4. Số liệu của Bảng 3, thanh sai số ±3 điểm phần trăm."
+     }
+    ],
+    "mo_phong": true
+   },
+   "hoi": [
+    {
+     "hoi": "Cặp nhóm nào cho biết F cần cho sự phosphoryl hóa protein T ở tế bào bình thường?",
+     "dap": "Nhóm 1 và nhóm 2: cùng thụ thể bình thường, chỉ khác có hay không có F (4% so với 62%)."
+    },
+    {
+     "hoi": "Cặp nhóm nào cho biết hoạt tính kinase của thụ thể cần cho đáp ứng với F?",
+     "dap": "Nhóm 2 và nhóm 3: cùng có F, chỉ khác vùng kinase (62% so với 6%). So nhóm 1 với nhóm 3 thì sai, vì hai nhóm khác nhau cả F lẫn thụ thể."
+    },
+    {
+     "hoi": "Nhóm 1 và nhóm 3 cho 4% và 6%. Em kết luận được gì?",
+     "dap": "Chênh 2 điểm phần trăm, nằm trong sai số 3 điểm phần trăm. Chưa phát hiện khác biệt, nên không nói được thụ thể mất kinase còn một phần hoạt tính."
+    },
+    {
+     "hoi": "Nhóm 4 gợi ý điều gì và chưa cho biết điều gì?",
+     "dap": "Thụ thể bất thường làm protein T được phosphoryl hóa mạnh dù không có F (58%). Bảng chỉ đo protein T, chưa đo tế bào có phân chia nhiều hơn hay không."
+    }
+   ],
+   "nguon": "Cơ chế: Chương 11. Truyền tin tế bào, tr. 3–4; Bài luyện Tế bào 0001, slide 4. Cách chọn cặp so sánh: Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36. Số liệu mô phỏng."
+  }
+ ],
+ "vi_du": {
+  "de": "Chất X là một phân tử ưa nước, làm tế bào gan tăng phân giải glicogen. Sau khi rửa sạch X, đáp ứng tắt dần trong vài phút. Nếu xử lí tế bào bằng một chất ức chế phosphatase trước khi rửa X, đáp ứng kéo dài hơn nhiều. Hãy giải thích hai hiện tượng này.",
+  "buoc": [
+   {
+    "td": "Xác định dữ kiện",
+    "nd": "X ưa nước; đáp ứng là phân giải glicogen trong tế bào chất; rửa X thì đáp ứng tắt; ức chế phosphatase thì đáp ứng kéo dài."
+   },
+   {
+    "td": "Tiếp nhận",
+    "nd": "X ưa nước nên khó qua lõi kị nước của màng. X gắn vào thụ thể trên màng sinh chất và làm thụ thể đổi hình dạng."
+   },
+   {
+    "td": "Truyền tin",
+    "nd": "Thụ thể đã hoạt hóa khởi động một chuỗi trong đó các kinase lần lượt phosphoryl hóa và hoạt hóa protein kế tiếp, cuối cùng hoạt hóa enzim phân giải glicogen."
+   },
+   {
+    "td": "Vì sao rửa X thì tắt",
+    "nd": "Không còn X, thụ thể trở về dạng bất hoạt và không khởi động thêm. Phosphatase gỡ nhóm phosphate khỏi các protein của chuỗi, đưa chúng về dạng bất hoạt, nên enzim đích ngừng hoạt động."
+   },
+   {
+    "td": "Vì sao ức chế phosphatase thì kéo dài",
+    "nd": "Nhóm phosphate không được gỡ, các protein của chuỗi vẫn ở dạng hoạt động dù X đã hết, nên glicogen tiếp tục bị phân giải."
+   },
+   {
+    "td": "Giới hạn kết luận",
+    "nd": "Dữ kiện phù hợp với vai trò của phosphatase trong việc tắt tín hiệu, nhưng chưa cho biết protein nào trong chuỗi là đích của phosphatase. Muốn biết phải đo riêng mức phosphoryl hóa của từng protein."
+   }
+  ],
+  "nguon": "Chương 11. Truyền tin tế bào, tr. 5 và 8; Campbell 13, tệp Ch11-12, trang tệp 12 (trang PDF gốc 261) và Campbell 13, tệp Ch11-12, trang tệp 18 (trang PDF gốc 267)."
+ },
+ "tu_giai": {
+  "de": "Độc tố của vi khuẩn tả làm biến đổi G-protein ở tế bào niêm mạc ruột, khiến G-protein không thủy phân được GTP thành GDP. Hãy dự đoán nồng độ cAMP trong các tế bào này và giải thích vì sao người bệnh mất nhiều nước.",
+  "goi_y": "G-protein đang gắn GTP thì ở trạng thái nào? Enzim nào đứng ngay sau G-protein và tạo ra chất gì? Bình thường bước nào tự tắt G-protein?",
+  "loi_giai": "G-protein gắn GTP là dạng hoạt động. Bình thường nó tự thủy phân GTP thành GDP nên chỉ hoạt động trong thời gian ngắn. Khi mất khả năng này, G-protein **luôn hoạt động**, liên tục hoạt hóa adenylyl cyclase, nên **cAMP luôn ở mức cao**. cAMP cao làm tế bào ruột tiết nhiều muối vào lòng ruột, nước đi theo bằng thẩm thấu, gây tiêu chảy mất nước. Lưu ý: độc tố không làm tăng số thụ thể hay lượng tín hiệu; nó làm hỏng bước tắt của con đường.",
+  "nguon": "Chương 11. Truyền tin tế bào, tr. 5; Campbell 13, tệp Ch11-12, trang tệp 13 (trang PDF gốc 262)."
+ },
+ "loi": [
+  {
+   "sai": "Viết “phân tử tín hiệu đi vào tế bào và hoạt hóa enzim”.",
+   "dung": "Phân tử tín hiệu ưa nước ở lại ngoài màng. Chỉ thông tin được chuyển vào qua thụ thể và chuỗi truyền tin. Chỉ các phân tử nhỏ, kị nước như hoocmôn steroid mới đi qua màng."
+  },
+  {
+   "sai": "Nhầm kinase với phosphatase.",
+   "dung": "Kinase **gắn** nhóm phosphate lấy từ ATP vào protein. Phosphatase **gỡ** nhóm phosphate."
+  },
+  {
+   "sai": "Cho rằng thụ thể gắn được tín hiệu là chắc chắn có đáp ứng.",
+   "dung": "Gắn tín hiệu mới là bước tiếp nhận. Nếu vùng kinase hoặc một mắt xích phía sau hỏng, đáp ứng qua con đường đó không xảy ra."
+  },
+  {
+   "sai": "So sánh hai nhóm khác nhau cùng lúc hai yếu tố rồi kết luận về một yếu tố.",
+   "dung": "Chỉ so sánh hai nhóm khác nhau **đúng một** yếu tố cần xét; các điều kiện khác giữ như nhau."
+  },
+  {
+   "sai": "Viết “tăng 58%” khi tỉ lệ tăng từ 4% lên 62%.",
+   "dung": "Hiệu hai tỉ lệ phần trăm là **58 điểm phần trăm**. “Tăng bao nhiêu phần trăm” là mức tăng tương đối, phải chia chênh lệch cho giá trị ban đầu."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Te_bao_0001_4_video.pptx",
+   "vi_tri": "Slide 2–4",
+   "noi_dung": "Trình tự dạy: protein ưa nước và màng, ba giai đoạn, thụ thể tyrosine kinase, kinase mất hoạt tính"
+  },
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 7, 21, 35–36",
+   "noi_dung": "Phospholipid lưỡng cực, màng khảm – động, cách dùng ống đối chứng"
+  },
+  {
+   "tep": "Chương 11. Truyền tin tế bào (PDF)",
+   "vi_tri": "Tr. 1–8",
+   "noi_dung": "Ba giai đoạn, các kiểu thụ thể, chuỗi phosphoryl hóa, cAMP, Ca²⁺ và IP₃, khuếch đại, đặc hiệu, kết thúc tín hiệu, độc tố tả"
+  },
+  {
+   "tep": "Campbell13_0250-0291_Ch11-12.pdf",
+   "vi_tri": "Trang tệp 5–18 (trang PDF gốc 254–267)",
+   "noi_dung": "Kiểm cơ chế: thí nghiệm của Sutherland, Hình 11.8, Hình 11.10, chất truyền tin thứ hai, khuếch đại, kết thúc tín hiệu"
+  }
+ ]
+}

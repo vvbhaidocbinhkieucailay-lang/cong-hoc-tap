@@ -1,0 +1,36 @@
+{
+  "ma": "te-bao-hoc",
+  "ten": "Tế bào học",
+  "mo_ta": "Chuyên đề bồi dưỡng học sinh giỏi đầu tiên: 9 bài từ thành phần hóa học đến phân bào, luyện bốn kỹ năng giải thích cơ chế, xử lí số liệu, đánh giá nhận định và thiết kế kiểm chứng.",
+  "gioi_thieu": "Em mới vào chuyên đề này? Em nên làm bài kiểm tra đầu vào 16 câu trước; kết quả sẽ gợi ý bài nên học đầu tiên. Nếu muốn học ngay, em chọn “Học tiếp”.",
+  "kn": {
+    "A": "Giải thích cấu trúc, chức năng và cơ chế",
+    "B": "Đọc hình, xử lí số liệu, tính toán và dùng đúng đơn vị",
+    "C": "Đánh giá nhận định bằng chứng cứ",
+    "D": "Chọn đối chứng, xác định biến, dự đoán và thiết kế kiểm chứng"
+  },
+  "ky": {
+    "co-che": {"ten": "giải thích cơ chế theo chuỗi nguyên nhân – kết quả", "kn": "A"},
+    "cau-truc": {"ten": "liên hệ cấu trúc với chức năng", "kn": "A"},
+    "doc-so-lieu": {"ten": "đọc số liệu, hình và đơn vị", "kn": "B"},
+    "tinh-toan": {"ten": "tính toán và đổi đơn vị", "kn": "B"},
+    "phan-tram": {"ten": "phân biệt phần trăm và điểm phần trăm", "kn": "B"},
+    "danh-gia": {"ten": "đánh giá nhận định bằng số liệu", "kn": "C"},
+    "gioi-han": {"ten": "nêu giới hạn của kết luận", "kn": "C"},
+    "doi-chung": {"ten": "chọn đối chứng và cặp so sánh", "kn": "D"},
+    "bien": {"ten": "xác định biến và điều kiện giữ cố định", "kn": "D"},
+    "du-doan": {"ten": "dự đoán kết quả và thiết kế kiểm chứng", "kn": "D"}
+  },
+  "nguong": {"toi_thieu": 5, "muc": [50, 70, 85]},
+  "bai": [
+    {"so": 1, "ten": "Nước, nguyên tố hóa học và các phân tử sinh học", "mo_ta": "Tính phân cực của nước, cacbohidrat, lipit, protein, axit nucleic."},
+    {"so": 2, "ten": "Tế bào nhân sơ, nhân thực, bào quan và bộ xương tế bào", "mo_ta": "So sánh nhân sơ – nhân thực, hệ thống nội màng, ti thể, lục lạp, khung xương tế bào."},
+    {"so": 3, "ten": "Cấu trúc màng, vận chuyển và thẩm thấu", "mo_ta": "Mô hình khảm động, vận chuyển thụ động, chủ động, thẩm thấu."},
+    {"so": 4, "ten": "Chuyển hóa, ATP, enzyme và điều hòa hoạt tính", "mo_ta": "ATP, năng lượng hoạt hóa, các yếu tố ảnh hưởng đến enzim, ức chế ngược."},
+    {"so": 5, "ten": "Hô hấp tế bào và lên men", "mo_ta": "Đường phân, chu trình Krebs, chuỗi chuyền electron, hóa thẩm, lên men."},
+    {"so": 6, "ten": "Quang hợp và các cơ chế cố định carbon", "mo_ta": "Pha sáng, chu trình Calvin, thực vật C3, C4, CAM."},
+    {"so": 7, "ten": "Truyền tin tế bào và đáp ứng"},
+    {"so": 8, "ten": "Chu kì tế bào, điểm kiểm soát và nguyên phân"},
+    {"so": 9, "ten": "Giảm phân, thụ tinh và biến dị tổ hợp", "mo_ta": "Các kì giảm phân, trao đổi chéo, số loại giao tử, bài tập kết hợp nguyên phân – giảm phân."}
+  ]
+}

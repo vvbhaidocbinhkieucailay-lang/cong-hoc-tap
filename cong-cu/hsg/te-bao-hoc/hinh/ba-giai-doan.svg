@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" role="img" aria-label="Sơ đồ ba giai đoạn truyền tin: tiếp nhận ở thụ thể trên màng, truyền tin qua các chất truyền tin trong tế bào chất, đáp ứng của tế bào">
+<title>Ba giai đoạn truyền tin tế bào</title>
+<defs><marker id="m-bgd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14261d"/></marker></defs>
+<rect width="760" height="400" fill="#fff"/>
+<rect x="0" y="0" width="760" height="118" fill="#eef6fd"/><rect x="0" y="158" width="760" height="242" fill="#f2f8f4"/>
+<rect x="0" y="118" width="760" height="40" fill="#f3d9a4" stroke="#b98a2f"/>
+<text x="748" y="144" text-anchor="end" font-size="15" fill="#5b4210">Màng sinh chất</text>
+<text x="14" y="24" font-size="15" font-weight="600" fill="#0b5fae">NGOÀI TẾ BÀO</text><text x="14" y="388" font-size="15" font-weight="600" fill="#07573a">TẾ BÀO CHẤT</text>
+<g font-size="17" font-weight="700" fill="#07573a"><text x="140" y="60" text-anchor="middle">① Tiếp nhận</text><text x="400" y="196" text-anchor="middle">② Truyền tin</text><text x="640" y="196" text-anchor="middle">③ Đáp ứng</text></g>
+<rect x="122" y="96" width="36" height="96" rx="12" fill="#0b5fae"/><path d="M122 100q18 22 36 0" fill="#eef6fd"/>
+<circle cx="140" cy="92" r="15" fill="#f08c00" stroke="#9c5a00"/>
+<text x="176" y="90" font-size="15" fill="#14261d">Phân tử tín hiệu</text><text x="176" y="180" font-size="15" fill="#14261d">Thụ thể</text>
+<g font-size="15" fill="#14261d" text-anchor="middle">
+<rect x="250" y="214" width="120" height="40" rx="20" fill="#fff" stroke="#0d7a4c" stroke-width="2"/><text x="310" y="239">Chất truyền tin 1</text>
+<rect x="340" y="276" width="120" height="40" rx="20" fill="#fff" stroke="#0d7a4c" stroke-width="2"/><text x="400" y="301">Chất truyền tin 2</text>
+<rect x="430" y="338" width="120" height="40" rx="20" fill="#fff" stroke="#0d7a4c" stroke-width="2"/><text x="490" y="363">Chất truyền tin 3</text>
+<rect x="580" y="250" width="160" height="66" rx="12" fill="#ffc94d" stroke="#9c6f00"/><text x="660" y="278">Hoạt hóa đáp ứng</text><text x="660" y="300">của tế bào</text></g>
+<g stroke="#14261d" stroke-width="2" fill="none" marker-end="url(#m-bgd)"><path d="M158 200q40 34 88 34"/><path d="M322 256l30 18"/><path d="M412 318l30 18"/><path d="M552 352q70-4 96-32"/></g>
+</svg>

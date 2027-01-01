@@ -1,0 +1,402 @@
+{
+ "tb07-kinase": {
+  "van": "F là một yếu tố tăng trưởng giả định, gắn vào thụ thể tyrosine kinase. Sau 10 phút, người ta đo tỉ lệ protein đích T ở dạng đã phosphoryl hóa. Bốn nhóm tế bào có cùng mật độ, cùng môi trường và cùng thời gian. Chênh lệch không quá 3 điểm phần trăm nằm trong sai số đo.",
+  "bang": [
+   {
+    "td": "Tỉ lệ protein T đã phosphoryl hóa ở bốn nhóm tế bào",
+    "cot": [
+     "Nhóm",
+     "Thụ thể",
+     "Có F",
+     "Protein T đã phosphoryl hóa sau 10 phút (%)"
+    ],
+    "dong": [
+     [
+      "1",
+      "Bình thường",
+      "Không",
+      "4"
+     ],
+     [
+      "2",
+      "Bình thường",
+      "Có",
+      "62"
+     ],
+     [
+      "3",
+      "Vùng kinase mất hoạt tính, vẫn gắn được F",
+      "Có",
+      "6"
+     ],
+     [
+      "4",
+      "Bất thường, hoạt động cả khi không có tín hiệu",
+      "Không",
+      "58"
+     ]
+    ]
+   }
+  ],
+  "mo_phong": true
+ },
+ "tb07-tat": {
+  "van": "Tế bào có thụ thể bình thường được thêm yếu tố tăng trưởng F ở phút 0. Đến phút 20, người ta rửa sạch F. Tỉ lệ protein đích T ở dạng đã phosphoryl hóa được đo ở sáu thời điểm.",
+  "hinh": [
+   {
+    "bieu_do": {
+     "loai": "duong",
+     "td": "Protein T đã phosphoryl hóa theo thời gian",
+     "truc_x": "Thời gian từ khi thêm F (phút)",
+     "truc_y": "Protein T đã phosphoryl hóa (%)",
+     "nhan": [
+      "0",
+      "5",
+      "10",
+      "20",
+      "40",
+      "60"
+     ],
+     "x": [
+      0,
+      5,
+      10,
+      20,
+      40,
+      60
+     ],
+     "day": [
+      {
+       "gt": [
+        4,
+        40,
+        62,
+        60,
+        30,
+        8
+       ]
+      }
+     ],
+     "max": 80,
+     "buoc": 20,
+     "moc": [
+      [
+       20,
+       "Rửa F"
+      ]
+     ]
+    },
+    "td": "Các điểm đo: phút 0 là 4%, phút 5 là 40%, phút 10 là 62%, phút 20 là 60%, phút 40 là 30%, phút 60 là 8%."
+   }
+  ],
+  "mo_phong": true
+ },
+ "tb08-pha": {
+  "van": "Hai đĩa nuôi cùng một dòng tế bào, cùng mật độ ban đầu, cùng môi trường và nhiệt độ. Đĩa 2 được thêm chất R (một chất giả định). Sau 24 giờ, mỗi đĩa được lấy 1 000 tế bào để xác định pha của chu kì. Chênh lệch không quá 2 điểm phần trăm nằm trong sai số đếm.",
+  "bang": [
+   {
+    "td": "Tỉ lệ tế bào ở từng pha sau 24 giờ",
+    "cot": [
+     "Pha",
+     "Đĩa 1, không có R (%)",
+     "Đĩa 2, có R (%)"
+    ],
+    "dong": [
+     [
+      "G₁",
+      "50",
+      "38"
+     ],
+     [
+      "S",
+      "20",
+      "30"
+     ],
+     [
+      "G₂",
+      "22",
+      "24"
+     ],
+     [
+      "M",
+      "8",
+      "8"
+     ],
+     [
+      "Tổng",
+      "100",
+      "100"
+     ]
+    ]
+   }
+  ],
+  "mo_phong": true
+ },
+ "tb08-cyclin": {
+  "hinh": [
+   {
+    "bieu_do": {
+     "loai": "duong",
+     "td": "Cyclin, Cdk và hoạt tính MPF trong một chu kì 24 giờ",
+     "truc_x": "Thời gian (giờ)",
+     "truc_y": "Mức tương đối (% của giá trị cao nhất)",
+     "nhan": [
+      "0",
+      "6",
+      "12",
+      "17",
+      "20",
+      "23",
+      "",
+      "24",
+      "30"
+     ],
+     "x": [
+      0,
+      6,
+      12,
+      17,
+      20,
+      23,
+      23.5,
+      24,
+      30
+     ],
+     "day": [
+      {
+       "ten": "Nồng độ cyclin",
+       "gt": [
+        5,
+        5,
+        35,
+        60,
+        80,
+        100,
+        100,
+        10,
+        5
+       ]
+      },
+      {
+       "ten": "Hoạt tính MPF",
+       "gt": [
+        0,
+        0,
+        0,
+        5,
+        20,
+        90,
+        100,
+        5,
+        0
+       ]
+      },
+      {
+       "ten": "Nồng độ Cdk",
+       "gt": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50,
+        50
+       ]
+      }
+     ],
+     "max": 100,
+     "buoc": 20,
+     "moc": [
+      [
+       6,
+       "Bắt đầu S"
+      ],
+      [
+       17,
+       "Bắt đầu G₂"
+      ],
+      [
+       23,
+       "Bắt đầu M"
+      ]
+     ]
+    },
+    "td": "Mốc thời gian: G₁ từ 0 đến 6 giờ, S từ 6 đến 17 giờ, G₂ từ 17 đến 23 giờ, M từ 23 đến 24 giờ. Từ giờ 24 là G₁ của chu kì sau."
+   }
+  ],
+  "mo_phong": true
+ },
+ "de1": {
+  "van": "Nguyên bào sợi được nuôi trong bốn đĩa có cùng môi trường cơ bản, cùng nhiệt độ, cùng mật độ ban đầu 200 tế bào/mm². G là một yếu tố tăng trưởng giả định, bản chất là protein ưa nước, gắn vào thụ thể tyrosine kinase trên màng. K là một chất giả định ức chế hoạt tính kinase của thụ thể này nhưng không ngăn G gắn vào thụ thể. Sau 16 giờ, mỗi đĩa được lấy 500 tế bào để xác định tỉ lệ tế bào đã tổng hợp ADN trong thời gian thí nghiệm, đồng thời đo lại mật độ tế bào. Sai số của tỉ lệ là ±2 điểm phần trăm, của mật độ là ±10 tế bào/mm².",
+  "bang": [
+   {
+    "td": "Kết quả sau 16 giờ ở bốn đĩa nuôi",
+    "cot": [
+     "Đĩa",
+     "Có G",
+     "Có K",
+     "Tế bào đã tổng hợp ADN (%)",
+     "Mật độ sau 16 giờ (tế bào/mm²)"
+    ],
+    "dong": [
+     [
+      "1",
+      "Không",
+      "Không",
+      "12",
+      "200"
+     ],
+     [
+      "2",
+      "Có",
+      "Không",
+      "30",
+      "204"
+     ],
+     [
+      "3",
+      "Có",
+      "Có",
+      "14",
+      "198"
+     ],
+     [
+      "4",
+      "Không",
+      "Có",
+      "11",
+      "201"
+     ]
+    ]
+   }
+  ],
+  "hinh": [
+   {
+    "bieu_do": {
+     "loai": "cot",
+     "td": "Tế bào đã tổng hợp ADN sau 16 giờ",
+     "truc_x": "Đĩa nuôi",
+     "truc_y": "Tế bào đã tổng hợp ADN (%)",
+     "nhan": [
+      "Đĩa 1|không G, không K",
+      "Đĩa 2|có G",
+      "Đĩa 3|có G, có K",
+      "Đĩa 4|có K"
+     ],
+     "day": [
+      {
+       "gt": [
+        12,
+        30,
+        14,
+        11
+       ],
+       "ss": [
+        2,
+        2,
+        2,
+        2
+       ]
+      }
+     ],
+     "max": 40,
+     "buoc": 10
+    },
+    "td": "Hình của đề. Cột là tỉ lệ tế bào đã tổng hợp ADN; thanh dọc là sai số ±2 điểm phần trăm."
+   }
+  ],
+  "mo_phong": true
+ },
+ "de2": {
+  "van": "Rễ hành (2n = 16) cùng một củ, cùng độ dài được chia làm hai nhóm. Nhóm 1 ngâm trong nước. Nhóm 2 ngâm trong dung dịch chất V, một chất giả định liên kết với tubulin và ngăn vi ống của thoi phân bào hình thành. Sau 6 giờ, đỉnh rễ được nhuộm và làm tiêu bản; mỗi nhóm đếm 1 000 tế bào. Chỉ số phân bào là tỉ lệ tế bào đang ở một kì của nguyên phân trên tổng số tế bào đếm được. Ở nhóm 2, tế bào có NST kép co ngắn nhưng chưa tách được xếp vào dòng “kì giữa”.",
+  "bang": [
+   {
+    "td": "Số tế bào ở từng giai đoạn trong 1 000 tế bào đỉnh rễ",
+    "cot": [
+     "Giai đoạn",
+     "Nhóm 1, nước (tế bào)",
+     "Nhóm 2, chất V (tế bào)"
+    ],
+    "dong": [
+     [
+      "Kì trung gian",
+      "920",
+      "850"
+     ],
+     [
+      "Kì đầu",
+      "36",
+      "30"
+     ],
+     [
+      "Kì giữa",
+      "20",
+      "120"
+     ],
+     [
+      "Kì sau",
+      "12",
+      "0"
+     ],
+     [
+      "Kì cuối",
+      "12",
+      "0"
+     ],
+     [
+      "Tổng số đang phân bào",
+      "80",
+      "150"
+     ],
+     [
+      "Tổng số đã đếm",
+      "1 000",
+      "1 000"
+     ]
+    ]
+   }
+  ],
+  "hinh": [
+   {
+    "bieu_do": {
+     "loai": "cot",
+     "td": "Số tế bào ở bốn kì của nguyên phân",
+     "truc_x": "Kì của nguyên phân",
+     "truc_y": "Số tế bào trong 1 000 tế bào",
+     "nhan": [
+      "Kì đầu",
+      "Kì giữa",
+      "Kì sau",
+      "Kì cuối"
+     ],
+     "day": [
+      {
+       "ten": "Nhóm 1, nước",
+       "gt": [
+        36,
+        20,
+        12,
+        12
+       ]
+      },
+      {
+       "ten": "Nhóm 2, chất V",
+       "gt": [
+        30,
+        120,
+        0,
+        0
+       ]
+      }
+     ],
+     "max": 140,
+     "buoc": 20
+    },
+    "td": "Hình của đề. Cột xanh lá: nhóm ngâm nước. Cột xanh dương: nhóm ngâm chất V."
+   }
+  ],
+  "mo_phong": true
+ }
+}

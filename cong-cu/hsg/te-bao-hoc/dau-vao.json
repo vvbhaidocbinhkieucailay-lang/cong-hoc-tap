@@ -1,0 +1,441 @@
+{
+ "ten": "Kiểm tra đầu vào chuyên đề Tế bào học",
+ "mo_ta": [
+  "16 câu, mỗi nhóm kỹ năng A, B, C, D có 4 câu, lấy từ cả 9 bài của chuyên đề. Không tính giờ.",
+  "Em làm một mình, không tra tài liệu. Lời giải chỉ hiện sau khi nộp. Kết quả dùng để gợi ý bài nên học trước, không phải để xếp loại."
+ ],
+ "muc": [
+  {
+   "ten": "Nhóm A. Giải thích cấu trúc, chức năng và cơ chế",
+   "diem": 4,
+   "cau": [
+    {
+     "id": "HSG-TB-DV-01",
+     "bai": 1,
+     "kn": "A",
+     "ky": "cau-truc",
+     "dk": 1,
+     "loai": "nlc",
+     "q": "Vì sao trong môi trường nước, các phân tử phospholipid tự xếp thành lớp kép?",
+     "a": [
+      "Vì mỗi phân tử có đầu ưa nước và đuôi kị nước; các đuôi quay vào nhau tránh nước, các đầu quay ra tiếp xúc với nước",
+      "Vì phospholipid là phân tử kị nước hoàn toàn nên bị nước đẩy thành hai lớp",
+      "Vì các phân tử phospholipid nối với nhau bằng liên kết peptit",
+      "Vì phospholipid được cấu tạo theo nguyên tắc đa phân như protein"
+     ],
+     "d": 0,
+     "gt": "Phospholipid lưỡng cực: đầu chứa nhóm phosphate ưa nước, hai đuôi axit béo kị nước. Trong nước, cách xếp bền nhất là lớp kép với đuôi quay vào trong.",
+     "loi": {
+      "1": "Chỉ phần đuôi kị nước; phần đầu ưa nước.",
+      "2": "Liên kết peptit nối các axit amin trong protein.",
+      "3": "Lipit không cấu tạo theo nguyên tắc đa phân."
+     },
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 7 và 11; Bài luyện Tế bào 0001, slide 2."
+    },
+    {
+     "id": "HSG-TB-DV-02",
+     "bai": 2,
+     "kn": "A",
+     "ky": "cau-truc",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Một loại tế bào chuyên tổng hợp protein để tiết ra ngoài. Hệ thống bào quan nào phát triển mạnh ở tế bào này?",
+     "a": [
+      "Lưới nội chất trơn và lizôxôm",
+      "Ti thể và không bào trung tâm",
+      "Lục lạp và thành tế bào",
+      "Lưới nội chất hạt và bộ máy Gôngi"
+     ],
+     "d": 3,
+     "gt": "Protein tiết được tổng hợp ở ribôxôm trên lưới nội chất hạt, sau đó được bộ máy Gôngi biến đổi, bao gói và phân phối.",
+     "loi": {
+      "0": "Lưới nội chất trơn tổng hợp lipit, chuyển hóa đường, phân hủy chất độc.",
+      "1": "Ti thể cung cấp ATP nhưng không phải nơi tổng hợp và bao gói protein tiết.",
+      "2": "Lục lạp là nơi quang hợp."
+     },
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19."
+    },
+    {
+     "id": "HSG-TB-DV-03",
+     "bai": 7,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Một protein tín hiệu lớn, ưa nước không đi qua được màng sinh chất nhưng vẫn làm thay đổi hoạt tính của một enzim trong tế bào chất. Cơ chế nào phù hợp?",
+     "a": [
+      "Protein hòa tan vào lõi kị nước của màng rồi khuếch tán tới enzim",
+      "Protein đi qua kênh ion cùng với Na⁺",
+      "Protein gắn vào thụ thể xuyên màng; thụ thể đổi trạng thái và khởi động chuỗi truyền tin bên trong dẫn tới enzim",
+      "Protein làm màng tan ra tại chỗ tiếp xúc để đi vào"
+     ],
+     "d": 2,
+     "gt": "Lõi màng kị nước cản phân tử lớn, ưa nước. Phân tử tín hiệu ở lại bên ngoài, gắn vào vùng ngoài của thụ thể xuyên màng; thông tin được chuyển vào qua thụ thể và chuỗi truyền tin.",
+     "loi": {
+      "0": "Phân tử ưa nước không hòa tan trong lõi kị nước.",
+      "1": "Kênh ion chọn lọc ion nhỏ, không cho protein lớn đi qua.",
+      "3": "Không có dữ kiện nào cho thấy màng bị phá; tín hiệu không cần vào trong."
+     },
+     "on": "bai-07/#thu-the",
+     "on_ten": "Bài 07, mục 2. Thụ thể nằm ở đâu",
+     "nguon": "Bài luyện Tế bào 0001, slide 2–3; Chương 11. Truyền tin tế bào, tr. 1."
+    },
+    {
+     "id": "HSG-TB-DV-04",
+     "bai": 8,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Trong một mô hình, Cdk cần cho chuyển tiếp G₁/S chỉ hoạt động khi gắn với cyclin. Một biến đổi làm cyclin này không gắn được với Cdk. Điều gì xảy ra với tế bào trong mô hình?",
+     "a": [
+      "Cdk hoạt động mạnh hơn vì không còn bị cyclin kìm hãm",
+      "Cdk không hoạt động, không phosphoryl hóa được protein đích, nên tế bào chưa chuyển từ G₁ sang S",
+      "Tế bào bỏ qua pha S và đi thẳng vào pha M",
+      "Tế bào chắc chắn chết ngay"
+     ],
+     "d": 1,
+     "gt": "Cyclin là thành phần điều hòa, Cdk là kinase. Không có phức hệ thì Cdk không xúc tác được, các protein đích cần cho việc vào pha S không được phosphoryl hóa.",
+     "loi": {
+      "0": "Cyclin hoạt hóa Cdk chứ không kìm hãm.",
+      "2": "Tế bào không thể vào M khi chưa nhân đôi ADN ở pha S.",
+      "3": "Dữ kiện chỉ nói về hoạt tính Cdk, không nói tế bào sống hay chết."
+     },
+     "on": "bai-08/#cyclin-cdk",
+     "on_ten": "Bài 08, mục 2. Cyclin và Cdk",
+     "nguon": "Bài luyện Tế bào 0001, slide 5–6; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4–6."
+    }
+   ]
+  },
+  {
+   "ten": "Nhóm B. Đọc số liệu, tính toán và đơn vị",
+   "diem": 4,
+   "cau": [
+    {
+     "id": "HSG-TB-DV-05",
+     "bai": 5,
+     "kn": "B",
+     "ky": "tinh-toan",
+     "dk": 2,
+     "loai": "tln",
+     "q": "Theo số liệu trong bài giảng, hô hấp hiếu khí tạo 38 ATP từ 1 phân tử glucôzơ, còn lên men lactic chỉ tạo 2 ATP từ 1 phân tử glucôzơ. Để tạo được 38 ATP bằng lên men lactic, tế bào cần phân giải bao nhiêu phân tử glucôzơ?",
+     "d": 19,
+     "dv": "phân tử",
+     "ss": 0,
+     "gt": "Mỗi glucôzơ lên men cho 2 ATP, nên cần 38 ÷ 2 = 19 phân tử glucôzơ.",
+     "loi": {
+      "36": "36 là hiệu 38 − 2. Đề hỏi số phân tử glucôzơ, cần lấy 38 chia cho 2.",
+      "76": "Em đã nhân 38 với 2. Mỗi glucôzơ chỉ cho 2 ATP nên phải chia.",
+      "*": "Em lấy tổng ATP cần tạo chia cho số ATP thu được từ mỗi glucôzơ."
+     },
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30 và 34."
+    },
+    {
+     "id": "HSG-TB-DV-06",
+     "bai": 4,
+     "kn": "B",
+     "ky": "doc-so-lieu",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Dựa vào bảng, câu nào đọc đúng số liệu?",
+     "dl": {
+      "van": "Hoạt tính của một enzim amilaza được đo ở bốn giá trị pH, cùng nhiệt độ 37 °C và cùng lượng cơ chất.",
+      "bang": [
+       {
+        "cot": [
+         "pH",
+         "Hoạt tính (% so với giá trị cao nhất đo được)"
+        ],
+        "dong": [
+         [
+          "3",
+          "5"
+         ],
+         [
+          "5",
+          "45"
+         ],
+         [
+          "7",
+          "100"
+         ],
+         [
+          "9",
+          "60"
+         ]
+        ]
+       }
+      ],
+      "mo_phong": true
+     },
+     "a": [
+      "Trong bốn giá trị pH đã đo, hoạt tính cao nhất ở pH 7; ở pH 9 hoạt tính bằng 60% giá trị đó",
+      "pH tối ưu của enzim chính xác bằng 7,0",
+      "Ở pH 3, enzim đã bị phân giải hết",
+      "Hoạt tính ở pH 5 cao hơn ở pH 9"
+     ],
+     "d": 0,
+     "gt": "Bảng chỉ có bốn điểm đo. Cao nhất trong các điểm đã đo là pH 7 (100%), pH 9 là 60%, pH 5 là 45%, pH 3 là 5%. Muốn biết pH tối ưu chính xác phải đo thêm các giá trị quanh pH 7.",
+     "loi": {
+      "1": "Bảng chỉ đo ở pH 5, 7, 9 quanh vùng đó; giá trị cao nhất thật có thể nằm giữa các điểm đo.",
+      "2": "Hoạt tính thấp (5%) cho thấy enzim hoạt động kém ở pH 3, bảng không đo lượng enzim còn lại.",
+      "3": "pH 5 là 45%, thấp hơn 60% ở pH 9."
+     },
+     "nguon": "Số liệu mô phỏng. Ảnh hưởng của pH đến enzim: Bài giảng Bồi dưỡng HSG Tế bào học, slide 28 và 36."
+    },
+    {
+     "id": "HSG-TB-DV-07",
+     "bai": 8,
+     "kn": "B",
+     "ky": "phan-tram",
+     "dk": 2,
+     "loai": "tln",
+     "q": "Trong một mẫu mô, tỉ lệ tế bào đang ở kì giữa tăng từ 4% lên 10% sau khi xử lí một chất. Tỉ lệ này tăng bao nhiêu điểm phần trăm?",
+     "d": 6,
+     "dv": "điểm phần trăm",
+     "ss": 0,
+     "gt": "Mức tăng tuyệt đối giữa hai tỉ lệ phần trăm là hiệu của chúng: 10 − 4 = 6 điểm phần trăm. Mức tăng tương đối là 6 ÷ 4 × 100% = 150%, đó là một đại lượng khác.",
+     "loi": {
+      "150": "150% là mức tăng tương đối (6 ÷ 4 × 100%). Đề hỏi điểm phần trăm, tức hiệu của hai tỉ lệ: 10 − 4.",
+      "2.5": "2,5 là tỉ số 10 ÷ 4 (gấp 2,5 lần). Điểm phần trăm là hiệu 10 − 4.",
+      "*": "Điểm phần trăm là hiệu của hai tỉ lệ phần trăm."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 10."
+    },
+    {
+     "id": "HSG-TB-DV-08",
+     "bai": 9,
+     "kn": "B",
+     "ky": "tinh-toan",
+     "dk": 2,
+     "loai": "tln",
+     "q": "Một loài có 2n = 8. Nếu không có trao đổi đoạn và không có đột biến, loài này tạo ra tối đa bao nhiêu loại giao tử khác nhau về nguồn gốc NST?",
+     "d": 16,
+     "dv": "loại",
+     "ss": 0,
+     "gt": "Số loại giao tử là 2ⁿ với n là số cặp NST tương đồng. 2n = 8 nên n = 4, số loại giao tử là 2⁴ = 16.",
+     "loi": {
+      "256": "Em đã tính 2⁸. Số mũ là n (số cặp NST), không phải 2n.",
+      "8": "8 là 2n. Công thức là 2ⁿ với n = 4.",
+      "4": "4 là số cặp NST; mỗi cặp cho 2 cách phân li nên có 2⁴ loại.",
+      "*": "Em xác định n trước, rồi tính 2ⁿ."
+     },
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 45."
+    }
+   ]
+  },
+  {
+   "ten": "Nhóm C. Đánh giá nhận định bằng chứng cứ",
+   "diem": 4,
+   "cau": [
+    {
+     "id": "HSG-TB-DV-09",
+     "bai": 3,
+     "kn": "C",
+     "ky": "danh-gia",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Đặt tế bào biểu bì hành vào dung dịch X, sau vài phút thấy màng sinh chất tách khỏi thành tế bào (co nguyên sinh). Kết luận nào được quan sát này ủng hộ?",
+     "a": [
+      "Dung dịch X nhược trương so với dịch tế bào nên nước đi vào tế bào",
+      "Chất tan của X đã được vận chuyển chủ động vào tế bào",
+      "Thành tế bào đã bị dung dịch X phân giải",
+      "Dung dịch X ưu trương so với dịch tế bào nên nước từ tế bào đi ra ngoài"
+     ],
+     "d": 3,
+     "gt": "Tế bào mất nước, thể tích phần nguyên sinh giảm nên màng tách khỏi thành. Nước đi từ nơi có nồng độ chất tan thấp (trong tế bào) sang nơi cao hơn (dung dịch ưu trương).",
+     "loi": {
+      "0": "Trong dung dịch nhược trương, nước đi vào và tế bào trương lên.",
+      "1": "Quan sát chỉ cho thấy nước đi ra; không có dữ kiện nào về vận chuyển chủ động chất tan.",
+      "2": "Thành tế bào vẫn còn nên mới thấy màng tách khỏi thành."
+     },
+     "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 21."
+    },
+    {
+     "id": "HSG-TB-DV-10",
+     "bai": 4,
+     "kn": "C",
+     "ky": "danh-gia",
+     "dk": 3,
+     "loai": "ds",
+     "q": "Ba ống nghiệm cùng chứa hồ tinh bột loãng, đặt trong nước ấm. Ống 1 thêm nước cất; ống 2 thêm nước bọt; ống 3 thêm nước bọt và vài giọt HCl. Sau một thời gian, nhỏ dung dịch iốt: ống 1 và ống 3 có màu xanh tím, ống 2 không có. Mỗi nhận định sau đúng hay sai?",
+     "y": [
+      "Kết quả ở ống 1 và ống 2 cho thấy nước bọt chứa tác nhân làm tinh bột bị biến đổi.",
+      "Kết quả ở ống 2 và ống 3 phù hợp với việc enzim trong nước bọt bị bất hoạt ở môi trường axit mạnh.",
+      "Kết quả ở ống 3 chứng tỏ HCl phân giải tinh bột.",
+      "Ba ống này đủ để xác định nhiệt độ tối ưu của amilaza."
+     ],
+     "d": [
+      true,
+      true,
+      false,
+      false
+     ],
+     "gty": [
+      "Hai ống chỉ khác nhau nước bọt; ống có nước bọt không còn tinh bột.",
+      "Hai ống chỉ khác nhau HCl; có HCl thì tinh bột còn nguyên.",
+      "Ống 3 vẫn có màu xanh tím, nghĩa là tinh bột còn; HCl không phân giải tinh bột trong điều kiện này.",
+      "Cả ba ống cùng một nhiệt độ; muốn tìm nhiệt độ tối ưu phải thay đổi nhiệt độ."
+     ],
+     "gt": "Mỗi kết luận phải dựa vào một cặp ống chỉ khác nhau một yếu tố. Yếu tố không được thay đổi trong thí nghiệm thì không kết luận được.",
+     "loi_chung": "Em xác định cặp ống chỉ khác một yếu tố cho từng nhận định, và nhớ rằng màu xanh tím với iốt nghĩa là tinh bột còn.",
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+    },
+    {
+     "id": "HSG-TB-DV-11",
+     "bai": 7,
+     "kn": "C",
+     "ky": "gioi-han",
+     "dk": 3,
+     "loai": "nlc",
+     "q": "Ở một dòng tế bào, người ta thấy phân tử tín hiệu vẫn bám trên thụ thể ở màng. Chỉ từ quan sát này, kết luận nào chắc chắn?",
+     "a": [
+      "Tế bào đã tạo ra đáp ứng đầy đủ",
+      "Vùng kinase của thụ thể đang hoạt động",
+      "Bước tiếp nhận tín hiệu có diễn ra; chưa biết protein đích đã được phosphoryl hóa hay chưa",
+      "Con đường truyền tin phía sau thụ thể còn nguyên vẹn"
+     ],
+     "d": 2,
+     "gt": "Tín hiệu bám trên thụ thể chỉ chứng tỏ bước tiếp nhận. Thụ thể có vùng kinase mất hoạt tính vẫn gắn được tín hiệu. Muốn biết các bước sau phải đo trực tiếp, ví dụ mức phosphoryl hóa của protein đích.",
+     "loi": {
+      "0": "Đáp ứng là bước cuối; gắn tín hiệu chưa bảo đảm có đáp ứng.",
+      "1": "Khả năng gắn tín hiệu và khả năng xúc tác thuộc hai vùng khác nhau của thụ thể.",
+      "3": "Quan sát không cho biết gì về các mắt xích phía sau."
+     },
+     "on": "bai-07/#rtk",
+     "on_ten": "Bài 07, mục 3. Thụ thể tyrosine kinase",
+     "nguon": "Bài luyện Tế bào 0001, slide 4; Chương 11. Truyền tin tế bào, tr. 3–4."
+    },
+    {
+     "id": "HSG-TB-DV-12",
+     "bai": 8,
+     "kn": "C",
+     "ky": "gioi-han",
+     "dk": 3,
+     "loai": "nlc",
+     "q": "Một lớp tế bào bị tạo khoảng trống. Sau 10 giờ, nhóm có yếu tố Y che phủ 40% bề rộng khoảng trống, nhóm không có Y che phủ 12%. Tỉ lệ tế bào vùng mép đã tổng hợp ADN trong 10 giờ là 15% (có Y) và 14% (không có Y); chênh lệch dưới 2 điểm phần trăm nằm trong sai số. Nhận xét nào đúng?",
+     "a": [
+      "Y kích thích phân bào mạnh, vì khoảng trống hẹp nhanh hơn",
+      "Y làm khoảng trống hẹp nhanh hơn, nhưng số liệu chưa ủng hộ việc Y làm tăng tổng hợp ADN; chưa thể nói Y kích thích phân bào",
+      "Y không ảnh hưởng gì đến tế bào, vì tỉ lệ tổng hợp ADN như nhau",
+      "Y chắc chắn không ảnh hưởng đến phân bào"
+     ],
+     "d": 1,
+     "gt": "Khoảng trống hẹp đi có thể do tế bào phân chia, di chuyển hoặc dàn rộng. Chỉ tiêu tổng hợp ADN khác nhau 1 điểm phần trăm, trong sai số, nên chưa có bằng chứng Y tác động qua phân bào. Nhưng dữ liệu cũng chưa loại trừ hoàn toàn khả năng đó.",
+     "loi": {
+      "0": "Khoảng trống hẹp nhanh hơn chưa cho biết nguyên nhân là phân bào.",
+      "2": "Y có ảnh hưởng rõ đến che phủ: 40% so với 12%.",
+      "3": "Chưa phát hiện khác biệt không có nghĩa là chắc chắn không có ảnh hưởng."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 11–13."
+    }
+   ]
+  },
+  {
+   "ten": "Nhóm D. Đối chứng, biến và thiết kế kiểm chứng",
+   "diem": 4,
+   "cau": [
+    {
+     "id": "HSG-TB-DV-13",
+     "bai": 4,
+     "kn": "D",
+     "ky": "doi-chung",
+     "dk": 1,
+     "loai": "nlc",
+     "q": "Trong thí nghiệm với ba ống hồ tinh bột (ống 1 thêm nước cất, ống 2 thêm nước bọt, ống 3 thêm nước bọt và HCl), ống 1 có vai trò gì?",
+     "a": [
+      "Ống đối chứng: cho thấy tinh bột không tự biến đổi khi không có nước bọt trong cùng điều kiện",
+      "Ống thử: cho thấy nước cất phân giải tinh bột",
+      "Ống dùng để đo pH của nước bọt",
+      "Ống không cần thiết, có thể bỏ mà kết luận vẫn chắc chắn"
+     ],
+     "d": 0,
+     "gt": "Nhờ ống 1, khác biệt giữa ống 1 và ống 2 mới quy được cho nước bọt chứ không phải cho nhiệt độ hay thời gian.",
+     "loi": {
+      "1": "Ống 1 vẫn có màu xanh tím với iốt, tức tinh bột còn nguyên.",
+      "2": "Ống 1 không có nước bọt.",
+      "3": "Bỏ ống 1 thì không loại trừ được khả năng tinh bột tự biến đổi trong nước ấm."
+     },
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+    },
+    {
+     "id": "HSG-TB-DV-14",
+     "bai": 6,
+     "kn": "D",
+     "ky": "bien",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Một nhóm muốn tìm hiểu cường độ ánh sáng ảnh hưởng thế nào đến quang hợp của cành rong. Các bạn đặt đèn ở những khoảng cách khác nhau và đếm số bọt khí O₂ thoát ra trong 1 phút. Cách xác định biến nào đúng?",
+     "a": [
+      "Biến thay đổi: số bọt khí mỗi phút. Biến đo: cường độ ánh sáng. Giữ cố định: nhiệt độ",
+      "Biến thay đổi: cường độ ánh sáng và nhiệt độ nước cùng lúc. Biến đo: số bọt khí mỗi phút",
+      "Biến thay đổi: loài rong. Biến đo: khoảng cách đèn. Giữ cố định: số bọt khí",
+      "Biến thay đổi: cường độ ánh sáng. Biến đo: số bọt khí mỗi phút. Giữ cố định: cành rong, nhiệt độ nước, nồng độ CO₂ hòa tan"
+     ],
+     "d": 3,
+     "gt": "Yếu tố chủ động thay đổi là cường độ ánh sáng. Kết quả đo là lượng O₂ (sản phẩm của pha sáng) qua số bọt khí. Mọi yếu tố khác có thể ảnh hưởng đến quang hợp phải giữ như nhau.",
+     "loi": {
+      "0": "Số bọt khí là kết quả đo được, không phải yếu tố em chủ động thay đổi.",
+      "1": "Đổi hai yếu tố cùng lúc thì không tách được tác động của ánh sáng.",
+      "2": "Câu hỏi nghiên cứu là về cường độ ánh sáng, không phải về loài rong."
+     },
+     "nguon": "Pha sáng cần ánh sáng và tạo O₂: Bài giảng Bồi dưỡng HSG Tế bào học, slide 29. Thiết kế thí nghiệm do trợ lí soạn."
+    },
+    {
+     "id": "HSG-TB-DV-15",
+     "bai": 7,
+     "kn": "D",
+     "ky": "doi-chung",
+     "dk": 2,
+     "loai": "nlc",
+     "q": "Bốn nhóm tế bào: (1) không X, không Y; (2) chỉ X; (3) chỉ Y; (4) cả X và Y. Muốn biết tác động của riêng Y khi đã có X, em so sánh hai nhóm nào?",
+     "a": [
+      "Nhóm 2 và nhóm 3",
+      "Nhóm 1 và nhóm 4",
+      "Nhóm 2 và nhóm 4",
+      "Nhóm 3 và nhóm 4"
+     ],
+     "d": 2,
+     "gt": "Nhóm 2 và nhóm 4 đều có X, chỉ khác nhau Y.",
+     "loi": {
+      "0": "Nhóm 2 và nhóm 3 khác nhau cả X lẫn Y.",
+      "1": "Nhóm 1 và nhóm 4 khác nhau cả X lẫn Y.",
+      "3": "Nhóm 3 và nhóm 4 đều có Y, chỉ khác X; cặp này cho biết tác động của X."
+     },
+     "on": "bai-07/#bang-kinase",
+     "on_ten": "Bài 07, Bảng 3 và Hình 4",
+     "nguon": "Bài luyện Tế bào 0001, slide 10; Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+    },
+    {
+     "id": "HSG-TB-DV-16",
+     "bai": 8,
+     "kn": "D",
+     "ky": "du-doan",
+     "dk": 3,
+     "loai": "nlc",
+     "q": "Giả thuyết: “Yếu tố Y làm tế bào di chuyển nhanh hơn về phía khoảng trống”. Phép đo nào kiểm tra trực tiếp giả thuyết này?",
+     "a": [
+      "Chỉ đo bề rộng khoảng trống sau 24 giờ ở nhóm có Y",
+      "Trong một khoảng thời gian ngắn đã xác nhận không có tế bào phân chia, đo độ dịch chuyển của tâm nhân (µm) về phía khoảng trống ở nhóm có Y và nhóm không có Y",
+      "Đếm tỉ lệ tế bào đã tổng hợp ADN ở nhóm có Y và nhóm không có Y",
+      "Đo đường kính tế bào ở vùng mép trước và sau khi thêm Y"
+     ],
+     "d": 1,
+     "gt": "Để tách di chuyển khỏi phân chia, chọn khoảng thời gian không có tế bào phân chia. Để tách di chuyển khỏi dàn rộng tại chỗ, theo dõi tâm nhân chứ không chỉ mép tế bào. Hai nhóm chỉ khác nhau Y.",
+     "loi": {
+      "0": "Bề rộng cuối cùng không phân biệt được phân chia, di chuyển hay dàn rộng, và thiếu nhóm đối chứng.",
+      "2": "Tổng hợp ADN liên quan đến phân chia, không đo sự di chuyển.",
+      "3": "Đường kính tế bào cho biết sự dàn rộng, không cho biết cả tế bào có di chuyển hay không."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+     "nguon": "Bài luyện Tế bào 0001, slide 13–14."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" role="img" aria-label="Ba bước hoạt hóa thụ thể tyrosine kinase: hai chuỗi riêng lẻ, ghép cặp và phosphoryl hóa chéo, gắn protein truyền tin">
+<title>Hoạt hóa thụ thể tyrosine kinase</title>
+<defs><marker id="m-rtk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14261d"/></marker></defs>
+<rect width="780" height="420" fill="#fff"/>
+<rect x="0" y="118" width="780" height="36" fill="#f3d9a4" stroke="#b98a2f"/>
+<text x="10" y="22" font-size="14" font-weight="600" fill="#0b5fae">NGOÀI TẾ BÀO</text><text x="10" y="410" font-size="14" font-weight="600" fill="#07573a">TẾ BÀO CHẤT</text>
+<g font-size="15" font-weight="700" fill="#07573a" text-anchor="middle"><text x="130" y="48">1. Chưa có tín hiệu</text><text x="390" y="48">2. Ghép cặp, phosphoryl hóa chéo</text><text x="650" y="48">3. Gắn protein truyền tin</text></g>
+<line x1="260" y1="60" x2="260" y2="400" stroke="#d5e5db" stroke-dasharray="6 5"/><line x1="520" y1="60" x2="520" y2="400" stroke="#d5e5db" stroke-dasharray="6 5"/>
+<!-- 1 -->
+<g fill="#0b5fae"><rect x="78" y="84" width="22" height="200" rx="9"/><rect x="160" y="84" width="22" height="200" rx="9"/></g>
+<g font-size="13" fill="#14261d"><text x="89" y="304" text-anchor="middle">Tyr</text><text x="171" y="304" text-anchor="middle">Tyr</text><text x="130" y="336" text-anchor="middle">Hai chuỗi riêng lẻ,</text><text x="130" y="354" text-anchor="middle">vùng kinase chưa hoạt động</text></g>
+<circle cx="40" cy="76" r="12" fill="#f08c00"/><circle cx="222" cy="76" r="12" fill="#f08c00"/><text x="130" y="76" font-size="13" text-anchor="middle" fill="#14261d">Phân tử tín hiệu</text>
+<!-- 2 -->
+<g fill="#0b5fae"><rect x="366" y="84" width="22" height="200" rx="9"/><rect x="392" y="84" width="22" height="200" rx="9"/></g>
+<circle cx="377" cy="74" r="12" fill="#f08c00"/><circle cx="403" cy="74" r="12" fill="#f08c00"/>
+<g fill="#8a3ffc"><circle cx="354" cy="196" r="9"/><circle cx="354" cy="232" r="9"/><circle cx="354" cy="268" r="9"/><circle cx="426" cy="196" r="9"/><circle cx="426" cy="232" r="9"/><circle cx="426" cy="268" r="9"/></g>
+<g font-size="12" font-weight="700" fill="#fff" text-anchor="middle"><text x="354" y="200">P</text><text x="354" y="236">P</text><text x="354" y="272">P</text><text x="426" y="200">P</text><text x="426" y="236">P</text><text x="426" y="272">P</text></g>
+<g font-size="13" fill="#14261d"><text x="300" y="216" text-anchor="middle">6 ATP</text><text x="300" y="262" text-anchor="middle">6 ADP</text><text x="390" y="322" text-anchor="middle">Mỗi vùng kinase gắn nhóm phosphate (P)</text><text x="390" y="340" text-anchor="middle">vào tyrosine ở đuôi chuỗi kia</text></g>
+<path d="M300 222v24" stroke="#14261d" stroke-width="2" marker-end="url(#m-rtk)"/>
+<!-- 3 -->
+<g fill="#0b5fae"><rect x="626" y="84" width="22" height="200" rx="9"/><rect x="652" y="84" width="22" height="200" rx="9"/></g>
+<circle cx="637" cy="74" r="12" fill="#f08c00"/><circle cx="663" cy="74" r="12" fill="#f08c00"/>
+<g fill="#8a3ffc"><circle cx="614" cy="196" r="9"/><circle cx="614" cy="232" r="9"/><circle cx="614" cy="268" r="9"/><circle cx="686" cy="196" r="9"/><circle cx="686" cy="232" r="9"/><circle cx="686" cy="268" r="9"/></g>
+<rect x="540" y="180" width="64" height="32" rx="16" fill="#ffc94d" stroke="#9c6f00"/><rect x="696" y="252" width="64" height="32" rx="16" fill="#9be0b5" stroke="#0d7a4c"/>
+<g font-size="12" fill="#14261d" text-anchor="middle"><text x="572" y="201">Protein A</text><text x="728" y="273">Protein B</text><text x="572" y="352">Đáp ứng 1</text><text x="728" y="352">Đáp ứng 2</text><text x="650" y="380" font-size="13">Một thụ thể có thể khởi động</text><text x="650" y="398" font-size="13">nhiều con đường cùng lúc</text></g>
+<g stroke="#14261d" stroke-width="2" fill="none" marker-end="url(#m-rtk)"><path d="M572 214v120"/><path d="M728 286v48"/></g>
+</svg>

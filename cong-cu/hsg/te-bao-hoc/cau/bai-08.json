@@ -1,0 +1,275 @@
+[
+ {
+  "id": "HSG-TB-08-01",
+  "kn": "A",
+  "ky": "co-che",
+  "dk": 1,
+  "loai": "nlc",
+  "q": "Trong suốt chu kì tế bào, nồng độ Cdk gần như không đổi nhưng hoạt tính của MPF lại tăng rồi giảm. Giải thích nào đúng?",
+  "a": [
+   "Cdk được tổng hợp ở pha G₂ và bị phân hủy hoàn toàn ở kì sau",
+   "Cyclin là enzim, còn Cdk là chất ức chế cyclin",
+   "MPF chỉ được tạo ra khi tế bào rời chu kì vào G₀",
+   "Cdk chỉ hoạt động khi gắn với cyclin; cyclin tích lũy dần qua pha S và G₂ rồi bị phân hủy ở kì sau"
+  ],
+  "d": 3,
+  "goi_y": "MPF gồm hai thành phần. Thành phần nào có nồng độ thay đổi theo chu kì?",
+  "gt": "MPF là phức hệ cyclin – Cdk. Cdk luôn có sẵn nhưng bất hoạt khi đứng riêng. Hoạt tính MPF đi theo lượng cyclin: tăng khi cyclin tích lũy, mất khi cyclin bị phân hủy ở kì sau.",
+  "loi": {
+   "0": "Đề cho biết nồng độ Cdk gần như không đổi; thành phần lên xuống là cyclin.",
+   "1": "Cyclin là protein điều hòa; Cdk mới là kinase, tức là enzim.",
+   "2": "Ở G₀ tế bào không phân chia; MPF hoạt động để đưa tế bào vào pha M."
+  },
+  "on": "bai-08/#cyclin-cdk",
+  "on_ten": "Bài 08, mục 2. Cyclin và Cdk",
+  "nguon": "Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285); Bài luyện Tế bào 0001, slide 5."
+ },
+ {
+  "id": "HSG-TB-08-02",
+  "kn": "A",
+  "ky": "cau-truc",
+  "dk": 2,
+  "loai": "ds",
+  "q": "Xét một tế bào của loài có 2n = 14 đang nguyên phân. Mỗi ý sau đúng hay sai?",
+  "y": [
+   "Ở kì giữa, tế bào có 14 NST kép, 28 cromatit và 14 tâm động.",
+   "Ở kì sau, tế bào có 28 NST đơn và 28 cromatit.",
+   "Ở kì sau, tế bào có 28 tâm động.",
+   "Sau pha S, số NST của tế bào tăng từ 14 lên 28."
+  ],
+  "d": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "gty": [
+   "Kì giữa: 2n NST kép = 14, số cromatit = 2 × 14 = 28, số tâm động bằng số NST = 14.",
+   "Kì sau có 4n = 28 NST đơn nhưng 0 cromatit, vì cromatit chỉ có ở NST kép.",
+   "Số tâm động bằng số NST; kì sau có 28 NST đơn nên có 28 tâm động.",
+   "Sau pha S, mỗi NST đơn thành NST kép; hàm lượng ADN gấp đôi nhưng số NST vẫn là 14."
+  ],
+  "goi_y": "Dùng ba quy tắc: số tâm động bằng số NST; số cromatit bằng 2 lần số NST kép; cromatit chỉ có ở NST kép.",
+  "gt": "Đếm NST theo số tâm động. NST kép có 1 tâm động và 2 cromatit. Khi hai cromatit tách nhau ở kì sau, mỗi cromatit thành một NST đơn có tâm động riêng.",
+  "loi_chung": "Em kiểm lại từng ý bằng câu hỏi: NST lúc này là đơn hay kép? Mỗi NST có mấy tâm động?",
+  "on": "bai-08/#nguyen-phan",
+  "on_ten": "Bài 08, mục 5 và Bảng 2",
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39 và 42; Chương 12. Chu kì tế bào, tr. 1."
+ },
+ {
+  "id": "HSG-TB-08-03",
+  "kn": "A",
+  "ky": "co-che",
+  "dk": 3,
+  "loai": "nlc",
+  "q": "Một chất liên kết với tubulin và ngăn vi ống của thoi phân bào hình thành (giống cách tác động của vinblastin). Tế bào đã nhân đôi ADN được xử lí bằng chất này sẽ bị ảnh hưởng thế nào?",
+  "a": [
+   "Tế bào dừng ở G₁ vì không vượt qua được điểm kiểm soát G₁/S",
+   "Tế bào đi qua kì sau bình thường nhưng không phân chia được tế bào chất",
+   "Tế bào dừng lại trước kì sau vì thể động không gắn được với vi ống, điểm kiểm soát M không cho nhiễm sắc tử chị em tách nhau",
+   "Tế bào không nhân đôi được ADN nên dừng ở pha S"
+  ],
+  "d": 2,
+  "goi_y": "Thoi phân bào cần cho sự kiện nào? Điểm kiểm soát nào “kiểm tra” việc NST gắn với thoi?",
+  "gt": "Không có vi ống thì thể động không được gắn. Điểm kiểm soát M chỉ cho tế bào sang kì sau khi mọi thể động đã gắn với thoi, nên tế bào bị giữ lại trước kì sau. Vì vậy chất này ức chế tế bào đang phân chia, ví dụ tế bào ung thư.",
+  "loi": {
+   "0": "Đề cho biết tế bào đã nhân đôi ADN, tức đã qua điểm G₁/S.",
+   "1": "Kì sau cần thoi phân bào kéo NST về hai cực; không có thoi thì kì sau không diễn ra bình thường.",
+   "3": "ADN đã nhân đôi xong; chất này tác động lên tubulin, không tác động lên nhân đôi ADN."
+  },
+  "on": "bai-08/#diem-kiem-soat",
+  "on_ten": "Bài 08, mục 3. Ba điểm kiểm soát",
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (ghi chú); Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)."
+ },
+ {
+  "id": "HSG-TB-08-04",
+  "kn": "B",
+  "ky": "doc-so-lieu",
+  "dk": 2,
+  "loai": "nlc",
+  "nc": "tb08-cyclin",
+  "the": [
+   "du-lieu"
+  ],
+  "q": "Câu nào đọc đúng đồ thị?",
+  "a": [
+   "Hoạt tính MPF bắt đầu tăng ngay từ đầu pha S",
+   "Từ giờ 17 đến giờ 23, hoạt tính MPF tăng từ 5 lên 90, trong khi nồng độ Cdk giữ ở mức 50",
+   "Ở giờ 24, nồng độ cyclin cao hơn ở giờ 20",
+   "Nồng độ cyclin và hoạt tính MPF bằng nhau ở mọi thời điểm"
+  ],
+  "d": 1,
+  "goi_y": "Đọc từng đường riêng, tại đúng các mốc giờ có chấm tròn. Pha S bắt đầu ở giờ thứ mấy?",
+  "gt": "Ở giờ 17 MPF là 5, ở giờ 23 là 90; đường Cdk nằm ngang ở mức 50. Trong pha S (giờ 6 đến 17) MPF gần như bằng 0 dù cyclin đã tăng. Ở giờ 24 cyclin chỉ còn 10, thấp hơn mức 80 của giờ 20.",
+  "loi": {
+   "0": "Pha S bắt đầu ở giờ 6; đến giờ 12 MPF vẫn bằng 0.",
+   "2": "Giờ 24 cyclin là 10, giờ 20 là 80.",
+   "3": "Ở giờ 12 cyclin là 35 còn MPF bằng 0."
+  },
+  "on": "bai-08/#do-thi-cyclin",
+  "on_ten": "Bài 08, Hình 2. Đồ thị cyclin – MPF",
+  "nguon": "Số liệu mô phỏng. Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285)."
+ },
+ {
+  "id": "HSG-TB-08-05",
+  "kn": "B",
+  "ky": "tinh-toan",
+  "dk": 2,
+  "loai": "tln",
+  "q": "Một tế bào của loài có 2n = 14 nguyên phân liên tiếp 4 lần. Môi trường đã cung cấp nguyên liệu tương đương bao nhiêu NST đơn?",
+  "d": 210,
+  "dv": "NST",
+  "ss": 0,
+  "goi_y": "Tính tổng số NST trong các tế bào con, rồi trừ số NST có sẵn trong tế bào mẹ.",
+  "gt": "Số tế bào con là 2⁴ = 16. Số NST môi trường cung cấp là 2n × (2ˣ − 1) = 14 × 15 = 210.",
+  "loi": {
+   "224": "224 = 14 × 16 là tổng số NST trong 16 tế bào con. Em cần trừ 14 NST có sẵn của tế bào mẹ.",
+   "196": "196 = 14 × (16 − 2) là số NST cấu tạo hoàn toàn từ nguyên liệu mới. Đề hỏi số NST môi trường cung cấp: 14 × (16 − 1).",
+   "56": "Em đã nhân 14 với 4. Số tế bào tăng theo lũy thừa 2ˣ, không theo x.",
+   "*": "Em viết lại công thức 2n × (2ˣ − 1) với 2n = 14, x = 4."
+  },
+  "on": "bai-08/#cong-thuc",
+  "on_ten": "Bài 08, mục 6. Công thức nguyên phân",
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 44. Đề do trợ lí soạn."
+ },
+ {
+  "id": "HSG-TB-08-06",
+  "kn": "B",
+  "ky": "phan-tram",
+  "dk": 3,
+  "loai": "tln",
+  "nc": "tb08-pha",
+  "q": "Tỉ lệ tế bào ở pha S tăng từ 20% (đĩa 1) lên 30% (đĩa 2). So với đĩa 1, tỉ lệ này tăng tương đối bao nhiêu phần trăm?",
+  "d": 50,
+  "dv": "%",
+  "ss": 0,
+  "goi_y": "Mức tăng tương đối = chênh lệch ÷ giá trị ban đầu × 100%.",
+  "gt": "Mức tăng tuyệt đối là 30 − 20 = 10 điểm phần trăm. Mức tăng tương đối là 10 ÷ 20 × 100% = 50%.",
+  "loi": {
+   "10": "10 là mức tăng tuyệt đối, tính bằng điểm phần trăm (30 − 20). Muốn có mức tăng tương đối, em chia chênh lệch cho tỉ lệ ban đầu: 10 ÷ 20 × 100% = 50%.",
+   "150": "150% là tỉ số 30 ÷ 20, tức đĩa 2 bằng 150% đĩa 1. Mức tăng là phần vượt thêm: 50%.",
+   "33.33": "Em đã chia cho giá trị sau (30). Mốc so sánh là giá trị ban đầu (20).",
+   "*": "Em lấy chênh lệch 30 − 20 rồi chia cho 20, nhân với 100%."
+  },
+  "nghi_them": {
+   "hoi": "Số liệu này đã đủ chứng minh tế bào ở đĩa 2 phân chia nhanh hơn chưa?",
+   "dap": "Chưa. Tỉ lệ tế bào ở pha S tăng có thể do nhiều tế bào đi vào pha S hơn, nhưng cũng có thể do tế bào lưu lại ở pha S lâu hơn. Thời gian lưu ở pha S thay đổi thì tỉ lệ cũng thay đổi dù tốc độ phân chia không tăng. Cần đếm số tế bào theo thời gian."
+  },
+  "on": "bai-08/#ti-le-pha",
+  "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+  "nguon": "Số liệu mô phỏng. Điểm phần trăm và mức tăng tương đối: Bài luyện Tế bào 0001, slide 10."
+ },
+ {
+  "id": "HSG-TB-08-07",
+  "kn": "C",
+  "ky": "danh-gia",
+  "dk": 3,
+  "loai": "ds",
+  "nc": "tb08-pha",
+  "q": "Dựa vào bảng, mỗi nhận định sau đúng hay sai?",
+  "y": [
+   "Tỉ lệ tế bào ở pha S của đĩa 2 cao hơn đĩa 1 là 10 điểm phần trăm.",
+   "Số liệu ở pha G₂ cho thấy R làm tăng tỉ lệ tế bào ở pha này.",
+   "Bảng đủ để kết luận tế bào ở đĩa 2 hoàn thành một chu kì trong thời gian ngắn hơn.",
+   "Tỉ lệ ở G₁ giảm còn ở S tăng phù hợp với khả năng nhiều tế bào vượt điểm kiểm soát G₁/S hơn, nhưng cũng phù hợp với khả năng pha S kéo dài."
+  ],
+  "d": [
+   true,
+   false,
+   false,
+   true
+  ],
+  "gty": [
+   "30 − 20 = 10 điểm phần trăm, vượt sai số 2 điểm phần trăm.",
+   "22% và 24% chênh 2 điểm phần trăm, nằm trong sai số đếm.",
+   "Bảng chỉ cho tỉ lệ tế bào ở từng pha tại một thời điểm, không cho thời gian của chu kì.",
+   "Cả hai cách giải thích đều cho cùng kiểu số liệu này; bảng chưa phân biệt được chúng."
+  ],
+  "goi_y": "Tỉ lệ tế bào ở một pha phụ thuộc hai thứ: số tế bào đi vào pha đó và thời gian tế bào lưu lại ở pha đó.",
+  "gt": "Chỉ nhận định nào khớp với số liệu và không vượt quá điều bảng đo mới đúng. Khi hai giải thích cùng phù hợp với số liệu, phải nêu cả hai.",
+  "loi_chung": "Em so chênh lệch với sai số 2 điểm phần trăm, và tự hỏi bảng có đo thời gian chu kì hay số tế bào không.",
+  "on": "bai-08/#ti-le-pha",
+  "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+  "nguon": "Số liệu mô phỏng. Cách đánh giá nhận định: Bài luyện Tế bào 0001, slide 11–12; Chương 12. Chu kì tế bào, tr. 4."
+ },
+ {
+  "id": "HSG-TB-08-08",
+  "kn": "C",
+  "ky": "gioi-han",
+  "dk": 3,
+  "loai": "nlc",
+  "nc": "tb08-pha",
+  "the": [
+   "gioi-han"
+  ],
+  "q": "Bạn An viết: “Chất R làm tế bào phân chia nhanh hơn 50%”. Nhận xét nào nêu đúng giới hạn của câu này?",
+  "a": [
+   "50% là mức tăng tương đối của tỉ lệ tế bào ở pha S; tỉ lệ này không cho biết thời gian của một chu kì nên chưa kết luận được về tốc độ phân chia",
+   "Câu đúng, vì tế bào đã nhân đôi ADN thì chắc chắn đã phân chia xong",
+   "Câu sai chỉ vì phải viết là nhanh hơn 10%",
+   "Câu sai vì tỉ lệ tế bào ở pha M của hai đĩa khác nhau rõ"
+  ],
+  "d": 0,
+  "goi_y": "Con số 50% được tính từ cột nào? Cột đó đo tốc độ phân chia hay tỉ lệ tế bào ở một pha?",
+  "gt": "50% = (30 − 20) ÷ 20 là mức tăng tương đối của tỉ lệ tế bào ở pha S. Tế bào ở pha S chưa phân chia; tỉ lệ ở pha M của hai đĩa đều là 8%. Bảng không đo số tế bào theo thời gian.",
+  "loi": {
+   "1": "Sau pha S tế bào còn phải qua G₂ và M; có thể bị giữ lại ở một điểm kiểm soát.",
+   "2": "10 là số điểm phần trăm, không phải “10%”; và đổi con số cũng chưa sửa được lỗi suy ra tốc độ phân chia.",
+   "3": "Tỉ lệ ở pha M của hai đĩa đều là 8%."
+  },
+  "on": "bai-08/#ti-le-pha",
+  "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+  "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 12; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39."
+ },
+ {
+  "id": "HSG-TB-08-09",
+  "kn": "D",
+  "ky": "doi-chung",
+  "dk": 2,
+  "loai": "nlc",
+  "q": "Một nhóm muốn kiểm tra xem yếu tố tăng trưởng PDGF có cần cho nguyên bào sợi phân chia trong nuôi cấy hay không. Bình thử chứa môi trường cơ bản, nguyên bào sợi và PDGF. Bình đối chứng phù hợp nhất là bình nào?",
+  "a": [
+   "Cùng môi trường cơ bản và PDGF nhưng không có tế bào",
+   "Môi trường giàu dinh dưỡng hơn, cùng số nguyên bào sợi, không có PDGF",
+   "Cùng môi trường cơ bản và PDGF nhưng dùng tế bào ung thư",
+   "Cùng môi trường cơ bản, cùng số nguyên bào sợi, cùng nhiệt độ và thời gian, nhưng không có PDGF"
+  ],
+  "d": 3,
+  "goi_y": "Bình đối chứng chỉ được khác bình thử đúng một yếu tố, chính là yếu tố đang muốn kiểm tra.",
+  "gt": "Chỉ thay đổi PDGF, giữ nguyên mọi điều kiện khác. Khi đó khác biệt về phân chia giữa hai bình mới quy được cho PDGF.",
+  "loi": {
+   "0": "Không có tế bào thì không đo được sự phân chia.",
+   "1": "Bình này khác bình thử cả PDGF lẫn dinh dưỡng.",
+   "2": "Đổi loại tế bào là đổi thêm một yếu tố; tế bào ung thư còn có thể phân chia khi thiếu yếu tố tăng trưởng."
+  },
+  "on": "bai-08/#tin-hieu-ngoai",
+  "on_ten": "Bài 08, mục 4. Tín hiệu bên ngoài",
+  "nguon": "Chương 12. Chu kì tế bào, tr. 5; Campbell 13, tệp Ch11-12, trang tệp 37 (trang PDF gốc 286), Hình 12.18; Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+ },
+ {
+  "id": "HSG-TB-08-10",
+  "kn": "D",
+  "ky": "doi-chung",
+  "dk": 3,
+  "loai": "nlc",
+  "nc": "tb08-pha",
+  "q": "Chất R được hòa tan trong dung môi E trước khi cho vào đĩa 2. Một bạn lo rằng chính E gây ra thay đổi ở pha S. Cần thêm đĩa 3 như thế nào để kiểm tra?",
+  "a": [
+   "Cùng điều kiện như đĩa 2 nhưng thêm lượng R gấp đôi",
+   "Dùng một dòng tế bào khác, thêm cả R và E",
+   "Cùng dòng tế bào, mật độ, môi trường, thời gian như đĩa 2; thêm E với lượng như ở đĩa 2 nhưng không có R",
+   "Cùng điều kiện như đĩa 1 nhưng chỉ đếm tế bào sau 48 giờ"
+  ],
+  "d": 2,
+  "goi_y": "Đĩa 2 khác đĩa 1 ở hai thứ: R và E. Cần một đĩa tách riêng tác động của E.",
+  "gt": "Đĩa 3 chỉ có dung môi E. Nếu đĩa 3 giống đĩa 1, thay đổi ở đĩa 2 là do R. Nếu đĩa 3 giống đĩa 2, thay đổi có thể do E.",
+  "loi": {
+   "0": "Tăng lượng R không tách được tác động của dung môi.",
+   "1": "Đổi dòng tế bào là thêm một yếu tố khác nữa.",
+   "3": "Đổi thời gian đếm không kiểm tra được vai trò của dung môi."
+  },
+  "on": "bai-08/#ti-le-pha",
+  "on_ten": "Bài 08, Bảng 3. Tỉ lệ tế bào ở từng pha",
+  "nguon": "Số liệu mô phỏng. Cách chọn đối chứng: Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36; Bài luyện Tế bào 0001, slide 14."
+ }
+]

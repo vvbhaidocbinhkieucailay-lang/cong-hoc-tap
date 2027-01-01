@@ -1,0 +1,722 @@
+{
+ "ten": "Tiết mẫu 45 phút. Từ tín hiệu đến điểm kiểm soát G₁/S và cách đánh giá bằng chứng",
+ "tom_tat": "16 trang chiếu theo trình tự Bài luyện Tế bào 0001 của thầy: tiếp nhận tín hiệu, điểm kiểm soát G₁/S, xử lí số liệu và đánh giá bằng chứng. Học sinh dự đoán trước khi xem lời giải.",
+ "mo_ta": [
+  "Tiết mẫu đi theo đúng trình tự 16 slide trong Bài luyện Tế bào 0001 của thầy. Lời văn, hình và số liệu do trợ lí soạn mới; **số liệu khác với bài của thầy** để không trùng đề thật.",
+  "Ở mỗi trang, học sinh viết dự đoán hoặc bài làm trước; giáo viên bấm để hiện dần gợi ý rồi lời giải. Sang trang mới, các phần đã mở được ẩn lại.",
+  "Bốn video của thầy **không được đưa lên cổng**. Trợ lí chỉ xem một số khung hình, không nghe phần lời, nên không dựa vào nội dung video; các trang dùng hình tĩnh tự vẽ thay thế.",
+  "Cột “Câu hỏi cho cả lớp”, “Dự kiến câu trả lời” và “Lỗi thường gặp” là đề xuất của trợ lí, chờ thầy chỉnh."
+ ],
+ "nguon": [
+  "Bài luyện Tế bào 0001, slide 1–16 (trình tự hoạt động và cách đặt câu hỏi).",
+  "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36 và 39 (đối chứng; chu kì tế bào, điểm R, cyclin – Cdk).",
+  "Chương 11. Truyền tin tế bào, tr. 1 và 3–4; Chương 12. Chu kì tế bào, tr. 4.",
+  "Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8."
+ ],
+ "trang": [
+  {
+   "phan": "Khởi động",
+   "td": "Quan sát hay suy đoán?",
+   "phut": 2,
+   "nd": [
+    "Người ta gạt một đường trên lớp tế bào nuôi cấy để tạo khoảng trống, rồi chụp ảnh lúc 0 giờ và sau 10 giờ."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "khoang-trong.svg",
+      "td": "Hình 1. Khoảng trống lúc 0 giờ và sau 10 giờ (sơ đồ tự vẽ)."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Em xếp hai câu sau vào đúng loại: (a) “Khoảng trống hẹp lại 200 µm.” (b) “Tế bào đã phân chia để lấp khoảng trống.”",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Phân loại",
+     "nd": "(a) là **quan sát**: đo được trực tiếp trên ảnh. (b) là **suy đoán**: ảnh không cho thấy tế bào phân chia; khoảng trống cũng hẹp lại khi tế bào di chuyển hoặc dàn rộng.",
+     "nut": "Hiện cách phân loại"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 1.",
+   "gv": {
+    "hoi": "Câu nào em đo được ngay trên ảnh? Câu nào cần thêm bằng chứng?",
+    "du_kien": "(a) đo được; (b) cần bằng chứng về phân chia.",
+    "loi": "Coi “hẹp lại” đồng nghĩa với “đã phân chia”."
+   }
+  },
+  {
+   "phan": "Phần 1. Từ tín hiệu đến điểm kiểm soát G₁/S",
+   "td": "Protein ưa nước gặp màng sinh chất",
+   "phut": 2,
+   "nd": [
+    "X và Y là hai yếu tố giả định, đều là protein tan trong nước. Lõi của màng sinh chất là phần đuôi kị nước của lớp kép phospholipid."
+   ],
+   "du_doan": "Em dự đoán: X có đi xuyên qua màng được không? Nếu không, bằng cách nào tế bào “biết” có X?",
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Gợi ý",
+     "nd": "Phân tử lớn, ưa nước không hòa tan được trong lõi kị nước."
+    },
+    {
+     "loai": "giai",
+     "td": "Trả lời",
+     "nd": "X ở lại bên ngoài và gắn vào **thụ thể xuyên màng**. Thụ thể đổi trạng thái, chuyển thông tin vào trong mà X không cần đi vào."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 2; Chương 11. Truyền tin tế bào, tr. 1.",
+   "gv": {
+    "hoi": "Tính chất nào của X quyết định vị trí của thụ thể?",
+    "du_kien": "Lớn, ưa nước nên thụ thể nằm trên màng.",
+    "loi": "Cho rằng X chui qua kênh protein hoặc được thực bào."
+   }
+  },
+  {
+   "phan": "Phần 1. Từ tín hiệu đến điểm kiểm soát G₁/S",
+   "td": "Xếp thẻ: ba giai đoạn của truyền tin",
+   "phut": 3,
+   "y": [
+    "Thẻ 1: Protein truyền tin gắn vào tyrosine đã phosphoryl hóa và được hoạt hóa.",
+    "Thẻ 2: Phân tử tín hiệu gắn vào thụ thể; hai chuỗi thụ thể ghép cặp.",
+    "Thẻ 3: Protein đích đổi hoạt tính; tế bào thay đổi hoạt động.",
+    "Thẻ 4: Vùng kinase phosphoryl hóa tyrosine ở đuôi của nhau."
+   ],
+   "du_doan": "Em xếp bốn thẻ theo đúng thứ tự và gọi tên giai đoạn của từng thẻ.",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Thứ tự",
+     "nd": "2 → 4 → 1 → 3. Thẻ 2 và 4 thuộc **tiếp nhận**; thẻ 1 mở đầu **truyền tin**; thẻ 3 là **đáp ứng**.",
+     "nut": "Hiện thứ tự"
+    },
+    {
+     "loai": "giai",
+     "td": "Hình đối chiếu",
+     "nd": "Đối chiếu với Hình 2 của bài 07 (hoạt hóa thụ thể tyrosine kinase).",
+     "nut": "Hiện ghi chú"
+    }
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "rtk.svg",
+      "td": "Hình 2. Hoạt hóa thụ thể tyrosine kinase (hình của bài 07)."
+     }
+    ]
+   },
+   "nguon": "Bài luyện Tế bào 0001, slide 3; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8.",
+   "gv": {
+    "hoi": "Thẻ nào phải xảy ra trước thì thẻ 1 mới xảy ra được?",
+    "du_kien": "Thẻ 4: phải có tyrosine đã phosphoryl hóa.",
+    "loi": "Đặt ghép cặp trước khi tín hiệu gắn; coi phosphoryl hóa là đáp ứng cuối cùng."
+   }
+  },
+  {
+   "phan": "Phần 1. Từ tín hiệu đến điểm kiểm soát G₁/S",
+   "td": "Khi vùng kinase mất hoạt tính",
+   "phut": 2,
+   "nd": [
+    "Một dòng tế bào có thụ thể của X bị biến đổi: vùng ngoài vẫn gắn X bình thường, nhưng vùng kinase không còn hoạt tính."
+   ],
+   "du_doan": "Em dự đoán: bước nào còn xảy ra, bước nào dừng lại?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Trả lời",
+     "nd": "**Còn:** X gắn vào thụ thể, hai chuỗi ghép cặp. **Dừng:** tyrosine không được phosphoryl hóa, protein truyền tin không có chỗ gắn, không có đáp ứng."
+    },
+    {
+     "loai": "goi",
+     "td": "Rút ra",
+     "nd": "Gắn được tín hiệu là điều kiện cần, chưa phải điều kiện đủ để có đáp ứng.",
+     "nut": "Hiện điều rút ra"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 4.",
+   "gv": {
+    "hoi": "Nếu chỉ thấy X bám trên màng, em kết luận được gì?",
+    "du_kien": "Chỉ kết luận được bước tiếp nhận có diễn ra.",
+    "loi": "Suy ra “có gắn thì có đáp ứng”."
+   }
+  },
+  {
+   "phan": "Phần 1. Từ tín hiệu đến điểm kiểm soát G₁/S",
+   "td": "Từ chuỗi truyền tin đến điểm kiểm soát G₁/S",
+   "phut": 3,
+   "y": [
+    "Chu kì tế bào có ba điểm kiểm soát: G₁/S, G₂/M và M.",
+    "Cdk là kinase, chỉ hoạt động khi gắn với cyclin.",
+    "Tín hiệu tăng trưởng, qua chuỗi truyền tin, làm phức hệ cyclin – Cdk của G₁ hoạt động."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "chu-ki.svg",
+      "td": "Hình 3. Chu kì tế bào và ba điểm kiểm soát (hình của bài 08)."
+     }
+    ]
+   },
+   "du_doan": "Em dự đoán: muốn biết tế bào đã vượt điểm G₁/S hay chưa, ta nên đo chỉ tiêu nào?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Trả lời",
+     "nd": "Đo tỉ lệ tế bào **đã tổng hợp ADN**: ADN chỉ được nhân đôi ở pha S, sau khi tế bào vượt điểm G₁/S. Chỉ tiêu này chưa cho biết tế bào đã chia đôi hay chưa."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4.",
+   "gv": {
+    "hoi": "Tổng hợp ADN xảy ra ở pha nào? Sau pha đó còn những pha nào?",
+    "du_kien": "Pha S; sau đó còn G₂ và M.",
+    "loi": "Đồng nhất “đã tổng hợp ADN” với “đã phân chia”."
+   }
+  },
+  {
+   "phan": "Phần 1. Từ tín hiệu đến điểm kiểm soát G₁/S",
+   "td": "Viết ba câu nối tín hiệu với chu kì",
+   "phut": 2,
+   "nd": [
+    "Em viết đúng ba câu, mỗi câu một giai đoạn, để giải thích: vì sao khi có X, nhiều tế bào chuyển từ G₁ sang S hơn."
+   ],
+   "du_doan": "Viết vào vở trước khi xem bài mẫu. Mỗi câu phải có chủ thể, hành động và kết quả.",
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Khung câu",
+     "nd": "Câu 1: X gắn vào … làm … Câu 2: … được phosphoryl hóa nên … Câu 3: cyclin – Cdk … nên tế bào …"
+    },
+    {
+     "loai": "giai",
+     "td": "Bài mẫu",
+     "nd": "(1) X gắn vào thụ thể tyrosine kinase làm hai chuỗi ghép cặp và phosphoryl hóa tyrosine của nhau. (2) Protein truyền tin gắn vào tyrosine đã phosphoryl hóa, được hoạt hóa và truyền tín hiệu qua chuỗi phản ứng. (3) Phức hệ cyclin – Cdk của G₁ hoạt động, phosphoryl hóa protein đích nên tế bào vượt điểm G₁/S và nhân đôi ADN."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 6.",
+   "gv": {
+    "hoi": "Câu nào của em nêu được “nhờ đâu” chứ không chỉ “cái gì”?",
+    "du_kien": "Câu có đủ nguyên nhân và kết quả.",
+    "loi": "Liệt kê tên giai đoạn mà không nêu sự kiện phân tử."
+   }
+  },
+  {
+   "phan": "Phần 2. Đọc và xử lí số liệu",
+   "td": "Đo bề rộng khoảng trống",
+   "phut": 2,
+   "dl": {
+    "hinh": [
+     {
+      "tep": "khoang-trong.svg",
+      "td": "Hình 1 (xem lại). Bề rộng lúc đầu w₀ và bề rộng còn lại w."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Em đọc trên hình: w₀ và w bằng bao nhiêu? Đơn vị là gì? Khoảng trống đã hẹp đi bao nhiêu?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Trả lời",
+     "nd": "w₀ = 500 µm; w = 300 µm. Khoảng trống hẹp đi w₀ − w = 200 µm. Hai lần đo phải ở cùng một vị trí và cùng cách xác định mép."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 7. Số liệu do trợ lí soạn, khác số liệu trong bài của thầy.",
+   "gv": {
+    "hoi": "Vì sao phải đo ở cùng một vị trí trong hai lần chụp?",
+    "du_kien": "Mép khoảng trống không thẳng tuyệt đối; đổi vị trí là đổi cả mốc so sánh.",
+    "loi": "Quên đơn vị µm; lấy w làm phần đã che phủ."
+   }
+  },
+  {
+   "phan": "Phần 2. Đọc và xử lí số liệu",
+   "td": "Đọc bảng bốn nhóm",
+   "phut": 3,
+   "dl": {
+    "bang": [
+     {
+      "td": "Kết quả sau 10 giờ ở bốn nhóm (w₀ = 500 µm ở mọi nhóm)",
+      "cot": [
+       "Nhóm",
+       "Có X",
+       "Có Y",
+       "Bề rộng còn lại w (µm)",
+       "Tế bào vùng mép đã tổng hợp ADN (%)"
+      ],
+      "dong": [
+       [
+        "1",
+        "Không",
+        "Không",
+        "440",
+        "14"
+       ],
+       [
+        "2",
+        "Có",
+        "Không",
+        "350",
+        "34"
+       ],
+       [
+        "3",
+        "Không",
+        "Có",
+        "300",
+        "15"
+       ],
+       [
+        "4",
+        "Có",
+        "Có",
+        "200",
+        "33"
+       ]
+      ],
+      "ghi": "Sai số của tỉ lệ tổng hợp ADN là ±2 điểm phần trăm."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Trước khi tính, em đọc: nhóm nào còn lại bề rộng nhỏ nhất? Hai nhóm nào có tỉ lệ tổng hợp ADN gần như bằng nhau?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Trả lời",
+     "nd": "Nhóm 4 còn 200 µm, nhỏ nhất. Nhóm 1 và 3 (14% và 15%) gần bằng nhau; nhóm 2 và 4 (34% và 33%) gần bằng nhau. Cả hai cặp chênh 1 điểm phần trăm, trong sai số."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 8. Số liệu mô phỏng.",
+   "gv": {
+    "hoi": "Bảng có mấy biến được thay đổi và mấy chỉ tiêu được đo?",
+    "du_kien": "Hai biến thay đổi (X, Y); hai chỉ tiêu đo (w, tỉ lệ tổng hợp ADN).",
+    "loi": "Đọc w là phần đã che phủ; bỏ qua dòng ghi sai số."
+   }
+  },
+  {
+   "phan": "Phần 2. Đọc và xử lí số liệu",
+   "td": "Tính tỉ lệ che phủ",
+   "phut": 3,
+   "nd": [
+    "Tỉ lệ che phủ = (w₀ − w) ÷ w₀ × 100%."
+   ],
+   "dl": {
+    "bang": [
+     {
+      "td": "Kết quả sau 10 giờ ở bốn nhóm (w₀ = 500 µm ở mọi nhóm)",
+      "cot": [
+       "Nhóm",
+       "Có X",
+       "Có Y",
+       "Bề rộng còn lại w (µm)",
+       "Tế bào vùng mép đã tổng hợp ADN (%)"
+      ],
+      "dong": [
+       [
+        "1",
+        "Không",
+        "Không",
+        "440",
+        "14"
+       ],
+       [
+        "2",
+        "Có",
+        "Không",
+        "350",
+        "34"
+       ],
+       [
+        "3",
+        "Không",
+        "Có",
+        "300",
+        "15"
+       ],
+       [
+        "4",
+        "Có",
+        "Có",
+        "200",
+        "33"
+       ]
+      ],
+      "ghi": "Sai số của tỉ lệ tổng hợp ADN là ±2 điểm phần trăm."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Em tính tỉ lệ che phủ của cả bốn nhóm. Dự đoán trước: nhóm nào lớn nhất?",
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Gợi ý",
+     "nd": "Nhóm 1: (500 − 440) ÷ 500 × 100% = 12%."
+    },
+    {
+     "loai": "giai",
+     "td": "Kết quả",
+     "nd": "Nhóm 1: 12%. Nhóm 2: 30%. Nhóm 3: 40%. Nhóm 4: 60%."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 9.",
+   "gv": {
+    "hoi": "Vì sao chia cho w₀ chứ không chia cho w?",
+    "du_kien": "Mốc so sánh là bề rộng ban đầu.",
+    "loi": "Tính w ÷ w₀ (phần còn lại) rồi gọi là tỉ lệ che phủ."
+   }
+  },
+  {
+   "phan": "Phần 2. Đọc và xử lí số liệu",
+   "td": "Chọn cặp so sánh; điểm phần trăm và mức tăng tương đối",
+   "phut": 3,
+   "dl": {
+    "bang": [
+     {
+      "td": "Tỉ lệ che phủ và tỉ lệ tổng hợp ADN sau 10 giờ",
+      "cot": [
+       "Nhóm",
+       "Có X",
+       "Có Y",
+       "Tỉ lệ che phủ (%)",
+       "Đã tổng hợp ADN (%)"
+      ],
+      "dong": [
+       [
+        "1",
+        "Không",
+        "Không",
+        "12",
+        "14"
+       ],
+       [
+        "2",
+        "Có",
+        "Không",
+        "30",
+        "34"
+       ],
+       [
+        "3",
+        "Không",
+        "Có",
+        "40",
+        "15"
+       ],
+       [
+        "4",
+        "Có",
+        "Có",
+        "60",
+        "33"
+       ]
+      ],
+      "ghi": "Sai số của tỉ lệ tổng hợp ADN là ±2 điểm phần trăm."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Muốn biết tác động của riêng Y khi đã có X, em so sánh hai nhóm nào? Tỉ lệ che phủ tăng bao nhiêu điểm phần trăm? Tăng tương đối bao nhiêu phần trăm?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Cặp so sánh",
+     "nd": "Nhóm 2 và nhóm 4: đều có X, chỉ khác Y.",
+     "nut": "Hiện cặp so sánh"
+    },
+    {
+     "loai": "giai",
+     "td": "Hai cách nói",
+     "nd": "Tăng tuyệt đối: 60 − 30 = **30 điểm phần trăm**. Tăng tương đối: 30 ÷ 30 × 100% = **100%**. Hai con số có đơn vị khác nhau, không thay thế cho nhau.",
+     "nut": "Hiện kết quả"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 10.",
+   "gv": {
+    "hoi": "Nếu bạn viết “tăng 30%”, câu đó sai ở đâu?",
+    "du_kien": "30 là điểm phần trăm; mức tăng tương đối là 100%.",
+    "loi": "So nhóm 1 với nhóm 4 (khác cả hai yếu tố); lẫn % với điểm phần trăm."
+   }
+  },
+  {
+   "phan": "Phần 3. Đánh giá bằng chứng và thiết kế kiểm chứng",
+   "td": "Đánh giá một nhận định có hai vế",
+   "phut": 3,
+   "nd": [
+    "Nhận định: “Y làm khoảng trống hẹp nhanh hơn **vì** Y kích thích tế bào phân chia.”"
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "bieu_do": {
+       "loai": "cot",
+       "td": "Che phủ khoảng trống và tổng hợp ADN sau 10 giờ",
+       "truc_x": "Nhóm tế bào",
+       "truc_y": "Tỉ lệ (%)",
+       "nhan": [
+        "Nhóm 1|không X, không Y",
+        "Nhóm 2|chỉ X",
+        "Nhóm 3|chỉ Y",
+        "Nhóm 4|X và Y"
+       ],
+       "day": [
+        {
+         "ten": "Tỉ lệ che phủ",
+         "gt": [
+          12,
+          30,
+          40,
+          60
+         ]
+        },
+        {
+         "ten": "Đã tổng hợp ADN",
+         "gt": [
+          14,
+          34,
+          15,
+          33
+         ],
+         "ss": [
+          2,
+          2,
+          2,
+          2
+         ]
+        }
+       ],
+       "max": 70,
+       "buoc": 10
+      },
+      "td": "Hình của tiết mẫu. Thanh dọc trên cột xanh dương là sai số ±2 điểm phần trăm."
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Em tách nhận định thành hai vế. Với mỗi vế: dùng cặp nhóm nào, số liệu nào, có vượt sai số không?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Vế 1",
+     "nd": "“Y làm khoảng trống hẹp nhanh hơn”: nhóm 1 và 3, che phủ 12% và 40%, chênh 28 điểm phần trăm. **Được ủng hộ.**",
+     "nut": "Hiện vế 1"
+    },
+    {
+     "loai": "giai",
+     "td": "Vế 2",
+     "nd": "“vì Y kích thích phân chia”: nhóm 1 và 3, tổng hợp ADN 14% và 15%, chênh 1 điểm phần trăm, trong sai số 2. **Chưa được ủng hộ.**",
+     "nut": "Hiện vế 2"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 11.",
+   "gv": {
+    "hoi": "Từ “vì” trong nhận định đòi hỏi thêm bằng chứng nào?",
+    "du_kien": "Bằng chứng về cơ chế: chỉ tiêu liên quan đến phân chia.",
+    "loi": "Thấy vế 1 đúng thì chấp nhận luôn cả nhận định."
+   }
+  },
+  {
+   "phan": "Phần 3. Đánh giá bằng chứng và thiết kế kiểm chứng",
+   "td": "Viết đoạn phản biện",
+   "phut": 3,
+   "nd": [
+    "Em viết một đoạn 3 đến 4 câu đánh giá nhận định trên, theo trình tự: phần đồng ý, bằng chứng; phần chưa đồng ý, bằng chứng; kết luận có giới hạn."
+   ],
+   "du_doan": "Viết vào vở trong 2 phút, sau đó đối chiếu với đoạn mẫu.",
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Khung đoạn",
+     "nd": "Số liệu ủng hộ … vì … Tuy nhiên … chỉ chênh … nằm trong sai số … Vì vậy chưa thể kết luận … Cần thêm …"
+    },
+    {
+     "loai": "giai",
+     "td": "Đoạn mẫu",
+     "nd": "Số liệu ủng hộ việc Y làm khoảng trống hẹp nhanh hơn: tỉ lệ che phủ ở nhóm 3 là 40%, cao hơn nhóm 1 là 28 điểm phần trăm. Tuy nhiên tỉ lệ tế bào đã tổng hợp ADN ở hai nhóm chỉ chênh 1 điểm phần trăm, nằm trong sai số 2 điểm phần trăm. Vì vậy chưa có bằng chứng Y tác động qua phân chia; cần phép đo tách riêng phân chia, di chuyển và dàn rộng."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 12.",
+   "gv": {
+    "hoi": "Câu nào trong đoạn của em nêu rõ sai số?",
+    "du_kien": "Câu so chênh lệch 1 điểm phần trăm với sai số 2.",
+    "loi": "Viết “Y không ảnh hưởng đến phân chia” thay vì “chưa có bằng chứng”."
+   }
+  },
+  {
+   "phan": "Phần 3. Đánh giá bằng chứng và thiết kế kiểm chứng",
+   "td": "Phân chia, di chuyển hay dàn rộng?",
+   "phut": 3,
+   "y": [
+    "**Phân chia:** số tế bào tăng.",
+    "**Di chuyển:** cả tế bào, kể cả nhân, đổi vị trí.",
+    "**Dàn rộng:** tế bào giữ nguyên chỗ nhưng trải rộng ra, diện tích tăng."
+   ],
+   "du_doan": "Với mỗi khả năng, em nêu một phép đo phân biệt được nó với hai khả năng còn lại.",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Phép đo",
+     "nd": "Phân chia: đếm số tế bào, hoặc tỉ lệ tế bào đã tổng hợp ADN. Di chuyển: theo dõi vị trí tâm nhân theo thời gian. Dàn rộng: đo diện tích từng tế bào trong khi tâm nhân gần như không đổi vị trí."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 13.",
+   "gv": {
+    "hoi": "Ba khả năng này có loại trừ nhau không?",
+    "du_kien": "Không; chúng có thể cùng xảy ra, nên phải đo riêng từng khả năng.",
+    "loi": "Chỉ nghĩ đến phân chia vì đang học chu kì tế bào."
+   }
+  },
+  {
+   "phan": "Phần 3. Đánh giá bằng chứng và thiết kế kiểm chứng",
+   "td": "Thiết kế phép thử công bằng",
+   "phut": 4,
+   "nd": [
+    "Giả thuyết: “Y làm tế bào di chuyển nhanh hơn về phía khoảng trống.”"
+   ],
+   "du_doan": "Em điền năm ô: biến thay đổi, biến đo, đối chứng, điều kiện giữ cố định, dự đoán.",
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Gợi ý",
+     "nd": "Chọn khoảng thời gian ngắn mà em xác nhận được không có tế bào phân chia, để loại bớt một khả năng."
+    },
+    {
+     "loai": "giai",
+     "td": "Một phương án",
+     "nd": "**Biến thay đổi:** có hoặc không có Y. **Biến đo:** độ dịch chuyển của tâm nhân về phía khoảng trống (µm) sau cùng một thời gian. **Đối chứng:** nhóm không có Y; nếu Y hòa trong dung môi thì thêm nhóm chỉ có dung môi. **Giữ cố định:** dòng tế bào, mật độ, môi trường, nhiệt độ, w₀, số tế bào theo dõi. **Dự đoán:** nếu giả thuyết đúng, độ dịch chuyển trung bình ở nhóm có Y lớn hơn nhóm không có Y một khoảng vượt sai số."
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 14; Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36.",
+   "gv": {
+    "hoi": "Kết quả nào sẽ làm em bỏ giả thuyết này?",
+    "du_kien": "Độ dịch chuyển của hai nhóm chỉ khác nhau trong sai số.",
+    "loi": "Thiếu đối chứng; đo lại bề rộng khoảng trống, là chỉ tiêu không tách được ba khả năng."
+   }
+  },
+  {
+   "phan": "Phần 3. Đánh giá bằng chứng và thiết kế kiểm chứng",
+   "td": "Độ dịch chuyển khác quãng đường",
+   "phut": 4,
+   "nd": [
+    "Trục x hướng về phía khoảng trống. Tâm nhân của một tế bào ở x = 12 µm lúc 0 giờ, tới x = 40 µm lúc 5 giờ, rồi lùi về x = 28 µm lúc 8 giờ."
+   ],
+   "dl": {
+    "bang": [
+     {
+      "td": "Tọa độ tâm nhân theo thời gian",
+      "cot": [
+       "Thời điểm (giờ)",
+       "Tọa độ x của tâm nhân (µm)"
+      ],
+      "dong": [
+       [
+        "0",
+        "12"
+       ],
+       [
+        "5",
+        "40"
+       ],
+       [
+        "8",
+        "28"
+       ]
+      ]
+     }
+    ],
+    "mo_phong": true
+   },
+   "du_doan": "Em tính độ dịch chuyển và quãng đường của tâm nhân trong 8 giờ. Hai số có bằng nhau không?",
+   "buoc": [
+    {
+     "loai": "giai",
+     "td": "Độ dịch chuyển",
+     "nd": "x cuối − x đầu = 28 − 12 = **16 µm** về phía khoảng trống.",
+     "nut": "Hiện độ dịch chuyển"
+    },
+    {
+     "loai": "giai",
+     "td": "Quãng đường",
+     "nd": "(40 − 12) + (40 − 28) = 28 + 12 = **40 µm**.",
+     "nut": "Hiện quãng đường"
+    },
+    {
+     "loai": "goi",
+     "td": "Dùng số nào?",
+     "nd": "Để nói tế bào đã tiến về phía khoảng trống bao nhiêu, dùng độ dịch chuyển: trung bình 16 ÷ 8 = 2 µm mỗi giờ. Quãng đường cho biết tế bào vận động nhiều hay ít, không cho biết hướng.",
+     "nut": "Hiện nhận xét"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 15. Số liệu do trợ lí soạn.",
+   "gv": {
+    "hoi": "Một tế bào đi 40 µm nhưng quay về chỗ cũ thì góp gì vào việc lấp khoảng trống?",
+    "du_kien": "Không góp: độ dịch chuyển bằng 0.",
+    "loi": "Cộng hai đoạn rồi gọi là độ dịch chuyển; quên nêu hướng."
+   }
+  },
+  {
+   "phan": "Tổng kết",
+   "td": "Tự kiểm tra và chia thời gian cho đề 25 phút",
+   "phut": 3,
+   "y": [
+    "Em đã tách được quan sát với suy đoán chưa?",
+    "Em đã ghi đúng đơn vị: µm, %, điểm phần trăm chưa?",
+    "Mỗi kết luận của em có nêu cặp so sánh và sai số không?",
+    "Thiết kế của em có đối chứng và dự đoán nêu trước không?"
+   ],
+   "dl": {
+    "bang": [
+     {
+      "td": "Gợi ý chia 25 phút cho một đề thi thử",
+      "cot": [
+       "Phần",
+       "Nội dung",
+       "Thời gian (phút)"
+      ],
+      "dong": [
+       [
+        "Câu 1",
+        "Giải thích cơ chế",
+        "6"
+       ],
+       [
+        "Câu 2a",
+        "Xử lí số liệu",
+        "4"
+       ],
+       [
+        "Câu 2b",
+        "Đánh giá nhận định",
+        "6"
+       ],
+       [
+        "Câu 2c",
+        "Đề xuất kiểm chứng",
+        "7"
+       ],
+       [
+        "Soát bài",
+        "Đơn vị, cặp so sánh, sai số",
+        "2"
+       ]
+      ]
+     }
+    ]
+   },
+   "buoc": [
+    {
+     "loai": "goi",
+     "td": "Việc về nhà",
+     "nd": "Làm Đề thi thử 1 trên cổng trong đúng 25 phút, rồi xem mục “Xem tiến bộ”.",
+     "nut": "Hiện việc về nhà"
+    }
+   ],
+   "nguon": "Bài luyện Tế bào 0001, slide 16.",
+   "gv": {
+    "hoi": "Phần nào hôm nay em thấy mất nhiều thời gian nhất?",
+    "du_kien": "Thường là đoạn phản biện và phần thiết kế.",
+    "loi": "Dành quá nhiều thời gian cho Câu 1, thiếu giờ cho 2c."
+   }
+  }
+ ]
+}

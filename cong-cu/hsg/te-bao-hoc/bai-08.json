@@ -1,0 +1,544 @@
+{
+ "so": 8,
+ "ten": "Chu kì tế bào, điểm kiểm soát và nguyên phân",
+ "tom_tat": "Các pha G₁, S, G₂, M; cyclin – Cdk và ba điểm kiểm soát; tín hiệu bên ngoài; diễn biến nguyên phân; đếm NST, cromatit và bài tập công thức.",
+ "sinh10": [
+  {
+   "url": "10/bai-16/",
+   "ten": "Sinh học 10 · Bài 16. Chu kì tế bào và nguyên phân"
+  }
+ ],
+ "muc_tieu": [
+  "Nêu sự kiện chính của từng pha G₁, S, G₂, M và chỉ ra pha nào quyết định sự khác nhau về tốc độ phân chia giữa các loại tế bào.",
+  "Giải thích vì sao hoạt tính của phức hệ **cyclin – Cdk** thay đổi theo chu kì dù lượng Cdk gần như không đổi.",
+  "Nêu điều kiện để tế bào vượt qua ba điểm kiểm soát G₁/S, G₂/M, M và dự đoán hậu quả khi một điểm bị hỏng hoặc bị chặn.",
+  "Xác định số NST, số cromatit, số tâm động ở các kì nguyên phân và giải bài tập với các công thức 2ˣ.",
+  "Phân biệt **điểm phần trăm** với **phần trăm tương đối** khi so sánh tỉ lệ tế bào ở một pha, và nêu được vì sao tỉ lệ đó chưa cho biết tốc độ phân chia."
+ ],
+ "mo_dau": {
+  "tinh_huong": [
+   "Trong cùng một cơ thể, tốc độ phân chia của các tế bào rất khác nhau: tế bào phôi sớm có thể hoàn thành một chu kì trong 15–20 phút, tế bào ruột phân chia khoảng 2 lần mỗi ngày, tế bào gan khoảng 2 lần mỗi năm, còn tế bào thần kinh trưởng thành hầu như không phân chia.",
+   "Các tế bào này có cùng bộ gen và đều trải qua các pha G₁, S, G₂, M khi phân chia."
+  ],
+  "du_doan": "Theo em, pha nào dài ngắn khác nhau nhiều nhất giữa các loại tế bào này? Điều gì quyết định một tế bào đi tiếp vào chu kì hay dừng lại?",
+  "goi_mo": "Pha thay đổi nhiều nhất là **G₁**. Tế bào chỉ nhân đôi ADN khi vượt qua điểm kiểm soát ở cuối G₁ (bài giảng của thầy gọi là điểm R). Tế bào phôi liên tục vượt qua điểm này nên G₁ rất ngắn. Tế bào không nhận được tín hiệu đi tiếp thì rời chu kì, vào trạng thái G₀. Vì vậy câu hỏi “tế bào phân chia nhanh hay chậm” thực chất là câu hỏi về tín hiệu và điểm kiểm soát.",
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39 và ghi chú; Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 27 (trang PDF gốc 276) và Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)."
+ },
+ "cot_loi": [
+  {
+   "ma": "cac-pha",
+   "td": "1. Bốn pha của chu kì tế bào",
+   "y": [
+    "**Kì trung gian** gồm G₁, S, G₂ và chiếm khoảng 90% thời gian của chu kì.",
+    "**G₁:** tế bào sinh trưởng, tổng hợp các chất cần cho nhân đôi ADN. Đây là pha có độ dài thay đổi nhiều nhất.",
+    "**S:** ADN nhân đôi. Mỗi NST đơn thành NST kép gồm hai nhiễm sắc tử chị em (cromatit) dính nhau; hàm lượng ADN tăng gấp đôi nhưng **số NST không đổi**.",
+    "**G₂:** tế bào tiếp tục sinh trưởng, tổng hợp protein của thoi phân bào.",
+    "**M:** phân chia nhân (nguyên phân) và phân chia tế bào chất.",
+    "Ví dụ ở một tế bào người có chu kì 24 giờ: pha M dưới 1 giờ, pha S khoảng 10–12 giờ, G₂ khoảng 4–6 giờ, G₁ khoảng 5–6 giờ."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "tep": "chu-ki.svg",
+      "td": "Hình 1. Chu kì tế bào và ba điểm kiểm soát (vạch đỏ)."
+     }
+    ]
+   },
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 27 (trang PDF gốc 276)."
+  },
+  {
+   "ma": "cyclin-cdk",
+   "td": "2. Cyclin và Cdk: đồng hồ phân tử của chu kì",
+   "doan": [
+    "**Cdk** là kinase phụ thuộc cyclin: chỉ hoạt động khi gắn với cyclin. **Cyclin** là protein điều hòa, không phải enzim. Nồng độ Cdk gần như ổn định suốt chu kì, còn nồng độ cyclin lên xuống theo chu kì, nên hoạt tính của phức hệ cũng lên xuống theo."
+   ],
+   "y": [
+    "Cyclin được tổng hợp và tích lũy dần qua pha S và G₂.",
+    "Đủ cyclin gắn với Cdk tạo thành **MPF** hoạt động. MPF phosphoryl hóa nhiều protein, đưa tế bào qua điểm kiểm soát G₂/M vào pha M.",
+    "Hoạt tính MPF đạt cực đại ở kì giữa. Đến kì sau, cyclin bị phân hủy, MPF mất hoạt tính; Cdk còn lại được dùng cho chu kì sau."
+   ],
+   "dl": {
+    "hinh": [
+     {
+      "bieu_do": {
+       "loai": "duong",
+       "td": "Cyclin, Cdk và hoạt tính MPF trong một chu kì 24 giờ",
+       "truc_x": "Thời gian (giờ)",
+       "truc_y": "Mức tương đối (% của giá trị cao nhất)",
+       "nhan": [
+        "0",
+        "6",
+        "12",
+        "17",
+        "20",
+        "23",
+        "",
+        "24",
+        "30"
+       ],
+       "x": [
+        0,
+        6,
+        12,
+        17,
+        20,
+        23,
+        23.5,
+        24,
+        30
+       ],
+       "day": [
+        {
+         "ten": "Nồng độ cyclin",
+         "gt": [
+          5,
+          5,
+          35,
+          60,
+          80,
+          100,
+          100,
+          10,
+          5
+         ]
+        },
+        {
+         "ten": "Hoạt tính MPF",
+         "gt": [
+          0,
+          0,
+          0,
+          5,
+          20,
+          90,
+          100,
+          5,
+          0
+         ]
+        },
+        {
+         "ten": "Nồng độ Cdk",
+         "gt": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+         ]
+        }
+       ],
+       "max": 100,
+       "buoc": 20,
+       "moc": [
+        [
+         6,
+         "Bắt đầu S"
+        ],
+        [
+         17,
+         "Bắt đầu G₂"
+        ],
+        [
+         23,
+         "Bắt đầu M"
+        ]
+       ]
+      },
+      "td": "Hình 2. Cyclin, Cdk và hoạt tính MPF. Mốc thời gian: G₁ từ 0 đến 6 giờ, S từ 6 đến 17 giờ, G₂ từ 17 đến 23 giờ, M từ 23 đến 24 giờ. Từ giờ 24 là G₁ của chu kì sau."
+     }
+    ],
+    "mo_phong": true
+   },
+   "nguon": "Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285), Hình 12.16; Bài luyện Tế bào 0001, slide 5. Đồ thị do trợ lí vẽ lại bằng số mô phỏng."
+  },
+  {
+   "ma": "diem-kiem-soat",
+   "td": "3. Ba điểm kiểm soát",
+   "dl": {
+    "bang": [
+     {
+      "td": "Bảng 1. Ba điểm kiểm soát chính",
+      "cot": [
+       "Điểm kiểm soát",
+       "Tế bào “kiểm tra” điều gì",
+       "Nếu chưa đạt"
+      ],
+      "dong": [
+       [
+        "G₁/S (điểm R)",
+        "Có tín hiệu tăng trưởng, đủ dinh dưỡng, ADN nguyên vẹn",
+        "Dừng ở G₁ hoặc rời chu kì vào G₀"
+       ],
+       [
+        "G₂/M",
+        "ADN đã nhân đôi xong và không sai hỏng; đủ MPF hoạt động",
+        "Dừng ở G₂"
+       ],
+       [
+        "M (thoi phân bào)",
+        "Mọi thể động đã gắn với vi ống của thoi",
+        "Dừng ở kì giữa, nhiễm sắc tử chị em chưa tách"
+       ]
+      ]
+     }
+    ]
+   },
+   "y": [
+    "Điểm G₁/S quan trọng nhất ở nhiều loại tế bào. Phần lớn tế bào trong cơ thể người trưởng thành đang ở G₀.",
+    "Ở điểm G₁/S, phức hệ cyclin – Cdk của pha G₁ phosphoryl hóa các protein đích, cho phép tế bào vào pha S. Khi thiếu dinh dưỡng, các protein ức chế giữ tế bào lại.",
+    "Bài giảng của thầy còn nêu protein p53 và cơ chế chết theo chương trình (apoptosis) cùng tham gia điều hòa chu kì."
+   ],
+   "luu_y": "Bài giảng của thầy dùng tên “điểm R”; tài liệu Chương 12 gọi là điểm kiểm soát G₁ hoặc điểm START. Trong bài này ba tên chỉ cùng một điểm ở cuối G₁.",
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4 và 6; Campbell 13, tệp Ch11-12, trang tệp 34 (trang PDF gốc 283) và Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285); Bài luyện Tế bào 0001, slide 5."
+  },
+  {
+   "ma": "tin-hieu-ngoai",
+   "td": "4. Tín hiệu bên ngoài nối bài 07 với bài 08",
+   "y": [
+    "**Yếu tố tăng trưởng:** ví dụ PDGF do tiểu cầu tiết ra gắn vào thụ thể tyrosine kinase trên nguyên bào sợi, khởi động con đường truyền tin giúp tế bào vượt điểm kiểm soát G₁ và phân chia.",
+    "**Ức chế phụ thuộc mật độ:** khi tế bào đã phủ kín bề mặt nuôi cấy, chúng ngừng phân chia.",
+    "**Phụ thuộc neo bám:** phần lớn tế bào động vật phải bám vào giá thể mới phân chia.",
+    "Tế bào ung thư không tuân theo các tín hiệu này: vẫn phân chia khi thiếu yếu tố tăng trưởng, khi mật độ đã cao và khi không neo bám."
+   ],
+   "nguon": "Chương 12. Chu kì tế bào, tr. 5; Campbell 13, tệp Ch11-12, trang tệp 37–38 (trang PDF gốc 286–287), Hình 12.18 và 12.19."
+  },
+  {
+   "ma": "nguyen-phan",
+   "td": "5. Nguyên phân và cách đếm NST, cromatit, tâm động",
+   "y": [
+    "**Kì đầu:** NST kép co xoắn, thoi phân bào hình thành.",
+    "**Kì giữa:** NST kép xếp một hàng trên mặt phẳng xích đạo; vi ống của thoi gắn vào thể động ở tâm động.",
+    "**Kì sau:** hai nhiễm sắc tử chị em tách nhau thành hai NST đơn, đi về hai cực.",
+    "**Kì cuối:** hình thành hai nhân mới. Tế bào động vật phân chia tế bào chất bằng eo thắt; tế bào thực vật tạo vách ngăn.",
+    "Vinblastin và vincristin liên kết với tubulin, ngăn thoi phân bào hình thành, vì thế được dùng để ức chế tế bào ung thư phân chia."
+   ],
+   "dl": {
+    "bang": [
+     {
+      "td": "Bảng 2. Đếm trong một tế bào 2n",
+      "cot": [
+       "Thời điểm",
+       "Số NST",
+       "Số cromatit",
+       "Số tâm động"
+      ],
+      "dong": [
+       [
+        "Kì giữa nguyên phân",
+        "2n kép",
+        "4n",
+        "2n"
+       ],
+       [
+        "Kì sau nguyên phân",
+        "4n đơn",
+        "0",
+        "4n"
+       ]
+      ],
+      "ghi": "Quy tắc: số tâm động bằng số NST; số cromatit bằng 2 lần số NST kép; cromatit chỉ có ở NST kép."
+     }
+    ]
+   },
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (và ghi chú), slide 42; Chương 12. Chu kì tế bào, tr. 1–3; Campbell 13, tệp Ch11-12, trang tệp 28–33 (trang PDF gốc 277–282)."
+  },
+  {
+   "ma": "cong-thuc",
+   "td": "6. Công thức cho bài tập nguyên phân",
+   "doan": [
+    "Một tế bào 2n nguyên phân liên tiếp x lần:"
+   ],
+   "dl": {
+    "bang": [
+     {
+      "cot": [
+       "Đại lượng",
+       "Công thức"
+      ],
+      "dong": [
+       [
+        "Số tế bào con",
+        "2ˣ"
+       ],
+       [
+        "Số thoi phân bào đã hình thành",
+        "2ˣ − 1"
+       ],
+       [
+        "Số NST đơn môi trường cung cấp",
+        "2n × (2ˣ − 1)"
+       ],
+       [
+        "Số NST cấu tạo hoàn toàn từ nguyên liệu mới",
+        "2n × (2ˣ − 2)"
+       ],
+       [
+        "Tổng số NST trong tất cả tế bào con",
+        "2n × 2ˣ"
+       ]
+      ],
+      "ghi": "Nếu ban đầu có a tế bào cùng nguyên phân x lần, nhân các kết quả trên với a."
+     }
+    ]
+   },
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 44."
+  }
+ ],
+ "phan_tich": [
+  {
+   "ma": "do-thi-cyclin",
+   "td": "Hình 2 (xem lại). Đọc đồ thị cyclin – MPF",
+   "dl": {
+    "hinh": [
+     {
+      "bieu_do": {
+       "loai": "duong",
+       "td": "Cyclin, Cdk và hoạt tính MPF trong một chu kì 24 giờ",
+       "truc_x": "Thời gian (giờ)",
+       "truc_y": "Mức tương đối (% của giá trị cao nhất)",
+       "nhan": [
+        "0",
+        "6",
+        "12",
+        "17",
+        "20",
+        "23",
+        "",
+        "24",
+        "30"
+       ],
+       "x": [
+        0,
+        6,
+        12,
+        17,
+        20,
+        23,
+        23.5,
+        24,
+        30
+       ],
+       "day": [
+        {
+         "ten": "Nồng độ cyclin",
+         "gt": [
+          5,
+          5,
+          35,
+          60,
+          80,
+          100,
+          100,
+          10,
+          5
+         ]
+        },
+        {
+         "ten": "Hoạt tính MPF",
+         "gt": [
+          0,
+          0,
+          0,
+          5,
+          20,
+          90,
+          100,
+          5,
+          0
+         ]
+        },
+        {
+         "ten": "Nồng độ Cdk",
+         "gt": [
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+         ]
+        }
+       ],
+       "max": 100,
+       "buoc": 20,
+       "moc": [
+        [
+         6,
+         "Bắt đầu S"
+        ],
+        [
+         17,
+         "Bắt đầu G₂"
+        ],
+        [
+         23,
+         "Bắt đầu M"
+        ]
+       ]
+      },
+      "td": "Mốc thời gian: G₁ từ 0 đến 6 giờ, S từ 6 đến 17 giờ, G₂ từ 17 đến 23 giờ, M từ 23 đến 24 giờ. Từ giờ 24 là G₁ của chu kì sau."
+     }
+    ],
+    "mo_phong": true
+   },
+   "hoi": [
+    {
+     "hoi": "Hoạt tính MPF cao nhất vào lúc nào? Khi đó nồng độ cyclin và Cdk ra sao?",
+     "dap": "Cao nhất ở khoảng giờ 23,5, trong pha M. Khi đó cyclin cũng ở mức cao nhất (100), còn Cdk vẫn ở mức 50 như mọi thời điểm khác."
+    },
+    {
+     "hoi": "Từ giờ 23,5 đến giờ 24, cyclin giảm bao nhiêu? Điều này giải thích gì?",
+     "dap": "Giảm từ 100 xuống 10, tức 90 điểm phần trăm trong nửa giờ. Cyclin bị phân hủy nên MPF mất hoạt tính, tế bào kết thúc pha M."
+    },
+    {
+     "hoi": "Đồ thị có cho phép kết luận “Cdk không quan trọng vì nồng độ không đổi” không?",
+     "dap": "Không. Cdk là thành phần xúc tác của MPF. Nồng độ không đổi chỉ cho biết **sự điều hòa** không nằm ở lượng Cdk mà ở lượng cyclin."
+    }
+   ],
+   "nguon": "Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285). Số liệu mô phỏng."
+  },
+  {
+   "ma": "ti-le-pha",
+   "td": "Bảng 3. Tỉ lệ tế bào ở từng pha nói được gì, chưa nói được gì",
+   "dl": {
+    "van": "Hai đĩa nuôi cùng một dòng tế bào, cùng mật độ ban đầu, cùng môi trường và nhiệt độ. Đĩa 2 được thêm chất R (một chất giả định). Sau 24 giờ, mỗi đĩa được lấy 1 000 tế bào để xác định pha của chu kì. Chênh lệch không quá 2 điểm phần trăm nằm trong sai số đếm.",
+    "bang": [
+     {
+      "td": "Tỉ lệ tế bào ở từng pha sau 24 giờ",
+      "cot": [
+       "Pha",
+       "Đĩa 1, không có R (%)",
+       "Đĩa 2, có R (%)"
+      ],
+      "dong": [
+       [
+        "G₁",
+        "50",
+        "38"
+       ],
+       [
+        "S",
+        "20",
+        "30"
+       ],
+       [
+        "G₂",
+        "22",
+        "24"
+       ],
+       [
+        "M",
+        "8",
+        "8"
+       ],
+       [
+        "Tổng",
+        "100",
+        "100"
+       ]
+      ]
+     }
+    ],
+    "mo_phong": true
+   },
+   "hoi": [
+    {
+     "hoi": "Tỉ lệ tế bào ở pha S của đĩa 2 cao hơn đĩa 1 bao nhiêu? Nêu theo hai cách.",
+     "dap": "Cách 1, mức tăng tuyệt đối: 30 − 20 = **10 điểm phần trăm**. Cách 2, mức tăng tương đối: 10 ÷ 20 × 100% = **50%** so với đĩa 1."
+    },
+    {
+     "hoi": "Chênh lệch ở pha G₂ (22% và 24%) có ý nghĩa không?",
+     "dap": "Chênh 2 điểm phần trăm, nằm trong sai số đếm, nên chưa phát hiện khác biệt ở pha G₂."
+    },
+    {
+     "hoi": "Số liệu này đã đủ để nói R làm tế bào phân chia nhanh hơn chưa?",
+     "dap": "Chưa. Tỉ lệ tế bào ở pha S tăng có thể vì nhiều tế bào vượt điểm kiểm soát G₁/S hơn, nhưng cũng có thể vì tế bào **lưu lại ở pha S lâu hơn** (ví dụ nhân đôi ADN bị chậm). Tỉ lệ ở pha M không đổi (8%). Muốn biết tốc độ phân chia phải đếm số tế bào theo thời gian."
+    }
+   ],
+   "nguon": "Cách tách điểm phần trăm và mức tăng tương đối: Bài luyện Tế bào 0001, slide 10. Giới hạn kết luận: Bài luyện Tế bào 0001, slide 12; Chương 12. Chu kì tế bào, tr. 1 và 4. Số liệu mô phỏng."
+  }
+ ],
+ "vi_du": {
+  "de": "Một tế bào của loài có 2n = 8 nguyên phân liên tiếp 3 lần.\na) Có bao nhiêu tế bào con được tạo ra?\nb) Môi trường đã cung cấp nguyên liệu tương đương bao nhiêu NST đơn?\nc) Ở kì sau của lần nguyên phân thứ ba, tổng số NST đơn trong tất cả các tế bào đang phân chia là bao nhiêu?",
+  "buoc": [
+   {
+    "td": "Ghi dữ kiện",
+    "nd": "2n = 8; x = 3; ban đầu 1 tế bào."
+   },
+   {
+    "td": "Số tế bào con",
+    "nd": "2ˣ = 2³ = **8 tế bào**."
+   },
+   {
+    "td": "NST môi trường cung cấp",
+    "nd": "Tổng NST trong các tế bào con là 8 × 8 = 64. Trừ 8 NST có sẵn của tế bào mẹ: 2n × (2ˣ − 1) = 8 × 7 = **56 NST đơn**."
+   },
+   {
+    "td": "Kì sau của lần thứ ba",
+    "nd": "Sau 2 lần nguyên phân có 2² = 4 tế bào; cả 4 cùng bước vào lần thứ ba. Ở kì sau, mỗi tế bào có 4n = 16 NST đơn. Tổng: 4 × 16 = **64 NST đơn**."
+   },
+   {
+    "td": "Kiểm tra lại",
+    "nd": "64 NST đơn ở kì sau của lần thứ ba sẽ chia đều cho 8 tế bào con, mỗi tế bào 8 NST, khớp với 2n = 8."
+   }
+  ],
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42 và 44. Đề do trợ lí soạn."
+ },
+ "tu_giai": {
+  "de": "Ba tế bào của loài có 2n = 14 cùng nguyên phân liên tiếp 4 lần. Tính: a) số tế bào con; b) số NST đơn môi trường cung cấp; c) số thoi phân bào đã hình thành.",
+  "goi_y": "Tính cho 1 tế bào trước bằng các công thức 2ˣ, rồi nhân với 3.",
+  "loi_giai": "a) 3 × 2⁴ = **48 tế bào**. b) 3 × 14 × (2⁴ − 1) = 3 × 14 × 15 = **630 NST đơn**. c) 3 × (2⁴ − 1) = **45 thoi**. Nếu em ra 672 ở câu b, em đã quên trừ số NST có sẵn trong 3 tế bào ban đầu (3 × 14 = 42).",
+  "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 44. Đề do trợ lí soạn."
+ },
+ "loi": [
+  {
+   "sai": "Viết “ở pha S, số NST tăng gấp đôi”.",
+   "dung": "Ở pha S **hàm lượng ADN** tăng gấp đôi; mỗi NST đơn thành NST kép, **số NST không đổi**."
+  },
+  {
+   "sai": "Coi cyclin là enzim, hoặc cho rằng cứ có cyclin là tế bào vào pha S.",
+   "dung": "Cyclin là protein điều hòa; Cdk mới là kinase. Ngoài cyclin – Cdk, tế bào còn cần tín hiệu tăng trưởng, đủ dinh dưỡng và ADN nguyên vẹn để vượt điểm kiểm soát."
+  },
+  {
+   "sai": "Ghi kì sau có 4n cromatit.",
+   "dung": "Ở kì sau, nhiễm sắc tử chị em đã tách thành NST đơn: 4n NST đơn, **0 cromatit**, 4n tâm động."
+  },
+  {
+   "sai": "Dùng 2n × 2ˣ cho số NST môi trường cung cấp.",
+   "dung": "Phải trừ số NST có sẵn trong tế bào mẹ: **2n × (2ˣ − 1)**."
+  },
+  {
+   "sai": "Thấy tỉ lệ tế bào ở pha S tăng từ 20% lên 30% thì viết “tế bào phân chia nhanh hơn 10%”.",
+   "dung": "Mức tăng là 10 điểm phần trăm, tương đương tăng tương đối 50%. Và tỉ lệ ở pha S chưa cho biết tốc độ phân chia, vì thời gian tế bào lưu lại ở pha S cũng có thể thay đổi."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 39, 40, 42, 44 (kèm ghi chú slide 39, 40)",
+   "noi_dung": "Trình tự dạy: chu kì tế bào và điểm kiểm soát, nguyên phân, bảng NST – cromatit – tâm động, công thức nguyên phân"
+  },
+  {
+   "tep": "Te_bao_0001_4_video.pptx",
+   "vi_tri": "Slide 5–6, 10–12",
+   "noi_dung": "Cyclin điều hòa và Cdk xúc tác; điểm phần trăm và mức tăng tương đối; giới hạn kết luận từ tỉ lệ tổng hợp ADN"
+  },
+  {
+   "tep": "Chương 12. Chu kì tế bào (PDF)",
+   "vi_tri": "Tr. 1–6",
+   "noi_dung": "NST và nhiễm sắc tử chị em, các kì, thoi phân bào, ba điểm kiểm soát, cyclin – Cdk – MPF, yếu tố tăng trưởng, mật độ, neo bám, điểm START"
+  },
+  {
+   "tep": "Campbell13_0250-0291_Ch11-12.pdf",
+   "vi_tri": "Trang tệp 27–38 (trang PDF gốc 276–287)",
+   "noi_dung": "Kiểm cơ chế: độ dài các pha, các kì nguyên phân, Hình 12.16 (cyclin và MPF), điểm kiểm soát G₁ và M, G₀, PDGF, ức chế phụ thuộc mật độ"
+  }
+ ]
+}

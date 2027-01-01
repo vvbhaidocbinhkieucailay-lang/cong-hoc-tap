@@ -12,7 +12,7 @@ CH = D["cau_hinh"]
 e = html.escape
 PHONG = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">')
-PB = "21"  # đổi khi sửa css/js để trình duyệt tải bản mới
+PB = "22"  # đổi khi sửa css/js để trình duyệt tải bản mới
 
 # ---------- Đọc dữ liệu ----------
 def doc(t): return sorted((json.loads(f.read_text(encoding="utf-8")) for f in (CC / t).glob("bai-*.json")), key=lambda b: b["so"])
@@ -122,11 +122,11 @@ CHAN = ('<footer class="chan"><div class="khung"><p><b>Cổng học tập Sinh h
         '<p>Cổng đang trong giai đoạn thử nghiệm, nội dung sẽ được bổ sung dần.</p>'
         '<p class="luu-chu">Tiến độ và kết quả luyện tập chỉ lưu trên trình duyệt của máy này, không gửi cho thầy và không kèm thông tin cá nhân. Đổi máy hoặc xoá dữ liệu trình duyệt thì tiến độ sẽ mất. '
         '<button type="button" id="xoa-du-lieu">Xoá tiến độ trên máy này</button></p></div></footer>')
-def khung(tieu_de, mo_ta, goc, than, js=(), lop_body=""):
+def khung(tieu_de, mo_ta, goc, than, js=(), lop_body="", css=()):
     sc = "".join(f'<script src="{goc}assets/{j}?v={PB}" defer></script>\n' for j in ("du-lieu/muc-luc.js", "cong.js") + tuple(js))
     return (f'<!doctype html>\n<html lang="vi" data-goc="{goc}">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'<title>{e(tieu_de)}</title>\n<meta name="description" content="{e(mo_ta)}">\n<meta property="og:title" content="{e(tieu_de)}">\n<meta property="og:description" content="{e(mo_ta)}">\n'
-            f'<meta name="theme-color" content="#07573a">\n<link rel="icon" href="{goc}assets/bieu-tuong.svg" type="image/svg+xml">\n{PHONG}\n<link rel="stylesheet" href="{goc}assets/style.css?v={PB}">\n'
+            f'<meta name="theme-color" content="#07573a">\n<link rel="icon" href="{goc}assets/bieu-tuong.svg" type="image/svg+xml">\n{PHONG}\n<link rel="stylesheet" href="{goc}assets/style.css?v={PB}">\n' + "".join(f'<link rel="stylesheet" href="{goc}assets/{c}?v={PB}">\n' for c in css) +
             f'</head>\n<body class="{lop_body}">\n{than}\n{CHAN}\n{sc}</body>\n</html>\n')
 def ghi(duong, noi):
     p = G / duong; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(noi, encoding="utf-8")
@@ -150,8 +150,9 @@ def the_lop(lop):
 def the_kp(m):
     ma = m["ma"]; nl = len(dem(ma)) + (len(TONG_HOP) if ma == "thi" else 0); nb = so_bai(ma)
     img = f'<img src="assets/hinh/kp-{ma}.webp" alt="" width="190" height="154" loading="lazy">'
-    if nb or nl:
-        ct = " · ".join(x for x in (f"{nb} bài" if nb else "", f"{nl} học liệu" if nl else "") if x)
+    ncd = len(HSG) if ma == "hsg" else 0
+    if nb or nl or ncd:
+        ct = " · ".join(x for x in (f"{ncd} chuyên đề" if ncd else "", f"{nb} bài" if nb else "", f"{nl} học liệu" if nl else "") if x)
         return f'<li><a class="kp-the" href="{ma}/">{img}<b>{e(m["ten"])}</b><small>{ct}</small><span class="mui-nho" aria-hidden="true">{BT["mui"]}</span></a></li>'
     return f'<li><div class="kp-the cho">{img}<b>{e(m["ten"])}</b><small class="vien">Đang chuẩn bị</small></div></li>'
 def trang_chu():
@@ -215,6 +216,11 @@ def trang_muc(m):
         noi += (f'<div class="dau-muc"><h2>Bộ ôn tập tổng hợp</h2>{chon_hk()}</div>'
                 '<div class="loc"><div class="loc-nhom" role="group" aria-label="Chọn lớp"><button type="button" data-lop="" aria-pressed="true">Tất cả lớp</button><button type="button" data-lop="10" aria-pressed="false">Sinh học 10</button><button type="button" data-lop="11" aria-pressed="false">Sinh học 11</button><button type="button" data-lop="12" aria-pressed="false">Sinh học 12</button></div></div>'
                 f'{THU_NGHIEM}<ul class="ds" id="ds-de">{the}</ul><p class="trong" id="de-trong" hidden><b>Chưa có bộ ôn tập cho lựa chọn này</b>Em thử đổi lớp hoặc học kì, hoặc vào trang lớp để luyện theo từng bài.</p>')
+    if ma == "hsg" and HSG:
+        the = "".join(f'<li><a class="the-hl" href="{c["ma"]}/"><span><span class="nhan">Chuyên đề</span><b>{e(c["ten"])}</b><small>{e(c["mo_ta"])} Đã có {len(c["co"])}/{c["so_bai"]} bài, {c["cau"]["luyen"]} câu luyện, bài kiểm tra đầu vào {c["cau"]["dau-vao"]} câu và {sum(1 for k in ("thi-1", "thi-2") if c["cau"][k])} đề thi thử.</small></span>'
+                      f'<span class="mui" aria-hidden="true">{BT["mui"]}</span></a></li>' for c in HSG)
+        noi += ('<h2>Chuyên đề bồi dưỡng</h2><p class="thu-nghiem"><b>Bản thử nghiệm, chờ giáo viên duyệt.</b> Học liệu do trợ lí soạn theo bài giảng của thầy, chưa được thầy duyệt.</p>'
+                f'<ul class="ds">{the}</ul><p class="ghi">Câu hỏi học sinh giỏi dùng ngân hàng riêng, không trộn vào bài luyện lớp 10, 11, 12.</p>')
     if ds:
         noi += (f'<h2>Học liệu hiện có</h2><p class="ghi">Mỗi học liệu mở ở một thẻ mới, theo đường dẫn cũ của nó và giữ tiến độ riêng.</p><ul class="ds" id="ds-hl">{ds_hoc_lieu(ds)}</ul>')
     if not noi:
@@ -336,10 +342,13 @@ def du_lieu_js():
             bai.append({"k": khoa(lop, b), "lop": lop, "hk": b["_hk"], "so": b["so"], "ten": b["ten"], "ch": b["chuong"], "loai": b["_loai"], "url": f'{lop}/bai-{b["so"]}/', "bo": b["_bo"]["bo"],
                         "ids": [q["id"] for q in b["_bo"]["cau"] if CH.get("dung_cau_cho_duyet") or q.get("tt") == "đã duyệt"], "tk": khong_dau(tk)})
     ml = {"ch": {"hk": CH.get("hoc_ki_mac_dinh", 1), "pb": CH.get("phien_ban_cau_hoi", 1), "thu_nghiem": bool(CH.get("dung_cau_cho_duyet"))},
-          "mon": {k: v["ten"] for k, v in MON.items()}, "bai": bai,
+          "mon": {k: v["ten"] for k, v in MON.items()}, "bai": bai, "hsg": [t for c in HSG for t in c["tim"]],
           "th": [{"bo": t["bo"], "ten": t["ten"], "lop": t["lop"], "hk": t["hk"], "n": len(t["tham_chieu"])} for t in list(TONG_HOP) + list(CHUONG.values())]}
     (G / "assets" / "du-lieu" / "muc-luc.js").write_text("window.THAYHAI_ML=" + json.dumps(ml, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
 
+import tao_hsg
+HSG = tao_hsg.chay(globals())
 trang_chu(); [trang_muc(m) for m in D["muc"]]; [trang_bai(l, b) for l in BAI for b in BAI[l]]; trang_luyen(); trang_404(); du_lieu_js()
 print("Đã tạo", 3 + len(D["muc"]) + sum(len(x) for x in BAI.values()), "trang;", len(BO), "bộ câu hỏi;",
       {l: {hk: (so_bai(l, hk), sum(len(b["_bo"]["cau"]) for b in BAI[l] if b["_hk"] == hk)) for hk in sorted({b["_hk"] for b in BAI[l]})} for l in BAI})
+for c in HSG: print("HSG", c["ten"], "· bài đã có:", c["co"], "· câu:", c["cau"], "·", c["trang"], "trang")

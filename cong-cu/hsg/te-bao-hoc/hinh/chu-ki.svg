@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Chu kì tế bào gồm G1, S, G2 và M với ba điểm kiểm soát G1/S, G2/M, M và lối rẽ sang G0">
+<title>Chu kì tế bào và ba điểm kiểm soát</title>
+<defs><marker id="m-ck" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14261d"/></marker></defs>
+<rect width="800" height="460" fill="#fff"/>
+<g fill="none" stroke-width="44">
+<path d="M330 90A150 150 0 0 1 474.9 278.8" stroke="#9be0b5"/>
+<path d="M474.9 278.8A150 150 0 0 1 255 369.9" stroke="#8fc1f0"/>
+<path d="M255 369.9A150 150 0 0 1 185.1 201.2" stroke="#ffd98a"/>
+<path d="M185.1 201.2A150 150 0 0 1 330 90" stroke="#f3a7a0"/></g>
+<g font-size="22" font-weight="700" fill="#14261d" text-anchor="middle"><text x="442" y="158">G₁</text><text x="392" y="362">S</text><text x="206" y="300">G₂</text><text x="236" y="136">M</text></g>
+<g font-size="14" fill="#14261d" text-anchor="middle"><text x="330" y="222">Kì trung gian:</text><text x="330" y="242">G₁, S, G₂</text><text x="330" y="262">(khoảng 90% chu kì)</text></g>
+<g fill="#b3261e"><rect x="462" y="262" width="34" height="12" transform="rotate(15 479 268)"/><rect x="160" y="196" width="34" height="12" transform="rotate(15 177 202)"/><rect x="262" y="94" width="34" height="12" transform="rotate(-62 279 100)"/></g>
+<g font-size="14" fill="#14261d">
+<text x="520" y="252" font-weight="700" fill="#b3261e">Điểm kiểm soát G₁/S</text><text x="520" y="272">Đủ tín hiệu tăng trưởng, dinh dưỡng,</text><text x="520" y="290">ADN nguyên vẹn thì vào pha S</text>
+<text x="12" y="176" font-weight="700" fill="#b3261e">Điểm kiểm soát G₂/M</text><text x="12" y="194">ADN đã nhân đôi xong,</text><text x="12" y="212">không sai hỏng</text>
+<text x="96" y="52" font-weight="700" fill="#b3261e">Điểm kiểm soát M (thoi phân bào)</text><text x="96" y="70">Mọi thể động đã gắn vi ống</text><text x="96" y="88">thì mới sang kì sau</text>
+<text x="560" y="120" font-weight="700" fill="#07573a">G₀</text><text x="560" y="138">Không nhận tín hiệu đi tiếp:</text><text x="560" y="156">rời chu kì, không phân chia</text>
+<text x="330" y="430" text-anchor="middle">S: nhân đôi ADN · M: phân chia nhân và tế bào chất</text></g>
+<path d="M486 190q30-30 66-56" stroke="#07573a" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#m-ck)"/>
+<path d="M352 66q40 4 70 24" stroke="#14261d" stroke-width="2" fill="none" marker-end="url(#m-ck)"/>
+</svg>

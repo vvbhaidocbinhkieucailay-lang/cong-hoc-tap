@@ -90,7 +90,11 @@
     var dlg = document.getElementById('tim'), o = document.getElementById('tim-o'), kq = document.getElementById('tim-kq'), goi = document.getElementById('tim-goi');
     if (!dlg) return;
     var chiMuc = null;
-    function lapChiMuc() { chiMuc = ML.bai.map(function (b) { return { b: b, t: 'bai ' + b.so + ' ' + TH.kd(b.ten) + ' ' + b.tk }; }); }
+    function lapChiMuc() {
+      chiMuc = ML.bai.map(function (b) { return { b: b, t: 'bai ' + b.so + ' ' + TH.kd(b.ten) + ' ' + b.tk }; });
+      // Bài học sinh giỏi: chỉ thêm vào tìm kiếm, không nằm trong danh sách bài và câu luyện phổ thông.
+      (ML.hsg || []).forEach(function (x) { chiMuc.push({ b: { so: x.so, ten: x.ten, lop: 'hsg', hk: 0, url: x.url, ch: x.ch, hsg: 1 }, t: 'bai ' + x.so + ' ' + TH.kd(x.ten) + ' ' + x.tk }); });
+    }
     function tim() {
       var q = TH.kd(o.value); kq.innerHTML = '';
       if (!q) { goi.hidden = false; goi.textContent = 'Gõ có dấu hoặc không dấu, ví dụ: “bai 10”, “quang hop”, “enzyme”.'; return; }
@@ -105,7 +109,7 @@
       goi.hidden = false; goi.textContent = ds.length ? 'Tìm thấy ' + ds.length + ' bài.' : 'Không tìm thấy bài phù hợp. Em thử từ khoá ngắn hơn hoặc gõ số bài.';
       ds.slice(0, 40).forEach(function (x) {
         var b = x.b;
-        kq.appendChild(TH.h('li', {}, [TH.h('a', { href: goc + b.url }, [TH.h('b', { text: 'Bài ' + b.so + '. ' + b.ten }), TH.h('small', { text: (ML.mon[b.lop] || '') + ' · ' + TH.tenHk(b.hk) + ' · ' + b.ch })])]));
+        kq.appendChild(TH.h('li', {}, [TH.h('a', { href: goc + b.url }, [TH.h('b', { text: 'Bài ' + b.so + '. ' + b.ten }), TH.h('small', { text: b.hsg ? b.ch : (ML.mon[b.lop] || '') + ' · ' + TH.tenHk(b.hk) + ' · ' + b.ch })])]));
       });
     }
     document.querySelectorAll('[data-mo-tim]').forEach(function (b) {

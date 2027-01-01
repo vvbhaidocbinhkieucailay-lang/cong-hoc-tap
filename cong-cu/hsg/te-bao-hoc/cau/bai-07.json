@@ -1,0 +1,275 @@
+[
+ {
+  "id": "HSG-TB-07-01",
+  "kn": "A",
+  "ky": "co-che",
+  "dk": 1,
+  "loai": "nlc",
+  "q": "Một yếu tố tăng trưởng ưa nước làm tế bào tăng tổng hợp một enzim. Trình tự nào mô tả đúng con đường truyền tin này?",
+  "a": [
+   "Yếu tố tăng trưởng khuếch tán qua màng → gắn trực tiếp vào gen → enzim được tổng hợp",
+   "Yếu tố tăng trưởng gắn thụ thể trên màng → chuỗi protein truyền tin được hoạt hóa → gen mã hóa enzim được phiên mã",
+   "Chuỗi protein truyền tin được hoạt hóa → yếu tố tăng trưởng gắn thụ thể → gen được phiên mã",
+   "Yếu tố tăng trưởng gắn thụ thể trên màng → gen được phiên mã → chuỗi protein truyền tin được hoạt hóa"
+  ],
+  "d": 1,
+  "goi_y": "Ba giai đoạn luôn theo thứ tự tiếp nhận, truyền tin, đáp ứng. Phân tử ưa nước có tự qua được lõi màng không?",
+  "gt": "Tiếp nhận là bước tín hiệu gắn thụ thể trên màng. Truyền tin là chuỗi protein trong tế bào chất được hoạt hóa. Đáp ứng ở đây là bật phiên mã gen mã hóa enzim.",
+  "loi": {
+   "0": "Phân tử tín hiệu ưa nước khó qua lõi kị nước của màng nên không tự vào tới gen.",
+   "2": "Truyền tin không thể xảy ra trước khi thụ thể nhận tín hiệu.",
+   "3": "Đáp ứng là bước cuối; em đã đổi chỗ truyền tin và đáp ứng."
+  },
+  "on": "bai-07/#ba-giai-doan",
+  "on_ten": "Bài 07, mục 1. Ba giai đoạn của truyền tin",
+  "nguon": "Chương 11. Truyền tin tế bào, tr. 1 và 6; Bài luyện Tế bào 0001, slide 3."
+ },
+ {
+  "id": "HSG-TB-07-02",
+  "kn": "A",
+  "ky": "cau-truc",
+  "dk": 2,
+  "loai": "nlc",
+  "q": "Testosteron là một hoocmôn steroid. Thụ thể của testosteron nằm ở đâu và vì sao?",
+  "a": [
+   "Bên trong tế bào, vì phân tử nhỏ, kị nước này đi qua được lớp kép phospholipid; phức hợp hoocmôn – thụ thể hoạt động như yếu tố phiên mã",
+   "Trên màng sinh chất, vì mọi hoocmôn đều phải gắn vào thụ thể xuyên màng",
+   "Trên màng sinh chất, vì testosteron mở một kênh ion để Na⁺ đi vào",
+   "Bên trong tế bào, vì testosteron được bơm vào bằng vận chuyển chủ động nhờ ATP"
+  ],
+  "d": 0,
+  "goi_y": "Lõi màng kị nước. Phân tử kị nước và phân tử ưa nước, loại nào dễ đi qua lõi này hơn?",
+  "gt": "Steroid kị nước nên tự khuếch tán qua màng và gắn thụ thể nội bào. Phức hợp tạo thành đi vào nhân, gắn với gen đích và bật phiên mã.",
+  "loi": {
+   "1": "Vị trí thụ thể phụ thuộc tính chất của phân tử tín hiệu; steroid không cần thụ thể trên màng.",
+   "2": "Kênh ion đóng mở bởi chất gắn là kiểu thụ thể của tín hiệu ưa nước, ví dụ giữa các nơron.",
+   "3": "Vị trí đúng nhưng lí do sai: steroid tự khuếch tán qua lớp kép phospholipid, không cần bơm."
+  },
+  "on": "bai-07/#thu-the",
+  "on_ten": "Bài 07, mục 2. Thụ thể nằm ở đâu",
+  "nguon": "Chương 11. Truyền tin tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 10 (trang PDF gốc 259)."
+ },
+ {
+  "id": "HSG-TB-07-03",
+  "kn": "A",
+  "ky": "co-che",
+  "dk": 3,
+  "loai": "ds",
+  "q": "Một dòng tế bào có thụ thể tyrosine kinase bị biến đổi: vùng gắn tín hiệu bình thường nhưng vùng kinase mất hoạt tính. Cho tế bào tiếp xúc với phân tử tín hiệu. Mỗi ý sau đúng hay sai?",
+  "y": [
+   "Phân tử tín hiệu vẫn gắn được vào thụ thể.",
+   "Các gốc tyrosine ở đuôi thụ thể vẫn được gắn nhóm phosphate.",
+   "Protein truyền tin không có vị trí để gắn vào thụ thể, nên đáp ứng qua con đường này không xảy ra.",
+   "Dữ kiện trên đủ để kết luận tế bào sẽ chết."
+  ],
+  "d": [
+   true,
+   false,
+   true,
+   false
+  ],
+  "gty": [
+   "Vùng gắn tín hiệu còn bình thường nên bước tiếp nhận vẫn diễn ra.",
+   "Chính vùng kinase chuyển nhóm phosphate từ ATP sang tyrosine; kinase mất hoạt tính thì bước này không xảy ra.",
+   "Protein truyền tin chỉ nhận ra tyrosine đã phosphoryl hóa. Thiếu các vị trí này, chuỗi truyền tin không được khởi động.",
+   "Dữ kiện chỉ nói về một con đường truyền tin, không nói gì về sự sống của tế bào."
+  ],
+  "goi_y": "Đi lần lượt bốn bước hoạt hóa của thụ thể. Bước nào cần hoạt tính kinase?",
+  "gt": "Gắn tín hiệu là việc của vùng ngoài màng. Phosphoryl hóa tyrosine là việc của vùng kinase. Mất kinase thì mất bước phosphoryl hóa và mọi bước sau nó trong con đường này.",
+  "loi_chung": "Em cần tách khả năng nhận biết tín hiệu (vùng gắn) khỏi khả năng xúc tác (vùng kinase), và chỉ kết luận trong phạm vi con đường đang xét.",
+  "on": "bai-07/#rtk",
+  "on_ten": "Bài 07, mục 3. Thụ thể tyrosine kinase",
+  "nguon": "Chương 11. Truyền tin tế bào, tr. 3–4; Bài luyện Tế bào 0001, slide 4."
+ },
+ {
+  "id": "HSG-TB-07-04",
+  "kn": "B",
+  "ky": "tinh-toan",
+  "dk": 2,
+  "loai": "tln",
+  "q": "Trong một mô hình, 1 thụ thể đã hoạt hóa làm hoạt hóa 20 phân tử kinase 1. Mỗi kinase 1 hoạt hóa 10 phân tử kinase 2. Mỗi kinase 2 hoạt hóa 50 phân tử enzim đích. Từ 1 thụ thể, có bao nhiêu phân tử enzim đích được hoạt hóa?",
+  "d": 10000,
+  "dv": "phân tử",
+  "ss": 0,
+  "goi_y": "Tính số phân tử đang hoạt động ở từng bước, bước sau dựa trên kết quả bước trước.",
+  "gt": "Bước 2 có 20 kinase 1. Bước 3 có 20 × 10 = 200 kinase 2. Bước 4 có 200 × 50 = 10 000 enzim đích. Hệ số của các bước nhân với nhau.",
+  "loi": {
+   "80": "Em đã cộng các hệ số (20 + 10 + 50). Mỗi phân tử bước trước hoạt hóa nhiều phân tử bước sau nên phải nhân.",
+   "200": "200 là số kinase 2. Đề hỏi số enzim đích, còn một bước nữa.",
+   "500": "Em mới nhân hai bước cuối (10 × 50), chưa tính 20 kinase 1.",
+   "*": "Em lập lại từng bước: 1 → 20 → 200 → ?"
+  },
+  "on": "bai-07/#khuech-dai",
+  "on_ten": "Bài 07, Bảng 2. Khuếch đại tín hiệu",
+  "nguon": "Số liệu mô phỏng. Nguyên tắc: Chương 11. Truyền tin tế bào, tr. 6; Campbell 13, tệp Ch11-12, trang tệp 16 (trang PDF gốc 265)."
+ },
+ {
+  "id": "HSG-TB-07-05",
+  "kn": "B",
+  "ky": "doc-so-lieu",
+  "dk": 2,
+  "loai": "nlc",
+  "nc": "tb07-kinase",
+  "the": [
+   "du-lieu"
+  ],
+  "q": "Câu nào đọc đúng số 62 trong bảng?",
+  "a": [
+   "Ở nhóm tế bào có thụ thể bình thường và có F, 62% số tế bào đã phân chia sau 10 phút",
+   "Ở nhóm có F, protein T được phosphoryl hóa sau 62 phút",
+   "Ở nhóm có thụ thể bình thường, 62% thụ thể đã gắn F",
+   "Ở nhóm tế bào có thụ thể bình thường và có F, 62% protein T ở dạng đã phosphoryl hóa sau 10 phút"
+  ],
+  "d": 3,
+  "goi_y": "Đọc tên cột trước khi đọc số: đại lượng nào, đơn vị gì, đo ở thời điểm nào, của nhóm nào.",
+  "gt": "Một câu đọc số liệu đầy đủ có bốn phần: nhóm (thụ thể bình thường, có F), đại lượng (protein T đã phosphoryl hóa), đơn vị (%), thời điểm (sau 10 phút).",
+  "loi": {
+   "0": "Bảng đo protein T, không đo số tế bào phân chia.",
+   "1": "62 là phần trăm, không phải số phút; thời điểm đo là 10 phút.",
+   "2": "Bảng không đo lượng thụ thể đã gắn F."
+  },
+  "on": "bai-07/#bang-kinase",
+  "on_ten": "Bài 07, Bảng 3 và Hình 4",
+  "nguon": "Số liệu mô phỏng. Cách đọc bảng: Bài luyện Tế bào 0001, slide 8."
+ },
+ {
+  "id": "HSG-TB-07-06",
+  "kn": "B",
+  "ky": "doc-so-lieu",
+  "dk": 2,
+  "loai": "nlc",
+  "nc": "tb07-tat",
+  "q": "Câu nào đọc đúng đồ thị?",
+  "a": [
+   "Tỉ lệ protein T đã phosphoryl hóa cao nhất ở phút 20",
+   "Ở phút 5, hơn một nửa số protein T đã được phosphoryl hóa",
+   "Từ phút 20 đến phút 60, tỉ lệ protein T đã phosphoryl hóa giảm 52 điểm phần trăm",
+   "Ở phút 60, tỉ lệ protein T đã phosphoryl hóa thấp hơn lúc chưa thêm F"
+  ],
+  "d": 2,
+  "goi_y": "Đọc giá trị ở từng điểm đo rồi mới so sánh. Hiệu của hai tỉ lệ phần trăm có đơn vị gì?",
+  "gt": "Phút 20 là 60%, phút 60 là 8%, hiệu là 52 điểm phần trăm. Giá trị cao nhất là 62% ở phút 10. Phút 5 mới đạt 40%. Phút 60 là 8%, vẫn cao hơn 4% lúc đầu.",
+  "loi": {
+   "0": "Giá trị cao nhất là 62% ở phút 10; phút 20 là 60%.",
+   "1": "Ở phút 5 tỉ lệ là 40%, chưa tới một nửa.",
+   "3": "Phút 60 là 8%, lúc đầu là 4%."
+  },
+  "on": "bai-07/#chuoi-phosphoryl",
+  "on_ten": "Bài 07, mục 4. Chuỗi phosphoryl hóa và phosphatase",
+  "nguon": "Số liệu mô phỏng. Cơ chế tắt tín hiệu: Chương 11. Truyền tin tế bào, tr. 5 và 8."
+ },
+ {
+  "id": "HSG-TB-07-07",
+  "kn": "C",
+  "ky": "danh-gia",
+  "dk": 3,
+  "loai": "ds",
+  "nc": "tb07-kinase",
+  "q": "Dựa vào bảng, mỗi nhận định sau đúng hay sai?",
+  "y": [
+   "So sánh nhóm 1 với nhóm 2 cho thấy F cần cho sự phosphoryl hóa protein T ở tế bào có thụ thể bình thường.",
+   "So sánh nhóm 2 với nhóm 3 cho thấy hoạt tính kinase của thụ thể cần cho đáp ứng với F.",
+   "Bảng đủ để kết luận thụ thể ở nhóm 3 không gắn được F.",
+   "Kết quả 6% so với 4% chứng tỏ thụ thể ở nhóm 3 vẫn còn một phần hoạt tính kinase."
+  ],
+  "d": [
+   true,
+   true,
+   false,
+   false
+  ],
+  "gty": [
+   "Hai nhóm chỉ khác nhau F; tỉ lệ là 4% và 62%, chênh 58 điểm phần trăm, vượt xa sai số.",
+   "Hai nhóm cùng có F, chỉ khác vùng kinase; tỉ lệ là 62% và 6%.",
+   "Bảng không đo sự gắn F. Đề còn cho biết thụ thể này vẫn gắn được F.",
+   "Chênh 2 điểm phần trăm, nằm trong sai số 3 điểm phần trăm, nên chưa phát hiện khác biệt."
+  ],
+  "goi_y": "Với mỗi nhận định, em tìm hai nhóm chỉ khác nhau đúng yếu tố được nói tới, rồi so chênh lệch với sai số.",
+  "gt": "Một nhận định được ủng hộ khi có cặp nhóm chỉ khác một yếu tố và chênh lệch vượt sai số. Điều bảng không đo thì không kết luận được từ bảng.",
+  "loi_chung": "Em kiểm lại ba việc: hai nhóm so sánh có chỉ khác một yếu tố không, chênh lệch có vượt 3 điểm phần trăm không, đại lượng trong nhận định có được đo không.",
+  "on": "bai-07/#bang-kinase",
+  "on_ten": "Bài 07, Bảng 3 và Hình 4",
+  "nguon": "Số liệu mô phỏng. Cơ chế: Chương 11. Truyền tin tế bào, tr. 3–4. Cách đánh giá nhận định: Bài luyện Tế bào 0001, slide 11–12."
+ },
+ {
+  "id": "HSG-TB-07-08",
+  "kn": "C",
+  "ky": "gioi-han",
+  "dk": 3,
+  "loai": "nlc",
+  "nc": "tb07-kinase",
+  "the": [
+   "gioi-han"
+  ],
+  "q": "Xét riêng nhóm 4. Kết luận nào không vượt quá dữ liệu của bảng?",
+  "a": [
+   "Dòng tế bào này chắc chắn là tế bào ung thư",
+   "Ở dòng tế bào này, protein T được phosphoryl hóa mạnh dù không có F; bảng chưa cho biết tế bào có phân chia nhiều hơn hay không",
+   "Ở dòng tế bào này, phosphatase đã mất hoạt tính",
+   "Dòng tế bào này phân chia nhanh gấp khoảng 15 lần nhóm 1"
+  ],
+  "d": 1,
+  "goi_y": "Bảng đo đại lượng nào? Kết luận chỉ được nói về đại lượng đó và điều kiện đã thử.",
+  "gt": "Bảng chỉ đo tỉ lệ protein T đã phosphoryl hóa (58% khi không có F). Phân chia tế bào, ung thư hay hoạt tính phosphatase đều chưa được đo.",
+  "loi": {
+   "0": "Thụ thể hoạt động không cần tín hiệu có liên quan tới một số dạng ung thư, nhưng bảng không đo sự phân chia hay tính chất của khối u.",
+   "2": "Bảng không đo hoạt tính phosphatase; thụ thể luôn hoạt động cũng đủ giải thích kết quả.",
+   "3": "58 ÷ 4 là tỉ số của hai tỉ lệ protein T, không phải tốc độ phân chia."
+  },
+  "on": "bai-07/#rtk",
+  "on_ten": "Bài 07, mục 3. Thụ thể tyrosine kinase",
+  "nguon": "Số liệu mô phỏng. Chương 11. Truyền tin tế bào, tr. 3; Campbell 13, tệp Ch11-12, trang tệp 9 (trang PDF gốc 258)."
+ },
+ {
+  "id": "HSG-TB-07-09",
+  "kn": "D",
+  "ky": "doi-chung",
+  "dk": 2,
+  "loai": "nlc",
+  "nc": "tb07-kinase",
+  "q": "Muốn kết luận về vai trò của hoạt tính kinase đối với đáp ứng với F, em so sánh hai nhóm nào?",
+  "a": [
+   "Nhóm 2 và nhóm 3",
+   "Nhóm 1 và nhóm 3",
+   "Nhóm 1 và nhóm 2",
+   "Nhóm 3 và nhóm 4"
+  ],
+  "d": 0,
+  "goi_y": "Hai nhóm được chọn chỉ được khác nhau đúng một yếu tố: vùng kinase.",
+  "gt": "Nhóm 2 và nhóm 3 cùng có F, chỉ khác vùng kinase còn hay mất hoạt tính. Nhóm 2 đóng vai trò đối chứng cho nhóm 3.",
+  "loi": {
+   "1": "Nhóm 1 và nhóm 3 khác nhau cả F lẫn thụ thể, nên không tách được tác động của riêng kinase.",
+   "2": "Nhóm 1 và nhóm 2 chỉ khác F; cặp này trả lời câu hỏi về F, không phải về kinase.",
+   "3": "Nhóm 3 và nhóm 4 khác nhau cả F lẫn kiểu thụ thể."
+  },
+  "on": "bai-07/#bang-kinase",
+  "on_ten": "Bài 07, Bảng 3 và Hình 4",
+  "nguon": "Số liệu mô phỏng. Cách chọn đối chứng: Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36; Bài luyện Tế bào 0001, slide 10."
+ },
+ {
+  "id": "HSG-TB-07-10",
+  "kn": "D",
+  "ky": "du-doan",
+  "dk": 3,
+  "loai": "nlc",
+  "nc": "tb07-tat",
+  "q": "Giả thuyết: “Chất Z làm đáp ứng kéo dài vì Z ức chế phosphatase”. Thiết kế nào kiểm tra giả thuyết này hợp lí nhất, và kết quả nào phù hợp với giả thuyết?",
+  "a": [
+   "Một nhóm nhận F và Z, đo protein T đã phosphoryl hóa ở phút 10. Tỉ lệ đạt khoảng 62%",
+   "Một nhóm nhận F và Z, một nhóm không nhận F cũng không nhận Z; đo ở phút 60. Nhóm có F và Z cao hơn",
+   "Hai nhóm cùng nhận F, một nhóm có Z; chỉ đo ở phút 10, trước khi rửa F. Hai nhóm bằng nhau",
+   "Hai nhóm cùng nhận F rồi cùng được rửa F ở phút 20; một nhóm có Z, một nhóm chỉ có dung môi hòa tan Z; đo protein T đã phosphoryl hóa ở nhiều thời điểm sau khi rửa. Nhóm có Z giảm chậm hơn"
+  ],
+  "d": 3,
+  "goi_y": "Phosphatase quan trọng nhất ở giai đoạn nào của đồ thị: khi tín hiệu tăng hay khi tín hiệu tắt? Nhóm đối chứng cần giống nhóm thử ở những điểm nào?",
+  "gt": "Phosphatase gỡ nhóm phosphate nên tác động rõ nhất sau khi rửa F. Hai nhóm chỉ khác nhau Z (nhóm đối chứng có dung môi), và phải đo nhiều thời điểm sau khi rửa để thấy tốc độ giảm.",
+  "loi": {
+   "0": "Không có nhóm đối chứng và chỉ đo ở một thời điểm trước khi tín hiệu tắt.",
+   "1": "Hai nhóm khác nhau cả F lẫn Z nên không tách được tác động của Z.",
+   "2": "Đo trước khi rửa F thì chưa tới giai đoạn phosphatase quyết định; kết quả bằng nhau không kiểm tra được giả thuyết."
+  },
+  "on": "bai-07/#vi-du",
+  "on_ten": "Bài 07, Ví dụ làm mẫu",
+  "nguon": "Số liệu mô phỏng. Vai trò phosphatase: Chương 11. Truyền tin tế bào, tr. 5 và 8; Campbell 13, tệp Ch11-12, trang tệp 12 (trang PDF gốc 261). Cách chọn đối chứng: Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+ }
+]

@@ -1,0 +1,442 @@
+{
+ "ten": "Đề thi thử 2. Chất V và thoi phân bào ở đỉnh rễ hành",
+ "tom_tat": "Tình huống đếm tế bào đỉnh rễ hành khi thoi phân bào không hình thành. Gắn với bài 08.",
+ "phut": 25,
+ "nc": "de2",
+ "mo_ta": [
+  "Đề gồm 2 câu liên kết trong một tình huống, 9 ý tự chấm, tổng 10 điểm.",
+  "Số liệu mô phỏng do trợ lí soạn. Đề chờ giáo viên duyệt."
+ ],
+ "muc": [
+  {
+   "ten": "Câu 1. Giải thích cơ chế",
+   "diem": 3,
+   "cau": [
+    {
+     "id": "HSG-TB-T2-01",
+     "bai": 8,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 3,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "Vì sao ở nhóm 2 không đếm được tế bào nào ở kì sau và kì cuối?",
+     "a": [
+      "Chất V ngăn ADN nhân đôi nên tế bào không có NST kép",
+      "Chất V làm tế bào rời chu kì vào G₀ trước khi vào pha M",
+      "Chất V phân giải cyclin nên MPF không bao giờ được tạo ra",
+      "Không có vi ống của thoi, thể động không được gắn; điểm kiểm soát M giữ tế bào lại, nhiễm sắc tử chị em không tách nhau"
+     ],
+     "d": 3,
+     "gt": "Kì sau cần thoi phân bào gắn vào thể động và kéo nhiễm sắc tử về hai cực. Điểm kiểm soát M chỉ cho tế bào sang kì sau khi mọi thể động đã gắn với thoi. Không có thoi thì tế bào bị giữ lại với NST kép chưa tách.",
+     "loi": {
+      "0": "Nhóm 2 vẫn có 120 tế bào mang NST kép co ngắn, tức ADN đã nhân đôi.",
+      "1": "Nhóm 2 có 150 tế bào đang ở pha M, nhiều hơn nhóm 1.",
+      "2": "Tế bào vẫn vào được kì đầu và kì giữa, tức MPF đã hoạt động; đề cho biết V tác động lên tubulin."
+     },
+     "on": "bai-08/#diem-kiem-soat",
+     "on_ten": "Bài 08, mục 3. Ba điểm kiểm soát",
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39, 40 (ghi chú) và 42; Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)."
+    },
+    {
+     "id": "HSG-TB-T2-02",
+     "bai": 8,
+     "kn": "A",
+     "ky": "cau-truc",
+     "dk": 2,
+     "loai": "ds",
+     "diem": 1,
+     "q": "Xét một tế bào rễ hành (2n = 16) đang ở kì giữa của nguyên phân. Mỗi ý sau đúng hay sai?",
+     "y": [
+      "Tế bào có 16 NST kép.",
+      "Tế bào có 32 cromatit.",
+      "Tế bào có 32 tâm động.",
+      "Hàm lượng ADN trong nhân gấp đôi so với khi tế bào ở pha G₁."
+     ],
+     "d": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "gty": [
+      "Kì giữa có 2n NST kép = 16.",
+      "Mỗi NST kép có 2 cromatit: 16 × 2 = 32.",
+      "Số tâm động bằng số NST: 16. Tâm động chỉ thành 32 ở kì sau, khi các cromatit đã tách.",
+      "ADN đã nhân đôi ở pha S và chưa được chia cho hai tế bào con."
+     ],
+     "gt": "Đếm NST theo tâm động. Ở kì giữa mỗi NST là NST kép gồm 2 cromatit dính nhau ở một tâm động.",
+     "loi_chung": "Em phân biệt ba đại lượng: số NST (đếm theo tâm động), số cromatit và hàm lượng ADN.",
+     "on": "bai-08/#nguyen-phan",
+     "on_ten": "Bài 08, mục 5 và Bảng 2",
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42; Chương 12. Chu kì tế bào, tr. 1."
+    },
+    {
+     "id": "HSG-TB-T2-03",
+     "bai": 8,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 2,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "Ở nhóm 1, có 920 trong 1 000 tế bào đang ở kì trung gian. Giải thích nào phù hợp nhất?",
+     "a": [
+      "Phần lớn tế bào đỉnh rễ đã chết nên không phân chia",
+      "Nước ức chế tế bào đi vào nguyên phân",
+      "Kì trung gian chiếm phần lớn thời gian của chu kì, nên tại một thời điểm bất kì phần lớn tế bào đang ở kì này",
+      "Kì trung gian là giai đoạn tế bào nghỉ, không diễn ra hoạt động nào"
+     ],
+     "d": 2,
+     "gt": "Kì trung gian gồm G₁, S, G₂ và chiếm khoảng 90% thời gian chu kì. Tỉ lệ tế bào bắt gặp ở một giai đoạn tỉ lệ với thời gian của giai đoạn đó.",
+     "loi": {
+      "0": "Không có dữ kiện nào về tế bào chết; tế bào ở kì trung gian vẫn sống và đang sinh trưởng.",
+      "1": "Nước là điều kiện đối chứng bình thường của rễ.",
+      "3": "Ở kì trung gian tế bào sinh trưởng, nhân đôi ADN và tổng hợp protein cho phân bào."
+     },
+     "on": "bai-08/#cac-pha",
+     "on_ten": "Bài 08, mục 1. Các pha của chu kì",
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Campbell 13, tệp Ch11-12, trang tệp 27 (trang PDF gốc 276)."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2a. Xử lí số liệu",
+   "diem": 2,
+   "cau": [
+    {
+     "id": "HSG-TB-T2-04",
+     "bai": 8,
+     "kn": "B",
+     "ky": "tinh-toan",
+     "dk": 1,
+     "loai": "tln",
+     "diem": 1,
+     "q": "Tính chỉ số phân bào của nhóm 2.",
+     "d": 15,
+     "dv": "%",
+     "ss": 0,
+     "gt": "Chỉ số phân bào = số tế bào đang phân bào ÷ tổng số tế bào đếm được × 100% = 150 ÷ 1 000 × 100% = 15%.",
+     "loi": {
+      "8": "8% là chỉ số phân bào của nhóm 1 (80 ÷ 1 000).",
+      "150": "150 là số tế bào đang phân bào. Chỉ số phân bào là tỉ lệ: 150 ÷ 1 000 × 100%.",
+      "12": "12% là tỉ lệ riêng của dòng “kì giữa”. Chỉ số phân bào tính cho cả bốn kì.",
+      "*": "Em lấy tổng số tế bào đang phân bào của nhóm 2 chia cho 1 000."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Định nghĩa chỉ số phân bào được nêu ngay trong đề, do trợ lí đưa vào; Bài luyện Tế bào 0001, slide 9."
+    },
+    {
+     "id": "HSG-TB-T2-05",
+     "bai": 8,
+     "kn": "B",
+     "ky": "phan-tram",
+     "dk": 3,
+     "loai": "tln",
+     "diem": 1,
+     "q": "Trong số các tế bào đang phân bào, tỉ lệ tế bào ở dòng “kì giữa” của nhóm 2 cao hơn nhóm 1 bao nhiêu điểm phần trăm?",
+     "d": 55,
+     "dv": "điểm phần trăm",
+     "ss": 0,
+     "gt": "Nhóm 1: 20 ÷ 80 × 100% = 25%. Nhóm 2: 120 ÷ 150 × 100% = 80%. Chênh lệch: 80 − 25 = 55 điểm phần trăm.",
+     "loi": {
+      "220": "220% là mức tăng tương đối (55 ÷ 25 × 100%). Đề hỏi điểm phần trăm: 80 − 25.",
+      "100": "100 là hiệu số tế bào (120 − 20). Em cần tính tỉ lệ trong số tế bào đang phân bào của từng nhóm rồi mới trừ.",
+      "10": "10 điểm phần trăm là hiệu 12% − 2% tính trên 1 000 tế bào. Đề hỏi tỉ lệ trong số tế bào đang phân bào (80 và 150).",
+      "*": "Em tính 20 ÷ 80 và 120 ÷ 150 trước, đổi ra phần trăm, rồi lấy hiệu."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 10."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2b. Đánh giá nhận định",
+   "diem": 2.5,
+   "cau": [
+    {
+     "id": "HSG-TB-T2-06",
+     "bai": 8,
+     "kn": "C",
+     "ky": "danh-gia",
+     "dk": 3,
+     "loai": "ds",
+     "diem": 2,
+     "q": "Dựa vào bảng, mỗi nhận định sau đúng hay sai?",
+     "y": [
+      "Ở nhóm 2, 80% số tế bào đang phân bào nằm ở dòng “kì giữa”, so với 25% ở nhóm 1.",
+      "Chỉ số phân bào tăng từ 8% lên 15% chứng tỏ V làm tế bào hoàn thành nguyên phân nhanh hơn.",
+      "Việc không có tế bào ở kì sau và kì cuối phù hợp với khả năng tế bào bị giữ lại trước kì sau.",
+      "Số liệu chứng tỏ V ngăn tế bào nhân đôi ADN."
+     ],
+     "d": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "gty": [
+      "120 ÷ 150 = 80%; 20 ÷ 80 = 25%.",
+      "Chỉ số phân bào tăng cũng xảy ra khi tế bào vào pha M nhưng không ra khỏi được; ở nhóm 2 không tế bào nào tới kì sau.",
+      "Tế bào dồn lại ở dòng “kì giữa” và vắng hẳn ở các kì sau đó là kiểu số liệu của sự dừng trước kì sau.",
+      "Bảng không đo tổng hợp ADN; tế bào vẫn vào được kì đầu và “kì giữa” với NST kép."
+     ],
+     "gt": "Một tỉ lệ cao ở một giai đoạn có hai cách hiểu: nhiều tế bào đi vào, hoặc tế bào lưu lại lâu. Phải xem các giai đoạn kế tiếp để phân biệt.",
+     "loi_chung": "Em xem cả dòng kì sau và kì cuối trước khi giải thích vì sao chỉ số phân bào tăng.",
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 11–12; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39, 40 (ghi chú) và 42; Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)."
+    },
+    {
+     "id": "HSG-TB-T2-07",
+     "bai": 8,
+     "kn": "C",
+     "ky": "gioi-han",
+     "dk": 3,
+     "loai": "nlc",
+     "diem": 0.5,
+     "q": "Một bạn viết: “Chất V kích thích phân bào, vì chỉ số phân bào tăng gần gấp đôi”. Nhận xét nào nêu đúng giới hạn của câu này?",
+     "a": [
+      "Câu đúng, vì càng nhiều tế bào ở pha M thì càng nhiều tế bào con được tạo ra",
+      "Chỉ số phân bào chỉ cho biết tỉ lệ tế bào đang ở pha M tại lúc cố định mẫu; nó tăng khi tế bào lưu lại ở pha M lâu hơn, và ở nhóm 2 không tế bào nào hoàn thành phân chia",
+      "Câu sai vì chỉ số phân bào của hai nhóm bằng nhau",
+      "Câu đúng, vì số tế bào ở kì đầu của nhóm 2 nhiều hơn nhóm 1"
+     ],
+     "d": 1,
+     "gt": "Tiêu bản là ảnh chụp tại một thời điểm. Muốn nói về tốc độ phân chia phải biết số tế bào tạo ra theo thời gian. Ở nhóm 2, kì sau và kì cuối đều bằng 0.",
+     "loi": {
+      "0": "Tế bào ở pha M chỉ tạo tế bào con khi đi hết kì sau và kì cuối.",
+      "2": "Chỉ số phân bào là 8% và 15%.",
+      "3": "Kì đầu của nhóm 2 là 30, ít hơn 36 của nhóm 1."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 12."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2c. Đề xuất kiểm chứng",
+   "diem": 2.5,
+   "cau": [
+    {
+     "id": "HSG-TB-T2-08",
+     "bai": 8,
+     "kn": "D",
+     "ky": "doi-chung",
+     "dk": 2,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "Chất V được hòa tan trong một dung môi hữu cơ trước khi pha vào nước. Để loại trừ khả năng chính dung môi gây ra kết quả ở nhóm 2, cần thêm nhóm 3 như thế nào?",
+     "a": [
+      "Rễ cùng củ, cùng độ dài, ngâm 6 giờ trong nước có dung môi với nồng độ như nhóm 2 nhưng không có V",
+      "Rễ cùng củ ngâm trong dung dịch V đậm đặc gấp đôi",
+      "Rễ của một củ hành khác ngâm trong nước 12 giờ",
+      "Rễ cùng củ ngâm trong dung dịch V nhưng không nhuộm tiêu bản"
+     ],
+     "d": 0,
+     "gt": "Nhóm 3 chỉ khác nhóm 2 ở chỗ không có V. Nếu nhóm 3 giống nhóm 1, kết quả ở nhóm 2 là do V; nếu nhóm 3 giống nhóm 2, dung môi có thể là nguyên nhân.",
+     "loi": {
+      "1": "Tăng nồng độ V không tách được tác động của dung môi.",
+      "2": "Đổi củ và đổi thời gian là đổi thêm hai yếu tố.",
+      "3": "Không nhuộm thì không quan sát được NST để phân loại các kì."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Cách chọn đối chứng: Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36; Bài luyện Tế bào 0001, slide 14."
+    },
+    {
+     "id": "HSG-TB-T2-09",
+     "bai": 8,
+     "kn": "D",
+     "ky": "du-doan",
+     "dk": 3,
+     "loai": "ds",
+     "diem": 1.5,
+     "q": "Giả thuyết: “V không ngăn tế bào đi vào nguyên phân mà giữ tế bào lại trước kì sau”. Mỗi đề xuất kiểm chứng sau đúng hay sai?",
+     "y": [
+      "Ngâm thêm các nhóm rễ trong V với thời gian 3, 6 và 12 giờ, mỗi lần có nhóm ngâm nước đi kèm. Nếu giả thuyết đúng, số tế bào ở dòng “kì giữa” tăng dần theo thời gian còn kì sau vẫn bằng 0.",
+      "Rửa sạch V, ngâm rễ trở lại trong nước rồi làm tiêu bản sau vài giờ. Nếu tế bào kì sau xuất hiện trở lại, kết quả phù hợp với việc tế bào đã bị giữ lại chứ chưa chết.",
+      "Chỉ cần đếm thêm 1 000 tế bào nữa trên chính tiêu bản của nhóm 2 là kiểm chứng được giả thuyết."
+     ],
+     "d": [
+      true,
+      true,
+      false
+     ],
+     "gty": [
+      "Nếu tế bào vẫn vào pha M nhưng không ra được, chúng tích lũy dần theo thời gian ngâm. Nhóm nước đi kèm cho mốc so sánh ở từng thời điểm.",
+      "Đây là phép thử đảo ngược: bỏ tác nhân và xem quá trình có tiếp tục không. Nếu không thấy kì sau trở lại thì chưa kết luận được.",
+      "Đếm thêm trên cùng tiêu bản chỉ làm số liệu chắc hơn, không thêm được điều kiện so sánh hay dự đoán mới nào."
+     ],
+     "gt": "Phép kiểm chứng tốt đưa ra dự đoán mà giả thuyết có thể sai: thay đổi thời gian hoặc bỏ tác nhân, luôn kèm đối chứng.",
+     "loi_chung": "Em tự hỏi với mỗi đề xuất: kết quả nào sẽ ủng hộ, kết quả nào sẽ bác bỏ giả thuyết? Có nhóm so sánh không?",
+     "on": "bai-08/#diem-kiem-soat",
+     "on_ten": "Bài 08, mục 3. Ba điểm kiểm soát",
+     "nguon": "Số liệu mô phỏng. Thiết kế do trợ lí soạn theo cách lập luận ở Bài luyện Tế bào 0001, slide 14; cơ chế: Bài giảng Bồi dưỡng HSG Tế bào học, slide 39, 40 (ghi chú) và 42; Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)."
+    }
+   ]
+  }
+ ],
+ "tu_luan": {
+  "cau": [
+   {
+    "ma": "c1",
+    "ten": "Câu 1. Giải thích cơ chế",
+    "diem": 3,
+    "de": "Giải thích vì sao ở nhóm 2 tế bào dồn lại ở dòng “kì giữa” và không có tế bào nào ở kì sau, kì cuối. Cho biết số NST, số cromatit, số tâm động của một tế bào rễ hành ở kì giữa và ở kì sau của nguyên phân bình thường.",
+    "tieu_chi": [
+     {
+      "y": "1.1",
+      "nd": "Nêu vai trò của thoi phân bào: vi ống gắn vào thể động, xếp NST kép ở mặt phẳng xích đạo và kéo nhiễm sắc tử về hai cực.",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40; Chương 12. Chu kì tế bào, tr. 1–3",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.2",
+      "nd": "V ngăn vi ống hình thành nên thể động không được gắn với thoi.",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (ghi chú)",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.3",
+      "nd": "Điểm kiểm soát M chỉ cho sang kì sau khi mọi thể động đã gắn với thoi; tế bào bị giữ lại, nhiễm sắc tử chị em không tách.",
+      "diem": 0.5,
+      "can_cu": "Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.4",
+      "nd": "Tế bào vẫn tiếp tục đi vào pha M nên tích lũy ở dòng “kì giữa”; kì sau và kì cuối bằng 0.",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề; Chương 12. Chu kì tế bào, tr. 4",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.5",
+      "nd": "Kì giữa: 16 NST kép, 32 cromatit, 16 tâm động.",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.6",
+      "nd": "Kì sau: 32 NST đơn, 0 cromatit, 32 tâm động.",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42",
+      "buoc": 0.25
+     }
+    ]
+   },
+   {
+    "ma": "c2",
+    "ten": "Câu 2. Xử lí số liệu, đánh giá nhận định và đề xuất kiểm chứng",
+    "diem": 7,
+    "de": "a) (2 điểm) Tính chỉ số phân bào của hai nhóm. Tính tỉ lệ tế bào ở dòng “kì giữa” trong số tế bào đang phân bào của mỗi nhóm và mức chênh lệch, ghi đúng đơn vị.\nb) (2,5 điểm) Đánh giá nhận định: “Chất V kích thích phân bào, vì chỉ số phân bào tăng gần gấp đôi”.\nc) (2,5 điểm) Đề xuất thí nghiệm kiểm chứng giả thuyết: “V không ngăn tế bào đi vào nguyên phân mà giữ tế bào lại trước kì sau”. Nêu biến thay đổi, biến đo, đối chứng, điều kiện giữ cố định và dự đoán.",
+    "tieu_chi": [
+     {
+      "y": "2a.1",
+      "nd": "Chỉ số phân bào: nhóm 1 là 80 ÷ 1 000 = 8%; nhóm 2 là 150 ÷ 1 000 = 15%.",
+      "diem": 0.5,
+      "can_cu": "Bảng và định nghĩa trong đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.2",
+      "nd": "Tỉ lệ “kì giữa” trong số tế bào đang phân bào: nhóm 1 là 20 ÷ 80 = 25%; nhóm 2 là 120 ÷ 150 = 80%.",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.3",
+      "nd": "Chênh lệch: 80 − 25 = 55 điểm phần trăm.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.4",
+      "nd": "Ghi đúng mẫu số cho từng tỉ lệ và phân biệt % với điểm phần trăm.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.1",
+      "nd": "Nêu phần đúng của số liệu: chỉ số phân bào tăng từ 8% lên 15% (tăng 7 điểm phần trăm).",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.2",
+      "nd": "Chỉ ra chỉ số phân bào là tỉ lệ tế bào đang ở pha M tại một thời điểm, không đo số tế bào con tạo ra.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 12",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.3",
+      "nd": "Dùng bằng chứng: kì sau và kì cuối ở nhóm 2 bằng 0, không tế bào nào hoàn thành phân chia.",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.4",
+      "nd": "Nêu giải thích thay thế: tế bào lưu lại lâu ở pha M do thiếu thoi nên tích lũy.",
+      "diem": 0.5,
+      "can_cu": "Chương 12. Chu kì tế bào, tr. 4; Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (ghi chú)",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.5",
+      "nd": "Kết luận có giới hạn: nhận định chưa được ủng hộ; số liệu phù hợp với việc V làm dừng phân bào trước kì sau.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 11–12",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.1",
+      "nd": "Biến thay đổi rõ ràng: thời gian ngâm V, hoặc có rửa V hay không; mỗi lần chỉ đổi một yếu tố.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.2",
+      "nd": "Biến đo: số tế bào ở từng kì trong một số tế bào đếm cố định (ví dụ 1 000).",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.3",
+      "nd": "Đối chứng: nhóm ngâm nước (và dung môi nếu có) tại cùng thời điểm.",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36; Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.4",
+      "nd": "Giữ cố định: cùng củ, cùng độ dài rễ, nhiệt độ, cách nhuộm và cách đếm; lặp lại nhiều rễ.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.5",
+      "nd": "Dự đoán nêu trước và có thể bị bác bỏ: “kì giữa” tăng dần theo thời gian ngâm, kì sau vẫn bằng 0; hoặc sau khi rửa V, kì sau xuất hiện trở lại.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     }
+    ]
+   }
+  ]
+ }
+}

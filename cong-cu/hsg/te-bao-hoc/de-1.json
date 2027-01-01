@@ -1,0 +1,441 @@
+{
+ "ten": "Đề thi thử 1. Yếu tố tăng trưởng G và điểm kiểm soát G₁/S",
+ "tom_tat": "Tình huống nuôi nguyên bào sợi với yếu tố tăng trưởng G và chất ức chế kinase K. Gắn với bài 07 và 08.",
+ "phut": 25,
+ "nc": "de1",
+ "mo_ta": [
+  "Đề gồm 2 câu liên kết trong một tình huống, 9 ý tự chấm, tổng 10 điểm.",
+  "Số liệu mô phỏng do trợ lí soạn, khác số liệu trong bài luyện của thầy. Đề chờ giáo viên duyệt."
+ ],
+ "muc": [
+  {
+   "ten": "Câu 1. Giải thích cơ chế",
+   "diem": 3,
+   "cau": [
+    {
+     "id": "HSG-TB-T1-01",
+     "bai": 7,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 2,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "G không đi vào tế bào. Trình tự nào mô tả đúng cách thông tin từ G được chuyển vào trong?",
+     "a": [
+      "G gắn vào thụ thể → thụ thể mở thành kênh cho G đi vào → G gắn lên ADN trong nhân",
+      "Hai chuỗi thụ thể ghép cặp → G gắn vào → protein truyền tin phosphoryl hóa G",
+      "G gắn vào thụ thể → hai chuỗi thụ thể ghép cặp → vùng kinase phosphoryl hóa tyrosine ở đuôi của nhau → protein truyền tin gắn vào tyrosine đã phosphoryl hóa và được hoạt hóa",
+      "G khuếch tán qua lớp kép phospholipid → G hoạt hóa kinase trong tế bào chất → thụ thể được phosphoryl hóa"
+     ],
+     "d": 2,
+     "gt": "G ưa nước nên ở lại bên ngoài. G gắn vào làm hai chuỗi thụ thể ghép cặp, vùng kinase của chuỗi này gắn nhóm phosphate từ ATP lên tyrosine của chuỗi kia. Các tyrosine đã phosphoryl hóa là chỗ gắn và hoạt hóa protein truyền tin.",
+     "loi": {
+      "0": "Thụ thể tyrosine kinase không phải kênh; G không vào nhân.",
+      "1": "Thụ thể chỉ ghép cặp sau khi tín hiệu gắn vào; G không phải cơ chất của kinase.",
+      "3": "Protein ưa nước không khuếch tán qua lõi kị nước của màng."
+     },
+     "on": "bai-07/#rtk",
+     "on_ten": "Bài 07, mục 3. Thụ thể tyrosine kinase",
+     "nguon": "Bài luyện Tế bào 0001, slide 2–6; Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8; Chương 12. Chu kì tế bào, tr. 4."
+    },
+    {
+     "id": "HSG-TB-T1-02",
+     "bai": 7,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 3,
+     "loai": "ds",
+     "diem": 1,
+     "q": "Xét đĩa 3 (có cả G và K). Mỗi ý sau đúng hay sai?",
+     "y": [
+      "G không gắn được vào thụ thể vì K chiếm chỗ gắn của G.",
+      "Tyrosine ở đuôi thụ thể không được phosphoryl hóa, nên protein truyền tin phía sau không được hoạt hóa.",
+      "Vì chuỗi truyền tin bị chặn, phức hệ cyclin – Cdk cần cho chuyển tiếp G₁/S không được hoạt hóa đầy đủ ở phần lớn tế bào.",
+      "Tế bào không nhận đủ tín hiệu để vượt điểm kiểm soát G₁/S có thể dừng ở G₁ hoặc rời chu kì vào G₀."
+     ],
+     "d": [
+      false,
+      true,
+      true,
+      true
+     ],
+     "gty": [
+      "Đề cho biết K ức chế hoạt tính kinase nhưng không ngăn G gắn vào thụ thể.",
+      "Kinase mất hoạt tính thì không chuyển được nhóm phosphate từ ATP lên tyrosine.",
+      "Tín hiệu tăng trưởng tác động lên điểm G₁/S thông qua chuỗi truyền tin dẫn tới cyclin – Cdk.",
+      "Đây là hai kết cục của tế bào chưa đạt điều kiện ở điểm kiểm soát G₁/S."
+     ],
+     "gt": "K chặn đúng một bước: hoạt tính kinase của thụ thể. Bước tiếp nhận vẫn diễn ra, nhưng các bước sau không được khởi động nên tế bào không vượt điểm G₁/S.",
+     "loi_chung": "Em đọc lại mô tả về K trong đề: K tác động lên bước nào, không tác động lên bước nào.",
+     "on": "bai-07/#rtk",
+     "on_ten": "Bài 07, mục 3. Thụ thể tyrosine kinase",
+     "nguon": "Bài luyện Tế bào 0001, slide 2–6; Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8; Chương 12. Chu kì tế bào, tr. 4. Bài giảng Bồi dưỡng HSG Tế bào học, slide 39."
+    },
+    {
+     "id": "HSG-TB-T1-03",
+     "bai": 8,
+     "kn": "A",
+     "ky": "co-che",
+     "dk": 2,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "Chỉ tiêu “tỉ lệ tế bào đã tổng hợp ADN trong 16 giờ” cho biết trực tiếp điều gì về chu kì tế bào?",
+     "a": [
+      "Tỉ lệ tế bào đã hoàn thành nguyên phân và chia đôi",
+      "Tỉ lệ tế bào đã vượt điểm kiểm soát G₁/S và đi vào pha S trong thời gian thí nghiệm",
+      "Tỉ lệ tế bào đang ở kì giữa",
+      "Tỉ lệ tế bào đã rời chu kì vào G₀"
+     ],
+     "d": 1,
+     "gt": "ADN được nhân đôi ở pha S. Tế bào chỉ vào pha S sau khi vượt điểm kiểm soát G₁/S. Sau pha S còn G₂ và M, nên tổng hợp ADN chưa có nghĩa là đã phân chia xong.",
+     "loi": {
+      "0": "Sau pha S tế bào còn phải qua G₂ và pha M mới chia đôi.",
+      "2": "Kì giữa thuộc pha M, diễn ra sau khi ADN đã nhân đôi từ trước.",
+      "3": "Tế bào ở G₀ không nhân đôi ADN."
+     },
+     "on": "bai-08/#cac-pha",
+     "on_ten": "Bài 08, mục 1. Các pha của chu kì",
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Bài luyện Tế bào 0001, slide 5; Chương 12. Chu kì tế bào, tr. 4."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2a. Xử lí số liệu",
+   "diem": 2,
+   "cau": [
+    {
+     "id": "HSG-TB-T1-04",
+     "bai": 8,
+     "kn": "B",
+     "ky": "tinh-toan",
+     "dk": 1,
+     "loai": "tln",
+     "diem": 1,
+     "q": "Ở đĩa 2, trong 500 tế bào được lấy ra có bao nhiêu tế bào đã tổng hợp ADN?",
+     "d": 150,
+     "dv": "tế bào",
+     "ss": 0,
+     "gt": "30% của 500 tế bào là 0,30 × 500 = 150 tế bào.",
+     "loi": {
+      "30": "30 là tỉ lệ phần trăm. Đề hỏi số tế bào: 30% × 500.",
+      "60": "60 là 12% × 500, số liệu của đĩa 1.",
+      "*": "Em lấy tỉ lệ của đĩa 2 nhân với 500 tế bào."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 8–9."
+    },
+    {
+     "id": "HSG-TB-T1-05",
+     "bai": 8,
+     "kn": "B",
+     "ky": "phan-tram",
+     "dk": 2,
+     "loai": "tln",
+     "diem": 1,
+     "q": "Tỉ lệ tế bào đã tổng hợp ADN ở đĩa 2 gấp bao nhiêu lần ở đĩa 1?",
+     "d": 2.5,
+     "dv": "lần",
+     "ss": 0,
+     "gt": "30 ÷ 12 = 2,5 lần. Cùng hai số này, mức tăng tuyệt đối là 18 điểm phần trăm và mức tăng tương đối là 150%; ba đại lượng có đơn vị khác nhau.",
+     "loi": {
+      "18": "18 là mức tăng tuyệt đối, tính bằng điểm phần trăm (30 − 12). Đề hỏi tỉ số: 30 ÷ 12.",
+      "150": "150% là mức tăng tương đối (18 ÷ 12 × 100%). “Gấp bao nhiêu lần” là tỉ số 30 ÷ 12 = 2,5.",
+      "0.4": "Em đã chia ngược: 12 ÷ 30. Đề hỏi đĩa 2 so với đĩa 1.",
+      "*": "Em lấy tỉ lệ của đĩa 2 chia cho tỉ lệ của đĩa 1."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 10."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2b. Đánh giá nhận định",
+   "diem": 2.5,
+   "cau": [
+    {
+     "id": "HSG-TB-T1-06",
+     "bai": 8,
+     "kn": "C",
+     "ky": "danh-gia",
+     "dk": 3,
+     "loai": "ds",
+     "diem": 2,
+     "q": "Dựa vào bảng và sai số đã cho, mỗi nhận định sau đúng hay sai?",
+     "y": [
+      "So với đĩa 1, G làm tỉ lệ tế bào đã tổng hợp ADN tăng 18 điểm phần trăm, vượt sai số.",
+      "Khi không có G, K làm giảm tỉ lệ tế bào tổng hợp ADN.",
+      "So sánh đĩa 2 với đĩa 3 cho thấy tác động của G lên tổng hợp ADN cần hoạt tính kinase của thụ thể.",
+      "G làm mật độ tế bào tăng rõ sau 16 giờ."
+     ],
+     "d": [
+      true,
+      false,
+      true,
+      false
+     ],
+     "gty": [
+      "30 − 12 = 18 điểm phần trăm, lớn hơn nhiều so với sai số 2 điểm phần trăm.",
+      "Đĩa 4 (11%) và đĩa 1 (12%) chênh 1 điểm phần trăm, nằm trong sai số.",
+      "Hai đĩa đều có G, chỉ khác K. Khi kinase bị ức chế, tỉ lệ từ 30% còn 14%, xấp xỉ mức không có G.",
+      "204 so với 200 tế bào/mm² chênh 4, nằm trong sai số ±10."
+     ],
+     "gt": "Mỗi nhận định cần một cặp đĩa chỉ khác nhau một yếu tố, và chênh lệch phải vượt sai số mới được coi là có khác biệt.",
+     "loi_chung": "Em chọn đúng cặp đĩa cho từng nhận định, rồi so chênh lệch với sai số trước khi kết luận.",
+     "on": "bai-07/#bang-kinase",
+     "on_ten": "Bài 07, Bảng 3 và Hình 4",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 10–12."
+    },
+    {
+     "id": "HSG-TB-T1-07",
+     "bai": 8,
+     "kn": "C",
+     "ky": "gioi-han",
+     "dk": 3,
+     "loai": "nlc",
+     "diem": 0.5,
+     "q": "Một bạn kết luận: “G làm nguyên bào sợi phân chia nhanh hơn trong 16 giờ”. Nhận xét nào đúng?",
+     "a": [
+      "Số liệu ủng hộ việc G làm nhiều tế bào vào pha S hơn, nhưng mật độ chưa tăng vượt sai số nên chưa có bằng chứng tế bào đã phân chia thêm trong 16 giờ",
+      "Kết luận đúng, vì tổng hợp ADN và phân chia tế bào là một",
+      "Kết luận sai, vì G không có tác động nào lên tế bào",
+      "Kết luận đúng, vì mật độ ở đĩa 2 là 204, cao nhất trong bốn đĩa"
+     ],
+     "d": 0,
+     "gt": "Chỉ tiêu tổng hợp ADN đo việc vào pha S. Phân chia làm tăng số tế bào, nhưng mật độ bốn đĩa chỉ khác nhau trong sai số. Muốn kết luận về phân chia cần theo dõi mật độ lâu hơn.",
+     "loi": {
+      "1": "Sau pha S còn G₂ và pha M; tế bào có thể chưa kịp hoặc không hoàn thành phân chia.",
+      "2": "G làm tỉ lệ tổng hợp ADN tăng 18 điểm phần trăm, vượt sai số.",
+      "3": "204 và 200 chênh nhau 4 tế bào/mm², trong sai số ±10."
+     },
+     "on": "bai-08/#ti-le-pha",
+     "on_ten": "Bài 08, Bảng 3",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 11–13; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39."
+    }
+   ]
+  },
+  {
+   "ten": "Câu 2c. Đề xuất kiểm chứng",
+   "diem": 2.5,
+   "cau": [
+    {
+     "id": "HSG-TB-T1-08",
+     "bai": 7,
+     "kn": "D",
+     "ky": "doi-chung",
+     "dk": 2,
+     "loai": "nlc",
+     "diem": 1,
+     "q": "Muốn biết hoạt tính kinase của thụ thể có cần cho tác động của G hay không, em so sánh cặp đĩa nào?",
+     "a": [
+      "Đĩa 1 và đĩa 2",
+      "Đĩa 1 và đĩa 3",
+      "Đĩa 2 và đĩa 4",
+      "Đĩa 2 và đĩa 3"
+     ],
+     "d": 3,
+     "gt": "Đĩa 2 và đĩa 3 đều có G, chỉ khác nhau K. Đĩa 4 (chỉ K) cho biết thêm K không tự làm giảm tổng hợp ADN.",
+     "loi": {
+      "0": "Cặp này chỉ khác G, cho biết tác động của G.",
+      "1": "Cặp này khác nhau cả G lẫn K.",
+      "2": "Cặp này khác nhau cả G lẫn K."
+     },
+     "on": "bai-07/#bang-kinase",
+     "on_ten": "Bài 07, Bảng 3 và Hình 4",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 10 và 14."
+    },
+    {
+     "id": "HSG-TB-T1-09",
+     "bai": 8,
+     "kn": "D",
+     "ky": "du-doan",
+     "dk": 3,
+     "loai": "ds",
+     "diem": 1.5,
+     "q": "Nhóm muốn kiểm chứng giả thuyết: “G làm tăng số nguyên bào sợi sau 48 giờ, thông qua hoạt tính kinase của thụ thể”. Mỗi đề xuất sau đúng hay sai?",
+     "y": [
+      "Đếm mật độ tế bào ở cả bốn đĩa tại cùng các thời điểm 0, 24 và 48 giờ, giữ nguyên các điều kiện nuôi.",
+      "Chỉ cần đếm mật độ ở đĩa có G sau 48 giờ là đủ để kết luận.",
+      "Nếu giả thuyết đúng, mật độ ở đĩa có G cao hơn đĩa không có G một khoảng vượt sai số, còn đĩa có cả G và K xấp xỉ đĩa không có G."
+     ],
+     "d": [
+      true,
+      false,
+      true
+     ],
+     "gty": [
+      "Biến đo phải là số tế bào theo thời gian; các đĩa đối chứng phải được đo cùng lúc, cùng điều kiện.",
+      "Không có đĩa đối chứng thì không biết mật độ tăng là do G hay do tế bào vốn vẫn phân chia chậm trong môi trường cơ bản.",
+      "Đây là dự đoán kiểm chứng được cho cả hai vế của giả thuyết: vai trò của G và vai trò của kinase."
+     ],
+     "gt": "Một phép thử công bằng cần: biến thay đổi (G, K), biến đo đúng với giả thuyết (số tế bào), đối chứng chỉ khác một yếu tố, và dự đoán nêu trước khi đo.",
+     "loi_chung": "Em kiểm từng đề xuất: có đo đúng số tế bào không, có đối chứng không, dự đoán có nêu rõ kết quả mong đợi không.",
+     "on": "bai-08/#tin-hieu-ngoai",
+     "on_ten": "Bài 08, mục 4. Tín hiệu bên ngoài",
+     "nguon": "Số liệu mô phỏng. Bài luyện Tế bào 0001, slide 14; Campbell 13, tệp Ch11-12, trang tệp 37 (trang PDF gốc 286), Hình 12.18."
+    }
+   ]
+  }
+ ],
+ "tu_luan": {
+  "cau": [
+   {
+    "ma": "c1",
+    "ten": "Câu 1. Giải thích cơ chế",
+    "diem": 3,
+    "de": "Giải thích vì sao G không đi vào tế bào nhưng vẫn làm tăng tỉ lệ nguyên bào sợi tổng hợp ADN, và vì sao khi có thêm K thì tác động này gần như mất. Trình bày theo ba giai đoạn của truyền tin và nối với chu kì tế bào.",
+    "tieu_chi": [
+     {
+      "y": "1.1",
+      "nd": "G là protein ưa nước, không qua được lõi kị nước của màng; G gắn vào vùng ngoài của thụ thể trên màng (tiếp nhận).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 2–3; Chương 11. Truyền tin tế bào, tr. 1",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.2",
+      "nd": "G gắn vào làm hai chuỗi thụ thể ghép cặp; vùng kinase phosphoryl hóa tyrosine ở đuôi của nhau, dùng phosphate từ ATP.",
+      "diem": 0.5,
+      "can_cu": "Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258)",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.3",
+      "nd": "Protein truyền tin gắn vào tyrosine đã phosphoryl hóa, được hoạt hóa; tín hiệu được truyền qua chuỗi phản ứng trong tế bào chất (truyền tin).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 3; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258)",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.4",
+      "nd": "Con đường truyền tin dẫn tới hoạt hóa phức hệ cyclin – Cdk của G₁; Cdk phosphoryl hóa protein đích, tế bào vượt điểm kiểm soát G₁/S.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.5",
+      "nd": "Tế bào vào pha S và nhân đôi ADN, nên tỉ lệ tế bào đã tổng hợp ADN tăng (đáp ứng).",
+      "diem": 0.5,
+      "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Bài luyện Tế bào 0001, slide 5",
+      "buoc": 0.25
+     },
+     {
+      "y": "1.6",
+      "nd": "K ức chế hoạt tính kinase: G vẫn gắn nhưng tyrosine không được phosphoryl hóa, chuỗi truyền tin không khởi động, tế bào không vượt G₁/S.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 4",
+      "buoc": 0.25
+     }
+    ]
+   },
+   {
+    "ma": "c2",
+    "ten": "Câu 2. Xử lí số liệu, đánh giá nhận định và đề xuất kiểm chứng",
+    "diem": 7,
+    "de": "a) (2 điểm) Tính số tế bào đã tổng hợp ADN trong 500 tế bào của đĩa 2. So sánh tỉ lệ ở đĩa 2 với đĩa 1 theo hai cách: mức tăng tuyệt đối và tỉ số, ghi đúng đơn vị.\nb) (2,5 điểm) Đánh giá nhận định: “G kích thích nguyên bào sợi phân chia, và tác động này cần hoạt tính kinase của thụ thể”. Nêu rõ phần nào được số liệu ủng hộ, phần nào chưa.\nc) (2,5 điểm) Đề xuất một thí nghiệm kiểm chứng phần chưa được ủng hộ: nêu biến thay đổi, biến đo, đối chứng, điều kiện giữ cố định và dự đoán kết quả.",
+    "tieu_chi": [
+     {
+      "y": "2a.1",
+      "nd": "Số tế bào đã tổng hợp ADN ở đĩa 2: 30% × 500 = 150 tế bào.",
+      "diem": 0.5,
+      "can_cu": "Bảng của đề",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.2",
+      "nd": "Mức tăng tuyệt đối: 30 − 12 = 18 điểm phần trăm.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.3",
+      "nd": "Tỉ số: 30 ÷ 12 = 2,5 lần (hoặc mức tăng tương đối 150%).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10",
+      "buoc": 0.25
+     },
+     {
+      "y": "2a.4",
+      "nd": "Ghi đúng và phân biệt đơn vị: tế bào, điểm phần trăm, lần hoặc %.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.1",
+      "nd": "Chọn đúng cặp đĩa 1–2 cho tác động của G; chênh 18 điểm phần trăm vượt sai số 2 điểm phần trăm.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10–11",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.2",
+      "nd": "Chọn đúng cặp đĩa 2–3 cho vai trò của kinase: 30% còn 14%, xấp xỉ đĩa 1 (chênh 2 điểm phần trăm, trong sai số).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 10–11",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.3",
+      "nd": "Dùng đĩa 4: K không tự làm giảm tổng hợp ADN (11% so với 12%, trong sai số).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 11–12",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.4",
+      "nd": "Vế “cần hoạt tính kinase” được ủng hộ đối với chỉ tiêu tổng hợp ADN (vào pha S).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 11",
+      "buoc": 0.25
+     },
+     {
+      "y": "2b.5",
+      "nd": "Vế “kích thích phân chia” chưa được ủng hộ: mật độ bốn đĩa chỉ khác nhau trong sai số ±10 tế bào/mm²; tổng hợp ADN chưa phải là phân chia.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 12–13",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.1",
+      "nd": "Biến thay đổi: có hay không có G (và K); các đĩa chỉ khác nhau một yếu tố.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.2",
+      "nd": "Biến đo phù hợp: mật độ hoặc số tế bào tại nhiều thời điểm, kéo dài hơn 16 giờ (ví dụ 0, 24, 48 giờ).",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.3",
+      "nd": "Có đối chứng: đĩa không G; đĩa G + K; nếu G hoặc K hòa trong dung môi thì có đĩa chỉ thêm dung môi.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14; Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.4",
+      "nd": "Giữ cố định: dòng tế bào, mật độ ban đầu, môi trường, nhiệt độ, cách đếm; lặp lại nhiều đĩa.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     },
+     {
+      "y": "2c.5",
+      "nd": "Dự đoán nêu trước: nếu G kích thích phân chia qua kinase thì mật độ đĩa G cao hơn đĩa không G vượt sai số, đĩa G + K xấp xỉ đĩa không G; nếu không khác thì giả thuyết chưa được ủng hộ.",
+      "diem": 0.5,
+      "can_cu": "Bài luyện Tế bào 0001, slide 14",
+      "buoc": 0.25
+     }
+    ]
+   }
+  ]
+ }
+}
