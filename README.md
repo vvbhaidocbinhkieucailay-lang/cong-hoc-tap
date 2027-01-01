@@ -23,3 +23,10 @@ Website tĩnh chạy trên GitHub Pages tại tên miền `thayhai.io.vn`.
 - Nguồn: sách giáo khoa Sinh học 10, Kết nối tri thức với cuộc sống. Trang chỉ ghi số trang và tên hình, không đăng trang sách hay hình trong sách.
 - Trạng thái: bản thử nghiệm, chờ giáo viên rà soát.
 - Tạo lại trang: `python3 cong-cu/tao_trang.py`.
+
+## Công nghệ 12 · Lâm nghiệp – Thuỷ sản (bản thử nghiệm)
+
+- `cong-nghe/`: 27 bài kiến thức nền (Bài 1–27), tóm tắt theo SGK Công nghệ 12 Lâm nghiệp – Thuỷ sản, bộ Kết nối tri thức; mỗi bài có câu tự kiểm tra, câu vận dụng; 10 bài có thêm câu Đúng/Sai ôn chủ đề.
+- Dữ liệu nguồn: `cong-cu/cong-nghe-12/bai-NN.json`; dựng lại bằng `python3 cong-cu/tao_trang.py`.
+- `cong-nghe-12/`: bản sao ứng dụng luyện đề (9 đề, 252 câu) từ kho `cong-nghe-12`, mốc 68286dd. Kho cũ giữ nguyên.
+- Nội dung do trợ lí soạn, chưa được giáo viên duyệt. Số trang ghi theo trang in của sách.

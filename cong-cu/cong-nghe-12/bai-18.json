@@ -1,0 +1,126 @@
+{
+ "so": 18,
+ "ten": "Ứng dụng công nghệ sinh học trong bảo quản, chế biến thức ăn thuỷ sản",
+ "chuong": "Chương VII. Công nghệ thức ăn thuỷ sản",
+ "trang": [
+  89,
+  91
+ ],
+ "mo_dau": "Phụ phẩm cá tra và khô đậu nành có thể trở thành thức ăn thuỷ sản giàu dinh dưỡng nhờ công nghệ nào?",
+ "muc_tieu": [
+  "Trình bày được một số ứng dụng của công nghệ sinh học trong bảo quản, chế biến thức ăn thuỷ sản.",
+  "Nêu được ý nghĩa của các ứng dụng đó."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I.1. Thức ăn giàu lysine từ phế phụ phẩm cá tra",
+   "trang": "89",
+   "y": [
+    "Phần lớn cơ thể cá tra sau khi lấy phi lê là phụ phẩm (đầu, xương, da, nội tạng).",
+    "Dùng **enzyme thuỷ phân protein** để tạo sản phẩm giàu amino acid, trong đó có lysine.",
+    "Quy trình: xử lí nguyên liệu → làm nhỏ → thuỷ phân → ép viên, sấy → đóng bao."
+   ],
+   "hinh": "Hình 18.1–18.2"
+  },
+  {
+   "tieu_de": "I.2. Công nghệ lên men khô đậu nành",
+   "trang": "90",
+   "y": [
+    "Khô đậu nành là nguồn protein thực vật thay thế một phần bột cá.",
+    "Hạn chế khi chưa lên men: khó tiêu hoá, có chất kháng dinh dưỡng, thiếu lysine và methionine.",
+    "Sau lên men: hàm lượng protein tăng, loại được chất kháng dinh dưỡng, dễ tiêu hoá hơn.",
+    "Quy trình: nhân sinh khối vi sinh vật → phối trộn → lên men → đánh giá chế phẩm → làm khô, đóng gói."
+   ],
+   "hinh": "Hình 18.3",
+   "de_nham": "Lên men không tạo ra protein từ hư không: vi sinh vật phân giải chất khó tiêu và chất kháng dinh dưỡng nên tỉ lệ protein trong sản phẩm cao hơn."
+  },
+  {
+   "tieu_de": "II. Ứng dụng trong bảo quản thức ăn",
+   "trang": "91",
+   "y": [
+    "Bổ sung enzyme, chế phẩm vi sinh để ức chế nấm mốc, vi khuẩn gây hỏng thức ăn.",
+    "Ý nghĩa: kéo dài thời gian bảo quản, giảm dùng hoá chất, tận dụng phụ phẩm, giảm ô nhiễm môi trường."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Enzyme thuỷ phân",
+   "Enzyme cắt phân tử lớn (như protein) thành các phân tử nhỏ dễ hấp thu."
+  ],
+  [
+   "Lysine",
+   "Một amino acid thiết yếu, thường thiếu trong protein thực vật."
+  ],
+  [
+   "Chất kháng dinh dưỡng",
+   "Chất làm giảm khả năng tiêu hoá, hấp thu chất dinh dưỡng."
+  ],
+  [
+   "Lên men",
+   "Quá trình vi sinh vật chuyển hoá cơ chất tạo sản phẩm mong muốn."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Để chế biến thức ăn giàu lysine từ phế phụ phẩm cá tra, người ta dùng",
+   "a": [
+    "enzyme thuỷ phân protein",
+    "thuốc kháng sinh",
+    "phân bón hoá học",
+    "nước muối đậm đặc"
+   ],
+   "gt": "SGK tr. 89.",
+   "d": 0
+  },
+  {
+   "q": "Khô đậu nành chưa lên men có hạn chế nào?",
+   "a": [
+    "Có chất kháng dinh dưỡng và thiếu lysine, methionine",
+    "Không chứa protein",
+    "Giá cao hơn bột cá rất nhiều",
+    "Không thể ép viên"
+   ],
+   "gt": "SGK tr. 90.",
+   "d": 0
+  },
+  {
+   "q": "Bước đầu tiên của quy trình lên men khô đậu nành là",
+   "a": [
+    "nhân sinh khối vi sinh vật",
+    "làm khô, đóng gói",
+    "đánh giá chế phẩm",
+    "ép viên"
+   ],
+   "gt": "SGK tr. 90.",
+   "d": 0
+  },
+  {
+   "q": "Lợi ích của khô đậu nành sau lên men là",
+   "a": [
+    "hàm lượng protein cao hơn, loại được chất kháng dinh dưỡng",
+    "không cần bảo quản",
+    "thay được hoàn toàn nước trong ao",
+    "làm tăng độ mặn của nước"
+   ],
+   "gt": "SGK tr. 90.",
+   "d": 0
+  },
+  {
+   "q": "Trong bảo quản thức ăn, chế phẩm vi sinh được bổ sung nhằm",
+   "a": [
+    "ức chế nấm mốc, vi khuẩn gây hỏng thức ăn",
+    "tăng độ ẩm thức ăn",
+    "làm thức ăn nổi lâu hơn",
+    "tạo màu cho thức ăn"
+   ],
+   "gt": "SGK tr. 91.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày một số ứng dụng của công nghệ sinh học trong bảo quản, chế biến thức ăn thuỷ sản. (SGK tr. 91)",
+  "Nêu ý nghĩa của việc ứng dụng công nghệ sinh học trong chế biến thức ăn thuỷ sản đối với môi trường. (SGK tr. 91)",
+  "Đồng Tháp là vùng nuôi cá tra lớn. Theo em, tận dụng phụ phẩm cá tra làm thức ăn thuỷ sản đem lại lợi ích gì cho địa phương?"
+ ]
+}

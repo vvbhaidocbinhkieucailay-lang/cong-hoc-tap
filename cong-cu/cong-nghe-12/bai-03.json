@@ -1,0 +1,113 @@
+{
+ "so": 3,
+ "ten": "Vai trò, nhiệm vụ của trồng và chăm sóc rừng",
+ "chuong": "Chương II. Trồng và chăm sóc rừng",
+ "trang": [
+  20,
+  22
+ ],
+ "mo_dau": "Trồng và chăm sóc rừng có vai trò như thế nào đối với nền kinh tế và đời sống? Nhiệm vụ của trồng rừng là gì?",
+ "muc_tieu": [
+  "Trình bày được vai trò, nhiệm vụ của việc trồng và chăm sóc rừng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Vai trò của trồng và chăm sóc rừng",
+   "trang": "20–21",
+   "y": [
+    "**Trồng rừng:** phủ xanh đất trống, đồi núi trọc; cung cấp lâm sản (nhờ đó giảm khai thác rừng tự nhiên); phòng hộ và bảo vệ môi trường (đầu nguồn, ven biển, cửa sông, quanh khu dân cư và khu công nghiệp).",
+    "**Chăm sóc rừng** (làm cỏ, chặt cây dại, tỉa cành, tỉa thưa, bón phân, tưới nước): giảm cạnh tranh ánh sáng, nước, dinh dưỡng của cây dại; nâng tỉ lệ sống; tạo không gian sinh trưởng tối ưu, tăng sản lượng và chất lượng gỗ; hạn chế sâu, bệnh."
+   ],
+   "hinh": "Hình 3.1, 3.2"
+  },
+  {
+   "tieu_de": "II. Nhiệm vụ của trồng và chăm sóc rừng",
+   "trang": "21–22",
+   "y": [
+    "**Trồng rừng:** thường xuyên phủ xanh diện tích rừng (trồng mới và trồng lại sau khai thác); trồng rừng sản xuất lấy nguyên liệu; trồng rừng phòng hộ; trồng rừng đặc dụng ở vườn quốc gia, khu bảo tồn, di tích lịch sử, khu nghỉ dưỡng.",
+    "**Chăm sóc rừng:** đảm bảo điều kiện thuận lợi cho cây sinh trưởng (làm cỏ, vun xới, bón phân, tưới nước); tỉa cành để tập trung dinh dưỡng và tránh khuyết tật gỗ; trồng dặm, tỉa thưa để đảm bảo mật độ."
+   ],
+   "de_nham": "Vai trò trả lời câu hỏi \"để làm gì\"; nhiệm vụ trả lời câu hỏi \"phải làm việc gì\". Phủ xanh đất trống, đồi núi trọc vừa là vai trò vừa gắn với nhiệm vụ trồng mới, trồng lại rừng."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Rừng sản xuất",
+   "Rừng trồng để lấy gỗ lớn, gỗ nhỏ hoặc lâm đặc sản ngoài gỗ."
+  ],
+  [
+   "Rừng đặc dụng",
+   "Rừng ở vườn quốc gia, khu bảo tồn, di tích lịch sử, khu nghỉ dưỡng."
+  ],
+  [
+   "Tỉa thưa",
+   "Chặt bớt cây để đảm bảo mật độ rừng phù hợp."
+  ],
+  [
+   "Trồng dặm",
+   "Trồng bổ sung vào chỗ cây chết."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Một trong những vai trò của trồng rừng là",
+   "a": [
+    "phủ xanh đất trống, đồi núi trọc",
+    "tăng diện tích đất trồng cây lương thực",
+    "cung cấp thức ăn cho chăn nuôi",
+    "mở rộng diện tích nuôi thuỷ sản"
+   ],
+   "gt": "SGK tr. 20.",
+   "d": 0
+  },
+  {
+   "q": "Trồng rừng cung cấp lâm sản giúp bảo vệ rừng tự nhiên vì",
+   "a": [
+    "giảm nhu cầu khai thác gỗ từ rừng tự nhiên",
+    "rừng trồng thay thế hoàn toàn rừng tự nhiên",
+    "rừng tự nhiên không còn giá trị",
+    "lâm sản rừng trồng không dùng được"
+   ],
+   "gt": "SGK tr. 20.",
+   "d": 0
+  },
+  {
+   "q": "Công việc nào sau đây thuộc chăm sóc rừng?",
+   "a": [
+    "Làm cỏ, tỉa cành, tỉa thưa, bón phân",
+    "Giao rừng, cho thuê rừng",
+    "Khai thác chọn cây thành thục",
+    "Chế biến gỗ"
+   ],
+   "gt": "SGK tr. 21.",
+   "d": 0
+  },
+  {
+   "q": "Tỉa bỏ các cành già phía dưới tán nhằm",
+   "a": [
+    "tập trung dinh dưỡng cho cành lá phía trên và tránh khuyết tật gỗ",
+    "làm cây thấp lại",
+    "giảm mật độ rừng",
+    "tăng số lượng hoa, quả"
+   ],
+   "gt": "SGK tr. 22.",
+   "d": 0
+  },
+  {
+   "q": "Trồng rừng ở vùng đệm vườn quốc gia, khu bảo tồn thuộc nhiệm vụ trồng",
+   "a": [
+    "rừng đặc dụng",
+    "rừng sản xuất",
+    "rừng phòng hộ ven biển",
+    "cây phân tán"
+   ],
+   "gt": "SGK tr. 22.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Nêu một số vai trò của rừng và trồng rừng đối với địa phương em hoặc một địa phương em biết. (SGK tr. 22)",
+  "Những nhiệm vụ của trồng rừng ở nước ta trong thời gian tới là gì? (SGK tr. 22)",
+  "Vì sao rừng mới trồng nếu không chăm sóc thì tỉ lệ sống thấp? Dùng vai trò của chăm sóc rừng để giải thích."
+ ]
+}

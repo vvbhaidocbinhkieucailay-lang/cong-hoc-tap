@@ -1,0 +1,114 @@
+{
+ "so": 13,
+ "ten": "Vai trò của giống thuỷ sản",
+ "chuong": "Chương VI. Công nghệ giống thuỷ sản",
+ "trang": [
+  67,
+  68
+ ],
+ "mo_dau": "Giống thuỷ sản là gì và có vai trò như thế nào trong nuôi thuỷ sản?",
+ "muc_tieu": [
+  "Trình bày được vai trò của giống trong nuôi thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Giống thuỷ sản",
+   "trang": "67",
+   "y": [
+    "**Giống thuỷ sản** là loài động vật thuỷ sản, rong, tảo dùng để sản xuất giống, làm giống cho nuôi trồng; gồm bố mẹ, trứng, tinh, phôi, ấu trùng, mảnh cơ thể, bào tử và con giống.",
+    "Các cá thể cùng giống có ngoại hình, thể chất, sức sinh sản, tính năng sản xuất tương đối giống nhau.",
+    "Con giống trước khi lưu thông phải: thuộc danh mục loài được phép kinh doanh; được công bố tiêu chuẩn áp dụng và công bố hợp quy; chất lượng phù hợp tiêu chuẩn; được kiểm dịch."
+   ],
+   "hinh": "Hình 13.2"
+  },
+  {
+   "tieu_de": "II. Vai trò của giống",
+   "trang": "68",
+   "y": [
+    "**Quyết định năng suất:** cùng điều kiện nuôi, giống khác nhau cho năng suất khác nhau. Ví dụ sau 4 tháng nuôi thâm canh, cá trê vàng đạt 250–300 g/con, cá trê phi đạt 500–1 000 g/con.",
+    "**Quy định chất lượng sản phẩm:** mỗi loài, giống có thành phần dinh dưỡng khác nhau (Bảng 13.1)."
+   ],
+   "de_nham": "Đề thi hay viết ngược: giống QUYẾT ĐỊNH năng suất và QUY ĐỊNH chất lượng; thức ăn, môi trường, chăm sóc chỉ giúp giống thể hiện hết tiềm năng."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Giống thuỷ sản",
+   "Động vật thuỷ sản, rong, tảo dùng để sản xuất giống và làm giống."
+  ],
+  [
+   "Kiểm dịch",
+   "Kiểm tra để phát hiện, ngăn mầm bệnh lây lan theo con giống."
+  ],
+  [
+   "Công bố hợp quy",
+   "Công bố sản phẩm phù hợp quy chuẩn kĩ thuật."
+  ],
+  [
+   "Nuôi thương phẩm",
+   "Nuôi để bán làm thực phẩm."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Hai vai trò của giống trong nuôi thuỷ sản là",
+   "a": [
+    "quyết định năng suất và quy định chất lượng sản phẩm",
+    "quyết định giá thức ăn và giá thuốc",
+    "quy định mùa vụ và thời tiết",
+    "quyết định diện tích ao nuôi"
+   ],
+   "gt": "SGK tr. 68.",
+   "d": 0
+  },
+  {
+   "q": "Thành phần nào sau đây KHÔNG thuộc khái niệm giống thuỷ sản?",
+   "a": [
+    "Thức ăn công nghiệp cho cá",
+    "Trứng, tinh, phôi",
+    "Ấu trùng, con giống",
+    "Bào tử, mảnh cơ thể"
+   ],
+   "gt": "SGK tr. 67.",
+   "d": 0
+  },
+  {
+   "q": "Con giống thuỷ sản trước khi lưu thông trên thị trường phải",
+   "a": [
+    "được kiểm dịch theo quy định của pháp luật",
+    "có kích thước lớn nhất",
+    "là loài nhập nội",
+    "được khai thác từ tự nhiên"
+   ],
+   "gt": "SGK tr. 67.",
+   "d": 0
+  },
+  {
+   "q": "Nuôi cùng điều kiện, cá trê phi lớn nhanh hơn cá trê vàng. Ví dụ này minh hoạ giống",
+   "a": [
+    "quyết định năng suất nuôi",
+    "quy định mùa sinh sản",
+    "quyết định chất lượng nước",
+    "không ảnh hưởng đến kết quả nuôi"
+   ],
+   "gt": "SGK tr. 68.",
+   "d": 0
+  },
+  {
+   "q": "Hiện nay con giống thuỷ sản nuôi thương phẩm chủ yếu",
+   "a": [
+    "được sản xuất nhân tạo",
+    "được đánh bắt từ tự nhiên",
+    "được nhập khẩu hoàn toàn",
+    "không cần kiểm dịch"
+   ],
+   "gt": "SGK tr. 67.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày vai trò của giống trong nuôi thuỷ sản, liên hệ thực tiễn địa phương. (SGK tr. 68)",
+  "Đề xuất giống thuỷ sản phù hợp với thực tiễn ở địa phương em. (SGK tr. 68)",
+  "Vì sao mua con giống không rõ nguồn gốc, chưa kiểm dịch lại là rủi ro lớn cho cả vùng nuôi?"
+ ]
+}

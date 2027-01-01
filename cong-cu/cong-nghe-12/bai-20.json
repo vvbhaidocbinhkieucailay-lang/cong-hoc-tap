@@ -1,0 +1,144 @@
+{
+ "so": 20,
+ "ten": "Nuôi thuỷ sản theo tiêu chuẩn VietGAP",
+ "chuong": "Chương VIII. Công nghệ nuôi thuỷ sản",
+ "trang": [
+  101,
+  104
+ ],
+ "mo_dau": "Sản phẩm thuỷ sản có chứng nhận VietGAP khác gì sản phẩm thông thường? Cơ sở nuôi phải làm những gì?",
+ "muc_tieu": [
+  "Trình bày được khái niệm và lợi ích của nuôi thuỷ sản theo tiêu chuẩn VietGAP.",
+  "Phân tích được quy trình nuôi thuỷ sản theo tiêu chuẩn VietGAP."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Khái niệm và lợi ích",
+   "trang": "101",
+   "y": [
+    "**VietGAP** (Vietnamese Good Aquaculture Practices): quy phạm thực hành nuôi trồng thuỷ sản tốt tại Việt Nam.",
+    "Mục tiêu: bảo đảm an toàn thực phẩm, giảm dịch bệnh, giảm ô nhiễm môi trường, bảo đảm trách nhiệm xã hội và truy xuất được nguồn gốc."
+   ],
+   "bang": {
+    "cot": [
+     "Đối tượng",
+     "Lợi ích"
+    ],
+    "dong": [
+     [
+      "Cơ sở nuôi",
+      "Giảm chi phí, giảm rủi ro dịch bệnh, sản phẩm dễ tiêu thụ"
+     ],
+     [
+      "Người lao động",
+      "Làm việc trong điều kiện an toàn, được tập huấn"
+     ],
+     [
+      "Người tiêu dùng",
+      "Dùng sản phẩm an toàn, rõ nguồn gốc"
+     ],
+     [
+      "Cơ sở chế biến",
+      "Có nguồn nguyên liệu bảo đảm, giảm chi phí kiểm tra"
+     ]
+    ]
+   },
+   "hinh": "Hình 20.2"
+  },
+  {
+   "tieu_de": "II. Quy trình 7 bước",
+   "trang": "102–104",
+   "y": [
+    "1. Chuẩn bị nơi nuôi.",
+    "2. Lựa chọn và thả giống: nguồn gốc rõ ràng, đã kiểm dịch.",
+    "3. Quản lí và chăm sóc: không dùng chất cấm, hormone, chất kích thích tăng trưởng; theo dõi môi trường; lập hồ sơ dịch bệnh.",
+    "4. Thu hoạch: đúng thời điểm, có ghi chép.",
+    "5. Thu gom, xử lí chất thải.",
+    "6. Ghi chép, lưu trữ hồ sơ, truy xuất nguồn gốc.",
+    "7. Kiểm tra nội bộ: ít nhất mỗi năm một lần."
+   ],
+   "hinh": "Hình 20.3–20.4",
+   "de_nham": "VietGAP không chỉ là yêu cầu về kĩ thuật nuôi; ghi chép hồ sơ và truy xuất nguồn gốc là phần bắt buộc."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "VietGAP",
+   "Quy phạm thực hành nuôi trồng thuỷ sản tốt tại Việt Nam."
+  ],
+  [
+   "Truy xuất nguồn gốc",
+   "Khả năng tìm lại thông tin về quá trình sản xuất của một sản phẩm."
+  ],
+  [
+   "Kiểm tra nội bộ",
+   "Cơ sở tự rà soát việc thực hiện quy trình."
+  ],
+  [
+   "Kiểm dịch",
+   "Kiểm tra để bảo đảm con giống không mang mầm bệnh."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "VietGAP trong nuôi trồng thuỷ sản là",
+   "a": [
+    "quy phạm thực hành nuôi trồng thuỷ sản tốt tại Việt Nam",
+    "tên một giống tôm mới",
+    "một loại thức ăn công nghiệp",
+    "một loại thuốc phòng bệnh"
+   ],
+   "gt": "SGK tr. 101.",
+   "d": 0
+  },
+  {
+   "q": "Nội dung nào KHÔNG phải mục tiêu của VietGAP?",
+   "a": [
+    "Tăng mật độ nuôi lên mức cao nhất",
+    "Bảo đảm an toàn thực phẩm",
+    "Giảm ô nhiễm môi trường",
+    "Truy xuất được nguồn gốc sản phẩm"
+   ],
+   "gt": "SGK tr. 101.",
+   "d": 0
+  },
+  {
+   "q": "Con giống trong nuôi thuỷ sản theo VietGAP phải",
+   "a": [
+    "có nguồn gốc rõ ràng và đã được kiểm dịch",
+    "mua ở bất kì nơi nào giá rẻ",
+    "đánh bắt từ tự nhiên",
+    "có kích cỡ càng nhỏ càng tốt"
+   ],
+   "gt": "SGK tr. 102.",
+   "d": 0
+  },
+  {
+   "q": "Trong khâu quản lí, chăm sóc theo VietGAP, cơ sở nuôi",
+   "a": [
+    "không dùng hormone, chất kích thích tăng trưởng",
+    "được dùng mọi loại hoá chất",
+    "không cần ghi chép",
+    "không cần theo dõi môi trường"
+   ],
+   "gt": "SGK tr. 103.",
+   "d": 0
+  },
+  {
+   "q": "Kiểm tra nội bộ theo VietGAP được thực hiện",
+   "a": [
+    "ít nhất mỗi năm một lần",
+    "5 năm một lần",
+    "chỉ khi có dịch bệnh",
+    "chỉ khi xuất khẩu"
+   ],
+   "gt": "SGK tr. 104.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Phân tích quy trình nuôi thuỷ sản theo tiêu chuẩn VietGAP. (SGK tr. 104)",
+  "Vì sao ghi chép, lưu trữ hồ sơ lại là khâu bắt buộc trong VietGAP?",
+  "Tìm hiểu một cơ sở nuôi thuỷ sản ở địa phương và đề xuất việc cần làm để đáp ứng tiêu chuẩn VietGAP. (SGK tr. 104)"
+ ]
+}

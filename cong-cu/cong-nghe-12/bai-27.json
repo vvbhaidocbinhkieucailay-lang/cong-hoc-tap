@@ -1,0 +1,171 @@
+{
+ "so": 27,
+ "ten": "Khai thác nguồn lợi thuỷ sản",
+ "chuong": "Chương X. Bảo vệ và khai thác nguồn lợi thuỷ sản",
+ "trang": [
+  138,
+  142
+ ],
+ "mo_dau": "Khai thác thế nào để vừa có sản lượng vừa không làm cạn kiệt nguồn lợi?",
+ "muc_tieu": [
+  "Trình bày được ý nghĩa, nhiệm vụ của việc khai thác nguồn lợi thuỷ sản.",
+  "Mô tả được một số phương pháp khai thác nguồn lợi thuỷ sản phổ biến."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Ý nghĩa, nhiệm vụ",
+   "trang": "138",
+   "y": [
+    "Ý nghĩa: cung cấp thực phẩm và nguyên liệu; tạo việc làm, thu nhập; phát triển kinh tế biển; góp phần bảo vệ chủ quyền biển đảo.",
+    "Nhiệm vụ: khai thác đúng vùng, đúng ngư cụ, đúng kích cỡ cho phép; bảo đảm an toàn cho người và tàu; tàu cá treo cờ Tổ quốc khi hoạt động."
+   ],
+   "hinh": "Hình 27.1–27.2"
+  },
+  {
+   "tieu_de": "II. Phương pháp khai thác",
+   "trang": "139–142",
+   "y": [],
+   "bang": {
+    "cot": [
+     "Phương pháp",
+     "Tính chất",
+     "Nguyên lí"
+    ],
+    "dong": [
+     [
+      "Lưới kéo",
+      "Chủ động",
+      "Tàu kéo lưới đi, lọc nước để giữ lại thuỷ sản"
+     ],
+     [
+      "Lưới rê",
+      "Thụ động",
+      "Thả lưới chặn ngang đường di chuyển, thuỷ sản mắc vào mắt lưới"
+     ],
+     [
+      "Lưới vây",
+      "Chủ động",
+      "Vây quanh đàn cá rồi thu lưới; có thể dùng ánh sáng để tập trung cá"
+     ],
+     [
+      "Câu",
+      "Chọn lọc cao",
+      "Dùng lưỡi câu có mồi hoặc không mồi; ít ảnh hưởng đến nguồn lợi"
+     ]
+    ]
+   },
+   "de_nham": "Lưới kéo là chủ động (lưới đi tìm cá), lưới rê là thụ động (cá tự mắc lưới). Hai loại này hay bị nhầm với nhau."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Ngư cụ",
+   "Dụng cụ dùng để khai thác thuỷ sản."
+  ],
+  [
+   "Lưới kéo",
+   "Lưới được tàu kéo đi trong nước."
+  ],
+  [
+   "Lưới rê",
+   "Lưới thả trôi hoặc cố định để thuỷ sản mắc vào."
+  ],
+  [
+   "Lưới vây",
+   "Lưới bao vây đàn cá."
+  ],
+  [
+   "Tính chọn lọc",
+   "Khả năng chỉ bắt đúng loài, đúng cỡ cần khai thác."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Phương pháp khai thác nào là thụ động?",
+   "a": [
+    "Lưới rê",
+    "Lưới kéo",
+    "Lưới vây",
+    "Lưới vây kết hợp ánh sáng"
+   ],
+   "gt": "SGK tr. 140.",
+   "d": 0
+  },
+  {
+   "q": "Nguyên lí của lưới kéo là",
+   "a": [
+    "tàu kéo lưới, lọc nước để giữ lại thuỷ sản",
+    "chặn ngang đường di chuyển của cá",
+    "dùng mồi để nhử cá",
+    "bao vây đàn cá đứng yên"
+   ],
+   "gt": "SGK tr. 139.",
+   "d": 0
+  },
+  {
+   "q": "Phương pháp nào có thể kết hợp ánh sáng để tập trung đàn cá?",
+   "a": [
+    "Lưới vây",
+    "Lưới rê",
+    "Lưới kéo đáy",
+    "Câu tay không mồi"
+   ],
+   "gt": "SGK tr. 141.",
+   "d": 0
+  },
+  {
+   "q": "Ưu điểm của phương pháp câu đối với nguồn lợi là",
+   "a": [
+    "tính chọn lọc cao, ít ảnh hưởng đến nguồn lợi",
+    "bắt được mọi cỡ cá",
+    "sản lượng luôn lớn nhất",
+    "không cần ngư cụ"
+   ],
+   "gt": "SGK tr. 142.",
+   "d": 0
+  },
+  {
+   "q": "Nhiệm vụ nào thuộc về người khai thác thuỷ sản?",
+   "a": [
+    "Tuân thủ quy định về vùng khai thác, ngư cụ và kích cỡ",
+    "Khai thác càng gần bờ càng tốt",
+    "Dùng mắt lưới nhỏ nhất có thể",
+    "Khai thác quanh năm kể cả mùa sinh sản"
+   ],
+   "gt": "SGK tr. 138.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày ý nghĩa, nhiệm vụ của việc khai thác nguồn lợi thuỷ sản. (SGK tr. 142)",
+  "Mô tả một số phương pháp khai thác nguồn lợi thuỷ sản phổ biến ở địa phương em. (SGK tr. 142)",
+  "Vì sao pháp luật quy định kích thước mắt lưới tối thiểu và kích cỡ thuỷ sản được phép khai thác?"
+ ],
+ "dung_sai": [
+  {
+   "de": "Về bảo vệ và khai thác nguồn lợi thuỷ sản, có các nhận định:",
+   "y": [
+    [
+     "Lưới kéo là phương pháp khai thác chủ động.",
+     true,
+     "SGK tr. 139."
+    ],
+    [
+     "Lưới rê là phương pháp khai thác chủ động.",
+     false,
+     "Lưới rê là thụ động: chặn ngang đường di chuyển của thuỷ sản."
+    ],
+    [
+     "Câu là phương pháp có tính chọn lọc cao.",
+     true,
+     "SGK tr. 142."
+    ],
+    [
+     "Được phép khai thác thuỷ sản trong mùa sinh sản nếu dùng lưới mắt nhỏ.",
+     false,
+     "Không khai thác trong mùa sinh sản và phải dùng ngư cụ đúng quy định."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "so": 14,
+ "ten": "Sinh sản của cá và tôm",
+ "chuong": "Chương VI. Công nghệ giống thuỷ sản",
+ "trang": [
+  69,
+  75
+ ],
+ "mo_dau": "Cá và tôm thường sinh sản vào mùa nào? Sinh sản của cá và tôm giống và khác nhau ra sao?",
+ "muc_tieu": [
+  "Phân tích được đặc điểm sinh sản của cá và tôm.",
+  "Mô tả được kĩ thuật ương, nuôi cá và tôm giống.",
+  "Có ý thức vận dụng kiến thức về giống thuỷ sản vào thực tiễn."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Đặc điểm sinh sản của cá và tôm",
+   "trang": "69–72",
+   "y": [],
+   "hinh": "Hình 14.2, 14.4, 14.5",
+   "bang": {
+    "cot": [
+     "Đặc điểm",
+     "Cá",
+     "Tôm"
+    ],
+    "dong": [
+     [
+      "Tuổi thành thục",
+      "Tuổi nhỏ nhất cá có trứng, tinh trùng có khả năng thụ tinh. Cá rô phi 4–6 tháng; cá chép 12–18 tháng",
+      "Xác định theo khối lượng. Tôm sú khoảng 8 tháng; tôm thẻ chân trắng khoảng 10 tháng"
+     ],
+     [
+      "Mùa sinh sản",
+      "Miền Bắc: cuối xuân, đầu hè (tháng 3, 4). Miền Nam: đầu mùa mưa (tháng 5)",
+      "Tôm sú đẻ quanh năm; tôm thẻ chân trắng từ tháng 12 đến tháng 4 năm sau"
+     ],
+     [
+      "Phương thức",
+      "Hầu hết đẻ trứng, thụ tinh ngoài trong nước",
+      "Giao vĩ và đẻ trứng; trứng thụ tinh khi đi qua túi chứa tinh. Tôm nước ngọt ôm trứng ở chân bụng; đa số tôm nước mặn phóng trứng ra nước"
+     ],
+     [
+      "Điều kiện",
+      "Chịu ảnh hưởng của nhiệt độ, độ mặn, oxygen, dòng chảy, thời tiết. Cá tra bơi ngược dòng tìm bãi đẻ",
+      "Một số loài di cư sinh sản: tôm càng xanh ra cửa sông nước lợ; tôm sú ra biển"
+     ],
+     [
+      "Sức sinh sản",
+      "Tương đối cao do đẻ trứng, thụ tinh ngoài",
+      "Tuỳ loài, kích cỡ; tôm sú cao hơn tôm thẻ chân trắng"
+     ]
+    ]
+   },
+   "de_nham": "Cá thụ tinh ngoài, không giao vĩ. Tôm giao vĩ trước, trứng được thụ tinh lúc đẻ."
+  },
+  {
+   "tieu_de": "II.1. Kĩ thuật ương nuôi cá giống",
+   "trang": "72–73",
+   "y": [],
+   "hinh": "Hình 14.6, 14.7",
+   "bang": {
+    "cot": [
+     "",
+     "Giai đoạn 1: cá bột lên cá hương",
+     "Giai đoạn 2: cá hương lên cá giống"
+    ],
+    "dong": [
+     [
+      "Ao ương",
+      "500–2 000 m², sâu 1,2–1,5 m; thả cá sau khi lấy nước 5–7 ngày",
+      "1 000–2 000 m², sâu 1,2–1,5 m"
+     ],
+     [
+      "Cá thả",
+      "Cá bột đã tiêu hết noãn hoàng, tự bơi kiếm ăn",
+      "Cá hương"
+     ],
+     [
+      "Mật độ",
+      "100–250 con/m²",
+      "10–20 con/m²"
+     ],
+     [
+      "Thời gian ương",
+      "Khoảng 25 ngày",
+      "Khoảng 30–60 ngày"
+     ],
+     [
+      "Lưu ý",
+      "Thả sáng sớm hoặc chiều muộn, cân bằng nhiệt độ; ngừng cho ăn 1–2 ngày trước khi thu",
+      "Thức ăn công nghiệp độ đạm 30–40%; lượng ăn 10–15% rồi giảm còn 7–10% khối lượng cá"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "II.2. Kĩ thuật ương nuôi tôm giống trong bể",
+   "trang": "74–75",
+   "y": [
+    "Bể xi măng, composite hoặc lót bạt, thể tích 4–8 m³, được vệ sinh, khử trùng; tôm nước mặn cần độ mặn 28–30‰.",
+    "Chọn ấu trùng khoẻ, có tính hướng quang; thả từ từ; nước vận chuyển và nước bể không chênh quá 0,5 °C và 1‰.",
+    "Ấu trùng qua các giai đoạn Nauplius → Zoea → Mysis → Postlarvae (hậu ấu trùng, tôm bột).",
+    "Nauplius không cho ăn; Zoea ăn tảo; Mysis và Postlarvae ăn thức ăn nhân tạo kết hợp Artemia. Không thay nước ở giai đoạn Nauplius và Zoea.",
+    "Thu hoạch khi hậu ấu trùng được khoảng 12 ngày (tôm thẻ chân trắng) hoặc 15 ngày (tôm sú)."
+   ],
+   "hinh": "Hình 14.8–14.10"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Tuổi thành thục sinh dục",
+   "Tuổi nhỏ nhất con vật có sản phẩm sinh dục có khả năng thụ tinh."
+  ],
+  [
+   "Giao vĩ",
+   "Con đực bắt cặp và đưa tinh trùng vào túi chứa tinh của con cái."
+  ],
+  [
+   "Cá bột",
+   "Cá mới nở đã tiêu hết noãn hoàng."
+  ],
+  [
+   "Cá hương",
+   "Cá sau giai đoạn ương từ cá bột (khoảng 25 ngày)."
+  ],
+  [
+   "Postlarvae",
+   "Hậu ấu trùng tôm, còn gọi là tôm bột."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Hầu hết các loài cá sinh sản theo phương thức",
+   "a": [
+    "đẻ trứng, thụ tinh ngoài trong môi trường nước",
+    "đẻ con, thụ tinh trong",
+    "giao vĩ rồi ôm trứng",
+    "sinh sản vô tính"
+   ],
+   "gt": "SGK tr. 69.",
+   "d": 0
+  },
+  {
+   "q": "Ở miền Nam nước ta, mùa sinh sản chủ yếu của cá là",
+   "a": [
+    "đầu mùa mưa (tháng 5)",
+    "cuối mùa xuân (tháng 3, 4)",
+    "giữa mùa khô",
+    "cuối mùa mưa (tháng 11)"
+   ],
+   "gt": "SGK tr. 69.",
+   "d": 0
+  },
+  {
+   "q": "Thứ tự đúng các giai đoạn ấu trùng tôm là",
+   "a": [
+    "Nauplius → Zoea → Mysis → Postlarvae",
+    "Zoea → Nauplius → Mysis → Postlarvae",
+    "Mysis → Zoea → Nauplius → Postlarvae",
+    "Nauplius → Mysis → Zoea → Postlarvae"
+   ],
+   "gt": "Thông tin bổ sung, SGK tr. 74.",
+   "d": 0
+  },
+  {
+   "q": "Ương nuôi từ cá bột lên cá hương kéo dài khoảng",
+   "a": [
+    "25 ngày",
+    "5 ngày",
+    "60 ngày",
+    "6 tháng"
+   ],
+   "gt": "SGK tr. 72.",
+   "d": 0
+  },
+  {
+   "q": "Trước khi thu hoạch cá hương, cần",
+   "a": [
+    "ngừng cho cá ăn khoảng 1–2 ngày",
+    "cho ăn gấp đôi",
+    "thay toàn bộ nước ao",
+    "thả thêm cá bột"
+   ],
+   "gt": "SGK tr. 72.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Giải thích vì sao mùa sinh sản chủ yếu của cá ở miền Bắc và miền Nam lại khác nhau. (SGK tr. 69)",
+  "Lựa chọn kĩ thuật ương, nuôi một loài cá giống hoặc tôm giống phù hợp với thực tiễn của địa phương em. (SGK tr. 75)",
+  "Vì sao khi thả cá bột phải cân bằng nhiệt độ giữa túi cá và nước ao?"
+ ],
+ "dung_sai": [
+  {
+   "de": "Về công nghệ giống thuỷ sản, một nhóm học sinh nêu các ý kiến:",
+   "y": [
+    [
+     "Con giống tốt, sạch bệnh góp phần quyết định năng suất và hiệu quả nuôi.",
+     true,
+     "Giống là khâu đầu tiên của nghề nuôi."
+    ],
+    [
+     "Mỗi loài thuỷ sản có tuổi thành thục và mùa sinh sản riêng.",
+     true,
+     "Người sản xuất giống phải nắm đặc điểm sinh sản của từng loài."
+    ],
+    [
+     "Chọn cá bố mẹ không ảnh hưởng đến chất lượng cá con.",
+     false,
+     "Cá bố mẹ khoẻ, thành thục tốt mới cho đàn con chất lượng."
+    ],
+    [
+     "Ứng dụng công nghệ sinh học giúp chủ động sản xuất giống với số lượng lớn.",
+     true,
+     "Ví dụ dùng hormone kích thích sinh sản, bảo quản tinh trùng."
+    ]
+   ]
+  }
+ ]
+}

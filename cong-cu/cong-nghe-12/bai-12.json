@@ -1,0 +1,145 @@
+{
+ "so": 12,
+ "ten": "Biện pháp xử lí môi trường nuôi thuỷ sản",
+ "chuong": "Chương V. Môi trường nuôi thuỷ sản",
+ "trang": [
+  62,
+  64
+ ],
+ "mo_dau": "Có những biện pháp nào để xử lí môi trường nuôi thuỷ sản? Công nghệ sinh học giúp gì?",
+ "muc_tieu": [
+  "Mô tả được một số biện pháp cơ bản xử lí môi trường trước và sau nuôi thuỷ sản.",
+  "Trình bày được ứng dụng công nghệ sinh học trong xử lí môi trường nuôi thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I.1. Xử lí nước trước khi nuôi",
+   "trang": "62–63",
+   "y": [
+    "Bốn bước cơ bản: (1) **lắng lọc** loại rác, cá tạp, tạp chất lơ lửng; (2) **diệt tạp, khử khuẩn**; (3) **khử hoá chất** còn dư từ bước 2; (4) **bón phân gây màu** để sinh vật phù du phát triển.",
+    "Hoá chất sử dụng phải phù hợp và nằm trong danh mục cho phép.",
+    "Ví dụ với ao tôm (Hình 12.3): cấp nước vào ao lắng qua túi lọc, để lắng 3–7 ngày; chạy quạt 2–3 ngày; diệt tạp, diệt khuẩn; quạt nước để phân huỷ dư lượng hoá chất và kiểm tra; lấy nước vào ao nuôi qua túi lọc."
+   ],
+   "hinh": "Hình 12.2, 12.3",
+   "de_nham": "Thứ tự: lắng lọc → diệt tạp, khử khuẩn → khử hoá chất → gây màu. Gây màu nước luôn là bước cuối."
+  },
+  {
+   "tieu_de": "I.2. Xử lí nước sau khi thu hoạch",
+   "trang": "63",
+   "y": [
+    "**Dùng hệ vi sinh vật** có lợi phân giải chất hữu cơ và chất độc.",
+    "**Dùng hệ động, thực vật:** thực vật phù du, tảo, rong hấp thụ chất độc; sau đó nghêu, sò huyết, hàu ăn thực vật phù du và tảo, làm sạch nước."
+   ]
+  },
+  {
+   "tieu_de": "II. Ứng dụng công nghệ sinh học",
+   "trang": "63–64",
+   "y": [],
+   "hinh": "Hình 12.4",
+   "bang": {
+    "cot": [
+     "Mục đích",
+     "Cách làm",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Xử lí chất thải hữu cơ",
+      "Tuyển chọn vi khuẩn an toàn, tạo chế phẩm vi sinh; tách chiết enzyme",
+      "Bacillus subtilis, Lactobacillus acidophilus, Saccharomyces cerevisiae; amylase, protease, cellulase"
+     ],
+     [
+      "Xử lí khí độc",
+      "Vi khuẩn chuyển hoá nitrogen: NH₃ → NO₂⁻ → NO₃⁻",
+      "Nitrosomonas (NH₃ thành nitrite), Nitrobacter (nitrite thành nitrate)"
+     ],
+     [
+      "Xử lí vi sinh vật gây hại",
+      "Đưa vi sinh vật có lợi đối kháng, ức chế vi sinh vật gây bệnh",
+      "Bacillus spp., Lactobacillus spp., Streptomyces"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Gây màu nước",
+   "Bón phân để sinh vật phù du phát triển tạo màu nước thích hợp."
+  ],
+  [
+   "Diệt tạp",
+   "Tiêu diệt sinh vật không mong muốn trong nước trước khi thả giống."
+  ],
+  [
+   "Probiotics",
+   "Vi sinh vật sống có lợi."
+  ],
+  [
+   "Nitrate hoá",
+   "Quá trình vi khuẩn chuyển NH₃ thành nitrite rồi nitrate."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thứ tự đúng các bước xử lí nước trước khi nuôi thuỷ sản là",
+   "a": [
+    "lắng lọc → diệt tạp, khử khuẩn → khử hoá chất → bón phân gây màu",
+    "bón phân gây màu → lắng lọc → khử khuẩn → khử hoá chất",
+    "khử hoá chất → lắng lọc → gây màu → khử khuẩn",
+    "diệt tạp → gây màu → lắng lọc → khử hoá chất"
+   ],
+   "gt": "Hình 12.2, SGK tr. 62.",
+   "d": 0
+  },
+  {
+   "q": "Mục đích của bước bón phân gây màu là",
+   "a": [
+    "giúp sinh vật phù du phát triển, tạo thức ăn tự nhiên và oxygen",
+    "diệt mầm bệnh",
+    "loại bỏ rác, cá tạp",
+    "khử dư lượng hoá chất"
+   ],
+   "gt": "SGK tr. 62.",
+   "d": 0
+  },
+  {
+   "q": "Vi khuẩn chuyển hoá nitrite (NO₂⁻) thành nitrate (NO₃⁻) là",
+   "a": [
+    "Nitrobacter",
+    "Nitrosomonas",
+    "Vibrio",
+    "Aeromonas"
+   ],
+   "gt": "Hình 12.4, SGK tr. 64.",
+   "d": 0
+  },
+  {
+   "q": "Dùng nghêu, sò huyết, hàu để xử lí nước sau nuôi là vì chúng",
+   "a": [
+    "tiêu thụ thực vật phù du và tảo, làm sạch nước",
+    "tiết ra kháng sinh",
+    "làm tăng độ mặn",
+    "phân giải khí H₂S"
+   ],
+   "gt": "SGK tr. 63.",
+   "d": 0
+  },
+  {
+   "q": "Enzyme nào được dùng để xử lí chất thải hữu cơ trong nước nuôi?",
+   "a": [
+    "Amylase, protease, cellulase",
+    "Testosterone",
+    "Estrogen",
+    "HCG"
+   ],
+   "gt": "SGK tr. 64.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Đề xuất biện pháp xử lí môi trường nuôi một loài động vật thuỷ sản phù hợp với thực tiễn ở địa phương em. (SGK tr. 64)",
+  "Mô tả các bước xử lí nước trước khi nuôi tôm theo Hình 12.3. (SGK tr. 63)",
+  "Vì sao sau bước diệt khuẩn phải khử hoá chất rồi mới thả giống?"
+ ]
+}

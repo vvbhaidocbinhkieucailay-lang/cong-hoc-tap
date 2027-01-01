@@ -1,0 +1,170 @@
+{
+ "so": 21,
+ "ten": "Ứng dụng công nghệ cao trong nuôi thuỷ sản",
+ "chuong": "Chương VIII. Công nghệ nuôi thuỷ sản",
+ "trang": [
+  105,
+  107
+ ],
+ "mo_dau": "Làm thế nào để nuôi thuỷ sản mật độ cao mà gần như không phải thay nước?",
+ "muc_tieu": [
+  "Mô tả được công nghệ nuôi thuỷ sản tuần hoàn (RAS) và công nghệ Biofloc.",
+  "Nêu được ưu điểm, hạn chế của từng công nghệ."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Công nghệ nuôi tuần hoàn (RAS)",
+   "trang": "105",
+   "y": [
+    "Nước thải từ bể nuôi được lọc và **tái sử dụng**.",
+    "Dòng nước: hệ thống gồm 5 loại bể: bể nuôi, bể lọc cơ học, bể chứa chất thải hoà tan, bể lọc sinh học, bể chứa nước sạch sau xử lí; nước sạch quay trở lại bể nuôi.",
+    "Áp dụng cho loài giá trị kinh tế cao.",
+    "Kết hợp RAS với trồng cây thuỷ canh tạo thành mô hình Aquaponic."
+   ],
+   "hinh": "Hình 21.1–21.3",
+   "bang": {
+    "cot": [
+     "",
+     "RAS",
+     "Biofloc"
+    ],
+    "dong": [
+     [
+      "Nguyên lí",
+      "Lọc cơ học và lọc sinh học, dùng lại nước",
+      "Vi khuẩn dị dưỡng chuyển chất thải thành hạt floc làm thức ăn"
+     ],
+     [
+      "Ưu điểm",
+      "Năng suất cao, tiết kiệm nước, an toàn sinh học",
+      "Ít thay nước, giảm chi phí thức ăn, hạn chế mầm bệnh"
+     ],
+     [
+      "Hạn chế",
+      "Đầu tư lớn, tốn điện, cần nhân lực kĩ thuật",
+      "Cần sục khí liên tục, cần kĩ thuật quản lí tốt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "II. Công nghệ Biofloc",
+   "trang": "106",
+   "y": [
+    "Bổ sung nguồn carbon để giữ tỉ lệ C/N phù hợp, giúp vi khuẩn dị dưỡng phát triển.",
+    "Vi khuẩn chuyển chất hữu cơ, chất thải chứa nitrogen thành sinh khối (hạt floc).",
+    "Vật nuôi ăn lại hạt floc nên giảm lượng thức ăn và hạn chế thay nước.",
+    "Áp dụng với tôm, cá rô phi, cá chép."
+   ],
+   "hinh": "Hình 21.4–21.5",
+   "de_nham": "RAS làm sạch nước bằng hệ thống lọc đặt ngoài bể nuôi; Biofloc xử lí chất thải ngay trong bể nuôi nhờ vi sinh vật."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "RAS",
+   "Hệ thống nuôi thuỷ sản tuần hoàn, tái sử dụng nước."
+  ],
+  [
+   "Biofloc",
+   "Tập hợp vi khuẩn, tảo, mùn bã kết thành hạt lơ lửng trong nước nuôi."
+  ],
+  [
+   "Lọc sinh học",
+   "Dùng vi sinh vật chuyển hoá chất độc trong nước."
+  ],
+  [
+   "Aquaponic",
+   "Mô hình kết hợp nuôi thuỷ sản tuần hoàn với trồng cây thuỷ canh."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Đặc điểm nổi bật của công nghệ RAS là",
+   "a": [
+    "nước nuôi được lọc và tái sử dụng",
+    "nuôi trong ao đất không cần thiết bị",
+    "phụ thuộc hoàn toàn vào thức ăn tự nhiên",
+    "thay toàn bộ nước mỗi ngày"
+   ],
+   "gt": "SGK tr. 105.",
+   "d": 0
+  },
+  {
+   "q": "Trong hệ thống RAS, nước từ bể nuôi đi qua bộ phận nào trước tiên?",
+   "a": [
+    "Bể lọc cơ học",
+    "Bể lọc sinh học",
+    "Bể chứa nước sạch",
+    "Ao lắng ngoài trời"
+   ],
+   "gt": "Hình 21.2, SGK tr. 105.",
+   "d": 0
+  },
+  {
+   "q": "Hạn chế của công nghệ RAS là",
+   "a": [
+    "chi phí đầu tư lớn, tốn điện năng",
+    "năng suất thấp",
+    "tốn rất nhiều nước",
+    "không kiểm soát được dịch bệnh"
+   ],
+   "gt": "SGK tr. 105.",
+   "d": 0
+  },
+  {
+   "q": "Trong công nghệ Biofloc, nhóm sinh vật đóng vai trò chính là",
+   "a": [
+    "vi khuẩn dị dưỡng",
+    "virus",
+    "cá tạp",
+    "thực vật thuỷ sinh bậc cao"
+   ],
+   "gt": "SGK tr. 106.",
+   "d": 0
+  },
+  {
+   "q": "Mô hình Aquaponic là sự kết hợp giữa",
+   "a": [
+    "nuôi thuỷ sản tuần hoàn và trồng cây thuỷ canh",
+    "nuôi tôm và nuôi ngao",
+    "nuôi cá lồng và trồng rừng",
+    "Biofloc và ao đất"
+   ],
+   "gt": "SGK tr. 105.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Vẽ sơ đồ nguyên lí hoạt động của hệ thống nuôi thuỷ sản tuần hoàn. (SGK tr. 107)",
+  "Công nghệ Biofloc là gì? Nêu ý nghĩa của công nghệ Biofloc. (SGK tr. 107)",
+  "Theo em, công nghệ nào trong bài phù hợp hơn với hộ nuôi quy mô nhỏ ở địa phương? Vì sao?"
+ ],
+ "dung_sai": [
+  {
+   "de": "Khi tìm hiểu công nghệ cao trong nuôi thuỷ sản, nhóm học sinh nhận xét:",
+   "y": [
+    [
+     "Hệ thống RAS lọc và tái sử dụng nước nên tiết kiệm nước.",
+     true,
+     "SGK tr. 105."
+    ],
+    [
+     "RAS có chi phí đầu tư thấp, phù hợp với mọi loài.",
+     false,
+     "RAS đầu tư lớn, thường dùng cho loài có giá trị kinh tế cao."
+    ],
+    [
+     "Trong Biofloc, vi khuẩn dị dưỡng chuyển chất thải thành sinh khối làm thức ăn cho vật nuôi.",
+     true,
+     "SGK tr. 106."
+    ],
+    [
+     "Nuôi theo VietGAP không cần ghi chép, lưu hồ sơ.",
+     false,
+     "Ghi chép, lưu trữ hồ sơ để truy xuất nguồn gốc là yêu cầu bắt buộc."
+    ]
+   ]
+  }
+ ]
+}

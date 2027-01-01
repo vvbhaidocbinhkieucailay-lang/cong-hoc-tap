@@ -1,0 +1,170 @@
+{
+ "so": 7,
+ "ten": "Biện pháp bảo vệ và khai thác tài nguyên rừng",
+ "chuong": "Chương III. Bảo vệ và khai thác tài nguyên rừng bền vững",
+ "trang": [
+  36,
+  38
+ ],
+ "mo_dau": "Khai thác tài nguyên rừng được thực hiện như thế nào? Cần làm gì để bảo vệ và khai thác rừng hiệu quả?",
+ "muc_tieu": [
+  "Mô tả được một số biện pháp bảo vệ và khai thác tài nguyên rừng phổ biến."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Biện pháp bảo vệ tài nguyên rừng",
+   "trang": "36–37",
+   "y": [
+    "Nâng cao ý thức bảo vệ rừng (tuyên truyền, giáo dục).",
+    "Trồng rừng, trồng cây xanh ở đô thị và nông thôn: tạo nguồn gỗ, giảm khai thác rừng.",
+    "Ngăn chặn hành vi làm suy thoái rừng: tuần tra, giám sát, làm hàng rào, phòng trừ sinh vật gây hại.",
+    "Phòng chống cháy rừng: tập huấn, biển báo, chủ động phương tiện.",
+    "Xây dựng và bảo vệ khu bảo tồn thiên nhiên (4 loại: vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài – sinh cảnh, khu bảo vệ cảnh quan).",
+    "Chính sách và pháp luật về bảo vệ, phát triển rừng."
+   ],
+   "hinh": "Hình 7.2"
+  },
+  {
+   "tieu_de": "II. Phương thức khai thác",
+   "trang": "38",
+   "y": [],
+   "hinh": "Hình 7.3",
+   "bang": {
+    "cot": [
+     "Phương thức",
+     "Cách chặt",
+     "Thời gian",
+     "Phục hồi rừng"
+    ],
+    "dong": [
+     [
+      "Khai thác trắng",
+      "Chặt toàn bộ cây ở một khu vực",
+      "Một mùa khai thác (dưới 1 năm)",
+      "Phải trồng rừng. Không áp dụng nơi độ dốc cao, mưa nhiều"
+     ],
+     [
+      "Khai thác dần",
+      "Chặt toàn bộ cây ở một khoảnh chặt",
+      "Nhiều mùa (3–4 mùa), kéo dài",
+      "Tái sinh tự nhiên"
+     ],
+     [
+      "Khai thác chọn",
+      "Chọn chặt cây đã thành thục, giữ cây non, cây tốt",
+      "Không hạn chế thời gian, số lần",
+      "Tái sinh tự nhiên"
+     ]
+    ]
+   },
+   "de_nham": "Khai thác dần cuối cùng cũng chặt hết cây trong khoảnh, khác khai thác chọn luôn giữ lại cây non và cây tốt."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Khai thác trắng",
+   "Chặt toàn bộ cây rừng ở một khu vực trong một mùa khai thác."
+  ],
+  [
+   "Khai thác dần",
+   "Chặt toàn bộ cây ở khoảnh chặt qua 3–4 mùa khai thác."
+  ],
+  [
+   "Khai thác chọn",
+   "Chỉ chặt cây thành thục, giữ cây non và cây phẩm chất tốt."
+  ],
+  [
+   "Khu bảo tồn thiên nhiên",
+   "Khu vực được xác lập ranh giới, phân khu chức năng để bảo tồn đa dạng sinh học."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Rừng phòng hộ đầu nguồn ở nơi dốc trên 15 độ, khi được phép khai thác nên áp dụng",
+   "a": [
+    "khai thác chọn, duy trì được khả năng phòng hộ",
+    "khai thác trắng toàn bộ",
+    "khai thác trắng nhưng chừa cây bụi",
+    "khai thác dần trong 3 mùa"
+   ],
+   "gt": "SGK tr. 38: khai thác trắng không áp dụng nơi dốc cao, mưa nhiều; khai thác chọn giữ được tán rừng.",
+   "d": 0
+  },
+  {
+   "q": "Phương thức khai thác bắt buộc phải trồng lại rừng để phục hồi là",
+   "a": [
+    "khai thác trắng",
+    "khai thác chọn",
+    "khai thác dần",
+    "cả ba phương thức"
+   ],
+   "gt": "SGK tr. 38.",
+   "d": 0
+  },
+  {
+   "q": "Khai thác dần có đặc điểm",
+   "a": [
+    "chặt toàn bộ cây trong khoảnh chặt qua 3–4 mùa khai thác",
+    "chặt toàn bộ cây trong một mùa",
+    "chỉ chặt cây thành thục, không giới hạn số lần",
+    "chỉ chặt cây bị sâu bệnh"
+   ],
+   "gt": "SGK tr. 38.",
+   "d": 0
+  },
+  {
+   "q": "Trồng cây xanh ở đô thị, nông thôn góp phần bảo vệ rừng vì",
+   "a": [
+    "tạo nguồn gỗ, giảm nhu cầu khai thác gỗ từ rừng",
+    "thay thế hoàn toàn rừng tự nhiên",
+    "làm giảm diện tích đất ở",
+    "ngăn được cháy rừng"
+   ],
+   "gt": "SGK tr. 36.",
+   "d": 0
+  },
+  {
+   "q": "Hoạt động nào sau đây là biện pháp phòng chống cháy rừng?",
+   "a": [
+    "Lắp biển báo ở khu vực có nguy cơ cháy cao, tập huấn cho chủ rừng và người dân",
+    "Đốt nương làm rẫy vào mùa khô",
+    "Khai thác trắng rừng phòng hộ",
+    "Chăn thả gia súc trong rừng"
+   ],
+   "gt": "SGK tr. 36–37.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Đề xuất phương thức khai thác phù hợp đối với rừng trồng, rừng phòng hộ và rừng đặc dụng. Giải thích. (SGK tr. 38)",
+  "So sánh ba phương thức khai thác rừng. Cần làm gì để rừng nhanh phục hồi sau khai thác? (SGK tr. 38)",
+  "Nêu một số hoạt động nâng cao ý thức bảo vệ rừng phù hợp với lứa tuổi học sinh. (SGK tr. 37)"
+ ],
+ "dung_sai": [
+  {
+   "de": "Về bảo vệ và khai thác tài nguyên rừng bền vững, có các nhận định:",
+   "y": [
+    [
+     "Bảo vệ rừng là trách nhiệm của toàn dân.",
+     true,
+     "Mọi tổ chức, cá nhân đều có trách nhiệm bảo vệ rừng."
+    ],
+    [
+     "Khai thác trắng là chặt toàn bộ cây rừng trên một khoảnh trong một lần.",
+     true,
+     "Đây là đặc điểm của phương thức khai thác trắng."
+    ],
+    [
+     "Khai thác chọn là chặt toàn bộ cây rừng rồi trồng lại.",
+     false,
+     "Khai thác chọn chỉ chặt những cây đạt yêu cầu, giữ lại cây còn non."
+    ],
+    [
+     "Sau khai thác không cần phục hồi rừng.",
+     false,
+     "Phải trồng lại hoặc xúc tiến tái sinh để rừng phục hồi."
+    ]
+   ]
+  }
+ ]
+}

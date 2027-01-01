@@ -1,0 +1,158 @@
+{
+ "so": 22,
+ "ten": "Bảo quản và chế biến sản phẩm thuỷ sản",
+ "chuong": "Chương VIII. Công nghệ nuôi thuỷ sản",
+ "trang": [
+  108,
+  116
+ ],
+ "mo_dau": "Thuỷ sản rất nhanh hỏng sau thu hoạch. Có những cách nào để giữ và chế biến sản phẩm?",
+ "muc_tieu": [
+  "Mô tả được một số phương pháp bảo quản, chế biến thuỷ sản phổ biến.",
+  "Nêu được một số ứng dụng công nghệ cao trong bảo quản, chế biến thuỷ sản.",
+  "Thực hiện được một phương pháp bảo quản, chế biến đơn giản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Phương pháp bảo quản",
+   "trang": "108–110",
+   "y": [],
+   "hinh": "Hình 22.2–22.5",
+   "bang": {
+    "cot": [
+     "Phương pháp",
+     "Nguyên lí"
+    ],
+    "dong": [
+     [
+      "Bảo quản lạnh",
+      "Nhiệt độ thấp ức chế enzyme và vi sinh vật gây hỏng"
+     ],
+     [
+      "Làm khô",
+      "Giảm lượng nước, vi sinh vật khó phát triển; giữ được nhiều tháng"
+     ],
+     [
+      "Ướp muối",
+      "Chênh lệch nồng độ muối rút nước khỏi sản phẩm và tế bào vi sinh vật"
+     ],
+     [
+      "Công nghệ nano UFB",
+      "Bóng khí nitrogen siêu nhỏ làm giảm oxygen hoà tan, giữ cá ngừ đại dương tươi lâu hơn"
+     ],
+     [
+      "Hầm bảo quản polyurethane",
+      "Vật liệu cách nhiệt tốt, giữ lạnh lâu hơn hầm truyền thống"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "II. Phương pháp chế biến",
+   "trang": "111–114",
+   "y": [
+    "**Nước mắm:** chuẩn bị nguyên liệu → ủ chượp → rút, lọc → đóng chai.",
+    "**Tôm chua:** lên men tôm với gia vị trong vài ngày.",
+    "**Cá phi lê đông lạnh:** phi lê → cấp đông → bảo quản trong kho lạnh (khoảng −20 °C).",
+    "**Đồ hộp:** xếp hộp → ghép mí → thanh trùng ở nhiệt độ cao.",
+    "**Surimi:** thịt cá, mực xay nhuyễn, tạo gel; là ứng dụng công nghệ cao trong chế biến."
+   ],
+   "hinh": "Hình 22.6–22.15",
+   "de_nham": "Làm lạnh chỉ làm chậm hoạt động của vi sinh vật, không tiêu diệt hết chúng; sản phẩm rã đông cần dùng ngay."
+  },
+  {
+   "tieu_de": "III. Thực hành",
+   "trang": "115–116",
+   "y": [
+    "Bảo quản thuỷ sản bằng phơi khô hoặc sấy khô.",
+    "Làm chả cá.",
+    "Giữ vệ sinh an toàn thực phẩm trong suốt quá trình."
+   ],
+   "hinh": "Hình 22.16–22.17"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Ủ chượp",
+   "Ủ cá với muối để protein thuỷ phân thành nước mắm."
+  ],
+  [
+   "Cấp đông",
+   "Hạ nhanh nhiệt độ sản phẩm xuống mức đông lạnh."
+  ],
+  [
+   "Ghép mí",
+   "Làm kín nắp hộp trong sản xuất đồ hộp."
+  ],
+  [
+   "Surimi",
+   "Thịt thuỷ sản xay nhuyễn, tạo gel dùng làm sản phẩm mô phỏng."
+  ],
+  [
+   "Thanh trùng",
+   "Xử lí nhiệt để diệt vi sinh vật gây hỏng."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Bảo quản lạnh giữ được thuỷ sản tươi lâu hơn vì nhiệt độ thấp",
+   "a": [
+    "ức chế hoạt động của enzyme và vi sinh vật",
+    "tiêu diệt toàn bộ vi sinh vật",
+    "làm tăng lượng nước trong sản phẩm",
+    "làm tăng hàm lượng protein"
+   ],
+   "gt": "SGK tr. 108.",
+   "d": 0
+  },
+  {
+   "q": "Nguyên lí của phương pháp làm khô là",
+   "a": [
+    "giảm lượng nước trong sản phẩm để hạn chế vi sinh vật",
+    "tăng độ ẩm sản phẩm",
+    "bổ sung oxygen",
+    "tạo môi trường acid"
+   ],
+   "gt": "SGK tr. 108–109.",
+   "d": 0
+  },
+  {
+   "q": "Công nghệ nano UFB trong bảo quản cá ngừ đại dương sử dụng",
+   "a": [
+    "bóng khí nitrogen siêu nhỏ để giảm oxygen hoà tan",
+    "muối hạt to",
+    "khói gỗ",
+    "ánh sáng mặt trời"
+   ],
+   "gt": "SGK tr. 110.",
+   "d": 0
+  },
+  {
+   "q": "Thứ tự đúng các bước sản xuất nước mắm là",
+   "a": [
+    "chuẩn bị nguyên liệu → ủ chượp → rút, lọc → đóng chai",
+    "ủ chượp → chuẩn bị nguyên liệu → đóng chai → rút, lọc",
+    "rút, lọc → ủ chượp → đóng chai → chuẩn bị nguyên liệu",
+    "đóng chai → ủ chượp → rút, lọc → chuẩn bị nguyên liệu"
+   ],
+   "gt": "SGK tr. 111.",
+   "d": 0
+  },
+  {
+   "q": "Trong sản xuất đồ hộp thuỷ sản, sau khi ghép mí cần",
+   "a": [
+    "thanh trùng ở nhiệt độ cao",
+    "phơi nắng",
+    "ướp muối",
+    "ủ chượp"
+   ],
+   "gt": "SGK tr. 113.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày một số phương pháp bảo quản và chế biến thuỷ sản phổ biến ở địa phương em. (SGK tr. 117)",
+  "Nêu một số ứng dụng công nghệ cao trong bảo quản, chế biến thuỷ sản. (SGK tr. 117)",
+  "Gia đình em mua cá về chưa dùng ngay. Em sẽ bảo quản thế nào và giải thích cơ sở khoa học của cách làm đó?"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "so": 6,
+ "ten": "Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng",
+ "chuong": "Chương III. Bảo vệ và khai thác tài nguyên rừng bền vững",
+ "trang": [
+  32,
+  35
+ ],
+ "mo_dau": "Thực trạng bảo vệ và khai thác tài nguyên rừng ở nước ta ra sao? Tuyên truyền bảo vệ rừng có ý nghĩa gì?",
+ "muc_tieu": [
+  "Trình bày được ý nghĩa, nhiệm vụ của việc bảo vệ và khai thác tài nguyên rừng bền vững.",
+  "Đánh giá được thực trạng trồng, chăm sóc, bảo vệ và khai thác rừng ở địa phương.",
+  "Đề xuất được biện pháp nâng cao ý thức bảo vệ tài nguyên rừng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Ý nghĩa",
+   "trang": "32",
+   "y": [
+    "Bảo vệ môi trường sống của nhiều loài thực vật, động vật rừng, trong đó có loài quý hiếm.",
+    "Bảo vệ đa dạng sinh học, bảo tồn nguồn gene quý hiếm.",
+    "Duy trì diện tích và tài nguyên rừng: điều hoà không khí, giảm ô nhiễm, bảo vệ nguồn nước, ngăn lũ lụt, sạt lở."
+   ],
+   "hinh": "Hình 6.1"
+  },
+  {
+   "tieu_de": "II. Nhiệm vụ",
+   "trang": "32–33",
+   "y": [
+    "**Toàn dân:** thực hiện nghiêm quy định bảo vệ rừng; thông báo kịp thời về cháy rừng, sinh vật gây hại, hành vi vi phạm; chấp hành huy động khi có cháy rừng.",
+    "**Chủ rừng:** xây dựng và thực hiện phương án bảo vệ hệ sinh thái rừng; phòng chống chặt phá, săn bắt trái phép; phòng cháy, chữa cháy; phòng trừ sinh vật gây hại.",
+    "**Uỷ ban nhân dân các cấp:** tuyên truyền, giáo dục pháp luật; chỉ đạo phòng cháy, chữa cháy rừng; thanh tra, kiểm tra, xử phạt vi phạm.",
+    "**Khai thác bền vững:** đúng pháp luật, quy hoạch; kĩ thuật phù hợp, hài hoà lợi ích kinh tế với phòng hộ, môi trường; sau khai thác phải trồng lại rừng ngay vụ kế tiếp hoặc tái sinh rừng; loài nguy cấp, quý, hiếm theo quy định riêng."
+   ]
+  },
+  {
+   "tieu_de": "III. Thực trạng",
+   "trang": "34–35",
+   "y": [
+    "Diện tích rừng trồng liên tục tăng nhưng chưa đạt chỉ tiêu; phần lớn trồng vì mục đích kinh tế, cây lấy gỗ ngắn ngày, chưa ưu tiên rừng phòng hộ, đặc dụng.",
+    "Ý thức chấp hành pháp luật nâng lên; cháy rừng, chặt phá rừng giảm; có thêm khu bảo tồn, vườn quốc gia; chú trọng chứng chỉ quản lí rừng bền vững.",
+    "Diện tích rừng bị thiệt hại do cháy và khai thác trái phép có giảm song vẫn ở mức cao."
+   ],
+   "hinh": "Hình 6.2",
+   "ghi_chu": "Các số liệu theo năm trong SGK (2007–2022) dùng để đọc biểu đồ và nhận xét xu hướng; em xem trực tiếp trong sách."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Khai thác rừng bền vững",
+   "Khai thác đúng pháp luật, đảm bảo rừng phục hồi và giữ được chức năng."
+  ],
+  [
+   "Chủ rừng",
+   "Tổ chức, hộ gia đình, cá nhân được giao hoặc cho thuê rừng."
+  ],
+  [
+   "Tái sinh rừng",
+   "Rừng tự phục hồi hoặc được trồng lại sau khai thác."
+  ],
+  [
+   "Chứng chỉ quản lí rừng bền vững",
+   "Xác nhận rừng được quản lí đạt tiêu chuẩn bền vững."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Hành vi nào sau đây cần nghiêm cấm để bảo vệ rừng?",
+   "a": [
+    "Chăn thả gia súc vào rừng mới trồng, khu bảo vệ nghiêm ngặt của rừng đặc dụng",
+    "Trồng lại rừng sau khai thác",
+    "Thông báo cho kiểm lâm khi thấy cháy rừng",
+    "Tham gia tuyên truyền bảo vệ rừng"
+   ],
+   "gt": "Luyện tập, SGK tr. 35.",
+   "d": 0
+  },
+  {
+   "q": "Sau khi khai thác, chủ rừng phải",
+   "a": [
+    "trồng lại rừng ngay trong vụ trồng rừng kế tiếp hoặc tái sinh rừng",
+    "bỏ hoang đất ít nhất 5 năm",
+    "chuyển sang trồng cây công nghiệp",
+    "chờ Nhà nước trồng lại"
+   ],
+   "gt": "SGK tr. 33.",
+   "d": 0
+  },
+  {
+   "q": "Xây dựng và thực hiện phương án bảo vệ hệ sinh thái rừng của mình là nhiệm vụ của",
+   "a": [
+    "chủ rừng",
+    "mọi học sinh",
+    "khách du lịch",
+    "cơ sở chế biến gỗ"
+   ],
+   "gt": "SGK tr. 33.",
+   "d": 0
+  },
+  {
+   "q": "Nhận định đúng về thực trạng trồng rừng ở nước ta là",
+   "a": [
+    "diện tích rừng trồng liên tục tăng nhưng chưa đạt chỉ tiêu đề ra",
+    "diện tích rừng trồng giảm liên tục",
+    "chủ yếu trồng rừng đặc dụng",
+    "đã vượt mọi chỉ tiêu"
+   ],
+   "gt": "SGK tr. 34.",
+   "d": 0
+  },
+  {
+   "q": "Bảo vệ và khai thác rừng bền vững giúp bảo tồn nguồn gene quý hiếm vì",
+   "a": [
+    "rừng là môi trường sống của nhiều loài động, thực vật quý hiếm",
+    "rừng cung cấp nhiều gỗ",
+    "rừng tạo việc làm",
+    "rừng giúp xuất khẩu"
+   ],
+   "gt": "SGK tr. 32.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Đề xuất biện pháp nâng cao ý thức bảo vệ tài nguyên rừng phù hợp với địa phương em. (SGK tr. 35)",
+  "Nêu một số nhiệm vụ của bản thân em trong việc bảo vệ rừng. (SGK tr. 33)",
+  "Quan sát Hình 6.2 trong sách và nhận xét diện tích trồng rừng theo từng loại rừng."
+ ]
+}

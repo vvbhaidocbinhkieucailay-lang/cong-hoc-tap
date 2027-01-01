@@ -1,0 +1,197 @@
+{
+ "so": 5,
+ "ten": "Kĩ thuật trồng và chăm sóc rừng",
+ "chuong": "Chương II. Trồng và chăm sóc rừng",
+ "trang": [
+  26,
+  29
+ ],
+ "mo_dau": "Trồng rừng thường thực hiện vào thời gian nào trong năm? Trồng rừng thế nào là đúng kĩ thuật? Chăm sóc rừng gồm những việc gì?",
+ "muc_tieu": [
+  "Giải thích được việc bố trí thời vụ trồng rừng.",
+  "Mô tả được kĩ thuật trồng và chăm sóc rừng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I.1. Thời vụ trồng rừng",
+   "trang": "26",
+   "y": [
+    "Nguyên tắc: chọn lúc thời tiết mát, đủ ẩm để cây có tỉ lệ sống cao; xem xét điều kiện cụ thể từng nơi."
+   ],
+   "bang_sau": true,
+   "bang": {
+    "cot": [
+     "Khu vực",
+     "Thời vụ"
+    ],
+    "dong": [
+     [
+      "Miền Bắc",
+      "Mùa xuân hoặc xuân hè (tháng 2 đến tháng 7)"
+     ],
+     [
+      "Miền Trung",
+      "Mùa mưa (tháng 9 đến tháng 12)"
+     ],
+     [
+      "Miền Nam",
+      "Mùa mưa (tháng 5 đến tháng 11)"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "I.2. Kĩ thuật trồng rừng",
+   "trang": "26–27",
+   "y": [],
+   "bang": {
+    "cot": [
+     "",
+     "Gieo hạt thẳng",
+     "Trồng bằng cây con"
+    ],
+    "dong": [
+     [
+      "Cách làm",
+      "Làm đất toàn diện hoặc cục bộ; xử lí hạt; gieo toàn diện, theo hàng hoặc theo khóm (mỗi hố 3–5 hạt)",
+      "Đào hố (30×30×30 cm hoặc 40×40×40 cm), bón lót, lấp đất tầng mặt; trồng cây rễ trần hoặc cây có bầu (xé bỏ vỏ bầu, không làm vỡ bầu, lấp và nén đất hai lần)"
+     ],
+     [
+      "Ưu điểm",
+      "Hợp đặc tính sinh học, bộ rễ phát triển tự nhiên; gieo được trên vùng rộng lớn",
+      "Tỉ lệ sống cao, tiết kiệm hạt giống, giảm số lần và thời gian chăm sóc"
+     ],
+     [
+      "Nhược điểm",
+      "Chăm sóc nhiều lần, tốn hạt giống, cây con dễ bị côn trùng tấn công",
+      "Sản xuất cây con phức tạp, chi phí cao, vận chuyển đắt, cây dễ tổn thương, rễ bị biến dạng"
+     ]
+    ]
+   },
+   "de_nham": "Trồng bằng cây con có tỉ lệ sống CAO hơn gieo hạt thẳng."
+  },
+  {
+   "tieu_de": "II. Chăm sóc rừng",
+   "trang": "28–29",
+   "y": [
+    "**Làm cỏ, vun xới:** định kì khoảng 3 năm liên tục sau trồng; tốt nhất ngay trước khi cỏ dại sinh trưởng mạnh hoặc trước khi bón thúc.",
+    "**Bón phân thúc:** tuỳ điều kiện lập địa, loài cây, giai đoạn sinh trưởng.",
+    "**Tưới nước:** căn cứ đặc điểm bộ rễ, loài cây, tuổi cây, điều kiện lập địa.",
+    "**Tỉa cành:** cắt các cành phía dưới 1/3 chiều dài tán, vào đầu mùa khô, ngày khô ráo. **Tỉa thưa:** mỗi hố chỉ để lại một cây.",
+    "**Trồng dặm:** sau trồng 20–30 ngày kiểm tra; tỉ lệ sống dưới 85% phải trồng dặm; trên 85% chỉ dặm ở nơi cây chết tập trung."
+   ],
+   "hinh": "Hình 5.2"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Thời vụ trồng rừng",
+   "Khoảng thời gian trong năm thích hợp để trồng rừng."
+  ],
+  [
+   "Cây con rễ trần",
+   "Cây giống không có bầu đất quanh rễ."
+  ],
+  [
+   "Cây con có bầu",
+   "Cây giống ươm trong bầu đất."
+  ],
+  [
+   "Bón thúc",
+   "Bón phân trong thời gian cây đang sinh trưởng."
+  ],
+  [
+   "Lập địa",
+   "Điều kiện nơi trồng (khí hậu, địa hình, đất)."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thời vụ trồng rừng thích hợp ở miền Bắc nước ta là",
+   "a": [
+    "mùa xuân hoặc xuân hè (tháng 2 đến tháng 7)",
+    "mùa mưa (tháng 9 đến tháng 12)",
+    "mùa khô (tháng 12 đến tháng 4)",
+    "mùa mưa (tháng 5 đến tháng 11)"
+   ],
+   "gt": "Bảng 5.1, SGK tr. 26.",
+   "d": 0
+  },
+  {
+   "q": "Ưu điểm của trồng rừng bằng cây con so với gieo hạt thẳng là",
+   "a": [
+    "tỉ lệ sống cao, giảm số lần và thời gian chăm sóc",
+    "chi phí sản xuất cây giống thấp",
+    "bộ rễ phát triển hoàn toàn tự nhiên",
+    "vận chuyển rẻ hơn hạt giống"
+   ],
+   "gt": "SGK tr. 27.",
+   "d": 0
+  },
+  {
+   "q": "Khi trồng rừng bằng cây con có bầu, thao tác đúng là",
+   "a": [
+    "rạch, xé bỏ vỏ bầu, không làm vỡ bầu, lấp và nén đất hai lần rồi vun gốc",
+    "để nguyên vỏ bầu rồi lấp đất",
+    "bóp vỡ bầu cho rễ bung ra",
+    "đặt cây rồi tưới đẫm, không cần nén đất"
+   ],
+   "gt": "SGK tr. 27.",
+   "d": 0
+  },
+  {
+   "q": "Sau khi trồng 20–30 ngày, phải trồng dặm toàn bộ khi tỉ lệ sống",
+   "a": [
+    "dưới 85%",
+    "dưới 95%",
+    "trên 85%",
+    "đúng 100%"
+   ],
+   "gt": "SGK tr. 28.",
+   "d": 0
+  },
+  {
+   "q": "Nên làm cỏ, vun xới trước khi bón phân thúc vì",
+   "a": [
+    "đất tơi xốp, thấm nước tốt và cỏ dại không tranh phân của cây rừng",
+    "cỏ dại giúp giữ phân",
+    "phân thúc làm cỏ chết",
+    "để giảm tỉ lệ sống của cây"
+   ],
+   "gt": "SGK tr. 28: tác dụng của làm cỏ, vun xới.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Giải thích vì sao thời vụ trồng rừng ở miền Bắc, miền Trung, miền Nam khác nhau. (SGK tr. 29)",
+  "Đề xuất thời vụ và kĩ thuật trồng rừng phù hợp cho một loài cây rừng mà em biết. (SGK tr. 29)",
+  "Ở vùng khó đi lại, khó chăm sóc, nên chọn gieo hạt thẳng hay trồng cây con? Cân nhắc ưu, nhược điểm của từng cách."
+ ],
+ "dung_sai": [
+  {
+   "de": "Khi học về trồng và chăm sóc rừng, các bạn trong nhóm phát biểu:",
+   "y": [
+    [
+     "Chăm sóc rừng sau khi trồng giúp cây con vượt qua giai đoạn cạnh tranh với cỏ dại.",
+     true,
+     "Làm cỏ, vun xới, bón phân giúp cây con sinh trưởng tốt."
+    ],
+    [
+     "Rừng trồng xong không cần chăm sóc vì cây rừng tự lớn.",
+     false,
+     "Những năm đầu cây con cần được chăm sóc."
+    ],
+    [
+     "Trồng rừng đúng thời vụ giúp nâng cao tỉ lệ sống của cây con.",
+     true,
+     "Thời vụ quyết định điều kiện ẩm, nhiệt cho cây bén rễ."
+    ],
+    [
+     "Tỉa thưa làm giảm chất lượng rừng.",
+     false,
+     "Tỉa thưa (mỗi hố chỉ để lại một cây khoẻ) giúp cây còn lại đủ chỗ và dinh dưỡng."
+    ]
+   ]
+  }
+ ]
+}

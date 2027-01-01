@@ -1,0 +1,138 @@
+{
+ "so": 25,
+ "ten": "Ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản",
+ "chuong": "Chương IX. Phòng, trị bệnh thuỷ sản",
+ "trang": [
+  128,
+  132
+ ],
+ "mo_dau": "Làm thế nào phát hiện mầm bệnh trước khi tôm, cá có biểu hiện bệnh?",
+ "muc_tieu": [
+  "Trình bày được ứng dụng công nghệ sinh học trong chẩn đoán bệnh thuỷ sản.",
+  "Trình bày được ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Chẩn đoán sớm bệnh",
+   "trang": "128–129",
+   "y": [
+    "**Kĩ thuật PCR:** thu mẫu → tách chiết DNA → nhân đoạn gene đặc hiệu của mầm bệnh → điện di, đọc kết quả.",
+    "PCR phát hiện mầm bệnh ngay cả khi vật nuôi chưa có biểu hiện.",
+    "**Kit chẩn đoán nhanh:** dùng ngay tại ao nuôi, thao tác đơn giản, cho kết quả nhanh."
+   ],
+   "hinh": "Hình 25.1–25.4",
+   "de_nham": "Kit nhanh cho biết có hay không có mầm bệnh; muốn biết lượng mầm bệnh cần kĩ thuật định lượng trong phòng thí nghiệm."
+  },
+  {
+   "tieu_de": "II.1. Vaccine",
+   "trang": "130",
+   "y": [
+    "Vaccine giúp cá tạo miễn dịch chủ động với mầm bệnh.",
+    "Vaccine DNA: ổn định, an toàn, chi phí sản xuất thấp hơn vaccine vô hoạt."
+   ],
+   "hinh": "Hình 25.5"
+  },
+  {
+   "tieu_de": "II.2. Chế phẩm vi sinh",
+   "trang": "130–131",
+   "y": [
+    "Quy trình: phân lập, tuyển chọn chủng → nhân sinh khối → phối trộn cơ chất → đóng gói.",
+    "Vi sinh vật có lợi (ví dụ Bacillus) cạnh tranh, ức chế vi sinh vật gây bệnh và cải thiện môi trường nước."
+   ],
+   "hinh": "Hình 25.6–25.7"
+  },
+  {
+   "tieu_de": "II.3. Chế phẩm thảo dược",
+   "trang": "132",
+   "y": [
+    "Dùng hoạt chất kháng khuẩn từ thực vật, ví dụ allicin trong tỏi.",
+    "An toàn, thân thiện với môi trường, giảm dùng kháng sinh."
+   ],
+   "hinh": "Hình 25.8"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "PCR",
+   "Kĩ thuật nhân nhanh một đoạn DNA đặc hiệu trong ống nghiệm."
+  ],
+  [
+   "Kit chẩn đoán",
+   "Bộ dụng cụ thử nhanh để phát hiện mầm bệnh."
+  ],
+  [
+   "Vaccine DNA",
+   "Vaccine chứa đoạn gene mã hoá kháng nguyên của mầm bệnh."
+  ],
+  [
+   "Chế phẩm vi sinh",
+   "Sản phẩm chứa vi sinh vật có lợi."
+  ],
+  [
+   "Allicin",
+   "Hoạt chất kháng khuẩn có trong tỏi."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thứ tự đúng các bước chẩn đoán bệnh bằng PCR là",
+   "a": [
+    "thu mẫu → tách chiết DNA → nhân gene đặc hiệu → điện di",
+    "điện di → thu mẫu → nhân gene → tách chiết DNA",
+    "nhân gene → thu mẫu → điện di → tách chiết DNA",
+    "tách chiết DNA → điện di → thu mẫu → nhân gene"
+   ],
+   "gt": "SGK tr. 128.",
+   "d": 0
+  },
+  {
+   "q": "Ưu điểm của kit chẩn đoán nhanh là",
+   "a": [
+    "dùng được ngay tại ao nuôi, cho kết quả nhanh",
+    "xác định chính xác số lượng mầm bệnh",
+    "thay thế hoàn toàn việc phòng bệnh",
+    "chữa được bệnh do virus"
+   ],
+   "gt": "SGK tr. 129.",
+   "d": 0
+  },
+  {
+   "q": "So với vaccine vô hoạt, vaccine DNA có ưu điểm",
+   "a": [
+    "ổn định, an toàn và chi phí sản xuất thấp hơn",
+    "không cần bảo quản",
+    "chữa được mọi bệnh",
+    "không cần nghiên cứu mầm bệnh"
+   ],
+   "gt": "SGK tr. 130.",
+   "d": 0
+  },
+  {
+   "q": "Bước đầu tiên khi sản xuất chế phẩm vi sinh là",
+   "a": [
+    "phân lập, tuyển chọn chủng vi sinh vật có lợi",
+    "đóng gói",
+    "phối trộn cơ chất",
+    "nhân sinh khối"
+   ],
+   "gt": "SGK tr. 130–131.",
+   "d": 0
+  },
+  {
+   "q": "Hoạt chất kháng khuẩn chính trong tỏi là",
+   "a": [
+    "allicin",
+    "lysine",
+    "chlorophyll",
+    "cellulose"
+   ],
+   "gt": "SGK tr. 132.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày các bước chẩn đoán nhanh bệnh thuỷ sản bằng kĩ thuật PCR. (SGK tr. 132)",
+  "Trình bày một số ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản. (SGK tr. 132)",
+  "Vì sao dùng chế phẩm vi sinh và thảo dược được xem là hướng đi bền vững hơn dùng kháng sinh?"
+ ]
+}

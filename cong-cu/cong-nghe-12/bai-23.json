@@ -1,0 +1,114 @@
+{
+ "so": 23,
+ "ten": "Vai trò của phòng, trị bệnh thuỷ sản",
+ "chuong": "Chương IX. Phòng, trị bệnh thuỷ sản",
+ "trang": [
+  119,
+  121
+ ],
+ "mo_dau": "Vì sao trong nuôi thuỷ sản, phòng bệnh luôn được đặt lên trước trị bệnh?",
+ "muc_tieu": [
+  "Trình bày được khái niệm bệnh thuỷ sản.",
+  "Trình bày được vai trò của phòng, trị bệnh thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Khái niệm bệnh thuỷ sản",
+   "trang": "119",
+   "y": [
+    "Bệnh thuỷ sản là trạng thái **không bình thường** của cơ thể động vật thuỷ sản.",
+    "Biểu hiện thường gặp: phản xạ chậm, tách đàn, bơi mất thăng bằng, bỏ ăn, thay đổi màu sắc.",
+    "Mầm bệnh xâm nhập qua: bố mẹ và con giống, nguồn nước, thức ăn, dụng cụ, sinh vật trung gian."
+   ],
+   "hinh": "Hình 23.1–23.2",
+   "de_nham": "Bệnh không chỉ do vi sinh vật: môi trường xấu, dinh dưỡng kém cũng làm thuỷ sản bị bệnh."
+  },
+  {
+   "tieu_de": "II. Vai trò của phòng, trị bệnh",
+   "trang": "120",
+   "y": [
+    "**Bảo vệ các loài thuỷ sản:** giảm tỉ lệ chết, giúp thuỷ sản sinh trưởng tốt.",
+    "**Bảo vệ sức khoẻ con người:** hạn chế bệnh lây từ thuỷ sản sang người (ví dụ sán lá); giảm tồn dư thuốc, hoá chất trong sản phẩm.",
+    "**Phát triển kinh tế – xã hội:** giảm thiệt hại, ổn định sản xuất và việc làm.",
+    "**Bảo vệ môi trường sinh thái:** hạn chế lây lan mầm bệnh và dư lượng thuốc ra môi trường."
+   ],
+   "hinh": "Hình 23.3"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Mầm bệnh",
+   "Tác nhân gây bệnh như virus, vi khuẩn, nấm, kí sinh trùng."
+  ],
+  [
+   "Kí chủ trung gian",
+   "Sinh vật mang mầm bệnh và truyền sang vật nuôi."
+  ],
+  [
+   "Tồn dư thuốc",
+   "Lượng thuốc còn lại trong sản phẩm sau khi sử dụng."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Bệnh thuỷ sản là",
+   "a": [
+    "trạng thái không bình thường của cơ thể động vật thuỷ sản",
+    "hiện tượng thuỷ sản lớn nhanh",
+    "sự thay đổi mùa vụ nuôi",
+    "hiện tượng thuỷ sản di cư sinh sản"
+   ],
+   "gt": "SGK tr. 119.",
+   "d": 0
+  },
+  {
+   "q": "Biểu hiện nào thường gặp ở thuỷ sản bị bệnh?",
+   "a": [
+    "Bỏ ăn, tách đàn, bơi mất thăng bằng",
+    "Ăn nhiều, bơi theo đàn",
+    "Phản xạ nhanh với tiếng động",
+    "Màu sắc tươi sáng hơn"
+   ],
+   "gt": "SGK tr. 119.",
+   "d": 0
+  },
+  {
+   "q": "Con đường nào KHÔNG phải đường xâm nhập của mầm bệnh vào hệ thống nuôi?",
+   "a": [
+    "Ánh sáng mặt trời",
+    "Con giống",
+    "Nguồn nước",
+    "Thức ăn"
+   ],
+   "gt": "SGK tr. 119.",
+   "d": 0
+  },
+  {
+   "q": "Phòng, trị bệnh thuỷ sản giúp bảo vệ sức khoẻ con người vì",
+   "a": [
+    "hạn chế bệnh lây sang người và giảm tồn dư thuốc trong sản phẩm",
+    "làm tăng giá bán",
+    "làm thuỷ sản đổi màu",
+    "giúp giảm lượng thức ăn"
+   ],
+   "gt": "SGK tr. 120.",
+   "d": 0
+  },
+  {
+   "q": "Ý nào là vai trò của phòng, trị bệnh thuỷ sản đối với môi trường?",
+   "a": [
+    "Hạn chế lây lan mầm bệnh và dư lượng thuốc ra môi trường",
+    "Tăng độ mặn của nước",
+    "Tăng lượng chất thải",
+    "Giảm đa dạng sinh học"
+   ],
+   "gt": "SGK tr. 120.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Trình bày khái niệm và tác hại của bệnh thuỷ sản. (SGK tr. 121)",
+  "Trình bày vai trò của phòng, trị bệnh thuỷ sản dưới dạng sơ đồ. (SGK tr. 121)",
+  "Vì sao không nên ăn gỏi cá, cua sống? Liên hệ vai trò của phòng bệnh thuỷ sản đối với sức khoẻ con người."
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "so": 9,
+ "ten": "Các nhóm thuỷ sản và một số phương thức nuôi phổ biến",
+ "chuong": "Chương IV. Giới thiệu chung về thuỷ sản",
+ "trang": [
+  46,
+  49
+ ],
+ "mo_dau": "Các loài thuỷ sản được phân thành những nhóm nào? Mỗi phương thức nuôi có ưu, nhược điểm gì?",
+ "muc_tieu": [
+  "Phân loại được các nhóm thuỷ sản theo nguồn gốc và đặc tính sinh vật học.",
+  "Nêu được một số phương thức nuôi thuỷ sản phổ biến ở nước ta, ưu và nhược điểm của từng phương thức."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Phân loại các loài thuỷ sản",
+   "trang": "46–48",
+   "y": [],
+   "hinh": "Hình 9.2–9.6",
+   "bang": {
+    "cot": [
+     "Căn cứ",
+     "Các nhóm",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Nguồn gốc",
+      "Bản địa; nhập nội",
+      "Bản địa: cá diếc, ốc nhồi, ếch đồng. Nhập nội: cá hồi vân, cá tầm, cá nheo Mĩ"
+     ],
+     [
+      "Đặc điểm cấu tạo",
+      "Cá; giáp xác; thân mềm (nhuyễn thể); rong, tảo; bò sát và lưỡng cư",
+      "Cá tra; tôm, cua; nghêu, mực; rong nho, tảo xoắn; ba ba, ếch"
+     ],
+     [
+      "Tính ăn",
+      "Ăn thực vật; ăn tạp; ăn động vật",
+      "Cá trắm cỏ; cá rô phi; cá quả"
+     ],
+     [
+      "Môi trường sống",
+      "Nước ngọt, nước lợ, nước mặn; ôn đới (nước lạnh), nhiệt đới (nước ấm)",
+      "Cá chép (ngọt), cá song (mặn); cá tầm, cá hồi (nước lạnh); cá rô phi, cá tra (nước ấm)"
+     ]
+    ]
+   },
+   "de_nham": "Mực là động vật thân mềm chứ không phải cá; ba ba là bò sát; ếch là lưỡng cư."
+  },
+  {
+   "tieu_de": "II. Phương thức nuôi thuỷ sản",
+   "trang": "48–49",
+   "y": [],
+   "hinh": "Hình 9.7–9.9",
+   "bang": {
+    "cot": [
+     "Phương thức",
+     "Đặc điểm",
+     "Ưu điểm",
+     "Nhược điểm"
+    ],
+    "dong": [
+     [
+      "Quảng canh",
+      "Dựa hoàn toàn vào thức ăn và con giống tự nhiên; diện tích lớn, mật độ thấp, ít đầu tư",
+      "Vốn thấp; ít rủi ro dịch bệnh, ô nhiễm; giá bán cao",
+      "Năng suất, sản lượng thấp; quản lí, vận hành khó"
+     ],
+     [
+      "Bán thâm canh",
+      "Kiểm soát một phần quá trình tăng trưởng; dùng cả thức ăn tự nhiên và nhân tạo",
+      "Dễ vận hành, quản lí; hợp điều kiện kinh tế; hiệu quả cao hơn quảng canh",
+      "Chưa áp dụng công nghệ cao; năng suất thấp hơn thâm canh"
+     ],
+     [
+      "Thâm canh",
+      "Kiểm soát toàn bộ: giống nhân tạo, thức ăn công nghiệp, cấp thoát nước chủ động, có trang thiết bị",
+      "Áp dụng công nghệ tiên tiến; năng suất, hiệu quả kinh tế cao",
+      "Vốn đầu tư lớn; rủi ro cao nếu thiếu kiến thức, kĩ thuật"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Loài bản địa",
+   "Loài có nguồn gốc và phân bố tự nhiên ở khu vực địa lí xác định."
+  ],
+  [
+   "Loài nhập nội",
+   "Loài nhập từ nước ngoài về nuôi ở Việt Nam."
+  ],
+  [
+   "Quảng canh",
+   "Nuôi dựa hoàn toàn vào thức ăn và con giống tự nhiên."
+  ],
+  [
+   "Thâm canh",
+   "Nuôi mật độ cao, kiểm soát chặt giống, thức ăn, nước."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Loài nào sau đây là thuỷ sản nhập nội?",
+   "a": [
+    "Cá hồi vân",
+    "Cá diếc",
+    "Ốc nhồi",
+    "Ếch đồng"
+   ],
+   "gt": "SGK tr. 46.",
+   "d": 0
+  },
+  {
+   "q": "Theo đặc điểm cấu tạo, tôm và cua thuộc nhóm",
+   "a": [
+    "động vật giáp xác",
+    "động vật thân mềm",
+    "cá",
+    "bò sát và lưỡng cư"
+   ],
+   "gt": "SGK tr. 47.",
+   "d": 0
+  },
+  {
+   "q": "Theo tính ăn, cá trắm cỏ thuộc nhóm",
+   "a": [
+    "ăn thực vật",
+    "ăn tạp",
+    "ăn động vật",
+    "ăn lọc phù du"
+   ],
+   "gt": "Hình 9.5, SGK tr. 47.",
+   "d": 0
+  },
+  {
+   "q": "Đặc điểm của nuôi thuỷ sản quảng canh là",
+   "a": [
+    "dựa hoàn toàn vào nguồn thức ăn và con giống trong tự nhiên",
+    "dùng thức ăn công nghiệp và giống nhân tạo",
+    "mật độ nuôi rất cao",
+    "vốn đầu tư lớn"
+   ],
+   "gt": "SGK tr. 48.",
+   "d": 0
+  },
+  {
+   "q": "Nhược điểm của nuôi thâm canh là",
+   "a": [
+    "vốn đầu tư lớn, rủi ro cao nếu không nắm vững kĩ thuật",
+    "năng suất thấp",
+    "không kiểm soát được nguồn nước",
+    "phụ thuộc thức ăn tự nhiên"
+   ],
+   "gt": "SGK tr. 49.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Đề xuất phương thức nuôi một loài thuỷ sản phù hợp với thực tiễn của địa phương em. (SGK tr. 49)",
+  "Kể tên các loài thuỷ sản đang được nuôi ở địa phương em và xếp vào các nhóm theo cấu tạo, tính ăn, môi trường sống. (SGK tr. 48)",
+  "Một hộ có ít vốn, ao rộng, ít kinh nghiệm. Theo em nên bắt đầu bằng phương thức nuôi nào? Vì sao?"
+ ],
+ "dung_sai": [
+  {
+   "de": "Một học sinh trình bày về các nhóm thuỷ sản và phương thức nuôi:",
+   "y": [
+    [
+     "Cá hồi vân, cá tầm là loài thuỷ sản nhập nội.",
+     true,
+     "Đây là các loài được nhập từ nước ngoài về nuôi."
+    ],
+    [
+     "Nuôi quảng canh dựa hoàn toàn vào thức ăn và con giống tự nhiên.",
+     true,
+     "Đây là đặc điểm của nuôi quảng canh."
+    ],
+    [
+     "Nuôi thâm canh có vốn đầu tư thấp và ít rủi ro.",
+     false,
+     "Thâm canh cần vốn lớn, rủi ro cao nếu thiếu kĩ thuật."
+    ],
+    [
+     "Xu hướng hiện nay là tăng khai thác, giảm nuôi trồng.",
+     false,
+     "Xu hướng là tăng tỉ lệ nuôi, giảm tỉ lệ khai thác."
+    ]
+   ]
+  }
+ ]
+}

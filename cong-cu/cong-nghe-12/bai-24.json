@@ -1,0 +1,170 @@
+{
+ "so": 24,
+ "ten": "Một số bệnh thuỷ sản phổ biến và biện pháp phòng, trị",
+ "chuong": "Chương IX. Phòng, trị bệnh thuỷ sản",
+ "trang": [
+  122,
+  127
+ ],
+ "mo_dau": "Nhận biết sớm bệnh ở cá, tôm bằng dấu hiệu nào? Bệnh do virus khác bệnh do vi khuẩn ở cách xử lí ra sao?",
+ "muc_tieu": [
+  "Mô tả được đặc điểm, nêu được nguyên nhân của một số bệnh thuỷ sản phổ biến.",
+  "Nêu được biện pháp phòng, trị từng bệnh."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Bốn bệnh trong bài",
+   "trang": "122–127",
+   "y": [],
+   "hinh": "Hình 24.1–24.9",
+   "bang": {
+    "cot": [
+     "Bệnh",
+     "Tác nhân",
+     "Dấu hiệu chính"
+    ],
+    "dong": [
+     [
+      "Lồi mắt ở cá rô phi",
+      "Vi khuẩn Streptococcus agalactiae (liên cầu khuẩn Gram dương)",
+      "Mắt lồi, đục; bơi xoay vòng; hay gặp mùa nóng, nuôi mật độ cao"
+     ],
+     [
+      "Gan thận mủ trên cá tra",
+      "Vi khuẩn Edwardsiella ictaluri (trực khuẩn Gram âm)",
+      "Đốm trắng trên gan, lách, thận"
+     ],
+     [
+      "Hoại tử thần kinh (VNN) ở cá biển",
+      "Betanodavirus (virus RNA)",
+      "Bơi xoắn, mất thăng bằng; cá giống chết nhiều"
+     ],
+     [
+      "Đốm trắng trên tôm",
+      "Virus (DNA)",
+      "Đốm trắng nhỏ trên vỏ; tôm chết nhanh, hàng loạt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Biện pháp phòng, trị",
+   "trang": "123–127",
+   "y": [
+    "**Phòng là chính:** chọn giống sạch bệnh, xử lí nước, mật độ hợp lí, quản lí môi trường, tăng sức đề kháng.",
+    "**Bệnh do vi khuẩn** (lồi mắt, gan thận mủ): có thể điều trị bằng thuốc theo hướng dẫn của cán bộ chuyên môn.",
+    "**Bệnh do virus** (VNN, đốm trắng): chưa có thuốc đặc trị nên dựa vào phòng bệnh tổng hợp.",
+    "Ao tôm bệnh đốm trắng: không tháo nước ra ngoài khi chưa khử trùng; thu gom, tiêu huỷ tôm chết đúng quy định."
+   ],
+   "de_nham": "Kháng sinh không có tác dụng với virus. Dùng kháng sinh cho bệnh do virus vừa vô ích vừa gây tồn dư.",
+   "ghi_chu": "Trang này không hướng dẫn tên thuốc hay liều dùng. Khi ao nuôi có bệnh, cần báo cán bộ thú y thuỷ sản."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Liên cầu khuẩn",
+   "Vi khuẩn hình cầu xếp thành chuỗi."
+  ],
+  [
+   "VNN",
+   "Bệnh hoại tử thần kinh ở cá biển, do virus."
+  ],
+  [
+   "Thuốc đặc trị",
+   "Thuốc có tác dụng trực tiếp lên tác nhân gây một bệnh cụ thể."
+  ],
+  [
+   "Phòng bệnh tổng hợp",
+   "Kết hợp nhiều biện pháp: giống, môi trường, dinh dưỡng, vệ sinh."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Tác nhân gây bệnh lồi mắt ở cá rô phi là",
+   "a": [
+    "vi khuẩn Streptococcus agalactiae",
+    "Betanodavirus",
+    "vi khuẩn Edwardsiella ictaluri",
+    "nấm thuỷ mi"
+   ],
+   "gt": "SGK tr. 122.",
+   "d": 0
+  },
+  {
+   "q": "Dấu hiệu đặc trưng của bệnh gan thận mủ trên cá tra là",
+   "a": [
+    "các đốm trắng trên gan, lách, thận",
+    "mắt lồi, đục",
+    "đốm trắng trên vỏ",
+    "bơi xoắn ốc"
+   ],
+   "gt": "SGK tr. 123.",
+   "d": 0
+  },
+  {
+   "q": "Bệnh hoại tử thần kinh (VNN) ở cá biển do tác nhân nào gây ra?",
+   "a": [
+    "Virus",
+    "Vi khuẩn",
+    "Nấm",
+    "Kí sinh trùng"
+   ],
+   "gt": "SGK tr. 125.",
+   "d": 0
+  },
+  {
+   "q": "Với bệnh đốm trắng trên tôm, biện pháp quan trọng nhất là",
+   "a": [
+    "phòng bệnh tổng hợp vì chưa có thuốc đặc trị",
+    "dùng kháng sinh liều cao",
+    "tăng mật độ nuôi",
+    "tháo hết nước ao bệnh ra kênh"
+   ],
+   "gt": "SGK tr. 127.",
+   "d": 0
+  },
+  {
+   "q": "Khi ao tôm bị bệnh đốm trắng, việc nào KHÔNG được làm?",
+   "a": [
+    "Tháo nước ao ra môi trường khi chưa khử trùng",
+    "Thu gom tôm chết để tiêu huỷ",
+    "Báo cho cán bộ chuyên môn",
+    "Khử trùng dụng cụ"
+   ],
+   "gt": "SGK tr. 127.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Mô tả đặc điểm và nêu nguyên nhân của bệnh lồi mắt ở cá rô phi, bệnh gan thận mủ trên cá tra. (SGK tr. 127)",
+  "So sánh biện pháp phòng, trị của bệnh do vi khuẩn và bệnh do virus trong bài. (SGK tr. 127)",
+  "Một ao cá tra ở địa phương có cá bỏ ăn, bơi lờ đờ. Người nuôi nên làm gì trước tiên? Vì sao không tự ý dùng thuốc?"
+ ],
+ "dung_sai": [
+  {
+   "de": "Một ao nuôi tôm xuất hiện tôm bỏ ăn, trên vỏ có các đốm trắng nhỏ. Các ý kiến xử lí được nêu ra:",
+   "y": [
+    [
+     "Đây có thể là bệnh đốm trắng do virus gây ra.",
+     true,
+     "Đốm trắng trên vỏ là dấu hiệu đặc trưng."
+    ],
+    [
+     "Dùng kháng sinh sẽ diệt được virus gây bệnh.",
+     false,
+     "Kháng sinh không có tác dụng với virus; bệnh chưa có thuốc đặc trị."
+    ],
+    [
+     "Không tháo nước ao ra môi trường khi chưa khử trùng.",
+     true,
+     "Tránh lây lan mầm bệnh."
+    ],
+    [
+     "Vớt tôm chết vứt ra kênh để ao sạch hơn.",
+     false,
+     "Phải thu gom, tiêu huỷ đúng quy định."
+    ]
+   ]
+  }
+ ]
+}

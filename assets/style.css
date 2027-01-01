@@ -106,3 +106,5 @@ th{background:var(--la-nhat);color:var(--la-dam);font-weight:600}tr:last-child t
 @media (max-width:560px){.diem{position:static}body{font-size:16.5px}.luoi{grid-template-columns:1fr}.luoi.bon{grid-template-columns:1fr 1fr}.ten-cong b{display:none}.khoi{padding:16px}.tn{grid-template-columns:1fr}.dau nav a{padding:8px 10px}.chuyen{grid-template-columns:1fr}.chuyen a.sau{grid-column:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media print{.dau,.muc-luc,.diem,.chan,.chuyen{display:none}.bai{display:block}.khoi{box-shadow:none;break-inside:avoid}}
+
+.lc.ds{grid-template-columns:1fr 1fr}.lc.ds button{justify-content:center;font-weight:600}.ds-de{margin:22px 0 4px;padding-top:16px;border-top:1px dashed var(--vien)}

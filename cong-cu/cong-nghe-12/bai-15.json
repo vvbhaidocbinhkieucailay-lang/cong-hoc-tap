@@ -1,0 +1,153 @@
+{
+ "so": 15,
+ "ten": "Ứng dụng công nghệ sinh học trong chọn và nhân giống thuỷ sản",
+ "chuong": "Chương VI. Công nghệ giống thuỷ sản",
+ "trang": [
+  76,
+  79
+ ],
+ "mo_dau": "Những kĩ thuật công nghệ sinh học nào đang được dùng trong chọn và nhân giống thuỷ sản?",
+ "muc_tieu": [
+  "Phân tích được ứng dụng công nghệ sinh học trong chọn và nhân giống thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Ứng dụng chỉ thị phân tử trong chọn giống",
+   "trang": "76",
+   "y": [
+    "Dùng để chọn cá thể mang gene mong muốn (sinh trưởng nhanh, kháng bệnh…).",
+    "Xác định chính xác ngay ở giai đoạn phát triển sớm nên rút ngắn thời gian chọn giống, giảm chi phí và công lao động.",
+    "Ở Việt Nam đã chọn được dòng cá tra chịu mặn, sinh trưởng nhanh; dòng tôm thẻ chân trắng tăng trưởng nhanh."
+   ],
+   "hinh": "Hình 15.2"
+  },
+  {
+   "tieu_de": "II.1. Sử dụng chất kích thích sinh sản",
+   "trang": "77",
+   "y": [
+    "Kích dục tố là hormone từ động vật hoặc chất tổng hợp, dùng trong sinh sản nhân tạo của cá.",
+    "Tiêm cho cá đã thành thục để kích thích trứng, tinh trùng chín, giúp sản xuất giống quy mô lớn và chủ động.",
+    "Các chất phổ biến: LRHa, HCG, PG, GnRHa."
+   ],
+   "hinh": "Hình 15.3"
+  },
+  {
+   "tieu_de": "II.2. Điều khiển giới tính",
+   "trang": "77–78",
+   "y": [
+    "Cơ sở: ở một số loài, con đực và con cái khác nhau về tốc độ lớn hoặc giá trị (cá rô phi đực, tôm càng xanh đực lớn nhanh hơn con cái).",
+    "Phương pháp phổ biến: cho ăn hormone chuyển đổi giới tính. Cá rô phi: trộn 17α-methyl testosterone vào thức ăn cho cá bột, cho ăn 21 ngày, tỉ lệ đực đạt 85–95%."
+   ],
+   "hinh": "Hình 15.4, 15.5"
+  },
+  {
+   "tieu_de": "II.3. Bảo quản lạnh tinh trùng",
+   "trang": "78–79",
+   "y": [
+    "Lợi ích: chủ động sản xuất giống khi đực và cái thành thục lệch pha; vận chuyển dễ; giảm lưu giữ cá đực; hạn chế lai cận huyết."
+   ],
+   "hinh": "Hình 15.6, 15.7",
+   "bang_sau": true,
+   "bang": {
+    "cot": [
+     "",
+     "Ngắn hạn",
+     "Dài hạn"
+    ],
+    "dong": [
+     [
+      "Nơi bảo quản",
+      "Tủ lạnh, 0–4 °C",
+      "Nitrogen lỏng"
+     ],
+     [
+      "Các bước",
+      "Thu tinh → pha loãng với chất bảo quản → bổ sung kháng sinh → bảo quản",
+      "Thu tinh → kiểm tra hoạt lực (trên 50% là đạt) → pha chất bảo quản, chất chống đông, đưa vào cọng tinh → làm lạnh trong hơi nitrogen → đưa vào nitrogen lỏng"
+     ]
+    ]
+   },
+   "ghi_chu": "Thời gian bảo quản và nhiệt độ cụ thể của nitrogen lỏng em xem SGK tr. 78–79 (bản quét không đủ rõ để chép số)."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Chỉ thị phân tử",
+   "Đoạn DNA dùng để nhận biết cá thể mang gene mong muốn."
+  ],
+  [
+   "Kích dục tố",
+   "Chất kích thích sinh sản (LRHa, HCG, PG, GnRHa)."
+  ],
+  [
+   "Cọng tinh",
+   "Dụng cụ lưu tinh trùng khi bảo quản lạnh."
+  ],
+  [
+   "Hoạt lực tinh trùng",
+   "Tỉ lệ tinh trùng còn khả năng vận động."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Ưu điểm của chọn giống bằng chỉ thị phân tử là",
+   "a": [
+    "xác định chính xác cá thể mang gene mong muốn ngay ở giai đoạn sớm, rút ngắn thời gian chọn giống",
+    "không cần phòng thí nghiệm",
+    "chỉ dựa vào quan sát hình thái",
+    "làm tăng độ mặn chịu được của mọi loài"
+   ],
+   "gt": "SGK tr. 76.",
+   "d": 0
+  },
+  {
+   "q": "Chất nào sau đây là chất kích thích sinh sản dùng cho cá?",
+   "a": [
+    "HCG",
+    "Amylase",
+    "Chlorine",
+    "Nitrobacter"
+   ],
+   "gt": "SGK tr. 77.",
+   "d": 0
+  },
+  {
+   "q": "Người ta tạo đàn cá rô phi toàn đực vì",
+   "a": [
+    "cá rô phi đực lớn nhanh hơn cá cái",
+    "cá đực đẻ nhiều trứng hơn",
+    "cá đực chịu mặn tốt hơn",
+    "cá cái không ăn thức ăn công nghiệp"
+   ],
+   "gt": "SGK tr. 77.",
+   "d": 0
+  },
+  {
+   "q": "Bảo quản ngắn hạn tinh trùng động vật thuỷ sản được thực hiện ở",
+   "a": [
+    "tủ lạnh, nhiệt độ 0–4 °C",
+    "nitrogen lỏng",
+    "nhiệt độ phòng",
+    "nước ấm 37 °C"
+   ],
+   "gt": "Hình 15.6, SGK tr. 78.",
+   "d": 0
+  },
+  {
+   "q": "Trong bảo quản dài hạn, mẫu tinh trùng đạt tiêu chuẩn khi hoạt lực",
+   "a": [
+    "trên 50%",
+    "trên 5%",
+    "dưới 50%",
+    "đúng 100%"
+   ],
+   "gt": "Hình 15.7, SGK tr. 79.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "So sánh phương pháp bảo quản ngắn hạn và dài hạn tinh trùng động vật thuỷ sản. (SGK tr. 79)",
+  "Đề xuất một ứng dụng công nghệ sinh học trong chọn hoặc nhân giống thuỷ sản phù hợp với thực tiễn địa phương. (SGK tr. 79)",
+  "Bảo quản lạnh tinh trùng giúp gì khi cá đực và cá cái thành thục không cùng lúc?"
+ ]
+}

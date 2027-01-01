@@ -1,0 +1,147 @@
+{
+ "so": 4,
+ "ten": "Quy luật sinh trưởng và phát triển của cây rừng",
+ "chuong": "Chương II. Trồng và chăm sóc rừng",
+ "trang": [
+  23,
+  25
+ ],
+ "mo_dau": "Thế nào là sinh trưởng của cây rừng? Cây rừng trải qua những giai đoạn sinh trưởng, phát triển nào?",
+ "muc_tieu": [
+  "Phân tích được quy luật sinh trưởng, phát triển của cây rừng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Khái niệm",
+   "trang": "23",
+   "y": [
+    "**Sinh trưởng:** sự tăng lên về kích thước và khối lượng; biểu thị bằng tăng trưởng đường kính, chiều cao, thể tích cây.",
+    "Cây sinh trưởng nhanh: tăng trưởng đường kính bình quân từ 2 cm/năm hoặc năng suất bình quân từ 15 m³/ha/năm trở lên; còn lại là cây sinh trưởng chậm.",
+    "**Phát triển:** quá trình biến đổi về chất và phát sinh các cơ quan (thành thục, ra hoa, kết quả).",
+    "Sinh trưởng tích luỹ vật chất làm điều kiện cho phát triển; phát triển là tiền đề cho giai đoạn sinh trưởng mới."
+   ],
+   "hinh": "Hình 4.1"
+  },
+  {
+   "tieu_de": "II. Bốn giai đoạn sinh trưởng, phát triển",
+   "trang": "24–25",
+   "y": [],
+   "hinh": "Hình 4.2",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Thời gian",
+     "Đặc điểm",
+     "Biện pháp"
+    ],
+    "dong": [
+     [
+      "Non",
+      "Từ hạt nảy mầm đến trước khi ra hoa lần thứ nhất",
+      "Sinh trưởng mạnh; chống chịu kém, mẫn cảm với hạn, nắng nóng, sâu bệnh",
+      "Tập trung chăm sóc: bón phân, làm cỏ, vun xới, tưới nước"
+     ],
+     [
+      "Gần thành thục",
+      "3–5 năm kể từ khi ra hoa lần thứ nhất",
+      "Sinh trưởng vẫn mạnh; hoa, quả tăng dần; tán dần hình thành; năng suất, chất lượng chưa ổn định",
+      "Tiếp tục chăm sóc và tỉa thưa"
+     ],
+     [
+      "Thành thục",
+      "5–10 năm kể từ khi ra hoa lần thứ nhất",
+      "Sinh trưởng chậm lại; tán định hình; năng suất, chất lượng ổn định; ra hoa, đậu quả mạnh nhất",
+      "Rừng giống: lấy hạt giống tốt nhất. Rừng sản xuất: bảo vệ, khai thác ở cuối giai đoạn"
+     ],
+     [
+      "Già cỗi",
+      "Cuối chu kì",
+      "Tăng trưởng giảm rồi ngừng; ra hoa, đậu quả giảm; hạt kém; đề kháng yếu",
+      "Rừng phòng hộ: khai thác cây già cỗi để tận dụng, vệ sinh rừng"
+     ]
+    ]
+   },
+   "de_nham": "\"Sinh trưởng chậm, ra hoa đậu quả mạnh\" là thành thục; \"sinh trưởng mạnh, bắt đầu nhiều hoa quả, tán đang hình thành\" là gần thành thục."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Sinh trưởng",
+   "Tăng kích thước và khối lượng của cây."
+  ],
+  [
+   "Phát triển",
+   "Biến đổi về chất, phát sinh cơ quan mới."
+  ],
+  [
+   "Thành thục",
+   "Giai đoạn cây ra hoa, đậu quả mạnh nhất, năng suất ổn định."
+  ],
+  [
+   "Khép tán",
+   "Khi tán các cây rừng giao nhau che kín mặt đất."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Đối với cây rừng có khả năng ra hoa, đậu quả, giai đoạn thành thục có đặc điểm",
+   "a": [
+    "sinh trưởng chậm lại; khả năng ra hoa, đậu quả mạnh nhất",
+    "sinh trưởng nhanh; bắt đầu ra hoa",
+    "sinh trưởng chậm; ra hoa, đậu quả giảm",
+    "ngừng sinh trưởng; bắt đầu ra hoa"
+   ],
+   "gt": "SGK tr. 24.",
+   "d": 0
+  },
+  {
+   "q": "Một rừng keo phần lớn cây đang hình thành tán, lượng hoa, quả tăng dần. Rừng đang ở giai đoạn",
+   "a": [
+    "gần thành thục",
+    "non",
+    "thành thục",
+    "già cỗi"
+   ],
+   "gt": "SGK tr. 24.",
+   "d": 0
+  },
+  {
+   "q": "Với rừng sản xuất lấy gỗ, nên khai thác vào",
+   "a": [
+    "cuối giai đoạn thành thục",
+    "giai đoạn non",
+    "đầu giai đoạn gần thành thục",
+    "khi cây đã chết khô"
+   ],
+   "gt": "SGK tr. 24.",
+   "d": 0
+  },
+  {
+   "q": "Giai đoạn non cần tập trung chăm sóc vì",
+   "a": [
+    "cây sinh trưởng mạnh nhưng chống chịu kém, mẫn cảm với điều kiện bất lợi",
+    "cây đã ngừng sinh trưởng",
+    "cây cho nhiều hạt giống nhất",
+    "cây không đáp ứng với bón phân"
+   ],
+   "gt": "SGK tr. 24.",
+   "d": 0
+  },
+  {
+   "q": "Loài cây được xếp vào nhóm sinh trưởng nhanh khi tăng trưởng đường kính bình quân đạt từ",
+   "a": [
+    "2 cm/năm trở lên",
+    "0,5 cm/năm trở lên",
+    "1 cm/năm trở lên",
+    "5 cm/năm trở lên"
+   ],
+   "gt": "SGK tr. 23.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Vì sao nên tiến hành khai thác rừng ở cuối giai đoạn thành thục? (SGK tr. 24)",
+  "Quan sát một số loài cây rừng phổ biến, đề xuất biện pháp kĩ thuật phù hợp với giai đoạn sinh trưởng, phát triển của chúng. (SGK tr. 25)",
+  "Một vườn tràm 3 năm tuổi chưa ra hoa. Theo em, chủ vườn nên ưu tiên việc gì lúc này? Giải thích."
+ ]
+}

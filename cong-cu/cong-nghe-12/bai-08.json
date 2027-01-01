@@ -1,0 +1,143 @@
+{
+ "so": 8,
+ "ten": "Vai trò và triển vọng của thuỷ sản",
+ "chuong": "Chương IV. Giới thiệu chung về thuỷ sản",
+ "trang": [
+  41,
+  45
+ ],
+ "mo_dau": "Ngoài cung cấp nguyên liệu cho chế biến, thuỷ sản còn có những vai trò nào? Người lao động trong lĩnh vực thuỷ sản cần đáp ứng yêu cầu gì?",
+ "muc_tieu": [
+  "Trình bày được vai trò và triển vọng của thuỷ sản trong bối cảnh cách mạng công nghiệp 4.0.",
+  "Phân tích được xu hướng phát triển của thuỷ sản ở Việt Nam và trên thế giới.",
+  "Trình bày được yêu cầu cơ bản với người lao động của một số ngành nghề phổ biến trong thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Vai trò của thuỷ sản",
+   "trang": "41–42",
+   "y": [
+    "Cung cấp thực phẩm giàu protein cho con người (cá, giáp xác, thân mềm, rong, tảo).",
+    "Cung cấp nguyên liệu cho chế biến và xuất khẩu.",
+    "Phát triển kinh tế, tạo việc làm cho người dân.",
+    "Khẳng định chủ quyền biển đảo và an ninh quốc phòng (khai thác xa bờ, phối hợp cứu hộ, cứu nạn).",
+    "Vai trò khác: cung cấp thức ăn cho chăn nuôi; đáp ứng nhu cầu vui chơi, giải trí."
+   ],
+   "hinh": "Hình 8.2"
+  },
+  {
+   "tieu_de": "II.1. Triển vọng phát triển thuỷ sản Việt Nam",
+   "trang": "42–44",
+   "y": [
+    "Nhờ lợi thế điều kiện tự nhiên: bờ biển dài hơn 3 260 km, vùng đặc quyền kinh tế rộng, nhiều vũng vịnh, đầm phá, rừng ngập mặn, sông suối, kênh rạch.",
+    "Để đáp ứng nhu cầu tiêu dùng ngày càng tăng.",
+    "Nhờ chính sách hội nhập ngày càng sâu rộng (các hiệp định thương mại tự do).",
+    "Phát triển kinh tế gắn với bảo vệ chủ quyền biển đảo."
+   ],
+   "hinh": "Hình 8.3, 8.4",
+   "ghi_chu": "Các mục tiêu bằng số đến năm 2030, 2045 em xem trực tiếp trong SGK tr. 42–43."
+  },
+  {
+   "tieu_de": "II.2. Xu hướng phát triển",
+   "trang": "44–45",
+   "y": [
+    "**Phát triển bền vững** gắn với bảo vệ nguồn lợi thuỷ sản: tái cơ cấu theo vùng, tổ chức sản xuất theo chuỗi giá trị, khai thác gắn với bảo vệ nguồn lợi.",
+    "**Tăng tỉ lệ nuôi, giảm tỉ lệ khai thác**: nhiều ngư trường bị khai thác quá mức; sản lượng khai thác phải căn cứ trữ lượng.",
+    "**Áp dụng công nghệ cao**: công nghệ sinh học, công nghệ nuôi tiên tiến (hệ thống tuần hoàn RAS), IoT.",
+    "**Nuôi theo tiêu chuẩn VietGAP, GlobalGAP**: an toàn thực phẩm, đủ tiêu chuẩn xuất khẩu, hạn chế dịch bệnh, bảo vệ môi trường."
+   ],
+   "hinh": "Hình 8.5",
+   "de_nham": "Xu hướng là TĂNG nuôi, GIẢM khai thác, không phải ngược lại."
+  },
+  {
+   "tieu_de": "III. Yêu cầu đối với người lao động",
+   "trang": "45",
+   "y": [
+    "Sức khoẻ tốt, chăm chỉ, chịu khó, trách nhiệm cao.",
+    "Kiến thức, kĩ năng về nuôi trồng, phòng trị bệnh, khai thác và bảo vệ nguồn lợi; vận hành được thiết bị.",
+    "Tuân thủ an toàn lao động, bảo vệ môi trường, công ước quốc tế.",
+    "Yêu thiên nhiên, yêu sinh vật; hiểu quy định pháp luật về khai thác, bảo vệ nguồn lợi và xuất khẩu thuỷ sản."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "RAS",
+   "Hệ thống nuôi thuỷ sản tuần hoàn (Recirculating Aquaculture System)."
+  ],
+  [
+   "VietGAP",
+   "Quy phạm thực hành nuôi trồng thuỷ sản tốt tại Việt Nam."
+  ],
+  [
+   "Nguồn lợi thuỷ sản",
+   "Tài nguyên sinh vật trong vùng nước tự nhiên có giá trị kinh tế, khoa học, du lịch."
+  ],
+  [
+   "Chuỗi giá trị",
+   "Các khâu nối tiếp từ nguyên liệu đầu vào đến nuôi, chế biến, bảo quản, tiêu thụ."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Vai trò nào sau đây là của thuỷ sản?",
+   "a": [
+    "Cung cấp nguồn thực phẩm giàu protein cho con người",
+    "Cung cấp gỗ cho xây dựng",
+    "Cung cấp lương thực cho con người",
+    "Cung cấp sức kéo cho nông nghiệp"
+   ],
+   "gt": "SGK tr. 41.",
+   "d": 0
+  },
+  {
+   "q": "Hoạt động khai thác thuỷ sản xa bờ của ngư dân còn có ý nghĩa",
+   "a": [
+    "khẳng định chủ quyền biển đảo và góp phần đảm bảo an ninh quốc phòng",
+    "làm tăng diện tích rừng ngập mặn",
+    "giảm tiêu thụ thuỷ sản trong nước",
+    "thay thế hoàn toàn nuôi trồng"
+   ],
+   "gt": "SGK tr. 41–42.",
+   "d": 0
+  },
+  {
+   "q": "Một xu hướng phát triển thuỷ sản bền vững là",
+   "a": [
+    "tăng tỉ lệ nuôi, giảm tỉ lệ khai thác",
+    "tăng tỉ lệ khai thác, giảm tỉ lệ nuôi",
+    "chỉ khai thác ven bờ",
+    "bỏ các tiêu chuẩn để giảm chi phí"
+   ],
+   "gt": "SGK tr. 44.",
+   "d": 0
+  },
+  {
+   "q": "Nuôi theo tiêu chuẩn VietGAP, GlobalGAP giúp",
+   "a": [
+    "sản phẩm đạt an toàn vệ sinh thực phẩm, đủ tiêu chuẩn xuất khẩu",
+    "không cần quản lí môi trường nuôi",
+    "bỏ qua kiểm soát dịch bệnh",
+    "tăng sản lượng khai thác tự nhiên"
+   ],
+   "gt": "SGK tr. 45.",
+   "d": 0
+  },
+  {
+   "q": "Phẩm chất phù hợp với người lao động ngành thuỷ sản là",
+   "a": [
+    "yêu thiên nhiên, yêu sinh vật, có ý thức bảo vệ môi trường",
+    "chỉ cần biết bơi",
+    "không cần kiến thức pháp luật",
+    "ngại làm việc ngoài trời"
+   ],
+   "gt": "SGK tr. 45.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Phân tích xu hướng phát triển thuỷ sản ở Việt Nam và trên thế giới, liên hệ thực tiễn ở địa phương em. (SGK tr. 45)",
+  "Quan sát hoạt động thuỷ sản ở địa phương, đề xuất một số việc nên làm để phù hợp với xu hướng phát triển. (SGK tr. 45)",
+  "Vì sao để phát triển thuỷ sản bền vững cần tăng tỉ lệ nuôi, giảm tỉ lệ khai thác? (SGK tr. 44)"
+ ]
+}

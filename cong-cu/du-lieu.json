@@ -7,9 +7,11 @@
     {"ma": "hsg", "ten": "Học sinh giỏi", "nhom": "khac", "mo_ta": "Tài liệu bồi dưỡng học sinh giỏi Sinh học."},
     {"ma": "thi", "ten": "Luyện thi", "nhom": "khac", "mo_ta": "Đề ôn tập và đề luyện theo từng kì kiểm tra."},
     {"ma": "lab", "ten": "Phòng thí nghiệm", "nhom": "khac", "mo_ta": "Thí nghiệm và mô phỏng Sinh học."},
+    {"ma": "cong-nghe", "ten": "Công nghệ 12", "nhom": "khac", "mo_ta": "Ôn thi tốt nghiệp Công nghệ 12 – Lâm nghiệp, Thuỷ sản: kiến thức nền và luyện đề."},
     {"ma": "english", "ten": "Tiếng Anh", "nhom": "khac", "mo_ta": "Tự học tiếng Anh."}
   ],
   "hoc_lieu": [
+    {"url": "../cong-nghe-12/", "ten": "Luyện đề Công nghệ 12 – 9 đề, 252 câu", "loai": "Luyện đề", "mo_ta": "8 đề ôn luyện và đề tốt nghiệp THPT 2025, có chấm điểm, ôn câu sai, thống kê. Bài làm lưu trên trình duyệt của em.", "muc": ["cong-nghe"]},
     {"kho": "sinh-hoc-10-on-tap-cki-2026", "ten": "Ôn tập cuối kì I – Sinh học 10", "loai": "Ôn tập", "mo_ta": "Ứng dụng ôn tập theo sách Kết nối tri thức. Bài làm lưu trên trình duyệt của em.", "muc": ["10"]},
     {"kho": "biolab10-sinh-hoc-10-cki-2026", "ten": "BioLab 10 – Ôn tập khoa học cuối kì I", "loai": "Ôn tập", "mo_ta": "Bài 5–13: lí thuyết, sơ đồ, câu tự luận và câu hỏi luyện tập.", "muc": ["10"]},
     {"kho": "on-tap-sinh-hoc-10", "ten": "Đề ôn tập số 01 – cuối kì I", "loai": "Đề luyện", "mo_ta": "40 câu, thang 10 điểm. Bài làm lưu trên trình duyệt của em.", "muc": ["10", "thi"]},

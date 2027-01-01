@@ -1,0 +1,145 @@
+{
+ "so": 16,
+ "ten": "Thức ăn thuỷ sản",
+ "chuong": "Chương VII. Công nghệ thức ăn thuỷ sản",
+ "trang": [
+  82,
+  84
+ ],
+ "mo_dau": "Thức ăn thuỷ sản gồm những nhóm nào? Mỗi nhóm có vai trò gì đối với động vật thuỷ sản?",
+ "muc_tieu": [
+  "Trình bày được thành phần dinh dưỡng của thức ăn thuỷ sản.",
+  "Nêu được vai trò của các nhóm thức ăn thuỷ sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I.1. Khái niệm",
+   "trang": "82",
+   "y": [
+    "Thức ăn thuỷ sản là sản phẩm cung cấp dinh dưỡng, thành phần có lợi cho sự phát triển của động vật thuỷ sản.",
+    "Gồm 4 nhóm: **thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống và nguyên liệu**."
+   ],
+   "hinh": "Hình 16.2"
+  },
+  {
+   "tieu_de": "I.2. Thành phần dinh dưỡng",
+   "trang": "83",
+   "y": [
+    "Thức ăn gồm **nước** và **chất khô**.",
+    "Chất khô gồm chất hữu cơ (protein, lipid, carbohydrate, vitamin) và chất vô cơ (khoáng).",
+    "Khoáng đa lượng: Ca, P, Mg, Na, Cl. Khoáng vi lượng: Fe, Cu, Mn, Zn."
+   ],
+   "ghi_chu": "Tỉ lệ cụ thể của từng thành phần trong mỗi loại thức ăn em xem Bảng 16.1, SGK tr. 83."
+  },
+  {
+   "tieu_de": "II. Vai trò của các nhóm thức ăn",
+   "trang": "83–84",
+   "y": [],
+   "bang": {
+    "cot": [
+     "Nhóm thức ăn",
+     "Vai trò"
+    ],
+    "dong": [
+     [
+      "Thức ăn hỗn hợp",
+      "Cung cấp đầy đủ chất dinh dưỡng, cân đối theo từng loài và từng giai đoạn phát triển"
+     ],
+     [
+      "Chất bổ sung",
+      "Vitamin, khoáng, amino acid… làm tăng giá trị dinh dưỡng, giúp tiêu hoá và hấp thu tốt hơn"
+     ],
+     [
+      "Thức ăn tươi sống",
+      "Giun quế, sinh vật phù du, tảo, cá tạp…; hàm lượng protein cao, phù hợp với loài bắt mồi chủ động"
+     ],
+     [
+      "Nguyên liệu",
+      "Dùng để phối chế thức ăn: nhóm cung cấp protein, nhóm cung cấp năng lượng, nhóm phụ gia"
+     ]
+    ]
+   },
+   "de_nham": "Chất bổ sung không thay thế được thức ăn chính; nó chỉ được thêm vào với lượng nhỏ."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Thức ăn hỗn hợp",
+   "Thức ăn phối trộn nhiều nguyên liệu theo công thức, đủ chất dinh dưỡng."
+  ],
+  [
+   "Chất bổ sung",
+   "Chất thêm vào thức ăn với lượng nhỏ để cân đối dinh dưỡng hoặc hỗ trợ tiêu hoá."
+  ],
+  [
+   "Thức ăn tươi sống",
+   "Sinh vật còn sống hoặc còn tươi dùng làm thức ăn."
+  ],
+  [
+   "Khoáng đa lượng",
+   "Nguyên tố khoáng cơ thể cần với lượng lớn (Ca, P, Mg, Na, Cl)."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thức ăn thuỷ sản gồm những nhóm nào?",
+   "a": [
+    "Thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống và nguyên liệu",
+    "Chỉ gồm thức ăn viên công nghiệp",
+    "Thức ăn thô, thức ăn tinh và nước",
+    "Thức ăn xanh và thức ăn ủ chua"
+   ],
+   "gt": "SGK tr. 82.",
+   "d": 0
+  },
+  {
+   "q": "Nguyên tố nào sau đây là khoáng vi lượng?",
+   "a": [
+    "Fe",
+    "Ca",
+    "P",
+    "Na"
+   ],
+   "gt": "SGK tr. 83.",
+   "d": 0
+  },
+  {
+   "q": "Nhóm thức ăn cung cấp đầy đủ, cân đối chất dinh dưỡng theo từng loài và từng giai đoạn phát triển là",
+   "a": [
+    "thức ăn hỗn hợp",
+    "chất bổ sung",
+    "nguyên liệu",
+    "thức ăn tươi sống"
+   ],
+   "gt": "Bảng 16.2, SGK tr. 84.",
+   "d": 0
+  },
+  {
+   "q": "Thức ăn tươi sống phù hợp nhất với nhóm thuỷ sản nào?",
+   "a": [
+    "Loài có tập tính bắt mồi chủ động",
+    "Loài chỉ ăn lọc",
+    "Mọi loài ở mọi giai đoạn",
+    "Loài chỉ ăn thực vật"
+   ],
+   "gt": "Bảng 16.2, SGK tr. 84.",
+   "d": 0
+  },
+  {
+   "q": "Vitamin, khoáng, amino acid thêm vào khẩu phần thuộc nhóm",
+   "a": [
+    "chất bổ sung",
+    "thức ăn tươi sống",
+    "thức ăn hỗn hợp",
+    "nguyên liệu cung cấp năng lượng"
+   ],
+   "gt": "Bảng 16.2, SGK tr. 84.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Kể tên một số loại thức ăn thuỷ sản đang được sử dụng ở địa phương em và xếp chúng vào 4 nhóm. (SGK tr. 84)",
+  "Đọc thông tin trên một bao thức ăn viên cho cá hoặc tôm: ghi lại hàm lượng protein, độ ẩm, đối tượng sử dụng.",
+  "Nêu vai trò của các nhóm thức ăn đối với động vật thuỷ sản. (SGK tr. 84)"
+ ]
+}

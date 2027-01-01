@@ -1,0 +1,158 @@
+{
+ "so": 19,
+ "ten": "Công nghệ nuôi một số loài thuỷ sản phổ biến",
+ "chuong": "Chương VIII. Công nghệ nuôi thuỷ sản",
+ "trang": [
+  94,
+  100
+ ],
+ "mo_dau": "Nuôi cá rô phi trong lồng, tôm thẻ chân trắng trong ao và ngao ngoài bãi triều khác nhau ở những khâu nào?",
+ "muc_tieu": [
+  "Mô tả được kĩ thuật nuôi cá rô phi trong lồng, tôm thẻ chân trắng trong ao và ngao Bến Tre ngoài bãi triều.",
+  "Nêu được cách chăm sóc, thu hoạch từng đối tượng nuôi."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Nuôi cá rô phi trong lồng",
+   "trang": "94–96",
+   "y": [
+    "**Chuẩn bị lồng:** đặt trong vùng quy hoạch, nước lưu thông, dòng chảy nhẹ, chất lượng nước đạt yêu cầu (Bảng 19.1).",
+    "**Thả giống:** cá khoẻ, đồng đều; tắm nước muối trước khi thả; kích cỡ và mật độ theo Bảng 19.2.",
+    "**Cho ăn:** thức ăn viên nổi; hàm lượng protein cao ở giai đoạn đầu, giảm khi cá lớn; ngày cho ăn 2 lần.",
+    "**Quản lí:** vệ sinh lồng định kì; vớt cá chết và xử lí đúng nơi quy định, không vứt ra ngoài lồng.",
+    "**Thu hoạch:** khi cá đạt cỡ thương phẩm; ngừng cho ăn 1–2 ngày trước khi thu."
+   ],
+   "hinh": "Hình 19.1–19.4",
+   "ghi_chu": "Việc dùng thuốc, hoá chất phải theo quy định và hướng dẫn của cán bộ chuyên môn."
+  },
+  {
+   "tieu_de": "II. Nuôi tôm thẻ chân trắng trong ao",
+   "trang": "97–98",
+   "y": [
+    "Hệ thống ao gồm ao nuôi, ao chứa, ao xử lí nước; ao nuôi lót bạt HDPE, có quạt nước, sục khí.",
+    "Nuôi theo **3 giai đoạn**, mật độ giảm dần khi tôm lớn lên.",
+    "Cho ăn nhiều lần trong ngày, dùng sàng ăn để điều chỉnh lượng thức ăn.",
+    "Xi phông đáy ao và thay một phần nước định kì; theo dõi chỉ tiêu nước hằng ngày.",
+    "Thu hoạch khi tôm đạt cỡ thương phẩm."
+   ],
+   "hinh": "Hình 19.5–19.7",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Mật độ (con/m²)",
+     "Thời gian nuôi"
+    ],
+    "dong": [
+     [
+      "1",
+      "500–1 000",
+      "25–30 ngày"
+     ],
+     [
+      "2",
+      "250–500",
+      "25–30 ngày"
+     ],
+     [
+      "3",
+      "100–150",
+      "khoảng 30 ngày"
+     ]
+    ]
+   },
+   "de_nham": "Nuôi nhiều giai đoạn không phải là nuôi nhiều vụ: tôm của cùng một lứa được san thưa sang ao khác khi lớn."
+  },
+  {
+   "tieu_de": "III. Nuôi ngao Bến Tre ngoài bãi triều",
+   "trang": "99–100",
+   "y": [
+    "**Chọn bãi:** bãi triều đáy cát bùn, cát là chủ yếu; độ mặn phù hợp; thời gian phơi bãi không quá dài.",
+    "**Thả giống:** cỡ giống và mật độ theo Bảng 19.3.",
+    "**Chăm sóc:** ngao ăn lọc nên không cần cho ăn; san thưa, dọn rác, kiểm tra lưới vây.",
+    "**Thu hoạch:** sau khoảng 12–18 tháng, khi ngao đạt 30–50 con/kg; thu lúc triều rút."
+   ],
+   "hinh": "Hình 19.8–19.9",
+   "ghi_chu": "Mùa thả giống và số giờ phơi bãi em xem trực tiếp SGK tr. 99–100; bản quét mờ ở các số liệu này, chờ thầy đối chiếu."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "HDPE",
+   "Loại nhựa dùng làm bạt lót ao nuôi."
+  ],
+  [
+   "Sàng ăn",
+   "Dụng cụ đặt trong ao để kiểm tra lượng thức ăn tôm sử dụng."
+  ],
+  [
+   "Xi phông",
+   "Hút chất thải lắng ở đáy ao ra ngoài."
+  ],
+  [
+   "Bãi triều",
+   "Vùng ven biển ngập khi triều lên, lộ ra khi triều rút."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Vị trí đặt lồng nuôi cá rô phi cần",
+   "a": [
+    "nằm trong vùng quy hoạch, nước lưu thông, chất lượng nước đạt yêu cầu",
+    "ở nơi nước tù đọng",
+    "sát cống xả nước thải",
+    "ở nơi dòng chảy xiết"
+   ],
+   "gt": "SGK tr. 94.",
+   "d": 0
+  },
+  {
+   "q": "Trước khi thu hoạch cá rô phi nuôi lồng cần",
+   "a": [
+    "ngừng cho ăn 1–2 ngày",
+    "cho ăn gấp đôi",
+    "thay toàn bộ lưới lồng",
+    "tắm nước muối cho cá"
+   ],
+   "gt": "SGK tr. 96.",
+   "d": 0
+  },
+  {
+   "q": "Trong nuôi tôm thẻ chân trắng 3 giai đoạn, mật độ thả",
+   "a": [
+    "giảm dần từ giai đoạn 1 đến giai đoạn 3",
+    "tăng dần từ giai đoạn 1 đến giai đoạn 3",
+    "giữ nguyên ở cả 3 giai đoạn",
+    "chỉ thay đổi theo mùa"
+   ],
+   "gt": "SGK tr. 98.",
+   "d": 0
+  },
+  {
+   "q": "Sàng ăn trong ao tôm dùng để",
+   "a": [
+    "kiểm tra và điều chỉnh lượng thức ăn",
+    "lọc nước ao",
+    "bắt tôm khi thu hoạch",
+    "đo độ mặn"
+   ],
+   "gt": "SGK tr. 98.",
+   "d": 0
+  },
+  {
+   "q": "Vì sao nuôi ngao Bến Tre ngoài bãi triều không cần cho ăn?",
+   "a": [
+    "Ngao ăn lọc các sinh vật phù du, mùn bã hữu cơ có sẵn trong nước",
+    "Ngao không cần thức ăn",
+    "Ngao tự quang hợp",
+    "Người nuôi bón phân thay thức ăn"
+   ],
+   "gt": "SGK tr. 99–100.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Mô tả kĩ thuật nuôi cá rô phi thương phẩm trong lồng. (SGK tr. 100)",
+  "Mô tả kĩ thuật nuôi tôm thẻ chân trắng trong ao. (SGK tr. 100)",
+  "Ở địa phương em đang nuôi loài thuỷ sản nào? So sánh cách chuẩn bị nơi nuôi, thả giống, chăm sóc của loài đó với một loài trong bài."
+ ]
+}

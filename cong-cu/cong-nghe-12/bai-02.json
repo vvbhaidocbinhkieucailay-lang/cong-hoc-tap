@@ -1,0 +1,155 @@
+{
+ "so": 2,
+ "ten": "Các hoạt động lâm nghiệp cơ bản và nguyên nhân chủ yếu làm suy thoái tài nguyên rừng",
+ "chuong": "Chương I. Giới thiệu chung về lâm nghiệp",
+ "trang": [
+  12,
+  17
+ ],
+ "mo_dau": "Ngoài chế biến lâm sản, lâm nghiệp còn những hoạt động cơ bản nào? Vì sao tài nguyên rừng bị suy thoái và khắc phục bằng cách nào?",
+ "muc_tieu": [
+  "Nêu được một số hoạt động lâm nghiệp cơ bản.",
+  "Phân tích được một số nguyên nhân chủ yếu làm suy thoái tài nguyên rừng và giải pháp khắc phục."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Một số hoạt động lâm nghiệp cơ bản",
+   "trang": "12–13",
+   "y": [],
+   "hinh": "Hình 2.1",
+   "bang": {
+    "cot": [
+     "Hoạt động",
+     "Nội dung chính"
+    ],
+    "dong": [
+     [
+      "Quản lí rừng",
+      "Giao rừng (không thu tiền sử dụng rừng), cho thuê rừng (trả tiền một lần hoặc hằng năm), chuyển loại rừng, chuyển mục đích sử dụng rừng, thu hồi rừng."
+     ],
+     [
+      "Bảo vệ rừng",
+      "Bảo vệ hệ sinh thái rừng, thực vật và động vật rừng; phòng và chữa cháy rừng; phòng, trừ sinh vật gây hại rừng."
+     ],
+     [
+      "Phát triển rừng",
+      "Phát triển giống cây lâm nghiệp; biện pháp lâm sinh (trồng rừng mới, trồng lại rừng, chăm sóc, nuôi dưỡng); trồng cây phân tán; xây dựng hạ tầng."
+     ],
+     [
+      "Sử dụng rừng",
+      "Khai thác lâm sản; nghiên cứu khoa học, du lịch sinh thái, nghỉ dưỡng; sản xuất lâm – nông – ngư nghiệp kết hợp."
+     ],
+     [
+      "Chế biến và thương mại lâm sản",
+      "Chế biến lâm sản; hệ thống bảo đảm gỗ hợp pháp; phát triển thị trường, quản lí thương mại lâm sản."
+     ]
+    ]
+   },
+   "de_nham": "Đốt rừng làm nương rẫy, chặt phá rừng KHÔNG phải là hoạt động lâm nghiệp cơ bản."
+  },
+  {
+   "tieu_de": "II.1. Nguyên nhân chủ yếu làm suy thoái tài nguyên rừng",
+   "trang": "13–14",
+   "y": [
+    "Khai thác gỗ và các sản phẩm khác từ rừng quá mức.",
+    "Chăn thả gia súc: phá rừng mở rộng đồng cỏ.",
+    "Cháy rừng: giảm diện tích rừng, suy giảm động, thực vật, mất cân bằng sinh thái, ô nhiễm môi trường.",
+    "Phá rừng trồng cây công nghiệp và cây đặc sản.",
+    "Nguyên nhân khác: chính sách đất đai, quản lí rừng, di cư, định cư."
+   ],
+   "hinh": "Hình 2.2"
+  },
+  {
+   "tieu_de": "II.2. Giải pháp khắc phục",
+   "trang": "15–17",
+   "y": [
+    "Lập quy hoạch, kế hoạch bảo vệ và phát triển rừng.",
+    "Giao, cho thuê và thu hồi rừng, đất trồng rừng đúng pháp luật: gắn quyền lợi với trách nhiệm của chủ rừng.",
+    "Kiểm soát từng loại rừng bằng quy chế pháp lí riêng.",
+    "Kiểm soát suy thoái động vật, thực vật rừng hoang dã, quý hiếm: xây dựng khu bảo tồn, vườn quốc gia; nghiêm cấm săn bắt, vận chuyển, mua bán.",
+    "Thiết lập hệ thống cơ quan quản lí, bảo vệ rừng từ trung ương đến địa phương."
+   ],
+   "hinh": "Hình 2.3"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Giao rừng",
+   "Nhà nước giao rừng cho tổ chức, hộ gia đình, cá nhân, không thu tiền sử dụng rừng."
+  ],
+  [
+   "Cho thuê rừng",
+   "Nhà nước cho thuê rừng sản xuất, người thuê trả tiền một lần hoặc hằng năm."
+  ],
+  [
+   "Trồng cây phân tán",
+   "Trồng cây ngoài diện tích rừng để tăng cây xanh, tạo cảnh quan, bảo vệ môi trường, kết hợp lấy gỗ, củi."
+  ],
+  [
+   "Suy thoái rừng",
+   "Sự suy giảm về diện tích và chất lượng tài nguyên rừng."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Hoạt động nào sau đây KHÔNG thuộc các hoạt động lâm nghiệp cơ bản?",
+   "a": [
+    "Đốt rừng làm nương rẫy",
+    "Quản lí rừng",
+    "Phát triển rừng",
+    "Chế biến và thương mại lâm sản"
+   ],
+   "gt": "Luyện tập, SGK tr. 17.",
+   "d": 0
+  },
+  {
+   "q": "Giao rừng khác cho thuê rừng ở điểm nào?",
+   "a": [
+    "Giao rừng không thu tiền sử dụng rừng; cho thuê rừng phải trả tiền thuê",
+    "Giao rừng chỉ dành cho doanh nghiệp",
+    "Cho thuê rừng không cần theo Luật Lâm nghiệp",
+    "Giao rừng chỉ áp dụng với rừng đặc dụng"
+   ],
+   "gt": "SGK tr. 12.",
+   "d": 0
+  },
+  {
+   "q": "Trồng rừng mới, trồng lại rừng, chăm sóc và nuôi dưỡng rừng trồng thuộc hoạt động",
+   "a": [
+    "phát triển rừng",
+    "quản lí rừng",
+    "sử dụng rừng",
+    "thương mại lâm sản"
+   ],
+   "gt": "SGK tr. 13.",
+   "d": 0
+  },
+  {
+   "q": "Việc nên làm để hạn chế suy thoái tài nguyên rừng là",
+   "a": [
+    "xây dựng khu bảo tồn, vườn quốc gia để bảo vệ động, thực vật rừng quý hiếm",
+    "tăng cường khai thác rừng phục vụ phát triển kinh tế",
+    "trồng cây công nghiệp trên những diện tích rừng vừa bị chặt phá",
+    "mở rộng chăn thả gia súc trong rừng"
+   ],
+   "gt": "SGK tr. 16.",
+   "d": 0
+  },
+  {
+   "q": "Giao rừng cho tổ chức, hộ gia đình, cá nhân theo đúng pháp luật giúp hạn chế suy thoái rừng vì",
+   "a": [
+    "gắn quyền lợi với trách nhiệm của chủ rừng",
+    "chủ rừng được tự do chuyển mục đích sử dụng",
+    "Nhà nước không cần quản lí nữa",
+    "rừng được khai thác nhanh hơn"
+   ],
+   "gt": "SGK tr. 16.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Phân tích các nguyên nhân làm suy thoái rừng do con người gây ra. Học sinh cần làm gì để ngăn chặn nguy cơ suy thoái rừng? (SGK tr. 17)",
+  "Đề xuất giải pháp nhằm hạn chế việc phá rừng để trồng cây công nghiệp và cây đặc sản. (SGK tr. 17)",
+  "Tìm hiểu một vườn quốc gia hoặc khu bảo tồn ở đồng bằng sông Cửu Long và cho biết nơi đó bảo vệ những loài nào."
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "so": 17,
+ "ten": "Phương pháp bảo quản và chế biến thức ăn thuỷ sản",
+ "chuong": "Chương VII. Công nghệ thức ăn thuỷ sản",
+ "trang": [
+  85,
+  88
+ ],
+ "mo_dau": "Vì sao bao thức ăn phải xếp trên kệ, không đặt trực tiếp xuống nền? Thức ăn được chế biến như thế nào?",
+ "muc_tieu": [
+  "Mô tả được một số phương pháp bảo quản thức ăn thuỷ sản.",
+  "Mô tả được phương pháp chế biến thức ăn thủ công và công nghiệp.",
+  "Chế biến, bảo quản được một loại thức ăn thuỷ sản ở quy mô nhỏ."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Bảo quản thức ăn thuỷ sản",
+   "trang": "85–86",
+   "y": [],
+   "bang": {
+    "cot": [
+     "Loại thức ăn",
+     "Cách bảo quản"
+    ],
+    "dong": [
+     [
+      "Thức ăn hỗn hợp",
+      "Độ ẩm 10–12%; để nơi khô, mát, thông thoáng; xếp trên kệ cách nền; thời gian khoảng 2–3 tháng"
+     ],
+     [
+      "Chất bổ sung",
+      "Độ ẩm thấp (5–7%); bao gói kín, riêng từng loại; tránh ánh sáng trực tiếp; có thể giữ đến 2 năm"
+     ],
+     [
+      "Thức ăn tươi sống",
+      "Giữ lạnh 4–8 °C dùng trong vài ngày; cá tạp cấp đông giữ lâu hơn, rã đông trước khi dùng; thức ăn sống giữ trong bể"
+     ],
+     [
+      "Nguyên liệu",
+      "Bột cá… dễ hút ẩm, nhiễm mốc nên phải sấy khô, bọc kín; ngô, sắn giữ dạng hạt, miếng khô bền hơn dạng bột"
+     ]
+    ]
+   },
+   "de_nham": "Thức ăn để sát nền, sát tường dễ hút ẩm và nhiễm nấm mốc, kể cả khi bao còn nguyên.",
+   "hinh": "Hình 17.1–17.2"
+  },
+  {
+   "tieu_de": "II. Chế biến thức ăn thuỷ sản",
+   "trang": "86",
+   "y": [
+    "**Thủ công:** cắt, thái, xay, nghiền cho vừa cỡ miệng; làm đơn giản, dùng trong thời gian ngắn.",
+    "**Công nghiệp** gồm 5 bước: chọn nguyên liệu → sơ chế → phối trộn, bổ sung khoáng, phụ gia → trộn chất kết dính, ép viên → sấy khô, đóng gói, bảo quản.",
+    "Thức ăn viên nổi thường dùng cho cá; viên chìm thường dùng cho tôm."
+   ],
+   "hinh": "Hình 17.3–17.4"
+  },
+  {
+   "tieu_de": "III. Chế biến, bảo quản ở quy mô nhỏ",
+   "trang": "87–88",
+   "y": [
+    "Cho cá trắm cỏ: cắt cỏ, lá thành đoạn ngắn vừa cỡ miệng cá.",
+    "Cho lươn, ba ba: xay nhỏ cá tạp; phần chưa dùng giữ lạnh.",
+    "Luôn giữ vệ sinh dụng cụ và an toàn khi dùng dao, máy xay."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Thức ăn viên nổi",
+   "Viên thức ăn nổi trên mặt nước, thường dùng cho cá."
+  ],
+  [
+   "Thức ăn viên chìm",
+   "Viên thức ăn chìm xuống đáy, thường dùng cho tôm."
+  ],
+  [
+   "Chất kết dính",
+   "Chất giúp viên thức ăn bền, ít tan rã trong nước."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thức ăn hỗn hợp nên được bảo quản như thế nào?",
+   "a": [
+    "Nơi khô, mát, thông thoáng, xếp trên kệ cách nền",
+    "Đặt trực tiếp xuống nền để tiết kiệm chỗ",
+    "Phơi ngoài nắng hằng ngày",
+    "Ngâm trong nước sạch"
+   ],
+   "gt": "SGK tr. 85.",
+   "d": 0
+  },
+  {
+   "q": "Chất bổ sung cần được bảo quản",
+   "a": [
+    "trong bao gói kín, riêng từng loại, tránh ánh sáng trực tiếp",
+    "trộn chung tất cả các loại vào một thùng",
+    "ở nơi ẩm để không bị khô",
+    "ngoài trời"
+   ],
+   "gt": "SGK tr. 85.",
+   "d": 0
+  },
+  {
+   "q": "Cá tạp làm thức ăn tươi sống lấy từ tủ đông cần",
+   "a": [
+    "rã đông trước khi cho ăn",
+    "cho ăn ngay khi còn đông cứng",
+    "phơi khô rồi mới dùng",
+    "luộc chín kĩ"
+   ],
+   "gt": "SGK tr. 85.",
+   "d": 0
+  },
+  {
+   "q": "Bước cuối cùng của chế biến thức ăn công nghiệp là",
+   "a": [
+    "sấy khô, đóng gói, bảo quản",
+    "lựa chọn nguyên liệu",
+    "phối trộn nguyên liệu",
+    "sơ chế nguyên liệu"
+   ],
+   "gt": "SGK tr. 86.",
+   "d": 0
+  },
+  {
+   "q": "Chế biến thức ăn thủ công có đặc điểm",
+   "a": [
+    "đơn giản, thức ăn chỉ bảo quản được thời gian ngắn",
+    "cần dây chuyền ép viên hiện đại",
+    "sản xuất được số lượng rất lớn",
+    "bảo quản được nhiều năm"
+   ],
+   "gt": "SGK tr. 86.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Tại sao khi bảo quản thức ăn công nghiệp lại không xếp bao trực tiếp xuống nền? (SGK tr. 88)",
+  "Trình bày phương pháp chế biến thức ăn thủ công cho một loài thuỷ sản đang nuôi ở địa phương em. (SGK tr. 88)",
+  "So sánh chế biến thủ công và chế biến công nghiệp về quy mô, thiết bị, thời gian bảo quản."
+ ],
+ "dung_sai": [
+  {
+   "de": "Một hộ nuôi cá chuẩn bị kho chứa thức ăn công nghiệp và có các dự định sau:",
+   "y": [
+    [
+     "Xếp bao thức ăn trên kệ, cách nền kho.",
+     true,
+     "Tránh hút ẩm từ nền."
+    ],
+    [
+     "Để chung thức ăn hỗn hợp với cá tạp tươi cho tiện.",
+     false,
+     "Thức ăn tươi sống phải giữ lạnh, bảo quản riêng."
+    ],
+    [
+     "Chất bổ sung cần bao gói kín, tránh ánh sáng trực tiếp.",
+     true,
+     "SGK tr. 85."
+    ],
+    [
+     "Thức ăn hỗn hợp để được nhiều năm nên mua dự trữ thật nhiều.",
+     false,
+     "Thức ăn hỗn hợp chỉ nên bảo quản vài tháng."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "so": 11,
+ "ten": "Quản lí môi trường nuôi thuỷ sản",
+ "chuong": "Chương V. Môi trường nuôi thuỷ sản",
+ "trang": [
+  58,
+  61
+ ],
+ "mo_dau": "Vì sao phải quản lí môi trường nuôi thuỷ sản? Làm thế nào xác định một số chỉ tiêu cơ bản của nước nuôi?",
+ "muc_tieu": [
+  "Mô tả được các biện pháp quản lí môi trường nuôi thuỷ sản.",
+  "Xác định được một số chỉ tiêu cơ bản của nước nuôi thuỷ sản.",
+  "Có ý thức vận dụng kiến thức về quản lí môi trường nuôi vào thực tiễn."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Vai trò của quản lí môi trường nuôi",
+   "trang": "58",
+   "y": [
+    "Duy trì điều kiện sống ổn định, phù hợp cho thuỷ sản sinh trưởng, phát triển.",
+    "Ngăn ngừa phát sinh ô nhiễm trên diện rộng.",
+    "Giảm chi phí xử lí ô nhiễm.",
+    "Hạn chế tác động xấu đến sức khoẻ con người."
+   ],
+   "hinh": "Hình 11.2"
+  },
+  {
+   "tieu_de": "II. Các biện pháp quản lí",
+   "trang": "58–59",
+   "y": [],
+   "bang": {
+    "cot": [
+     "Thời điểm",
+     "Việc cần làm"
+    ],
+    "dong": [
+     [
+      "Trước khi nuôi",
+      "Kiểm tra, đánh giá, xử lí nguồn nước; chỉ thả khi nước đạt chất lượng; có hệ thống dự trữ nước"
+     ],
+     [
+      "Trong khi nuôi: thuỷ lí",
+      "Kiểm tra thường xuyên nhiệt độ, độ trong. Nóng: mái che, bổ sung nước. Lạnh: nâng nhiệt, chiếu đèn, sục khí"
+     ],
+     [
+      "Trong khi nuôi: thuỷ hoá",
+      "Định kì đo độ mặn, pH, oxygen hoà tan, NH₃. Cá nổi đầu: sục khí, quạt nước. Độ mặn cao: thay một phần nước, thêm nước ngọt"
+     ],
+     [
+      "Trong khi nuôi: thuỷ sinh",
+      "Kiểm tra tảo khi màu nước thay đổi. Mặt nước nổi váng, bọt li ti: thay một phần nước mặt, diệt tảo phù hợp, sục khí"
+     ],
+     [
+      "Trong khi nuôi: chất thải",
+      "Bổ sung chế phẩm vi sinh, enzyme; thu gom cơ học theo chu kì"
+     ],
+     [
+      "Sau khi nuôi",
+      "Xử lí nước thải trước khi đưa ra môi trường: bể lắng, lọc, hoá chất, chế phẩm sinh học"
+     ]
+    ]
+   },
+   "de_nham": "Cá nổi đầu nhiều là dấu hiệu thiếu oxygen hoà tan, không phải cá đói."
+  },
+  {
+   "tieu_de": "III. Xác định một số chỉ tiêu cơ bản của nước nuôi (thực hành)",
+   "trang": "60–61",
+   "y": [
+    "**Đo độ mặn, pH, oxygen hoà tan:** khởi động thiết bị; chuyển chế độ đo, cắm chìm điện cực vào mẫu nước; đợi 5–10 giây rồi đọc và ghi kết quả.",
+    "**Xác định sinh vật phù du:** đặt ít sợi bông lên lam kính, nhỏ một giọt nước mẫu, đậy lamen; quan sát dưới kính hiển vi ở các độ phóng đại; ghi chép, vẽ lại."
+   ],
+   "hinh": "Hình 11.4, 11.5"
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Chế phẩm vi sinh",
+   "Sản phẩm chứa vi sinh vật có lợi dùng để xử lí môi trường nuôi."
+  ],
+  [
+   "Cá nổi đầu",
+   "Cá bơi sát mặt nước để lấy oxygen khi nước thiếu oxygen."
+  ],
+  [
+   "Tảo nở hoa",
+   "Tảo phát triển quá mức làm đổi màu nước, nổi váng."
+  ],
+  [
+   "Điện cực đo",
+   "Bộ phận của thiết bị nhúng vào mẫu nước để đo."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Thấy cá nổi đầu nhiều trên mặt nước, việc nên làm trước tiên là",
+   "a": [
+    "bổ sung oxygen bằng sục khí, quạt nước",
+    "cho cá ăn thêm",
+    "bón thêm phân",
+    "tăng mật độ nuôi"
+   ],
+   "gt": "SGK tr. 59.",
+   "d": 0
+  },
+  {
+   "q": "Khi nhiệt độ nước ao tăng cao, có thể",
+   "a": [
+    "dùng mái che hoặc bổ sung nước",
+    "chiếu đèn",
+    "ngừng quạt nước",
+    "bón thêm vôi"
+   ],
+   "gt": "SGK tr. 59.",
+   "d": 0
+  },
+  {
+   "q": "Mặt nước nổi váng, xuất hiện bọt li ti, màu nước thay đổi là dấu hiệu",
+   "a": [
+    "mật độ tảo trong nước đang ở mức cao",
+    "nước thiếu tảo",
+    "độ mặn quá thấp",
+    "nước quá lạnh"
+   ],
+   "gt": "SGK tr. 59.",
+   "d": 0
+  },
+  {
+   "q": "Nước thải sau vụ nuôi cần",
+   "a": [
+    "được xử lí trước khi đưa ra môi trường",
+    "xả thẳng ra kênh",
+    "giữ lại dùng ngay cho vụ sau",
+    "bơm sang ao bên cạnh"
+   ],
+   "gt": "SGK tr. 59.",
+   "d": 0
+  },
+  {
+   "q": "Khi đo pH bằng thiết bị đo, sau khi cắm điện cực vào mẫu nước cần",
+   "a": [
+    "đợi 5–10 giây rồi đọc kết quả trên màn hình",
+    "đọc ngay lập tức",
+    "lắc mạnh thiết bị",
+    "tắt thiết bị rồi mới đọc"
+   ],
+   "gt": "Hình 11.4, SGK tr. 60.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Vì sao khi nuôi thuỷ sản trong ao, sau mỗi vụ phải thay nước? (SGK tr. 59)",
+  "Tìm hiểu việc quản lí môi trường nuôi một loài thuỷ sản phổ biến ở địa phương em. (SGK tr. 59)",
+  "Sau một trận mưa lớn, người nuôi nên kiểm tra những chỉ tiêu nào của nước ao? Giải thích."
+ ]
+}
