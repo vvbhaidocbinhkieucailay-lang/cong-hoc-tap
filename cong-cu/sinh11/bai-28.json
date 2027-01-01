@@ -1,0 +1,28 @@
+{
+ "so": 28, "ten": "Mối quan hệ giữa các quá trình sinh lí trong cơ thể sinh vật", "chuong": "Chương 5. Mối quan hệ giữa các quá trình sinh lí trong cơ thể sinh vật và một số ngành nghề liên quan đến sinh học cơ thể", "trang": [183, 184], "tiet": 1, "tuan": "34", "tiet_ppct": "67",
+ "mo_dau": "Các quá trình sinh lí trong cơ thể diễn ra như thế nào?",
+ "muc_tieu": ["Trình bày được mối quan hệ giữa các quá trình sinh lí trong cơ thể, từ đó chứng minh cơ thể là một hệ thống mở, tự điều chỉnh."],
+ "phan": [
+  {"tieu_de": "I. Ở cơ thể thực vật", "trang": "183", "hinh": "Hình 28.1",
+   "y": [
+    "Các quá trình: trao đổi nước, dinh dưỡng khoáng, quang hợp, hô hấp… Mỗi quá trình có chức năng riêng nhưng quan hệ mật thiết với nhau.",
+    "Rễ hấp thụ nước và chất khoáng → mạch gỗ vận chuyển lên lá → thoát hơi nước ở lá tạo lực hút → quang hợp dùng CO₂ và nước tạo carbohydrate, giải phóng O₂ → mạch rây đưa chất hữu cơ đến các bộ phận → hô hấp ở mọi cơ quan.",
+    "Một quá trình thay đổi thì ảnh hưởng đến quá trình khác. Ví dụ: hấp thụ nước và khoáng bị cản trở thì thiếu nguyên liệu cho quang hợp, hô hấp."]},
+  {"tieu_de": "II. Ở cơ thể động vật", "trang": "184", "hinh": "Hình 28.2",
+   "y": [
+    "Tiêu hoá, hô hấp, tuần hoàn, bài tiết… liên hệ chặt chẽ. Cơ thể chỉ tồn tại và phát triển bình thường khi các hoạt động này diễn ra nhịp nhàng.",
+    "Ví dụ: hệ tuần hoàn hoạt động bình thường thì đảm bảo lưu lượng máu lên hệ hô hấp, nhờ đó cơ thể lấy đủ O₂ và thải CO₂ hiệu quả.",
+    "Cơ thể thường xuyên trao đổi chất và năng lượng với môi trường nên là **hệ thống mở**; đồng thời có khả năng **tự điều chỉnh** trước thay đổi của môi trường."]}
+ ],
+ "thuat_ngu": [["Hệ thống mở", "Hệ thống thường xuyên trao đổi chất và năng lượng với môi trường."], ["Tự điều chỉnh", "Khả năng duy trì hoạt động sống ổn định khi môi trường thay đổi."]],
+ "tu_kiem_tra": [
+  {"q": "Cơ thể sinh vật là hệ thống mở vì", "a": ["thường xuyên trao đổi chất và năng lượng với môi trường", "có nhiều cơ quan", "có khả năng sinh sản", "được cấu tạo từ tế bào"], "d": 0, "gt": "SGK tr. 184."},
+  {"q": "Ở thực vật, động lực kéo nước và chất khoáng từ rễ lên lá chủ yếu do", "a": ["thoát hơi nước ở lá", "hô hấp ở rễ", "vận chuyển trong mạch rây", "quang hợp ở thân"], "d": 0, "gt": "Hình 28.1, SGK tr. 183."},
+  {"q": "Khi rễ cây hấp thụ nước kém kéo dài, quang hợp giảm vì", "a": ["thiếu nguyên liệu là nước và khí khổng đóng", "cây thừa O₂", "lá hấp thụ quá nhiều ánh sáng", "mạch rây ngừng hoạt động trước"], "d": 0, "gt": "Các quá trình sinh lí ảnh hưởng lẫn nhau (SGK tr. 183; liên hệ kiến thức học kì I)."},
+  {"q": "Chất dinh dưỡng sau khi được tiêu hoá đến được các tế bào là nhờ", "a": ["hệ tuần hoàn", "hệ bài tiết", "hệ hô hấp", "hệ thần kinh"], "d": 0, "gt": "Hình 28.2, SGK tr. 184."}
+ ],
+ "van_dung": [
+  "Hệ thống mở là gì? Vì sao nói cơ thể thực vật và động vật là hệ thống mở, tự điều chỉnh? (SGK tr. 184, câu 1)",
+  "Giải thích nhận định: cơ thể là một thể thống nhất. (SGK tr. 184, câu 2)"
+ ]
+}

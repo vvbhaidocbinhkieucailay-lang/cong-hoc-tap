@@ -1,0 +1,140 @@
+{
+ "so": 24,
+ "ten": "Khái quát về sinh sản ở sinh vật",
+ "chuong": "Chương 4. Sinh sản ở sinh vật",
+ "trang": [
+  156,
+  158
+ ],
+ "tiet": 1,
+ "tuan": "30",
+ "tiet_ppct": "59",
+ "mo_dau": "Các loài sinh vật có những hình thức sinh sản nào?",
+ "muc_tieu": [
+  "Phát biểu được khái niệm sinh sản, sinh sản vô tính, sinh sản hữu tính.",
+  "Nêu được các dấu hiệu đặc trưng của sinh sản ở sinh vật.",
+  "Trình bày được vai trò của sinh sản và phân biệt các hình thức sinh sản."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Khái niệm sinh sản",
+   "trang": "156",
+   "hinh": "Hình 24.1",
+   "y": [
+    "**Sinh sản** là quá trình tạo ra cơ thể mới, đảm bảo sự phát triển liên tục của loài.",
+    "**Sinh sản vô tính**: tạo cơ thể mới có đặc điểm giống cá thể ban đầu, không có sự đóng góp vật chất di truyền của cá thể khác. Ví dụ: lá cây thuốc bỏng mọc thành cây mới.",
+    "**Sinh sản hữu tính**: có sự kết hợp giao tử đực và giao tử cái tạo hợp tử; hợp tử phát triển thành cơ thể mới."
+   ]
+  },
+  {
+   "tieu_de": "II. Dấu hiệu đặc trưng của sinh sản",
+   "trang": "157",
+   "bang": {
+    "cot": [
+     "",
+     "Sinh sản vô tính",
+     "Sinh sản hữu tính"
+    ],
+    "dong": [
+     [
+      "Vật chất di truyền của con",
+      "Giống nhau và giống cơ thể mẹ",
+      "Tái tổ hợp từ hai nguồn nên có sự sai khác"
+     ],
+     [
+      "Cơ chế truyền đạt",
+      "Nguyên phân",
+      "Giảm phân, thụ tinh và nguyên phân"
+     ],
+     [
+      "Điều hoà",
+      "Chủ yếu bởi hệ thống kiểm soát chu kì tế bào",
+      "Bởi các hormone"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "III. Vai trò của sinh sản",
+   "trang": "157",
+   "y": [
+    "Cả hai hình thức đều tạo ra thế hệ con cháu, đảm bảo cho loài tồn tại và phát triển.",
+    "Sinh sản vô tính tạo nhanh nhiều cá thể mới khi môi trường ổn định, thuận lợi. Thân củ, thân rễ, thân hành giúp cây tồn tại qua điều kiện bất lợi.",
+    "Sinh sản hữu tính tạo ra các tổ hợp gene đa dạng, giúp sinh vật thích nghi khi môi trường thay đổi."
+   ]
+  },
+  {
+   "tieu_de": "IV. Các hình thức sinh sản",
+   "trang": "157–158",
+   "y": [
+    "Ở thực vật: vô tính (sinh sản sinh dưỡng; Bài 25 giới thiệu thêm sinh sản bằng bào tử) và hữu tính.",
+    "Ở động vật: vô tính (phân đôi, nảy chồi, phân mảnh, trinh sinh) và hữu tính (đẻ trứng, đẻ trứng thai, đẻ con).",
+    "Chi tiết từng hình thức học ở Bài 25 và Bài 27."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Sinh sản vô tính",
+   "Tạo cơ thể mới giống cơ thể ban đầu, không có sự kết hợp giao tử."
+  ],
+  [
+   "Sinh sản hữu tính",
+   "Có sự kết hợp giao tử đực và giao tử cái tạo hợp tử."
+  ],
+  [
+   "Hợp tử",
+   "Tế bào tạo thành khi giao tử đực kết hợp với giao tử cái."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Cơ chế truyền đạt vật chất di truyền trong sinh sản vô tính là",
+   "a": [
+    "nguyên phân",
+    "giảm phân",
+    "thụ tinh",
+    "giảm phân và thụ tinh"
+   ],
+   "d": 0,
+   "gt": "Bảng 24.1, SGK tr. 157."
+  },
+  {
+   "q": "Ưu thế của sinh sản hữu tính so với sinh sản vô tính là",
+   "a": [
+    "tạo ra các tổ hợp gene đa dạng, giúp thích nghi khi môi trường thay đổi",
+    "tạo ra số lượng lớn con trong thời gian ngắn",
+    "con giống hệt mẹ",
+    "không cần hai cá thể"
+   ],
+   "d": 0,
+   "gt": "SGK tr. 157."
+  },
+  {
+   "q": "Từ một lá cây thuốc bỏng mọc thành cây mới là ví dụ về",
+   "a": [
+    "sinh sản vô tính",
+    "sinh sản hữu tính",
+    "thụ phấn",
+    "trinh sinh"
+   ],
+   "d": 0,
+   "gt": "SGK tr. 156."
+  },
+  {
+   "q": "Sinh sản hữu tính được điều hoà chủ yếu bởi",
+   "a": [
+    "các hormone",
+    "hệ thống kiểm soát chu kì tế bào",
+    "ánh sáng",
+    "nhiệt độ"
+   ],
+   "d": 0,
+   "gt": "Bảng 24.1, SGK tr. 157."
+  }
+ ],
+ "van_dung": [
+  "Nêu ưu điểm và hạn chế của sinh sản vô tính, sinh sản hữu tính. (SGK tr. 158, câu 1)",
+  "Vì sao giống cây thụ phấn chéo như ngô thường bị phân hoá thành nhiều dòng qua một số thế hệ? (SGK tr. 158, câu 2)"
+ ]
+}

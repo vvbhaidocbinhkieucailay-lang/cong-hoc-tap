@@ -1,0 +1,74 @@
+{
+ "so": 20, "ten": "Sinh trưởng và phát triển ở thực vật", "chuong": "Chương 3. Sinh trưởng và phát triển ở sinh vật", "trang": [129, 140], "tiet": 4, "tuan": "23–25", "tiet_ppct": "46–49",
+ "mo_dau": "Thực vật có tuổi không? Khi nào thực vật ngừng sinh trưởng?",
+ "muc_tieu": [
+  "Nêu được đặc điểm sinh trưởng, phát triển ở thực vật và phân tích một số yếu tố môi trường ảnh hưởng.",
+  "Nêu được khái niệm, vai trò của mô phân sinh; phân biệt các loại mô phân sinh.",
+  "Trình bày được sinh trưởng sơ cấp và sinh trưởng thứ cấp.",
+  "Nêu được khái niệm, vai trò của hormone thực vật; phân biệt hormone kích thích và ức chế sinh trưởng.",
+  "Trình bày được tương quan hormone và một số ứng dụng.",
+  "Trình bày được quá trình phát triển ở thực vật có hoa và các nhân tố chi phối."
+ ],
+ "phan": [
+  {"tieu_de": "I. Đặc điểm và các yếu tố ngoại cảnh", "trang": "129–131", "hinh": "Hình 20.1 đến 20.4",
+   "y": [
+    "Sinh trưởng và phát triển xảy ra ở nơi có **mô phân sinh** (ngọn thân, đỉnh cành, chóp rễ…) và diễn ra suốt đời sống của cây. Đây là sinh trưởng **không giới hạn**."],
+   "bang": {"cot": ["Yếu tố", "Ảnh hưởng"], "dong": [
+    ["Nước", "Nguyên liệu của quang hợp, hô hấp; tham gia dãn dài tế bào. Ảnh hưởng đến chiều cao cây, sự nảy mầm, diện tích lá"],
+    ["Ánh sáng", "Nguồn năng lượng cho quang hợp; điều tiết tổng hợp hormone, phytochrome; tác động đến phát sinh hình thái, ra hoa, tỉ lệ nảy mầm"],
+    ["Nhiệt độ", "Mỗi loài thuận lợi trong một khoảng nhiệt độ. Đa số cây nhiệt đới 20–30 °C, cây ôn đới khoảng 15–20 °C"],
+    ["Chất khoáng", "Cấu tạo tế bào và điều tiết quá trình sinh lí. Thiếu calcium, quả cà chua bị thối ở đỉnh"]]}},
+  {"tieu_de": "II. Mô phân sinh, sinh trưởng sơ cấp và thứ cấp", "trang": "131–133", "hinh": "Hình 20.5, 20.6, 20.7",
+   "y": ["**Mô phân sinh** là nhóm tế bào chưa phân hoá, có khả năng phân chia tạo tế bào mới trong suốt đời sống của thực vật."],
+   "bang": {"cot": ["Loại mô phân sinh", "Vị trí", "Vai trò", "Có ở"], "dong": [
+    ["Đỉnh", "Ngọn cây, đỉnh cành, chóp rễ", "Tăng chiều cao cây, chiều dài cành và rễ", "Cây một lá mầm và hai lá mầm"],
+    ["Bên", "Thân và rễ (tầng sinh mạch, tầng sinh bần)", "Tăng đường kính thân", "Cây hai lá mầm"],
+    ["Lóng", "Các lóng thân", "Tăng chiều dài của lóng", "Cây một lá mầm"]]},
+   "y2": [
+    "**Sinh trưởng sơ cấp**: do mô phân sinh đỉnh và mô phân sinh lóng; làm tăng chiều cao cây và chiều dài rễ. Cây một lá mầm và cây hai lá mầm thân thảo chỉ có sinh trưởng sơ cấp.",
+    "**Sinh trưởng thứ cấp**: do mô phân sinh bên. Tầng sinh mạch tạo mạch gỗ thứ cấp ở phía trong và mạch rây thứ cấp ở phía ngoài; tầng sinh bần tạo lớp bần bảo vệ thân. Chỉ có ở thực vật hai lá mầm, rõ nhất ở cây thân gỗ lâu năm.",
+    "Sinh trưởng thứ cấp qua các năm tạo các **vòng gỗ** (vòng sinh trưởng); kích thước vòng gỗ thay đổi theo điều kiện môi trường."],
+   "de_nham": "Cây lúa, ngô bị cắt ngọn vẫn cao lên được vì có mô phân sinh lóng."},
+  {"tieu_de": "III. Hormone thực vật", "trang": "133–137", "hinh": "Hình 20.8 đến 20.11; Bảng 20.1",
+   "y": ["**Hormone thực vật** (phytohormone) là các chất hữu cơ có hoạt tính sinh học cao, được tổng hợp với lượng nhỏ ở những cơ quan, bộ phận nhất định, tham gia điều tiết các hoạt động sống của thực vật."],
+   "bang": {"cot": ["Hormone", "Nhóm", "Nơi tổng hợp chủ yếu", "Tác dụng chính"], "dong": [
+    ["Auxin (IAA)", "Kích thích", "Cơ quan đang sinh trưởng mạnh: chồi ngọn, lá non, phấn hoa, phôi hạt", "Kích thích phân bào và dãn dài tế bào; tạo ưu thế ngọn; kích thích rễ bên; điều chỉnh tính hướng; hạn chế rụng lá, rụng quả"],
+    ["Gibberellin", "Kích thích", "Quả non, lá non, đỉnh chồi, đỉnh rễ", "Tăng chiều dài thân và lóng; kích thích nảy mầm của củ, hạt; thúc đẩy hình thành hoa, sinh trưởng của quả"],
+    ["Cytokinin", "Kích thích", "Mô phân sinh đỉnh rễ; quả non, lá non", "Kích thích phân chia tế bào; cùng auxin điều khiển phân hoá chồi; làm chậm già hoá; giảm ưu thế ngọn"],
+    ["Abscisic acid (ABA)", "Ức chế", "Hầu hết các bộ phận; tích luỹ ở cơ quan già, sắp rụng, đang ngủ nghỉ", "Ức chế nảy mầm của hạt; thúc đẩy đóng khí khổng; kích thích hoá già; tăng khả năng chống chịu hạn, mặn"],
+    ["Ethylene", "Ức chế", "Nhiều ở giai đoạn già hoá và khi quả chín; hormone duy nhất ở thể khí", "Thúc đẩy chín quả; kích thích rụng lá, hoa, quả; kích thích ra hoa ở dứa, xoài, dưa chuột"]]},
+   "y2": [
+    "**Tương quan chung**: giữa nhóm kích thích và nhóm ức chế. Theo chu kì phát triển, tác động của hormone kích thích giảm dần, hormone ức chế tăng dần.",
+    "**Tương quan riêng**: giữa hai hay nhiều hormone cụ thể. Ví dụ theo Bảng 20.1: nảy mầm của hạt được gibberellin kích thích và abscisic acid ức chế; phát triển chồi bên bị auxin ức chế và được cytokinin kích thích.",
+    "Nguyên tắc dùng hormone ngoại sinh: đúng liều lượng, đúng nồng độ, đảm bảo tính đối kháng và sự phối hợp giữa các loại hormone. Thực vật không có enzyme phân giải hormone ngoại sinh nên phải tuân thủ tuyệt đối khuyến cáo với cây làm thức ăn."]},
+  {"tieu_de": "IV. Phát triển ở thực vật có hoa", "trang": "137–138", "hinh": "Hình 20.12",
+   "y": [
+    "Năm giai đoạn kế tiếp: hạt → non trẻ → trưởng thành → sinh sản → già. Sự xuất hiện của hoa đánh dấu chuyển sang giai đoạn sinh sản.",
+    "Nhân tố bên trong: yếu tố di truyền (độ tuổi ra hoa tuỳ loài) và tương quan hormone.",
+    "**Quang chu kì** là tương quan độ dài ngày và đêm. Thực vật đêm dài (ngày ngắn): cúc, thược dược, cà tím, đậu tương, mía. Thực vật đêm ngắn (ngày dài): thanh long, dâu tây, cà rốt, củ cải đường, hành. Thực vật trung tính: cà chua, lạc, hướng dương.",
+    "**Xuân hoá**: một số cây chỉ ra hoa sau một thời gian tiếp xúc nhiệt độ thấp (cà rốt, cải bắp).",
+    "Chất dinh dưỡng: đất giàu nitrogen thì cây kéo dài sinh trưởng sinh dưỡng và chậm ra hoa."]},
+  {"tieu_de": "V. Ứng dụng", "trang": "139",
+   "y": [
+    "Điều chỉnh trạng thái ngủ nghỉ của hạt, củ giống: dùng abscisic acid, ethylene để ức chế nảy mầm khi bảo quản; dùng gibberellin hoặc điều kiện nước, ánh sáng, nhiệt độ thích hợp để thúc đẩy nảy mầm.",
+    "Điều khiển ra hoa: thắp đèn ban đêm cho thanh long để ra hoa trái vụ; thắp đèn cho cúc vụ đông để cây ra hoa muộn vào dịp Tết (Bảng 20.3).",
+    "Xác định tuổi cây bằng cách đếm vòng gỗ trên mặt cắt thân."],
+   "ghi_chu": "Cần thầy rà soát: bảng ở đầu trang 137 của SGK ghi thanh long là “cây ngày ngắn”, còn trang 138 và Bảng 20.3 (trang 139) ghi thanh long là cây đêm ngắn (ngày dài). Trang này theo trang 138–139."}
+ ],
+ "thuat_ngu": [["Mô phân sinh", "Nhóm tế bào chưa phân hoá, có khả năng phân chia suốt đời sống của cây."], ["Sinh trưởng sơ cấp", "Tăng chiều dài thân, rễ do mô phân sinh đỉnh và lóng."], ["Sinh trưởng thứ cấp", "Tăng đường kính thân, rễ do mô phân sinh bên."], ["Hormone thực vật", "Chất hữu cơ lượng nhỏ, điều tiết hoạt động sống của cây."], ["Quang chu kì", "Tương quan độ dài ngày và đêm ảnh hưởng đến ra hoa."], ["Xuân hoá", "Ra hoa phụ thuộc vào thời gian tiếp xúc nhiệt độ thấp."]],
+ "tu_kiem_tra": [
+  {"q": "Loại mô phân sinh chỉ có ở cây một lá mầm là", "a": ["mô phân sinh lóng", "mô phân sinh đỉnh", "mô phân sinh bên", "tầng sinh mạch"], "d": 0, "gt": "SGK tr. 131."},
+  {"q": "Sinh trưởng thứ cấp làm tăng đường kính thân là kết quả hoạt động của", "a": ["mô phân sinh bên", "mô phân sinh đỉnh", "mô phân sinh lóng", "mô phân sinh đỉnh rễ"], "d": 0, "gt": "Mô phân sinh bên gồm tầng sinh mạch và tầng sinh bần (SGK tr. 132)."},
+  {"q": "Hormone thực vật duy nhất tồn tại ở thể khí là", "a": ["ethylene", "auxin", "cytokinin", "abscisic acid"], "d": 0, "gt": "SGK tr. 135."},
+  {"q": "Bấm ngọn cây làm chồi bên phát triển mạnh vì đã loại bỏ nguồn tạo ra", "a": ["auxin", "ethylene", "abscisic acid", "gibberellin"], "d": 0, "gt": "Auxin từ chồi ngọn tạo ưu thế ngọn, ức chế chồi bên (Hình 20.8, Bảng 20.1)."},
+  {"q": "Cặp hormone có tác động đối kháng trong sự nảy mầm của hạt là", "a": ["gibberellin và abscisic acid", "auxin và cytokinin", "auxin và gibberellin", "ethylene và abscisic acid"], "d": 0, "gt": "Bảng 20.1, SGK tr. 136."},
+  {"q": "Hormone nào thường được dùng để thúc quả chín?", "a": ["Ethylene", "Cytokinin", "Auxin", "Gibberellin"], "d": 0, "gt": "SGK tr. 135."},
+  {"q": "Hiện tượng cây chỉ ra hoa sau khi trải qua một thời gian nhiệt độ thấp gọi là", "a": ["xuân hoá", "quang chu kì", "ưu thế ngọn", "ngủ nghỉ"], "d": 0, "gt": "SGK tr. 138."},
+  {"q": "Đếm vòng gỗ trên mặt cắt ngang thân cây gỗ giúp xác định", "a": ["tuổi của cây", "chiều cao của cây", "số lá của cây", "loại hormone trong cây"], "d": 0, "gt": "SGK tr. 139."}
+ ],
+ "van_dung": [
+  "Nhà Lan trồng mùng tơi, rau đay và rau bí. Hãy giới thiệu một biện pháp tăng số nhánh và giải thích. (SGK tr. 140, câu 2)",
+  "Lập bảng phân biệt sinh trưởng sơ cấp và sinh trưởng thứ cấp. (SGK tr. 140, câu 3)",
+  "Có thể dùng vòng gỗ để tìm hiểu khí hậu nơi cây sống không? Giải thích. (SGK tr. 140, câu 4)"
+ ]
+}

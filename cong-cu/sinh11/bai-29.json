@@ -1,0 +1,24 @@
+{
+ "so": 29, "ten": "Một số ngành nghề liên quan đến sinh học cơ thể", "chuong": "Chương 5. Mối quan hệ giữa các quá trình sinh lí trong cơ thể sinh vật và một số ngành nghề liên quan đến sinh học cơ thể", "trang": [185, 186], "tiet": 1, "tuan": "34", "tiet_ppct": "68",
+ "mo_dau": "Sinh học cơ thể liên quan đến những ngành nghề nào trong đời sống?",
+ "muc_tieu": ["Nêu được một số ngành nghề liên quan đến sinh học cơ thể và triển vọng của các ngành nghề đó trong tương lai."],
+ "phan": [
+  {"tieu_de": "Các nhóm ngành nghề", "trang": "185–186",
+   "bang": {"cot": ["Nhóm ngành", "Hiểu biết sinh học cơ thể được dùng để", "Triển vọng"], "dong": [
+    ["Y học – Dược học", "Chẩn đoán, điều trị bệnh, điều chế thuốc, nâng cao sức khoẻ; y học thể thao; pháp y", "Công nghệ tế bào gốc, thuốc hướng đích cấp độ nano, cơ quan nhân tạo"],
+    ["Nuôi trồng thuỷ sản", "Cải tạo giống, cải thiện thức ăn và nước nuôi, kiểm soát dịch bệnh", "Ngành quan trọng của nước ta; tiếp tục áp dụng kĩ thuật tiên tiến"],
+    ["Trồng trọt, chăn nuôi, thú y", "Chọn giống; bón phân, tưới nước; thụ tinh nhân tạo, cấy truyền phôi; vaccine", "Nuôi cấy mô, thuốc bảo vệ thực vật sinh học, nhà kính và trang trại điều khiển tự động"],
+    ["Lâm nghiệp", "Chọn loài cây trồng rừng, cây đô thị; bảo vệ rừng và động vật quý hiếm", "Nhân nhanh giống cây lâm nghiệp, dược liệu quý bằng nuôi cấy mô; chế phẩm sinh học phòng trừ côn trùng"]]},
+   "y": ["Gợi ý tự tìm hiểu: chọn một nghề em quan tâm, ghi ra công việc chính, kiến thức Sinh học 11 cần dùng và nơi đào tạo."]}
+ ],
+ "thuat_ngu": [["Phỏng sinh học", "Chế tạo cơ quan nhân tạo mô phỏng cơ quan sống (tim, thận, da…)."], ["Công nghệ tế bào", "Dùng tế bào gốc tạo mô, cơ quan thay thế."]],
+ "tu_kiem_tra": [
+  {"q": "Dùng tế bào gốc để tạo mô, cơ quan thay thế thuộc lĩnh vực", "a": ["công nghệ tế bào trong Y học", "lâm nghiệp", "nuôi trồng thuỷ sản", "pháp y"], "d": 0, "gt": "SGK tr. 185."},
+  {"q": "Cấy truyền phôi và thụ tinh nhân tạo là ứng dụng chủ yếu trong ngành", "a": ["chăn nuôi", "lâm nghiệp", "dược học", "trồng trọt"], "d": 0, "gt": "SGK tr. 186."},
+  {"q": "Công nghệ nuôi cấy mô tế bào thực vật giúp ngành lâm nghiệp", "a": ["nhân nhanh giống cây lâm nghiệp và dược liệu quý", "điều chế vaccine cho vật nuôi", "chế tạo cơ quan nhân tạo", "kiểm soát dịch bệnh thuỷ sản"], "d": 0, "gt": "SGK tr. 186."}
+ ],
+ "van_dung": [
+  "Vì sao hiểu biết về sinh học cơ thể cần thiết cho việc chọn ngành nghề? (SGK tr. 186, câu 1)",
+  "Em quan tâm ngành nghề nào liên quan đến sinh học cơ thể? Triển vọng của ngành đó ra sao? (SGK tr. 186, câu 2)"
+ ]
+}

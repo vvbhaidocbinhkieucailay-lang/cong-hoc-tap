@@ -1,0 +1,62 @@
+{
+ "so": 22, "ten": "Sinh trưởng và phát triển ở động vật", "chuong": "Chương 3. Sinh trưởng và phát triển ở sinh vật", "trang": [145, 152], "tiet": 5, "tuan": "27–29", "tiet_ppct": "53–57",
+ "mo_dau": "Quá trình một tế bào hợp tử phát triển thành một cơ thể hoàn chỉnh diễn ra như thế nào?",
+ "muc_tieu": [
+  "Nêu được đặc điểm và các giai đoạn chính của sinh trưởng, phát triển ở động vật và ở người.",
+  "Phân biệt được phát triển không qua biến thái và qua biến thái; phân tích ý nghĩa của biến thái hoàn toàn.",
+  "Nêu được ảnh hưởng của các yếu tố bên trong, bên ngoài và vai trò của một số hormone.",
+  "Phân tích được đặc điểm tuổi dậy thì và cách bảo vệ sức khoẻ, chăm sóc bản thân.",
+  "Vận dụng hiểu biết về sinh trưởng, phát triển ở động vật vào thực tiễn."
+ ],
+ "phan": [
+  {"tieu_de": "I. Đặc điểm và các giai đoạn sinh trưởng, phát triển", "trang": "145–146", "hinh": "Hình 22.1",
+   "y": [
+    "Tốc độ sinh trưởng và phát triển của cơ thể **không đều theo thời gian**; các phần khác nhau của cơ thể có tốc độ không giống nhau. Ví dụ ở người: đầu thai nhi 2–3 tháng dài gần bằng 1/2 cơ thể, lúc mới sinh bằng 1/4, đến 16 tuổi còn 1/7.",
+    "Các cơ quan của phôi thai phát triển theo thời gian khác nhau; thời gian đạt kích thước tối đa khác nhau ở các loài.",
+    "Động vật đẻ trứng: **giai đoạn phôi** và **giai đoạn hậu phôi**. Thú và người: giai đoạn phôi thai và giai đoạn sau sinh.",
+    "Giai đoạn phôi gồm: phân cắt, phôi nang, phôi vị, tạo cơ quan. Ở người: 8 tuần đầu là giai đoạn phôi, từ tuần thứ chín đến khi sinh là giai đoạn thai.",
+    "**Biến thái** là sự thay đổi về hình thái và cấu tạo của động vật sau khi sinh ra hoặc nở từ trứng ra."]},
+  {"tieu_de": "II. Các hình thức phát triển", "trang": "146–148", "hinh": "Hình 22.2, 22.3",
+   "bang": {"cot": ["Hình thức", "Đặc điểm con non", "Ví dụ"], "dong": [
+    ["Không qua biến thái", "Con non có cấu tạo giống con trưởng thành", "Người; đa số động vật có xương sống"],
+    ["Biến thái hoàn toàn", "Ấu trùng có hình thái, cấu tạo rất khác con trưởng thành; qua giai đoạn trung gian (nhộng ở bướm)", "Bướm, ruồi; lưỡng cư (ếch)"],
+    ["Biến thái không hoàn toàn", "Ấu trùng chưa hoàn thiện, qua nhiều lần lột xác thành con trưởng thành; khác biệt giữa các lần lột xác rất nhỏ", "Châu chấu, cào cào, gián, ve sầu, tôm, cua"]]},
+   "y": ["Ý nghĩa của biến thái hoàn toàn ở bướm: sâu ăn lá (có enzyme tiêu hoá protein, lipid, carbohydrate), bướm trưởng thành hút mật hoa (chỉ có sucrase). Giai đoạn nhộng giúp vượt qua điều kiện bất lợi như lạnh giá, thiếu thức ăn."]},
+  {"tieu_de": "III. Các yếu tố ảnh hưởng", "trang": "148–150", "hinh": "Hình 22.4",
+   "y": ["**Di truyền** quyết định tốc độ lớn và giới hạn lớn của mỗi loài, mỗi giống."],
+   "bang": {"cot": ["Hormone", "Vai trò với sinh trưởng và phát triển"], "dong": [
+    ["Hormone sinh trưởng (GH)", "Kích thích phân chia và tăng kích thước tế bào qua tăng tổng hợp protein; kích thích xương dài và to ra"],
+    ["Thyroxine", "Kích thích, duy trì chuyển hoá ở tế bào; kích thích phát triển và hoạt động của hệ thần kinh"],
+    ["Estrogen", "Phát triển hệ sinh dục thời kì phôi thai; sinh trưởng, phát triển mạnh ở tuổi dậy thì của nữ; chuyển calcium vào xương"],
+    ["Testosterone", "Phát triển hệ sinh dục thời kì phôi thai; sinh trưởng, phát triển mạnh ở tuổi dậy thì của nam; phát triển cơ bắp; chuyển calcium vào xương"],
+    ["Ecdysone và juvenile (ở bướm)", "Phối hợp gây lột xác ở sâu và biến sâu, nhộng thành bướm"]]},
+   "y2": [
+    "**Thức ăn** là yếu tố ảnh hưởng mạnh nhất. Thiếu vitamin D gây còi xương, chậm lớn ở trẻ.",
+    "**Nhiệt độ**: cá rô phi lớn tốt ở khoảng 30–35 °C; xuống 16–18 °C thì ngừng lớn và ngừng đẻ.",
+    "**Ánh sáng**: giúp động vật thu nhiệt, giảm phân giải chất hữu cơ khi trời rét; tia tử ngoại biến tiền vitamin D thành vitamin D, cần cho chuyển hoá calcium tạo xương."]},
+  {"tieu_de": "IV. Tuổi dậy thì", "trang": "150–151",
+   "y": [
+    "Dậy thì thường kéo dài khoảng 5 năm; nữ dậy thì sớm hơn nam. Tuổi trung bình bắt đầu: nữ 11 tuổi (khoảng 8–13), nam 12 tuổi (khoảng 9–14).",
+    "Nguyên nhân chủ yếu: tăng testosterone ở nam và tăng estrogen ở nữ. Cơ thể thay đổi rõ về thể chất và tâm sinh lí.",
+    "Thách thức: nguy cơ mắc bệnh lây truyền qua quan hệ tình dục, mang thai ngoài ý muốn, tệ nạn xã hội. Cần chủ động tìm hiểu kiến thức, giữ vệ sinh cơ thể, ăn uống và vận động hợp lí, trao đổi với người lớn đáng tin cậy khi có băn khoăn."]},
+  {"tieu_de": "V. Ứng dụng trong thực tiễn", "trang": "151",
+   "y": [
+    "Xây dựng chế độ ăn phù hợp từng giai đoạn của vật nuôi; chọn và cải tạo giống; cải tạo chuồng nuôi, vệ sinh, tiêm vaccine.",
+    "Diệt động vật gây hại ở giai đoạn dễ tổn thương nhất: thả ong mắt đỏ diệt sâu đục thân; thả cá diệt bọ gậy."]}
+ ],
+ "thuat_ngu": [["Giai đoạn phôi", "Từ hợp tử đến khi nở hoặc sinh ra."], ["Giai đoạn hậu phôi", "Từ con non đến con trưởng thành."], ["Biến thái", "Thay đổi hình thái, cấu tạo sau khi nở hoặc sinh ra."], ["Hormone sinh trưởng (GH)", "Hormone kích thích phân chia tế bào và phát triển xương."], ["Dậy thì", "Giai đoạn chuyển từ thiếu niên sang thanh niên."]],
+ "tu_kiem_tra": [
+  {"q": "Kiểu phát triển của châu chấu là", "a": ["qua biến thái không hoàn toàn", "qua biến thái hoàn toàn", "không qua biến thái", "trinh sinh"], "d": 0, "gt": "Ấu trùng châu chấu lột xác 4–5 lần rồi thành con trưởng thành (SGK tr. 148)."},
+  {"q": "Loài nào sau đây phát triển qua biến thái hoàn toàn?", "a": ["Bướm", "Châu chấu", "Gián", "Người"], "d": 0, "gt": "Sâu bướm → nhộng → bướm (SGK tr. 147)."},
+  {"q": "Ở người, giai đoạn thai được tính từ", "a": ["tuần thứ chín đến khi sinh", "lúc thụ tinh đến tuần thứ tám", "tháng thứ sáu đến khi sinh", "lúc sinh ra đến 1 tuổi"], "d": 0, "gt": "Hai tháng đầu là giai đoạn phôi (SGK tr. 146)."},
+  {"q": "Hormone kích thích xương dài ra và to ra là", "a": ["hormone sinh trưởng (GH)", "thyroxine", "ecdysone", "juvenile"], "d": 0, "gt": "Hình 22.4, SGK tr. 149."},
+  {"q": "Yếu tố bên ngoài ảnh hưởng mạnh nhất đến sinh trưởng và phát triển của động vật là", "a": ["thức ăn", "ánh sáng", "nhiệt độ", "độ ẩm"], "d": 0, "gt": "SGK tr. 149."},
+  {"q": "Trẻ được tắm nắng hợp lí sẽ hạn chế còi xương vì tia tử ngoại giúp", "a": ["biến tiền vitamin D thành vitamin D", "tăng tiết hormone sinh trưởng", "tăng tiết thyroxine", "phân giải calcium ở xương"], "d": 0, "gt": "SGK tr. 150."},
+  {"q": "Dậy thì ở nam chủ yếu do tăng hormone nào?", "a": ["Testosterone", "Estrogen", "Thyroxine", "Ecdysone"], "d": 0, "gt": "SGK tr. 150."}
+ ],
+ "van_dung": [
+  "Vì sao sâu bướm và châu chấu phá hoại cây xanh rất mạnh? (SGK tr. 152, câu 1)",
+  "Vì sao không nên lạm dụng hormone trong chăn nuôi? (SGK tr. 152, câu 2)",
+  "Giải thích hiện tượng gà trống con bị cắt bỏ tinh hoàn lớn nhanh nhưng mào nhỏ, không biết gáy. (SGK tr. 152, câu 3)"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "so": 25, "ten": "Sinh sản ở thực vật", "chuong": "Chương 4. Sinh sản ở sinh vật", "trang": [159, 166], "tiet": 3, "tuan": "30–31", "tiet_ppct": "60–62",
+ "mo_dau": "Các loài thực vật có những chiến lược sinh sản như thế nào để thích nghi với các điều kiện sống khác nhau?",
+ "muc_tieu": [
+  "Trình bày được sinh sản sinh dưỡng và nhận biết sinh sản bằng bào tử ở một số thực vật.",
+  "Trình bày được các phương pháp nhân giống vô tính và ứng dụng.",
+  "So sánh được sinh sản hữu tính với sinh sản vô tính ở thực vật.",
+  "Trình bày được sinh sản hữu tính ở thực vật có hoa: cấu tạo hoa, hình thành hạt phấn, túi phôi, thụ phấn, thụ tinh, hình thành hạt và quả."
+ ],
+ "phan": [
+  {"tieu_de": "I. Sinh sản vô tính", "trang": "159–161", "hinh": "Hình 25.1 đến 25.6",
+   "y": [
+    "**Sinh sản sinh dưỡng**: cây con được tạo ra từ bộ phận sinh dưỡng của cây mẹ (củ, thân, rễ, lá). Ví dụ: thân củ khoai tây, thân rễ gừng, thân hành, lá thuốc bỏng, thân bò rau má.",
+    "Cây con có bộ gene giống cây mẹ, giữ được kiểu gene thích nghi; có lợi thế khi môi trường ổn định, ít biến đổi.",
+    "**Sinh sản bằng bào tử**: cơ thể mới phát triển từ bào tử đơn bội (n) hình thành trong túi bào tử; là một giai đoạn trong vòng đời của rêu, dương xỉ."],
+   "bang": {"cot": ["Phương pháp nhân giống", "Cách làm", "Ưu điểm", "Hạn chế / ghi chú"], "dong": [
+    ["Giâm cành", "Dùng đoạn cành bánh tẻ để tạo cây hoàn chỉnh (hoa hồng, mía, sắn)", "Nhiều cây con đồng đều trong thời gian ngắn", "Cành lấy từ cây mẹ lâu năm thì cây giống nhanh già cỗi"],
+    ["Chiết cành", "Khoanh vỏ cành bánh tẻ trên cây mẹ để thúc đẩy ra rễ (nhãn, vải, ổi, bưởi, cam)", "Tỉ lệ sống cao, cây thấp, tán gọn, sinh trưởng nhanh", "Hệ số nhân giống không cao, tuổi thọ cây giống thấp"],
+    ["Ghép", "Ghép cành hoặc mắt của cây này lên gốc cây khác cùng loài hoặc gần gũi (hồng trên gốc tầm xuân; cam, chanh trên gốc bưởi)", "Tổ hợp đặc tính tốt của cành ghép và gốc ghép", "Gốc ghép ít ảnh hưởng đến đặc điểm của cành, mắt ghép"],
+    ["Nhân giống in vitro", "Nuôi cấy mô, tế bào: chọn vật liệu → khử trùng → tạo chồi → ra rễ, tạo cây hoàn chỉnh → trồng ở vườn ươm", "Hệ số nhân giống cao, làm quanh năm, cây sạch bệnh", "Cần phòng thí nghiệm và kĩ thuật nuôi cấy"]]}},
+  {"tieu_de": "II.1. Cấu tạo chung của hoa", "trang": "162", "hinh": "Hình 25.7, 25.8",
+   "y": [
+    "Hoa là chồi sinh sản. Bộ phận bất thụ: lá đài (bảo vệ chồi hoa) và cánh hoa (thu hút côn trùng).",
+    "Bộ phận sinh sản: **nhị** (chỉ nhị mang bao phấn, nơi sinh hạt phấn) và **nhuỵ** (núm nhuỵ, vòi nhuỵ, bầu nhuỵ chứa noãn).",
+    "Hoa lưỡng tính có cả nhị và nhuỵ (chanh, bưởi). Hoa đơn tính chỉ có nhị hoặc chỉ có nhuỵ (bí ngô, dưa chuột)."]},
+  {"tieu_de": "II.2. Quá trình sinh sản hữu tính ở thực vật có hoa", "trang": "163–165", "hinh": "Hình 25.9, 25.10, 25.11",
+   "y": [
+    "Ba giai đoạn: (1) hình thành hạt phấn và túi phôi; (2) thụ phấn và thụ tinh; (3) hình thành hạt và quả.",
+    "**Hạt phấn**: tế bào mẹ tiểu bào tử (2n) giảm phân → 4 bào tử đơn bội (n) → mỗi bào tử nguyên phân thành một hạt phấn có nhân tế bào ống phấn và nhân sinh sản.",
+    "**Túi phôi**: tế bào mẹ đại bào tử (2n) giảm phân → 4 đại bào tử, 3 tiêu biến → đại bào tử còn lại nguyên phân 3 lần → túi phôi gồm 1 tế bào trứng, 2 nhân cực, 3 tế bào đối cực, 2 tế bào kèm.",
+    "**Thụ phấn**: hạt phấn phát tán và rơi trên núm nhuỵ phù hợp, nhờ côn trùng, chim, dơi hoặc gió, nước. Tự thụ phấn: trong một hoa hoặc giữa các hoa cùng cây. Thụ phấn chéo: giữa hoa của hai cây khác nhau.",
+    "**Thụ tinh kép**: ống phấn đưa hai tinh tử vào túi phôi. Một tinh tử + trứng → hợp tử (2n). Tinh tử còn lại + tế bào chứa hai nhân cực → nhân tam bội (3n), phát triển thành nội nhũ.",
+    "**Hạt** phát triển từ noãn đã thụ tinh: hợp tử → phôi (lá mầm, thân mầm, rễ mầm); nhân tam bội → nội nhũ. Hạt có nội nhũ: ngô, lúa. Hạt không có nội nhũ: đậu đen, bí ngô, lạc.",
+    "**Quả** do bầu nhuỵ phát triển thành, có vai trò bảo vệ và phát tán hạt. Quả chín được điều khiển bởi ethylene."],
+   "de_nham": "Thụ phấn khác thụ tinh. Thụ phấn là hạt phấn đến núm nhuỵ; thụ tinh là giao tử đực kết hợp với giao tử cái. Thụ tinh kép chỉ có ở thực vật hạt kín (thực vật có hoa)."}
+ ],
+ "thuat_ngu": [["Sinh sản sinh dưỡng", "Cây con mọc từ cơ quan sinh dưỡng của cây mẹ."], ["Thụ phấn", "Hạt phấn phát tán và rơi trên núm nhuỵ."], ["Thụ tinh kép", "Hai tinh tử cùng tham gia thụ tinh, tạo hợp tử 2n và nhân tam bội 3n."], ["Nội nhũ", "Khối tế bào giàu dinh dưỡng nuôi phôi, phát triển từ nhân tam bội."], ["Nhân giống in vitro", "Nhân giống bằng nuôi cấy mô, tế bào thực vật."]],
+ "tu_kiem_tra": [
+  {"q": "Khoai tây sinh sản sinh dưỡng bằng", "a": ["thân củ", "thân rễ", "lá", "thân bò"], "d": 0, "gt": "Hình 25.1, SGK tr. 159."},
+  {"q": "Phương pháp nhân giống cho hệ số nhân giống cao và cây giống sạch bệnh là", "a": ["nhân giống in vitro", "chiết cành", "giâm cành", "ghép mắt"], "d": 0, "gt": "SGK tr. 161."},
+  {"q": "Trong thụ tinh kép, nội nhũ (3n) được hình thành do", "a": ["một tinh tử kết hợp với tế bào chứa hai nhân cực", "một tinh tử kết hợp với tế bào trứng", "hai tinh tử kết hợp với nhau", "tế bào trứng kết hợp với tế bào kèm"], "d": 0, "gt": "SGK tr. 164."},
+  {"q": "Túi phôi hoàn chỉnh của thực vật có hoa gồm bao nhiêu nhân đơn bội?", "a": ["8", "4", "2", "3"], "d": 0, "gt": "Đại bào tử sống sót nguyên phân 3 lần (Hình 25.9b, SGK tr. 163)."},
+  {"q": "Sau thụ tinh, bộ phận phát triển thành quả là", "a": ["bầu nhuỵ", "noãn", "núm nhuỵ", "bao phấn"], "d": 0, "gt": "Noãn phát triển thành hạt, bầu nhuỵ phát triển thành quả (SGK tr. 165)."},
+  {"q": "Hạt của cây nào sau đây không có nội nhũ?", "a": ["Đậu đen", "Ngô", "Lúa", "Lúa mì"], "d": 0, "gt": "Ở cây hai lá mầm, chất dinh dưỡng chuyển vào lá mầm (SGK tr. 165)."},
+  {"q": "Thụ phấn chéo là hiện tượng hạt phấn", "a": ["của cây này rơi trên núm nhuỵ của hoa cây khác cùng loài", "rơi trên núm nhuỵ của chính hoa đó", "rơi trên núm nhuỵ của hoa khác cùng cây", "nảy mầm trong bao phấn"], "d": 0, "gt": "SGK tr. 164."}
+ ],
+ "van_dung": [
+  "So sánh sinh sản vô tính với sinh sản hữu tính ở thực vật. (SGK tr. 166, câu 1)",
+  "Bác Minh có cây bưởi quả rất ngon và muốn trồng thêm vài cây. Em gợi ý phương pháp nhân giống nào? Vì sao? (SGK tr. 166, câu 3)"
+ ]
+}

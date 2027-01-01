@@ -1,0 +1,83 @@
+{
+ "so": 17, "ten": "Cảm ứng ở động vật", "chuong": "Chương 2. Cảm ứng ở sinh vật", "trang": [100, 114], "tiet": 5, "tuan": "19–21", "tiet_ppct": "37–41",
+ "mo_dau": "Mỗi giây cơ thể nhận rất nhiều kích thích từ môi trường. Làm cách nào chúng ta phản ứng kịp thời với chúng?",
+ "muc_tieu": [
+  "Trình bày được các hình thức cảm ứng ở các nhóm động vật; phân biệt hệ thần kinh ống với hệ thần kinh lưới và chuỗi hạch.",
+  "Nêu được cấu tạo, chức năng của neuron; mô tả cấu tạo synapse và quá trình truyền tin qua synapse.",
+  "Nêu được khái niệm phản xạ, phân tích được một cung phản xạ và đáp ứng của cơ xương trong cung phản xạ.",
+  "Nêu được các dạng thụ thể cảm giác, vai trò của vị giác, khứu giác, xúc giác; phân tích cơ chế thu nhận kích thích ở mắt và tai.",
+  "Phân biệt phản xạ không điều kiện với phản xạ có điều kiện; trình bày điều kiện và cơ chế hình thành phản xạ có điều kiện.",
+  "Nêu được một số bệnh do tổn thương hệ thần kinh, giải thích cơ chế giảm đau của thuốc và đề xuất biện pháp bảo vệ hệ thần kinh."
+ ],
+ "phan": [
+  {"tieu_de": "I. Các hình thức cảm ứng ở động vật", "trang": "100–101", "hinh": "Hình 17.1, 17.2, 17.3",
+   "y": ["Động vật chưa có tổ chức thần kinh (thân lỗ, bọt biển) phản ứng rất chậm. Động vật có hệ thần kinh phản ứng nhanh và đa dạng theo nguyên tắc **phản xạ**."],
+   "bang": {"cot": ["Dạng hệ thần kinh", "Gặp ở", "Cấu tạo", "Kiểu phản ứng"], "dong": [
+     ["Lưới", "Động vật đối xứng toả tròn, ví dụ ngành Ruột khoang (thuỷ tức)", "Tế bào thần kinh rải rác khắp cơ thể, nối thành mạng lưới", "Toàn bộ cơ thể phản ứng (thuỷ tức co cả người)"],
+     ["Chuỗi hạch", "Giun dẹp, Giun tròn, Chân khớp…", "Các hạch thần kinh nối với nhau thành chuỗi; mỗi hạch điều khiển một vùng cơ thể. Ở Chân khớp, hạch đầu (hạch não) phát triển mạnh", "Có thể phản ứng cục bộ tại vùng bị kích thích"],
+     ["Ống", "Cá, Lưỡng cư, Bò sát, Chim, Thú", "Số lượng rất lớn tế bào thần kinh tập trung thành ống ở phía lưng; gồm thần kinh trung ương (não bộ, tuỷ sống) và thần kinh ngoại biên (hạch, dây thần kinh não và tuỷ)", "Theo nguyên tắc phản xạ: thụ thể → dây cảm giác → tuỷ sống, não → dây vận động → cơ, tuyến"]]}},
+  {"tieu_de": "II. Tế bào thần kinh (neuron)", "trang": "102–103", "hinh": "Hình 17.4 đến 17.7",
+   "y": [
+    "Neuron là đơn vị cấu tạo và chức năng của hệ thần kinh. Hầu hết neuron gồm **thân**, **sợi nhánh** (nhận thông tin, đưa về thân) và **sợi trục** (truyền xung thần kinh đến tế bào khác; đầu tận cùng phình thành chuỳ synapse).",
+    "Nhiều sợi trục có **bao myelin** cách điện; các đoạn không có bao myelin gọi là **eo Ranvier**.",
+    "Chức năng: tiếp nhận kích thích, tạo ra xung thần kinh và truyền xung thần kinh đến neuron khác hoặc tế bào khác.",
+    "**Điện thế nghỉ**: chênh lệch điện thế hai bên màng khi tế bào không bị kích thích; phía trong màng tích điện âm so với phía ngoài tích điện dương.",
+    "**Điện thế hoạt động** xuất hiện khi neuron bị kích thích, gồm các giai đoạn khử cực, đảo cực và tái phân cực. Điện thế hoạt động còn gọi là xung thần kinh.",
+    "Lan truyền: trên sợi **không có bao myelin**, xung lan liên tiếp từ vùng này sang vùng kế tiếp. Trên sợi **có bao myelin**, xung “nhảy cóc” từ eo Ranvier này sang eo Ranvier kế tiếp nên nhanh hơn.",
+    "Ở người: sợi vận động có bao myelin khoảng 120 m/s; sợi giao cảm không có bao myelin khoảng 3–5 m/s."]},
+  {"tieu_de": "III. Synapse", "trang": "103–105", "hinh": "Hình 17.8, 17.9, 17.10",
+   "y": [
+    "Synapse là diện tiếp xúc giữa tế bào thần kinh với tế bào thần kinh, hoặc giữa tế bào thần kinh với tế bào khác (cơ, tuyến).",
+    "Có synapse hoá học và synapse điện; synapse hoá học phổ biến ở động vật. Cấu tạo synapse hoá học: chuỳ synapse có các túi chứa chất trung gian hoá học, màng trước, khe synapse, màng sau có thụ thể.",
+    "Chất chuyển giao thần kinh ở động vật có vú: acetylcholine, noradrenaline, dopamine, serotonin…",
+    "Truyền tin qua synapse thần kinh – cơ xương gồm 3 bước: (1) xung thần kinh đến làm Ca²⁺ đi vào chuỳ synapse; (2) Ca²⁺ làm túi chứa acetylcholine gắn vào màng trước, vỡ ra và giải phóng acetylcholine vào khe synapse; (3) acetylcholine gắn vào thụ thể ở màng sau, mở kênh Na⁺, làm xuất hiện điện thế hoạt động lan truyền tiếp.",
+    "Sau đó enzyme acetylcholinesterase ở màng sau phân huỷ acetylcholine thành acetate và choline; choline quay lại chuỳ synapse để tổng hợp lại acetylcholine."],
+   "de_nham": "Tin chỉ truyền một chiều từ màng trước sang màng sau, vì túi chứa chất trung gian chỉ có ở chuỳ synapse và thụ thể chỉ có ở màng sau."},
+  {"tieu_de": "IV. Phản xạ", "trang": "105–112", "hinh": "Hình 17.11 đến 17.17; Bảng 17.1, 17.2, 17.3",
+   "y": [
+    "**Phản xạ** là phản ứng của cơ thể trả lời kích thích từ môi trường trong hoặc ngoài, thông qua hệ thần kinh. Phản xạ thực hiện qua **cung phản xạ**.",
+    "Cung phản xạ điển hình có 5 bộ phận: bộ phận tiếp nhận kích thích (thụ thể cảm giác) → đường dẫn truyền hướng tâm (dây thần kinh cảm giác) → bộ phận trung ương (tuỷ sống, não bộ) → đường dẫn truyền li tâm (dây thần kinh vận động) → bộ phận đáp ứng (cơ hoặc tuyến). Một bộ phận bất kì bị tổn thương thì phản xạ không thực hiện được.",
+    "Ví dụ: chạm tay vào gai nhọn → thụ thể đau ở da → tuỷ sống → cơ tay co, tay rụt lại. Một số neuron trung gian đưa tin lên não, gây ra cảm giác đau.",
+    "**Thụ thể cảm giác** tiếp nhận và chuyển năng lượng của kích thích thành điện thế thụ thể, khởi phát điện thế hoạt động truyền về trung ương. Các dạng: thụ thể cơ học, hoá học, điện từ, nhiệt và thụ thể đau.",
+    "**Vị giác** giúp chọn thức ăn và tăng hoạt động tiêu hoá. **Khứu giác** giúp tìm thức ăn, tránh kẻ thù, tìm bạn tình, định hướng đường đi, nhận ra con non. **Xúc giác** giúp tránh trượt ngã, giữ vật chính xác.",
+    "**Thị giác**: ánh sáng đi qua giác mạc, thuỷ dịch, thuỷ tinh thể, dịch kính đến màng lưới; tế bào que và tế bào nón phản ứng với ánh sáng → tế bào lưỡng cực → tế bào hạch → dây thần kinh thị giác → vùng thị giác ở thuỳ chẩm của vỏ não.",
+    "**Thính giác**: sóng âm → ống tai → màng nhĩ → chuỗi xương tai giữa → màng cửa sổ bầu dục → sóng áp lực trong ốc tai → tế bào có lông hưng phấn → xung thần kinh về thuỳ thái dương của vỏ não.",
+    "**Giữ thăng bằng** nhờ cơ quan tiền đình ở tai trong (nang cầu, nang bầu dục và ba ống bán khuyên). Xung thần kinh truyền về hành não và tiểu não."],
+   "bang": {"cot": ["Đặc điểm", "Phản xạ không điều kiện", "Phản xạ có điều kiện"], "dong": [
+     ["Nguồn gốc", "Di truyền, sinh ra đã có", "Hình thành trong đời sống cá thể, không di truyền"],
+     ["Tính chất", "Rất bền vững", "Dễ mất nếu không được củng cố"],
+     ["Tác nhân kích thích", "Thích ứng với thụ thể cảm giác", "Bất kì đối với thụ thể cảm giác"],
+     ["Số lượng", "Có giới hạn", "Không giới hạn"],
+     ["Trung ương", "Tuỷ sống, thân não", "Có sự tham gia của vỏ não"]]},
+   "y2": [
+    "Điều kiện hình thành phản xạ có điều kiện theo Pavlov: dựa trên một phản xạ không điều kiện (hoặc phản xạ có điều kiện đã vững chắc); kết hợp nhiều lần kích thích có điều kiện với kích thích không điều kiện; kích thích có điều kiện tác động trước hoặc đồng thời với kích thích không điều kiện.",
+    "Theo Skinner: hành động lặp đi lặp lại kèm theo thưởng hoặc phạt.",
+    "Cơ chế: khi bị kích thích nhiều lần, liên hệ giữa các neuron thay đổi (thêm chuỳ synapse, tăng nhánh nhỏ của sợi nhánh, thay đổi thụ thể ở màng sau) nên thông tin qua synapse dễ dàng hơn."]},
+  {"tieu_de": "V. Một số bệnh do tổn thương hệ thần kinh và cơ chế giảm đau", "trang": "112–113",
+   "y": [
+    "Tổn thương thần kinh ngoại biên: mất cảm giác hoặc mất khả năng vận động ở vùng tương ứng. Ví dụ tổn thương dây thần kinh thị giác dẫn đến mất khả năng nhìn.",
+    "Tổn thương thần kinh trung ương (xuất huyết não, virus…): hậu quả tuỳ mức độ và vùng não bị tổn thương, có thể liệt tay, liệt chân, liệt nửa người.",
+    "Thuốc tác động lên thần kinh trung ương (morphin, codein): ức chế giải phóng chất chuyển giao thần kinh ở não nên giảm cảm giác đau; gây nghiện và lệ thuộc thuốc nếu dùng kéo dài.",
+    "Thuốc gây tê tác động lên thần kinh ngoại biên (procaine, novocaine): làm giảm tính thấm của màng với Na⁺, chặn xung thần kinh mang thông tin đau truyền về đồi thị và vỏ não."]},
+  {"tieu_de": "VI. Bảo vệ hệ thần kinh đối với chất kích thích", "trang": "113",
+   "y": [
+    "Hệ thần kinh dễ bị tổn thương khi mất ngủ, căng thẳng kéo dài, ăn uống không khoa học, lạm dụng thuốc lá, rượu bia, ma tuý.",
+    "Heroin, cocaine… kích thích rất mạnh lên hệ thần kinh; sau một số lần dùng sẽ gây nghiện và lệ thuộc, dẫn đến rối loạn cảm giác, giảm trí nhớ, không làm chủ được bản thân."]}
+ ],
+ "thuat_ngu": [["Neuron", "Tế bào thần kinh, đơn vị cấu tạo và chức năng của hệ thần kinh."], ["Synapse", "Diện tiếp xúc giữa neuron với neuron hoặc với tế bào khác."], ["Điện thế nghỉ", "Chênh lệch điện thế hai bên màng khi tế bào không bị kích thích."], ["Điện thế hoạt động", "Biến đổi điện thế khi neuron bị kích thích; còn gọi là xung thần kinh."], ["Cung phản xạ", "Con đường xung thần kinh đi từ thụ thể đến bộ phận đáp ứng."], ["Thụ thể cảm giác", "Cấu trúc tiếp nhận kích thích đặc hiệu và chuyển thành tín hiệu thần kinh."]],
+ "tu_kiem_tra": [
+  {"q": "Kích thích nhẹ vào một điểm trên cơ thể thuỷ tức thì cả cơ thể co lại. Nguyên nhân là", "a": ["thuỷ tức có hệ thần kinh dạng lưới", "thuỷ tức có hạch não phát triển", "thuỷ tức chưa có tế bào thần kinh", "thuỷ tức có tuỷ sống"], "d": 0, "gt": "Ở hệ thần kinh lưới, các tế bào thần kinh nối thành mạng nên khi bị kích thích toàn bộ cơ thể phản ứng (SGK tr. 100–101)."},
+  {"q": "Xung thần kinh lan truyền trên sợi có bao myelin nhanh hơn sợi không có bao myelin vì", "a": ["xung nhảy cóc từ eo Ranvier này sang eo Ranvier kế tiếp", "bao myelin dẫn điện tốt", "sợi có bao myelin không cần khử cực", "sợi có bao myelin ngắn hơn"], "d": 0, "gt": "Bao myelin cách điện; khử cực, đảo cực, tái phân cực chỉ xảy ra ở các eo Ranvier (SGK tr. 103)."},
+  {"q": "Trong truyền tin qua synapse thần kinh – cơ xương, ion đi vào chuỳ synapse làm túi chứa acetylcholine vỡ ra là", "a": ["Ca²⁺", "Na⁺", "K⁺", "Cl⁻"], "d": 0, "gt": "Xung thần kinh đến làm Ca²⁺ đi vào chuỳ synapse; Na⁺ đi vào ở màng sau (Hình 17.10, SGK tr. 105)."},
+  {"q": "Thứ tự đúng của các bộ phận trong một cung phản xạ là", "a": ["thụ thể → dây cảm giác → trung ương → dây vận động → cơ hoặc tuyến", "thụ thể → dây vận động → trung ương → dây cảm giác → cơ hoặc tuyến", "trung ương → thụ thể → dây cảm giác → cơ hoặc tuyến", "cơ hoặc tuyến → dây cảm giác → trung ương → thụ thể"], "d": 0, "gt": "Cung phản xạ điển hình gồm 5 bộ phận theo thứ tự này (SGK tr. 105–106)."},
+  {"q": "Dừng xe khi thấy đèn giao thông chuyển sang màu đỏ là", "a": ["phản xạ có điều kiện", "phản xạ không điều kiện", "bản năng", "phản xạ sinh dưỡng"], "d": 0, "gt": "Phản xạ này hình thành trong đời sống cá thể qua học tập, có sự tham gia của vỏ não (Bảng 17.3, SGK tr. 110)."},
+  {"q": "Đặc điểm nào sau đây là của phản xạ không điều kiện?", "a": ["Rất bền vững, sinh ra đã có", "Dễ mất nếu không được củng cố", "Số lượng không giới hạn", "Luôn cần sự tham gia của vỏ não"], "d": 0, "gt": "Xem Bảng 17.3, SGK tr. 110."},
+  {"q": "Thuốc gây tê như procaine làm giảm đau vì", "a": ["giảm tính thấm của màng neuron với Na⁺ nên xung thần kinh mang tin đau không lan truyền được", "phân huỷ acetylcholine ở khe synapse", "làm tăng số thụ thể đau ở da", "kích thích vỏ não tiết dopamine"], "d": 0, "gt": "SGK tr. 113, mục cơ chế giảm đau của thuốc giảm đau."},
+  {"q": "Cơ quan giúp cơ thể giữ thăng bằng nằm ở", "a": ["tai trong (cơ quan tiền đình)", "tai giữa (chuỗi xương tai)", "màng nhĩ", "thuỳ chẩm của vỏ não"], "d": 0, "gt": "Cơ quan tiền đình gồm nang cầu, nang bầu dục và ba ống bán khuyên (SGK tr. 109)."}
+ ],
+ "van_dung": [
+  "Độc tố tetrodotoxin trong cá nóc làm đóng kênh Na⁺ trên sợi thần kinh. Vì sao ăn phải cá nóc có thể tử vong? (SGK tr. 114, câu 1)",
+  "Độc tố botulinum ngăn giải phóng acetylcholine ở synapse thần kinh – cơ xương. Hậu quả với cơ thể là gì? (SGK tr. 114, câu 2)",
+  "Em sẽ làm gì để bảo vệ hệ thần kinh của mình trong mùa thi?"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "so": 18, "ten": "Tập tính ở động vật", "chuong": "Chương 2. Cảm ứng ở sinh vật", "trang": [115, 124], "tiet": 3, "tuan": "21–22", "tiet_ppct": "42–44",
+ "mo_dau": "Trong tự nhiên, động vật thể hiện rất nhiều hành vi khác nhau. Các hành vi đó đem lại lợi ích gì cho chúng?",
+ "muc_tieu": [
+  "Nêu được khái niệm tập tính, phân tích vai trò của tập tính và lấy ví dụ về các dạng tập tính.",
+  "Phân biệt được tập tính bẩm sinh và tập tính học được.",
+  "Lấy được ví dụ chứng minh pheromone là tín hiệu hoá học giữa các cá thể cùng loài.",
+  "Nêu được một số hình thức học tập ở động vật; giải thích cơ chế học tập ở người.",
+  "Trình bày được một số ứng dụng của tập tính trong đời sống và sản xuất."
+ ],
+ "phan": [
+  {"tieu_de": "I. Khái niệm và vai trò của tập tính", "trang": "115–116", "hinh": "Hình 18.1",
+   "y": [
+    "**Tập tính** là những hành động của động vật trả lời kích thích từ môi trường trong và ngoài, đảm bảo cho động vật tồn tại và phát triển.",
+    "Kích thích bên trong: ví dụ tín hiệu đói gây ra hành động tìm thức ăn. Kích thích bên ngoài: ví dụ tiếng động, mùi của kẻ săn mồi làm con mồi lẩn trốn.",
+    "Vai trò: tăng khả năng sinh tồn (hươu, nai chạy trốn hổ); đảm bảo thành công sinh sản (hươu đực giao đấu vào mùa sinh sản); góp phần cân bằng nội môi (thằn lằn ra chỗ nắng khi cơ thể bị lạnh)."]},
+  {"tieu_de": "II. Tập tính bẩm sinh và tập tính học được", "trang": "116–117", "hinh": "Hình 18.2",
+   "bang": {"cot": ["", "Tập tính bẩm sinh", "Tập tính học được"], "dong": [
+     ["Nguồn gốc", "Sinh ra đã có, di truyền từ bố mẹ, đặc trưng cho loài", "Hình thành trong quá trình sống của cá thể qua học tập và rút kinh nghiệm, không di truyền"],
+     ["Tính chất", "Thường bền vững, rất khó thay đổi", "Có thể thay đổi khi môi trường thay đổi"],
+     ["Ví dụ", "Nhện giăng tơ ngay lần đầu mà không cần dạy; hải âu non mổ vào chấm đỏ trên mỏ mẹ để đòi ăn", "Động vật vốn không sợ người, sau khi bị săn bắt thì thấy người là chạy trốn"]]},
+   "y": [
+    "**Bản năng** là tập tính bẩm sinh gồm một chuỗi hành động có trình tự đã được gene quy định sẵn. **Kích thích dấu hiệu** là kích thích đơn giản kích hoạt tập tính bẩm sinh.",
+    "Tập tính học được dựa trên sự hình thành các liên kết thần kinh mới giữa các neuron trong não bộ."],
+   "de_nham": "Nhiều tập tính có cả nguồn gốc bẩm sinh và học được. Ví dụ tập tính làm tổ của chim vừa bẩm sinh vừa học từ đồng loại."},
+  {"tieu_de": "III. Một số dạng tập tính phổ biến", "trang": "117–118", "hinh": "Hình 18.3 đến 18.6",
+   "bang": {"cot": ["Dạng tập tính", "Nội dung", "Ví dụ trong SGK"], "dong": [
+     ["Kiếm ăn", "Quan trọng hàng đầu với sự sinh tồn. Lợi ích là chất dinh dưỡng; bất lợi là tốn năng lượng và có nguy cơ bị ăn thịt", "Thỏ rừng rời nơi ẩn nấp tìm lá, củ, quả và luôn cảnh giác"],
+     ["Bảo vệ lãnh thổ", "Kiểm soát một khu vực sống để bảo vệ nguồn thức ăn, nơi ở và sinh sản", "Chim đực hót báo khu vực đã có chủ và xua đuổi chim lạ"],
+     ["Sinh sản", "Hầu hết mang tính bản năng: tìm bạn tình, làm tổ, ấp trứng, chăm sóc và bảo vệ con non", "Chim chăm sóc con non"],
+     ["Di cư", "Di chuyển một phần hoặc cả quần thể đến một vùng xác định, một chiều hoặc hai chiều. Nguyên nhân chủ yếu: khan hiếm thức ăn, thời tiết khắc nghiệt", "Ngỗng trời di cư; bồ câu định hướng nhờ từ trường Trái Đất"],
+     ["Xã hội", "Sống theo bầy đàn; gồm tập tính thứ bậc, hợp tác, vị tha…", "Chó sói, chim hồng hạc, ong, kiến"]]}},
+  {"tieu_de": "IV. Pheromone", "trang": "118–119", "hinh": "Hình 18.7",
+   "y": [
+    "**Pheromone** là chất hoá học do động vật sản sinh và giải phóng vào môi trường, gây ra các đáp ứng khác nhau ở các cá thể **cùng loài**.",
+    "Chỉ cá thể cùng loài mới có thụ thể tiếp nhận tương ứng, nên pheromone là tín hiệu hoá học giao tiếp đặc trưng cho loài.",
+    "Liên quan đến sinh sản: bướm tằm cái tiết pheromone từ tuyến ở cuối bụng; bướm tằm đực nhận bằng thụ thể trên anten, có thể từ xa tới vài km xuôi chiều gió.",
+    "Không liên quan đến sinh sản: cá trê bị thương tiết chất cảnh báo từ da, các con cá trê khác hoảng sợ và tập trung gần đáy bể."]},
+  {"tieu_de": "V. Một số hình thức học tập ở động vật", "trang": "119–120", "hinh": "Hình 18.8",
+   "bang": {"cot": ["Hình thức", "Đặc điểm", "Ví dụ trong SGK"], "dong": [
+     ["Quen nhờn", "Đơn giản nhất. Động vật không đáp ứng với kích thích lặp lại nhiều lần nếu kích thích không kèm nguy hiểm", "Rùa không rụt đầu nữa sau nhiều lần bị thả đá bên cạnh"],
+     ["In vết", "Học nhanh trong một giai đoạn then chốt rất ngắn", "Vịt, chim non đi theo vật chuyển động nhìn thấy đầu tiên"],
+     ["Nhận biết không gian, bản đồ nhận thức", "Hình thành trí nhớ về đặc điểm không gian, liên hệ các vị trí mốc với nhau", "Ghi nhớ vị trí tổ, nơi có thức ăn"],
+     ["Học liên hệ: điều kiện hoá đáp ứng", "Liên kết một kích thích bất kì với một tập tính do kích thích đặc trưng gây ra", "Thí nghiệm của Pavlov: chó tiết nước bọt khi nghe tiếng máy gõ nhịp"],
+     ["Học liên hệ: điều kiện hoá hành động", "Liên kết một hành vi với phần thưởng hoặc hình phạt; gồm cả kiểu “thử và sai”", "Thí nghiệm của Skinner: động vật nhấn bàn đạp để có thức ăn"],
+     ["Học xã hội", "Quan sát và bắt chước hành vi của động vật khác", "Tinh tinh con học đập vỡ quả cọ dầu bằng hai hòn đá"],
+     ["Nhận thức và giải quyết vấn đề", "Phức tạp nhất; nhận biết và xử lí thông tin để vượt trở ngại", "Tinh tinh xếp chồng hộp để lấy chuối treo trên cao"]]}},
+  {"tieu_de": "VI. Cơ chế học tập ở người", "trang": "121",
+   "y": [
+    "Học tập là quá trình đạt được sự hiểu biết, kiến thức, kĩ năng, giá trị, thái độ và hành vi.",
+    "Hai giai đoạn: tiếp nhận và xử lí thông tin; tăng cường và củng cố (tập trung ghi nhớ, sắp xếp thông tin theo trật tự để dùng khi cần).",
+    "Cơ sở thần kinh: học tập làm tăng cường liên kết thần kinh trong vỏ não, làm thay đổi cấu tạo và hoạt động ở synapse, gây hoạt hoá gene và tổng hợp protein."]},
+  {"tieu_de": "VII. Ứng dụng", "trang": "121",
+   "y": [
+    "Giải trí: dạy khỉ, cá heo biểu diễn xiếc (cần đối xử nhân đạo với động vật).",
+    "An ninh, quốc phòng: dùng chó nghiệp vụ phát hiện ma tuý, bắt kẻ gian.",
+    "Nông nghiệp: huấn luyện trâu bò về chuồng khi nghe tiếng kẻng; đặt bù nhìn đuổi chim, chuột; dùng thiên địch (ong mắt đỏ); tạo cá thể đực bất thụ; dùng pheromone nhân tạo làm chất dẫn dụ để bắt côn trùng hại cây ăn quả."],
+   "ghi_chu": "Mục VIII (Quan sát và mô tả tập tính, SGK tr. 122) là hoạt động thực hành, không đưa vào trang tự học này."}
+ ],
+ "thuat_ngu": [["Tập tính", "Hành động của động vật trả lời kích thích, giúp tồn tại và phát triển."], ["Bản năng", "Tập tính bẩm sinh gồm chuỗi hành động có trình tự do gene quy định."], ["Pheromone", "Chất hoá học giải phóng ra môi trường, gây đáp ứng ở cá thể cùng loài."], ["In vết", "Học nhanh trong giai đoạn then chốt đầu đời."], ["Quen nhờn", "Không còn đáp ứng với kích thích vô hại lặp lại nhiều lần."]],
+ "tu_kiem_tra": [
+  {"q": "Nhện giăng được tấm lưới hoàn chỉnh ngay lần đầu tiên mà không cần học. Đây là", "a": ["tập tính bẩm sinh", "tập tính học được", "học xã hội", "quen nhờn"], "d": 0, "gt": "Tập tính giăng tơ của nhện là bản năng, sinh ra đã có (SGK tr. 116)."},
+  {"q": "Thả hòn đá nhỏ cạnh rùa nhiều lần, rùa không rụt đầu vào mai nữa. Đây là hình thức học tập", "a": ["quen nhờn", "in vết", "điều kiện hoá đáp ứng", "học xã hội"], "d": 0, "gt": "Động vật phớt lờ kích thích lặp lại nhiều lần nếu không kèm nguy hiểm (SGK tr. 119)."},
+  {"q": "Vịt con mới nở đi theo vật chuyển động đầu tiên mà chúng nhìn thấy. Đây là", "a": ["in vết", "quen nhờn", "điều kiện hoá hành động", "giải quyết vấn đề"], "d": 0, "gt": "In vết diễn ra trong giai đoạn then chốt rất ngắn sau khi nở (SGK tr. 119–120)."},
+  {"q": "Phát biểu nào đúng về pheromone?", "a": ["Gây đáp ứng ở các cá thể cùng loài", "Là hormone tác động trong cơ thể tiết ra nó", "Gây đáp ứng như nhau ở mọi loài động vật", "Chỉ liên quan đến sinh sản"], "d": 0, "gt": "Chỉ cá thể cùng loài mới có thụ thể tương ứng; pheromone còn gây tập tính không liên quan đến sinh sản như cảnh báo ở cá trê (SGK tr. 118–119)."},
+  {"q": "Chuột học được cách nhấn bàn đạp để có thức ăn trong thí nghiệm của Skinner. Đây là", "a": ["điều kiện hoá hành động", "điều kiện hoá đáp ứng", "in vết", "quen nhờn"], "d": 0, "gt": "Động vật liên kết một hành vi với phần thưởng (SGK tr. 120)."},
+  {"q": "Tinh tinh xếp chồng các hộp để lấy quả chuối treo trên cao là ví dụ về", "a": ["nhận thức và giải quyết vấn đề", "học xã hội", "bản năng", "điều kiện hoá đáp ứng"], "d": 0, "gt": "Đây là dạng học tập phức tạp nhất (SGK tr. 120)."},
+  {"q": "Ứng dụng nào sau đây dựa trên pheromone?", "a": ["Dùng chất dẫn dụ giới tính để bắt côn trùng hại cây ăn quả", "Đặt bù nhìn trong ruộng lúa", "Huấn luyện trâu bò về chuồng khi nghe tiếng kẻng", "Dạy cá heo biểu diễn xiếc"], "d": 0, "gt": "SGK tr. 121, mục ứng dụng trong nông nghiệp."}
+ ],
+ "van_dung": [
+  "Chó sủa khi gặp người lạ và không sủa khi gặp người quen. Đây là hình thức học tập nào? (SGK tr. 123, câu 2)",
+  "Vì sao khi ấp nhân tạo sếu quý hiếm, người ta không cho sếu non nhìn thấy người? (SGK tr. 123, câu 3)",
+  "Dựa vào cơ chế học tập ở người, em hãy đề xuất hai cách ôn bài hiệu quả hơn."
+ ]
+}
