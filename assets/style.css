@@ -1,0 +1,68 @@
+:root{
+  --nen:#f4f8f5; --mat:#ffffff; --chu:#14302a; --chu-nhat:#4c6760; --vien:#d8e5de;
+  --la:#0d7a4c; --la-dam:#09603b; --la-nhat:#e1f3e8;
+  --duong:#0b5fae; --duong-nhat:#e3effb;
+  --bo:14px; --rong:1040px;
+  --f:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--f);font-size:16px;line-height:1.6;color:var(--chu);background:var(--nen)}
+a{color:var(--duong)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--duong);outline-offset:3px;border-radius:6px}
+.khung{max-width:var(--rong);margin:0 auto;padding:0 20px}
+.bo-qua{position:absolute;left:-999px}
+.bo-qua:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9;border-radius:8px}
+
+.dau{background:var(--mat);border-bottom:1px solid var(--vien)}
+.dau .khung{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.ten-cong{font-weight:700;color:var(--la-dam);text-decoration:none;font-size:1.05rem;letter-spacing:-.01em}
+.ten-cong span{color:var(--duong)}
+.dau nav{display:flex;gap:4px;flex-wrap:wrap}
+.dau nav a{font-size:.9rem;font-weight:500;color:var(--chu);text-decoration:none;padding:8px 12px;border-radius:999px}
+.dau nav a:hover{background:var(--la-nhat)}
+.dau nav a[aria-current=page]{background:var(--la-nhat);color:var(--la-dam);font-weight:600}
+
+.mo-dau{background:linear-gradient(120deg,#0b6a44 0%,#0c6f6f 48%,#0b5fae 100%);color:#fff;position:relative;overflow:hidden}
+.mo-dau .khung{display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:center;padding-top:56px;padding-bottom:56px}
+.mo-dau h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.18;margin:0 0 14px;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
+.mo-dau p{margin:0;max-width:52ch;color:#e4f4ee;font-size:1.02rem}
+.mo-dau .truong{font-size:.88rem;font-weight:600;color:#c9f0dc;margin:0 0 12px}
+.mo-dau svg{width:100%;max-width:300px;height:auto;justify-self:end;display:block}
+
+main{padding:40px 0 56px}
+h2{font-size:1.3rem;margin:0 0 6px;letter-spacing:-.01em}
+.ghi{color:var(--chu-nhat);margin:0 0 18px;font-size:.95rem}
+section+section{margin-top:40px}
+
+.luoi{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);list-style:none;padding:0;margin:0}
+.luoi.bon{grid-template-columns:repeat(2,1fr)}
+.the{display:flex;align-items:center;gap:16px;background:var(--mat);border:1px solid var(--vien);border-radius:var(--bo);padding:18px;text-decoration:none;color:inherit;min-height:88px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.the:hover{border-color:var(--la);box-shadow:0 6px 18px rgba(13,90,70,.10);transform:translateY(-1px)}
+.so{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:1.25rem;background:var(--la-nhat);color:var(--la-dam)}
+.the.khac .so{background:var(--duong-nhat);color:var(--duong);font-size:.8rem;letter-spacing:.02em}
+.the b{display:block;font-size:1.05rem;font-weight:600}
+.the small{display:block;color:var(--chu-nhat);font-size:.88rem;line-height:1.45}
+.the .mui{margin-left:auto;color:var(--chu-nhat);font-size:1.2rem;flex:none}
+
+.tieu-de-trang{background:var(--mat);border-bottom:1px solid var(--vien);padding:28px 0}
+.tieu-de-trang a{font-size:.9rem;text-decoration:none;font-weight:500}
+.tieu-de-trang h1{margin:8px 0 4px;font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:-.02em;line-height:1.2}
+.tieu-de-trang p{margin:0;color:var(--chu-nhat)}
+
+.ds{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ds .the{align-items:flex-start}
+.nhan{display:inline-block;font-size:.75rem;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--duong-nhat);color:var(--duong);margin-bottom:6px}
+.trong{background:var(--mat);border:1px dashed #b9cfc4;border-radius:var(--bo);padding:28px 22px;color:var(--chu-nhat)}
+.trong b{color:var(--chu);display:block;margin-bottom:4px}
+
+.chan{border-top:1px solid var(--vien);background:var(--mat);padding:22px 0;font-size:.88rem;color:var(--chu-nhat)}
+.chan p{margin:2px 0}
+
+@media (max-width:820px){
+  .mo-dau .khung{grid-template-columns:1fr;padding-top:36px;padding-bottom:36px}
+  .mo-dau svg{display:none}
+  .luoi,.luoi.bon{grid-template-columns:1fr}
+  .dau nav a{padding:8px 10px}
+}
+@media (prefers-reduced-motion:reduce){.the{transition:none}.the:hover{transform:none}}
