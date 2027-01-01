@@ -82,3 +82,6 @@ body.tc{background:#0c2a1e;margin:0}
 @media (max-width:640px){.tc-dau .tc-ten{flex-basis:100%;order:-1;white-space:normal}.tc-chan span{display:none}.tc-chan button{padding:0 16px}}
 /* Bảng tối đa 3 cột vừa màn hình điện thoại, không cần cuộn ngang; bảng rộng hơn vẫn cuộn trong khung .bang */
 .hsg-dl .bang table:not(:has(th:nth-child(4))){min-width:0}
+/* Điện thoại: trạng thái bài xuống dòng riêng để tên bài không bị bó hẹp */
+@media(max-width:560px){.hsg-bai-ds .the-hl{flex-wrap:wrap;gap:4px 12px}.hsg-bai-ds .the-hl>span:first-child{flex:1 1 100%}}
+.khoi .hsg-bai-ds{padding-left:0}
