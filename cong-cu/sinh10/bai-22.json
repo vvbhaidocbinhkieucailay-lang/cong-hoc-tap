@@ -1,0 +1,181 @@
+{
+ "so": 22,
+ "ten": "Vai trò và ứng dụng của vi sinh vật",
+ "chuong": "Chương 6. Sinh học vi sinh vật",
+ "trang": [
+  131,
+  137
+ ],
+ "tiet": 3,
+ "lich": [
+  "10A14, 10A17: tuần 28–29 (tiết 56–58)",
+  "10A10: tuần 27–28 (tiết 81–83)"
+ ],
+ "mo_dau": "Vi sinh vật có vai trò rất quan trọng với con người và tự nhiên. Hãy kể vài ví dụ trong đời sống hằng ngày.",
+ "muc_tieu": [
+  "Phân tích được vai trò của vi sinh vật trong đời sống con người và trong tự nhiên.",
+  "Trình bày được cơ sở khoa học và một số ứng dụng vi sinh vật trong thực tiễn (thực phẩm, thuốc, xử lí môi trường…).",
+  "Kể tên được một số thành tựu hiện đại và phân tích được triển vọng của công nghệ vi sinh vật.",
+  "Kể tên được một số ngành nghề liên quan đến công nghệ vi sinh vật."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Vai trò của vi sinh vật",
+   "trang": "131–132",
+   "hinh": "Hình 22.1",
+   "y": [
+    "Đối với tự nhiên: phân giải chất thải và xác sinh vật thành chất khoáng, bảo đảm vòng tuần hoàn vật chất, làm giàu dinh dưỡng cho đất; vi sinh vật tự dưỡng tạo O₂ và chất dinh dưỡng cho sinh vật dị dưỡng; cộng sinh với nhiều loài sinh vật.",
+    "Đối với con người: phân giải chất thải, kể cả chất độc hại, giảm ô nhiễm; cộng sinh trong cơ thể giúp tăng cường miễn dịch, tiêu hoá, tổng hợp một số vitamin, amino acid; dùng trong chế biến thực phẩm, sản xuất kháng sinh, vitamin.",
+    "Tác hại: gây bệnh cho người (lao, uốn ván, nhiễm trùng huyết…), vật nuôi, cây trồng; làm hỏng thực phẩm, đồ dùng; tạo **màng sinh học** bám trên bề mặt thiết bị, đường ống."
+   ],
+   "de_nham": "Không phải mọi vi sinh vật đều có hại: phần lớn có lợi hoặc vô hại, chỉ một số gây bệnh."
+  },
+  {
+   "tieu_de": "II. Một số ứng dụng của vi sinh vật",
+   "trang": "132–134",
+   "hinh": "Hình 22.2, 22.3, 22.4",
+   "y": [
+    "**Cơ sở khoa học:** kích thước hiển vi; sinh trưởng nhanh, sinh sản mạnh (tỉ lệ S/V lớn); tổng hợp và phân giải các chất nhanh; đa dạng di truyền; phổ sinh thái và dinh dưỡng rộng."
+   ],
+   "bang": {
+    "cot": [
+     "Lĩnh vực",
+     "Ứng dụng"
+    ],
+    "dong": [
+     [
+      "Nông nghiệp",
+      "Phân bón vi sinh (cố định N₂, chuyển lân khó tiêu thành dễ tiêu, phân giải chất hữu cơ); thuốc trừ sâu vi sinh."
+     ],
+     [
+      "Chế biến thực phẩm",
+      "Bánh mì, bia, rượu nhờ nấm men lên men ethanol; sữa chua, pho mát nhờ vi khuẩn lactic; nước tương, nước mắm nhờ quá trình phân giải protein."
+     ],
+     [
+      "Y dược",
+      "Sản xuất kháng sinh, vaccine, amino acid, hormone (insulin), probiotics, interferon."
+     ],
+     [
+      "Xử lí chất thải",
+      "Bể xử lí sinh học nước thải; xử lí dầu tràn; hầm biogas nhờ Archaea sinh methane; enzyme vi sinh trong bột giặt, thuộc da."
+     ]
+    ]
+   },
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "III. Thành tựu, triển vọng và ngành nghề",
+   "trang": "135–136",
+   "hinh": "Hình 22.5, 22.6",
+   "y": [
+    "Hai công nghệ then chốt: **công nghệ lên men** và **công nghệ thu hồi sản phẩm**.",
+    "Triển vọng: kết hợp với công nghệ nano, công nghệ thông tin, trí tuệ nhân tạo; nghiên cứu hệ vi sinh vật Trái Đất và hệ vi sinh vật con người; vi khuẩn sản sinh điện năng; bê tông tự lành vết nứt nhờ vi khuẩn.",
+    "Ngành nghề: kĩ sư chế biến thực phẩm, dược sĩ, nhân viên xét nghiệm, kĩ sư môi trường, nhà dịch tễ học…"
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Màng sinh học (biofilm)",
+   "Tập hợp vi sinh vật bám trên bề mặt, giúp chúng sống sót tốt hơn."
+  ],
+  [
+   "Phân bón vi sinh",
+   "Chế phẩm chứa vi sinh vật sống có ích cho cây và đất."
+  ],
+  [
+   "Lên men ethanol",
+   "Nấm men chuyển glucose thành ethanol và CO₂."
+  ],
+  [
+   "Biogas",
+   "Khí sinh học (chủ yếu methane) tạo ra khi vi sinh vật phân giải chất thải trong bể kín."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Vai trò nào của vi sinh vật bảo đảm vòng tuần hoàn vật chất trong tự nhiên?",
+   "a": [
+    "Phân giải chất thải và xác sinh vật thành chất khoáng",
+    "Gây bệnh cho động vật",
+    "Tạo màng sinh học trên đường ống",
+    "Làm hỏng thực phẩm"
+   ],
+   "gt": "Hình 22.1, SGK tr. 131.",
+   "d": 0
+  },
+  {
+   "q": "Đặc điểm nào KHÔNG phải cơ sở khoa học của việc ứng dụng vi sinh vật?",
+   "a": [
+    "Cơ thể có cấu tạo đa bào phức tạp",
+    "Sinh trưởng nhanh, sinh sản mạnh",
+    "Tổng hợp và phân giải các chất nhanh",
+    "Phổ sinh thái và dinh dưỡng rộng"
+   ],
+   "gt": "SGK tr. 132–133 nêu: kích thước hiển vi, sinh trưởng nhanh, chuyển hoá nhanh, đa dạng di truyền, phổ sinh thái rộng.",
+   "d": 0
+  },
+  {
+   "q": "Sữa chua là sản phẩm lên men của",
+   "a": [
+    "vi khuẩn lactic",
+    "nấm men rượu",
+    "nấm mốc tương",
+    "vi khuẩn lam"
+   ],
+   "gt": "SGK tr. 133.",
+   "d": 0
+  },
+  {
+   "q": "Trong làm bánh mì và sản xuất bia, nấm men Saccharomyces cerevisiae thực hiện",
+   "a": [
+    "lên men ethanol",
+    "lên men lactic",
+    "cố định nitrogen",
+    "quang hợp"
+   ],
+   "gt": "SGK tr. 133.",
+   "d": 0
+  },
+  {
+   "q": "Khí biogas ở hầm ủ chất thải chăn nuôi được tạo ra chủ yếu nhờ",
+   "a": [
+    "các Archaea sinh methane",
+    "vi khuẩn lam",
+    "nấm men",
+    "vi khuẩn lactic"
+   ],
+   "gt": "SGK tr. 134.",
+   "d": 0
+  },
+  {
+   "q": "Ưu điểm của phân bón vi sinh so với phân bón hoá học là",
+   "a": [
+    "tăng năng suất, cải tạo đất và không gây ô nhiễm môi trường",
+    "có tác dụng tức thì với mọi loại cây",
+    "không cần bảo quản",
+    "diệt được mọi sâu bệnh"
+   ],
+   "gt": "SGK tr. 133.",
+   "d": 0
+  },
+  {
+   "q": "Hai công nghệ đóng vai trò then chốt trong công nghệ vi sinh vật là",
+   "a": [
+    "công nghệ lên men và công nghệ thu hồi sản phẩm",
+    "công nghệ nano và trí tuệ nhân tạo",
+    "nhân bản vô tính và liệu pháp gene",
+    "nuôi cấy mô và lai tế bào"
+   ],
+   "gt": "SGK tr. 135.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Một bạn nói: “Vi sinh vật có hại vì gây bệnh cho con người, cần tiêu diệt hết chúng”. Em có đồng ý không? Giải thích. (SGK tr. 132)",
+  "Vì sao chuyển sang trồng đậu nành trên mảnh đất đã trồng khoai lại giúp duy trì nitrogen trong đất? (SGK tr. 137)",
+  "Việc làm nước mắm, nước tương dựa trên cơ sở khoa học nào? Vì sao phải ủ trong thời gian dài? (SGK tr. 134)",
+  "Nếu gia đình em nuôi heo, bò, em sẽ thuyết phục người thân xây hầm biogas bằng những lí lẽ nào về kinh tế và môi trường?",
+  "Vì sao ăn nhiều đồ ngọt mà không chải răng kĩ thì dễ sâu răng? (Liên hệ mục Khoa học và đời sống, SGK tr. 136)"
+ ]
+}

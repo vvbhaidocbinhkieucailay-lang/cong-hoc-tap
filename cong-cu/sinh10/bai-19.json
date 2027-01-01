@@ -1,0 +1,179 @@
+{
+ "so": 19,
+ "ten": "Công nghệ tế bào",
+ "chuong": "Chương 5. Chu kì tế bào và phân bào",
+ "trang": [
+  110,
+  115
+ ],
+ "tiet": 2,
+ "lich": [
+  "10A14, 10A17: tuần 23–24 (tiết 46–47)",
+  "10A10: tuần 19 (tiết 55–56)"
+ ],
+ "mo_dau": "Công nghệ tế bào là gì, nguyên lí ra sao mà có thể nhân bản được một con vật?",
+ "muc_tieu": [
+  "Nêu được khái niệm, nguyên lí công nghệ và một số thành tựu của công nghệ tế bào động vật.",
+  "Nêu được khái niệm, nguyên lí công nghệ và một số thành tựu của công nghệ tế bào thực vật."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Công nghệ tế bào động vật",
+   "trang": "110–112",
+   "hinh": "Hình 19.1, 19.2, 19.3",
+   "y": [
+    "**Khái niệm:** quy trình công nghệ nuôi cấy các loại tế bào động vật và tế bào người trong môi trường nhân tạo để tạo ra lượng lớn tế bào phục vụ nghiên cứu và ứng dụng.",
+    "**Nguyên lí:** nuôi cấy tế bào gốc trong môi trường thích hợp, tạo điều kiện để chúng phân chia rồi biệt hoá thành các loại tế bào khác nhau.",
+    "**Tế bào gốc** là tế bào có thể phân chia và biệt hoá thành nhiều loại tế bào. Tế bào gốc phôi (vạn năng) biệt hoá được thành mọi loại tế bào; tế bào gốc trưởng thành (đa tiềm năng) chỉ biệt hoá thành một số loại tế bào nhất định."
+   ],
+   "bang": {
+    "cot": [
+     "Thành tựu",
+     "Nội dung"
+    ],
+    "dong": [
+     [
+      "Nhân bản vô tính vật nuôi",
+      "Chuyển nhân tế bào sinh dưỡng vào tế bào trứng đã loại nhân, nuôi thành phôi rồi cấy vào tử cung con cái khác. Tạo các con vật giống nhau về kiểu gene không qua sinh sản hữu tính (cừu Dolly năm 1996; lợn Ỉ ở Việt Nam)."
+     ],
+     [
+      "Liệu pháp tế bào gốc",
+      "Truyền tế bào gốc nuôi cấy ngoài cơ thể vào người bệnh để thay thế tế bào bị bệnh (ví dụ tế bào gốc tuỷ xương trong chữa ung thư máu)."
+     ],
+     [
+      "Liệu pháp gene",
+      "Chữa bệnh di truyền bằng cách thay gene bệnh bằng gene lành: nuôi tế bào, chỉnh sửa gene, sàng lọc rồi truyền lại cho người bệnh."
+     ]
+    ]
+   },
+   "de_nham": "Nhân bản vô tính không phải là biến đổi gene: con vật nhân bản mang kiểu gene nhân của cá thể cho nhân.",
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "II. Công nghệ tế bào thực vật",
+   "trang": "113–114",
+   "hinh": "Hình 19.4",
+   "y": [
+    "**Khái niệm:** quy trình công nghệ nuôi cấy tế bào, mô thực vật ở điều kiện vô trùng để tạo ra các cây có kiểu gene giống nhau nhằm nhân giống.",
+    "**Nguyên lí:** dùng môi trường dinh dưỡng có bổ sung hormone thực vật thích hợp để tế bào thực vật tái sinh thành cây."
+   ],
+   "bang": {
+    "cot": [
+     "Kĩ thuật",
+     "Cách làm",
+     "Ý nghĩa"
+    ],
+    "dong": [
+     [
+      "Nuôi cấy mô tế bào",
+      "Mô đã chuyên hoá được nuôi trong ống nghiệm vô trùng, trở về trạng thái chưa phân hoá (**mô sẹo**), rồi hình thành rễ, thân, lá và cây con.",
+      "Nhân nhanh số lượng lớn cây quý hiếm, cây sạch bệnh."
+     ],
+     [
+      "Lai tế bào sinh dưỡng",
+      "Dung hợp hai tế bào sinh dưỡng của hai loài sau khi loại bỏ thành cellulose, nuôi tế bào lai thành cây.",
+      "Tạo cây lai khác loài mà lai thông thường không tạo được."
+     ],
+     [
+      "Nuôi cấy hạt phấn hoặc noãn chưa thụ tinh",
+      "Nuôi hạt phấn, noãn thành cây đơn bội hoặc lưỡng bội hoá thành cây lưỡng bội.",
+      "Tạo cây đồng hợp tử về tất cả các gene."
+     ]
+    ]
+   },
+   "bang_sau": true
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Tế bào gốc",
+   "Tế bào có thể phân chia và biệt hoá thành nhiều loại tế bào khác nhau."
+  ],
+  [
+   "Nhân bản vô tính",
+   "Tạo cá thể giống nhau về kiểu gene không qua sinh sản hữu tính."
+  ],
+  [
+   "Mô sẹo (callus)",
+   "Khối tế bào chưa phân hoá hình thành khi nuôi cấy mô thực vật."
+  ],
+  [
+   "Liệu pháp gene",
+   "Chữa bệnh di truyền bằng cách thay gene bệnh bằng gene lành."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Nguyên lí của công nghệ tế bào động vật là",
+   "a": [
+    "nuôi cấy tế bào gốc trong môi trường thích hợp để chúng phân chia rồi biệt hoá thành các loại tế bào khác nhau",
+    "dung hợp hai tế bào trần khác loài",
+    "nuôi cấy hạt phấn thành cây đơn bội",
+    "chuyển gene từ loài này sang loài khác"
+   ],
+   "gt": "SGK tr. 110.",
+   "d": 0
+  },
+  {
+   "q": "Tế bào gốc phôi còn được gọi là tế bào gốc vạn năng vì chúng",
+   "a": [
+    "có thể phân chia và biệt hoá thành mọi loại tế bào của cơ thể trưởng thành",
+    "chỉ biệt hoá thành một số loại tế bào nhất định",
+    "không còn khả năng phân chia",
+    "chỉ có ở cơ thể trưởng thành"
+   ],
+   "gt": "SGK tr. 110.",
+   "d": 0
+  },
+  {
+   "q": "Trong quy trình nhân bản cừu (Hình 19.1), cừu con sinh ra có kiểu gene trong nhân giống",
+   "a": [
+    "cừu cho nhân tế bào tuyến vú",
+    "cừu cho tế bào trứng",
+    "cừu mang thai hộ",
+    "cả ba con cừu như nhau"
+   ],
+   "gt": "Nhân của tế bào tuyến vú cừu A được chuyển vào trứng đã loại nhân của cừu B (tr. 111).",
+   "d": 0
+  },
+  {
+   "q": "Trong nuôi cấy mô thực vật, mô sẹo là",
+   "a": [
+    "khối tế bào đã được đưa về trạng thái chưa phân hoá, có khả năng phân chia",
+    "mô đã chết ở vết cắt",
+    "mô dự trữ chất dinh dưỡng",
+    "cây con hoàn chỉnh"
+   ],
+   "gt": "SGK tr. 113.",
+   "d": 0
+  },
+  {
+   "q": "Kĩ thuật nào tạo được cây mang đặc điểm của hai loài mà lai thông thường không tạo được?",
+   "a": [
+    "Lai tế bào sinh dưỡng",
+    "Nuôi cấy mô tế bào",
+    "Nuôi cấy hạt phấn",
+    "Giâm cành"
+   ],
+   "gt": "SGK tr. 114.",
+   "d": 0
+  },
+  {
+   "q": "Nuôi cấy hạt phấn rồi lưỡng bội hoá tạo ra cây",
+   "a": [
+    "có kiểu gene đồng hợp tử về tất cả các gene",
+    "lai khác loài",
+    "giống hệt cây mẹ về mọi gene",
+    "đơn bội bất thụ"
+   ],
+   "gt": "SGK tr. 114.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Đi ngang một vườn chuối, người ta có thể nhận ra đó là chuối nuôi cấy mô hay không. Vì sao? (SGK tr. 114)",
+  "Trồng giống cây nuôi cấy mô trên diện tích rộng đem lại lợi ích lớn nhưng cũng rủi ro cao. Giải thích. (SGK tr. 114)",
+  "Hai con vật nhân bản từ cùng một cá thể có chắc chắn giống hệt nhau về mọi đặc điểm khi lớn lên không? Vì sao?",
+  "Địa phương em có giống cây ăn quả quý đang thoái hoá. Em đề xuất kĩ thuật nào của công nghệ tế bào để giữ giống, vì sao?"
+ ]
+}

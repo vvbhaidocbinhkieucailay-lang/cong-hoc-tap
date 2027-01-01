@@ -1,0 +1,226 @@
+{
+ "so": 16,
+ "ten": "Chu kì tế bào và nguyên phân",
+ "chuong": "Chương 5. Chu kì tế bào và phân bào",
+ "trang": [
+  97,
+  103
+ ],
+ "tiet": 3,
+ "lich": [
+  "10A14, 10A17: tuần 20–21 (tiết 39–41)"
+ ],
+ "mo_dau": "Tế bào ung thư được hình thành như thế nào?",
+ "muc_tieu": [
+  "Nêu được khái niệm chu kì tế bào; trình bày được các giai đoạn và mối quan hệ giữa các giai đoạn trong chu kì tế bào của sinh vật nhân thực.",
+  "Dựa vào cơ chế nhân đôi và phân li của NST, giải thích được nguyên phân là cơ chế sinh sản của tế bào.",
+  "Giải thích được sự phân chia tế bào không bình thường có thể dẫn đến ung thư.",
+  "Trình bày được một số thông tin về bệnh ung thư ở Việt Nam và nêu được biện pháp phòng tránh."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Chu kì tế bào ở sinh vật nhân thực",
+   "trang": "97–98",
+   "hinh": "Hình 16.1, 16.2",
+   "y": [
+    "**Chu kì tế bào** là khoảng thời gian từ khi tế bào được sinh ra, lớn lên và phân chia thành hai tế bào con.",
+    "Chu kì gồm **kì trung gian** (giai đoạn sinh trưởng của tế bào) và quá trình **nguyên phân**."
+   ],
+   "bang": {
+    "cot": [
+     "Pha của kì trung gian",
+     "Sự kiện chính"
+    ],
+    "dong": [
+     [
+      "G₁",
+      "Tăng kích thước tế bào, tổng hợp các bào quan, tổng hợp và tích luỹ các chất."
+     ],
+     [
+      "S",
+      "Nhân đôi DNA dẫn đến nhân đôi NST, tạo thành NST kép."
+     ],
+     [
+      "G₂",
+      "Tiếp tục tăng kích thước, chuẩn bị cho phân chia."
+     ]
+    ]
+   },
+   "y2": [
+    "Thời gian một chu kì rất khác nhau giữa các loại tế bào: tế bào phôi động vật khoảng 20 phút, tế bào gan người có thể hơn một năm.",
+    "Các giai đoạn liên hệ chặt chẽ và được **hệ thống kiểm soát chu kì tế bào** điều khiển nghiêm ngặt qua các **điểm kiểm soát**: G₁/S (có nhân đôi DNA hay không), G₂/M (DNA đã nhân đôi xong và sai sót đã được sửa chưa), thoi phân bào (mọi NST đã gắn với vi ống chưa)."
+   ],
+   "de_nham": "Sau pha S, số NST của tế bào không tăng; mỗi NST chuyển từ dạng đơn sang dạng kép nên lượng DNA tăng gấp đôi."
+  },
+  {
+   "tieu_de": "II. Nguyên phân",
+   "trang": "99–100",
+   "hinh": "Hình 16.3, 16.4",
+   "y": [
+    "Nguyên phân xảy ra ở tế bào sinh dưỡng và tế bào sinh dục sơ khai, gồm phân chia nhân và phân chia tế bào chất.",
+    "NST kép gồm hai **chromatid chị em** đính với nhau ở tâm động; mỗi chromatid chứa một phân tử DNA."
+   ],
+   "bang": {
+    "cot": [
+     "Kì",
+     "Diễn biến chính"
+    ],
+    "dong": [
+     [
+      "Kì đầu",
+      "Thoi phân bào bắt đầu hình thành; NST dần co xoắn; màng nhân và hạch nhân tiêu biến."
+     ],
+     [
+      "Kì giữa",
+      "NST co xoắn tối đa, nằm ở mặt phẳng xích đạo của thoi phân bào; vi ống đính vào hai phía tâm động."
+     ],
+     [
+      "Kì sau",
+      "Hai chromatid chị em tách nhau thành hai NST đơn, di chuyển về hai cực tế bào. Là kì ngắn nhất."
+     ],
+     [
+      "Kì cuối",
+      "NST dãn xoắn; hạch nhân và màng nhân tái xuất hiện tạo hai nhân mới; thoi phân bào tiêu biến."
+     ]
+    ]
+   },
+   "y2": [
+    "Phân chia tế bào chất: tế bào động vật co thắt ở vùng giữa; tế bào thực vật hình thành vách ngăn ở mặt phẳng xích đạo.",
+    "Kết quả: từ một tế bào mẹ tạo hai tế bào con có bộ NST giống nhau và giống tế bào mẹ.",
+    "Ý nghĩa: duy trì ổn định vật chất di truyền qua các thế hệ tế bào; là hình thức sinh sản của sinh vật nhân thực đơn bào; giúp cơ thể đa bào lớn lên, thay thế tế bào già, tổn thương, tái sinh bộ phận; là cơ chế sinh sản vô tính."
+   ]
+  },
+  {
+   "tieu_de": "III. Bệnh ung thư",
+   "trang": "100–102",
+   "hinh": "Hình 16.5, 16.6",
+   "y": [
+    "Sự phân chia của tế bào chịu điều tiết của các tín hiệu kích thích và kìm hãm phân bào. Tín hiệu kích thích quá nhiều, tín hiệu kìm hãm quá ít làm tế bào phân chia quá mức, hình thành **khối u**.",
+    "**U lành tính**: khối u định vị tại một vị trí, tế bào không phát tán. **U ác tính (ung thư)**: tế bào khối u tách khỏi vị trí ban đầu, di chuyển đến vị trí mới tạo nhiều khối u.",
+    "Khối u xuất hiện từ một tế bào bị đột biến nhiều lần. Tác nhân bên ngoài: khói thuốc lá, độc tố trong thực phẩm mốc, tia tử ngoại, tia phóng xạ, hoá chất độc. Tác nhân bên trong: một số virus gây bệnh mãn tính (ví dụ virus viêm gan B), gốc tự do, chất độc hại cơ thể hấp thụ.",
+    "Hầu hết ung thư do đột biến ở tế bào cơ thể nên không di truyền; chỉ khoảng hơn 10% do gene đột biến truyền từ bố mẹ.",
+    "Việt Nam năm 2020 xếp thứ 91/185 nước về tỉ lệ mắc ung thư mới (số liệu Bộ Y tế nêu trong SGK). Nhóm phổ biến: gan, phổi, dạ dày, đại trực tràng, tuyến tiền liệt (nam), tuyến vú (nữ).",
+    "Phòng tránh: hạn chế tiếp xúc tác nhân gây ung thư, thực phẩm an toàn, ăn uống lành mạnh, tập thể dục thể thao, khám sức khoẻ định kì để phát hiện sớm, chữa triệt để bệnh viêm nhiễm mãn tính."
+   ],
+   "de_nham": "Không phải khối u nào cũng là ung thư: u lành tính không di căn. Không phải mọi ung thư đều di truyền."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Chu kì tế bào",
+   "Khoảng thời gian từ khi tế bào sinh ra, lớn lên đến khi phân chia thành hai tế bào con."
+  ],
+  [
+   "Kì trung gian",
+   "Giai đoạn sinh trưởng của tế bào, gồm các pha G₁, S, G₂."
+  ],
+  [
+   "Chromatid chị em",
+   "Hai nhiễm sắc tử của một NST kép, đính nhau ở tâm động."
+  ],
+  [
+   "Điểm kiểm soát",
+   "Thời điểm tế bào quyết định đi tiếp hay dừng chu kì tế bào."
+  ],
+  [
+   "U ác tính",
+   "Khối u có tế bào phát tán đến vị trí khác tạo khối u mới (ung thư)."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Chu kì tế bào là khoảng thời gian",
+   "a": [
+    "từ khi tế bào được sinh ra, lớn lên và phân chia thành hai tế bào con",
+    "từ kì đầu đến kì cuối của nguyên phân",
+    "tế bào nhân đôi DNA",
+    "giữa hai lần nhân đôi NST ở pha G₂"
+   ],
+   "gt": "Khái niệm nêu ở SGK tr. 97.",
+   "d": 0
+  },
+  {
+   "q": "Sự nhân đôi DNA và NST diễn ra ở pha nào của kì trung gian?",
+   "a": [
+    "Pha S",
+    "Pha G₁",
+    "Pha G₂",
+    "Kì đầu"
+   ],
+   "gt": "Ở pha S, DNA nhân đôi dẫn đến NST nhân đôi thành NST kép (Hình 16.1, tr. 98).",
+   "d": 0
+  },
+  {
+   "q": "Trong nguyên phân, các NST kép co xoắn tối đa và nằm ở mặt phẳng xích đạo của thoi phân bào vào",
+   "a": [
+    "kì giữa",
+    "kì đầu",
+    "kì sau",
+    "kì cuối"
+   ],
+   "gt": "Hình 16.4, SGK tr. 99.",
+   "d": 0
+  },
+  {
+   "q": "Một tế bào có 2n = 8 đang ở kì sau của nguyên phân. Số NST đơn trong tế bào lúc này là",
+   "a": [
+    "16",
+    "8",
+    "4",
+    "32"
+   ],
+   "gt": "Ở kì sau, 8 NST kép tách thành 16 NST đơn đang đi về hai cực; tế bào chưa chia đôi (suy từ diễn biến ở tr. 99).",
+   "d": 0
+  },
+  {
+   "q": "Kết quả của nguyên phân từ một tế bào mẹ (2n) là",
+   "a": [
+    "hai tế bào con có bộ NST giống nhau và giống tế bào mẹ",
+    "bốn tế bào con có bộ NST giảm một nửa",
+    "hai tế bào con có bộ NST n",
+    "bốn tế bào con có bộ NST 2n"
+   ],
+   "gt": "SGK tr. 100, mục Ý nghĩa của nguyên phân.",
+   "d": 0
+  },
+  {
+   "q": "Ở tế bào thực vật, tế bào chất được phân chia bằng cách",
+   "a": [
+    "hình thành vách ngăn ở mặt phẳng xích đạo",
+    "co thắt màng sinh chất ở vùng giữa tế bào",
+    "tiêu biến thành tế bào",
+    "hình thành thoi phân bào mới"
+   ],
+   "gt": "SGK tr. 100: tế bào động vật co thắt, tế bào thực vật tạo vách ngăn.",
+   "d": 0
+  },
+  {
+   "q": "Điểm khác nhau cơ bản giữa u ác tính và u lành tính là tế bào u ác tính",
+   "a": [
+    "có thể tách khỏi vị trí ban đầu, di chuyển đến vị trí mới tạo khối u khác",
+    "không phân chia",
+    "chỉ xuất hiện ở người cao tuổi",
+    "luôn được di truyền từ bố mẹ"
+   ],
+   "gt": "SGK tr. 100.",
+   "d": 0
+  },
+  {
+   "q": "Điểm kiểm soát G₂/M có vai trò",
+   "a": [
+    "rà soát xem DNA đã nhân đôi xong và sai sót đã được sửa chữa chưa",
+    "quyết định tế bào có nhân đôi DNA hay không",
+    "kiểm tra NST đã gắn với vi ống của thoi phân bào chưa",
+    "phân chia tế bào chất"
+   ],
+   "gt": "SGK tr. 98.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Nếu tế bào đang phân chia được xử lí bằng colchicine (chất ức chế hình thành vi ống của thoi phân bào) thì hậu quả sẽ thế nào? (SGK tr. 103)",
+  "Vì sao không hút thuốc nhưng thường xuyên hít khói thuốc của người xung quanh vẫn có nguy cơ mắc ung thư? Em sẽ nói gì với người thân đang hút thuốc trong nhà?",
+  "Một vết đứt tay nhỏ sau vài ngày liền lại. Quá trình nào ở tế bào giúp vết thương lành? Vì sao các tế bào mới giống hệt các tế bào cũ?",
+  "Lập danh sách 5 thói quen của gia đình em có thể thay đổi để giảm nguy cơ ung thư, giải thích cơ sở khoa học của từng thói quen."
+ ]
+}

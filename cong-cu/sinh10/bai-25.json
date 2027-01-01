@@ -1,0 +1,205 @@
+{
+ "so": 25,
+ "ten": "Một số bệnh do virus và các thành tựu nghiên cứu ứng dụng virus",
+ "chuong": "Chương 7. Virus",
+ "trang": [
+  145,
+  154
+ ],
+ "tiet": 3,
+ "lich": [
+  "10A14, 10A17: tuần 32–33 (tiết 64–66)",
+  "10A10: tuần 30–31 (tiết 89–91)"
+ ],
+ "mo_dau": "Virus gây bệnh theo cơ chế nào và có những biện pháp nào để phòng chống virus?",
+ "muc_tieu": [
+  "Giải thích được cơ chế gây bệnh do virus.",
+  "Trình bày được phương thức lây truyền một số bệnh do virus ở người, thực vật, động vật (HIV, cúm…) và cách phòng chống.",
+  "Giải thích được vì sao bệnh do virus thường lây lan nhanh, rộng và có nhiều biến thể.",
+  "Kể tên được một số thành tựu ứng dụng virus trong y học, nông nghiệp và sản xuất chế phẩm sinh học."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Cơ chế gây bệnh chung của virus",
+   "trang": "145–146",
+   "hinh": "Hình 25.1",
+   "y": [
+    "Virus nhân lên kiểu sinh tan **phá huỷ tế bào và mô**; bệnh nặng hay nhẹ tuỳ số tế bào bị phá huỷ và khả năng tái sinh của tế bào (cảm lạnh thường nhẹ; bại liệt để lại hậu quả lâu dài vì tế bào thần kinh trưởng thành không phân chia nữa).",
+    "Một số virus **sản sinh độc tố**, hoặc thành phần cấu tạo của virus gây bệnh.",
+    "Virus nhân lên kiểu tiềm tan có thể **gây đột biến gene ở tế bào chủ dẫn đến ung thư** (virus viêm gan B với ung thư gan; HPV với ung thư tử cung).",
+    "Sốt cao, đau nhức là do đáp ứng của hệ miễn dịch chống lại virus.",
+    "Virus dễ phát sinh chủng mới: khoảng 70% virus có vật chất di truyền là RNA; enzyme nhân bản RNA sao chép không chính xác và ít sửa sai nên **đột biến nhiều**; hai loại virus cùng nhiễm một tế bào có thể **tái tổ hợp** vật chất di truyền tạo virus mới."
+   ]
+  },
+  {
+   "tieu_de": "II.1. Hội chứng suy giảm miễn dịch mắc phải (AIDS)",
+   "trang": "147–148",
+   "hinh": "Hình 25.2, 25.3",
+   "y": [
+    "**HIV** là virus RNA, có vỏ ngoài với gai glycoprotein; trong capsid có hai phân tử RNA, enzyme phiên mã ngược, integrase và enzyme phân giải protein.",
+    "HIV lây nhiễm và phá huỷ tế bào của hệ miễn dịch (bạch cầu T4, đại thực bào), làm suy giảm miễn dịch.",
+    "Ba con đường lây truyền: **đường máu**, **đường tình dục**, **mẹ truyền sang con** (qua nhau thai và sữa mẹ).",
+    "Ba giai đoạn: sơ nhiễm (cửa sổ, 2 tuần đến 3 tháng); không triệu chứng (1–10 năm, số bạch cầu T4 giảm dần); biểu hiện triệu chứng AIDS (các bệnh cơ hội xuất hiện, dẫn đến tử vong).",
+    "Phòng tránh: chưa có vaccine; sống lành mạnh, quan hệ tình dục an toàn, không dùng chung kim tiêm và dụng cụ dính máu, truyền máu an toàn; phụ nữ nhiễm HIV mang thai dùng thuốc kháng virus để ngăn lây sang con.",
+    "Thuốc hiện nay chỉ ức chế sự nhân lên của HIV, chưa loại được HIV khỏi tế bào."
+   ],
+   "de_nham": "HIV không lây qua bắt tay, ôm, ăn chung, muỗi đốt vì ba con đường lây chỉ là máu, tình dục và mẹ sang con. (Ý suy ra từ ba con đường nêu ở tr. 148, chờ thầy rà soát.)"
+  },
+  {
+   "tieu_de": "II.2. Bệnh cúm ở người và động vật",
+   "trang": "149–150",
+   "hinh": "Hình 25.4",
+   "y": [
+    "Virus cúm có 7–8 đoạn RNA, vỏ capsid và vỏ ngoài với hai nhóm gai glycoprotein: **H** (nhận biết, liên kết thụ thể tế bào chủ) và **N** (enzyme giúp giải phóng virus khỏi tế bào). Tên phân nhóm ghép từ H và N, ví dụ H1N1, H3N2.",
+    "Virus cúm A là tác nhân chủ yếu gây đại dịch ở người, động vật có vú và gia cầm; nhân lên theo chu kì sinh tan trong tế bào niêm mạc đường hô hấp.",
+    "Lây qua giọt dịch khi hắt hơi, dịch tiết, bề mặt có dịch tiết chứa virus.",
+    "Phòng chống: đeo khẩu trang, rửa tay bằng xà phòng, vệ sinh môi trường, tránh tụ tập khi có dịch, giữ ấm, tăng sức đề kháng; không ăn thịt gia cầm, động vật chết do dịch; không tiếp xúc, mua bán động vật hoang dã; tiêm vaccine cúm định kì; tiêm phòng cho vật nuôi."
+   ]
+  },
+  {
+   "tieu_de": "II.3. Bệnh ở thực vật do virus",
+   "trang": "150–151",
+   "hinh": "Hình 25.5",
+   "y": [
+    "Dấu hiệu: lá xoăn; vết nâu, trắng hoặc vàng trên lá và quả; cây sinh trưởng chậm; giảm năng suất, chất lượng. Cây thường ít khi chết.",
+    "**Truyền ngang** (cây này sang cây khác): qua vết thương ở thành tế bào do côn trùng chích hút (virus sọc lá lúa truyền qua rầy), dụng cụ cắt tỉa, cọ xát; trong cây, virus lan từ tế bào này sang tế bào khác qua cầu sinh chất.",
+    "**Truyền dọc:** từ cây mẹ sang cây con qua sinh sản hữu tính hoặc vô tính.",
+    "Chưa có thuốc trị: phòng là chính. Tiêu huỷ cây bệnh, vệ sinh đồng ruộng, phòng trừ côn trùng truyền bệnh, dùng giống kháng virus, khử trùng dụng cụ làm vườn."
+   ]
+  },
+  {
+   "tieu_de": "III. Một số thành tựu ứng dụng virus",
+   "trang": "152–153",
+   "hinh": "Hình 25.6",
+   "y": [
+    "**Chế tạo vaccine:** biến đổi chủng virus gây bệnh rồi tiêm để cơ thể tạo kháng thể. Việt Nam đã sản xuất nhiều loại vaccine (viêm não Nhật Bản, viêm gan A, viêm gan B…).",
+    "**Thuốc trừ sâu từ virus:** tác dụng đặc hiệu lên loài sâu hại, không diệt côn trùng có lợi.",
+    "**Vector chuyển gene:** virus đã cắt bỏ gene có hại, gắn gene có lợi, dùng để chuyển gene vào tế bào; ứng dụng trong tạo giống biến đổi gene và liệu pháp gene.",
+    "Thể thực khuẩn được quan tâm trở lại để tiêu diệt vi khuẩn gây bệnh và vi khuẩn làm hỏng rau, quả."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "HIV",
+   "Virus gây suy giảm miễn dịch ở người."
+  ],
+  [
+   "AIDS",
+   "Hội chứng suy giảm miễn dịch mắc phải, giai đoạn cuối của nhiễm HIV."
+  ],
+  [
+   "Bệnh cơ hội",
+   "Bệnh do vi sinh vật khác gây ra khi hệ miễn dịch suy yếu."
+  ],
+  [
+   "Gai H, gai N",
+   "Hai nhóm gai glycoprotein của virus cúm, dùng để đặt tên phân nhóm."
+  ],
+  [
+   "Truyền ngang, truyền dọc",
+   "Lây từ cây này sang cây khác; lây từ cây mẹ sang cây con."
+  ],
+  [
+   "Vector",
+   "Thể truyền dùng để chuyển gene vào tế bào."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Virus RNA dễ phát sinh chủng mới hơn virus DNA chủ yếu vì",
+   "a": [
+    "enzyme nhân bản RNA sao chép không chính xác và ít có khả năng sửa sai",
+    "RNA bền hơn DNA",
+    "virus RNA có kích thước lớn hơn",
+    "virus RNA không cần tế bào chủ"
+   ],
+   "gt": "SGK tr. 146.",
+   "d": 0
+  },
+  {
+   "q": "Sốt cao, đau nhức khi nhiễm virus chủ yếu là do",
+   "a": [
+    "đáp ứng của hệ miễn dịch chống lại virus",
+    "virus tiết chất gây sốt vào máu",
+    "tế bào bị phá huỷ hàng loạt",
+    "cơ thể thiếu nước"
+   ],
+   "gt": "SGK tr. 146.",
+   "d": 0
+  },
+  {
+   "q": "HIV KHÔNG lây truyền qua con đường nào sau đây?",
+   "a": [
+    "Bắt tay, nói chuyện với người nhiễm HIV",
+    "Dùng chung bơm kim tiêm",
+    "Quan hệ tình dục không an toàn",
+    "Mẹ truyền sang con qua nhau thai, sữa mẹ"
+   ],
+   "gt": "SGK tr. 148 nêu ba con đường: máu, tình dục, mẹ sang con.",
+   "d": 0
+  },
+  {
+   "q": "HIV gây suy giảm miễn dịch vì chúng lây nhiễm và phá huỷ",
+   "a": [
+    "tế bào bạch cầu T4 và đại thực bào",
+    "tế bào hồng cầu",
+    "tế bào thần kinh",
+    "tế bào gan"
+   ],
+   "gt": "SGK tr. 147.",
+   "d": 0
+  },
+  {
+   "q": "Ở virus cúm, gai glycoprotein nhóm H có chức năng",
+   "a": [
+    "nhận biết và liên kết với thụ thể đặc hiệu trên màng tế bào chủ",
+    "phá huỷ tế bào chủ để giải phóng virus",
+    "sao chép RNA",
+    "tổng hợp vỏ capsid"
+   ],
+   "gt": "SGK tr. 149.",
+   "d": 0
+  },
+  {
+   "q": "Virus thực vật xâm nhập vào tế bào cây chủ yếu qua",
+   "a": [
+    "vết thương ở thành tế bào do côn trùng chích hút hoặc tác động cơ học",
+    "dung hợp màng như virus động vật",
+    "thực bào",
+    "lỗ khí đang mở"
+   ],
+   "gt": "SGK tr. 151: tế bào thực vật có thành tế bào nên virus không vào bằng thực bào hay dung hợp màng.",
+   "d": 0
+  },
+  {
+   "q": "Ưu điểm của thuốc trừ sâu từ virus so với thuốc hoá học là",
+   "a": [
+    "tác dụng đặc hiệu lên sâu hại, không diệt côn trùng có lợi",
+    "diệt được mọi loài côn trùng",
+    "tác dụng tức thì",
+    "không cần sản xuất"
+   ],
+   "gt": "SGK tr. 152.",
+   "d": 0
+  },
+  {
+   "q": "Có thể dùng virus làm vector chuyển gene vì virus",
+   "a": [
+    "có khả năng tích hợp hệ gene của chúng vào hệ gene tế bào chủ",
+    "có kích thước lớn",
+    "tự tổng hợp được protein",
+    "không cần tế bào chủ để nhân lên"
+   ],
+   "gt": "SGK tr. 152.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Có thể dùng thuốc kháng sinh để chữa bệnh cúm không? Giải thích. (SGK tr. 154)",
+  "Vì sao cần tiêm vaccine cúm mùa mỗi năm trong khi vaccine quai bị chỉ cần tiêm một lần? (SGK tr. 153)",
+  "Dưới góc độ phòng bệnh, tại sao nên tránh tiếp xúc, mua bán, ăn thịt động vật hoang dã? (SGK tr. 154)",
+  "Vườn ớt nhà em có vài cây lá xoăn, khảm vàng. Em khuyên người thân xử lí thế nào để bệnh không lan cả vườn? Giải thích bằng cách lây truyền của virus thực vật.",
+  "Em đã được tiêm vaccine phòng những bệnh do virus nào? Hãy hỏi người thân hoặc xem sổ tiêm chủng. (SGK tr. 154)"
+ ]
+}

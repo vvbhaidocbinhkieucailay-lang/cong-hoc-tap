@@ -15,3 +15,11 @@ Website tĩnh chạy trên GitHub Pages tại tên miền `thayhai.io.vn`.
 - Tạo lại toàn bộ trang: chạy `python3 cong-cu/tao_trang.py` tại thư mục gốc.
 - Câu tự kiểm tra chạy ngay trên trình duyệt (`assets/bai-hoc.js`), không lưu và không gửi dữ liệu.
 - Nội dung tóm tắt theo SGK Kết nối tri thức, đang chờ giáo viên rà soát.
+
+## Sinh học 10 · học kì II
+
+- Dữ liệu bài học: `cong-cu/sinh10/bai-NN.json` (8 bài lí thuyết: 16, 17, 19, 20, 21, 22, 24, 25; 57 câu tự kiểm tra, mỗi bài có câu hỏi vận dụng).
+- Trang sinh ra: `/10/bai-NN/`, danh sách ở `/10/`. Bài thực hành 18 và 23 học trên lớp, không đưa lên trang.
+- Nguồn: sách giáo khoa Sinh học 10, Kết nối tri thức với cuộc sống. Trang chỉ ghi số trang và tên hình, không đăng trang sách hay hình trong sách.
+- Trạng thái: bản thử nghiệm, chờ giáo viên rà soát.
+- Tạo lại trang: `python3 cong-cu/tao_trang.py`.

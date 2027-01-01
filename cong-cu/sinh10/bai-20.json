@@ -1,0 +1,196 @@
+{
+ "so": 20,
+ "ten": "Sự đa dạng và phương pháp nghiên cứu vi sinh vật",
+ "chuong": "Chương 6. Sinh học vi sinh vật",
+ "trang": [
+  116,
+  121
+ ],
+ "tiet": 2,
+ "lich": [
+  "10A14, 10A17: tuần 24–25 (tiết 48–49)",
+  "10A10: tuần 24–25 (tiết 72–73)"
+ ],
+ "mo_dau": "Vi sinh vật nhỏ bé đến mức không nhìn thấy bằng mắt thường. Vậy “thức ăn” của chúng là gì và làm thế nào để nghiên cứu chúng?",
+ "muc_tieu": [
+  "Nêu được khái niệm vi sinh vật. Kể tên được các nhóm vi sinh vật.",
+  "Phân biệt được các kiểu dinh dưỡng của vi sinh vật.",
+  "Trình bày được một số phương pháp nghiên cứu vi sinh vật."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Các nhóm vi sinh vật",
+   "trang": "117–118",
+   "hinh": "Hình 20.1, 20.2",
+   "y": [
+    "**Vi sinh vật** là những sinh vật có kích thước nhỏ bé, thường chỉ quan sát được dưới kính hiển vi.",
+    "Vi sinh vật nhân sơ: vi khuẩn, Archaea. Vi sinh vật nhân thực: nấm đơn bào, tảo đơn bào, động vật nguyên sinh; vi nấm, vi tảo và động vật đa bào kích thước hiển vi.",
+    "Đặc điểm chung: tốc độ chuyển hoá vật chất và năng lượng nhanh; sinh trưởng, sinh sản nhanh; phân bố rộng (kể cả môi trường cực kì khắc nghiệt).",
+    "Vi sinh vật có nhiều kiểu chuyển hoá vật chất và năng lượng hơn các nhóm sinh vật khác."
+   ]
+  },
+  {
+   "tieu_de": "II. Các kiểu dinh dưỡng của vi sinh vật",
+   "trang": "118",
+   "hinh": "Bảng 20",
+   "y": [
+    "Tự dưỡng: tự tổng hợp chất hữu cơ từ chất vô cơ. Dị dưỡng: tổng hợp chất hữu cơ từ chất hữu cơ có sẵn.",
+    "Dựa vào **nguồn năng lượng** và **nguồn carbon**, có bốn kiểu dinh dưỡng:"
+   ],
+   "bang": {
+    "cot": [
+     "Kiểu dinh dưỡng",
+     "Nguồn năng lượng",
+     "Nguồn carbon",
+     "Vi sinh vật điển hình"
+    ],
+    "dong": [
+     [
+      "Quang tự dưỡng",
+      "Ánh sáng",
+      "CO₂, HCO₃⁻ hoặc chất vô cơ tương tự",
+      "Vi khuẩn lam, trùng roi, tảo"
+     ],
+     [
+      "Hoá tự dưỡng",
+      "Chất vô cơ (H₂S, NH₃ hoặc Fe²⁺)",
+      "CO₂, HCO₃⁻ hoặc chất vô cơ tương tự",
+      "Chỉ một số vi khuẩn và Archaea (vi khuẩn nitrate hoá, vi khuẩn oxy hoá hydrogen…)"
+     ],
+     [
+      "Quang dị dưỡng",
+      "Ánh sáng",
+      "Chất hữu cơ",
+      "Chỉ một số vi khuẩn và Archaea (vi khuẩn không lưu huỳnh màu lục và màu tía)"
+     ],
+     [
+      "Hoá dị dưỡng",
+      "Chất hữu cơ",
+      "Chất hữu cơ",
+      "Nhiều vi khuẩn, nấm, động vật nguyên sinh"
+     ]
+    ]
+   },
+   "de_nham": "“Quang/hoá” chỉ nguồn năng lượng; “tự dưỡng/dị dưỡng” chỉ nguồn carbon. Phải xét cả hai tiêu chí mới xếp được kiểu dinh dưỡng.",
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "III. Một số phương pháp nghiên cứu vi sinh vật",
+   "trang": "119–120",
+   "hinh": "Hình 20.3, 20.4",
+   "y": [
+    "**Quan sát:** làm tiêu bản rồi soi dưới kính hiển vi để nghiên cứu hình thái, kích thước, cấu tạo tế bào. Soi tươi: quan sát trạng thái sống, khả năng di động. Nhuộm đơn: một bước nhuộm, xem hình dạng, cách sắp xếp. **Nhuộm Gram:** phân biệt vi khuẩn Gram dương (màu tím) và Gram âm (màu đỏ), giúp bác sĩ chọn thuốc điều trị.",
+    "**Phân lập và nuôi cấy:** pha loãng mẫu rồi phết lên mặt thạch để mỗi tế bào phát triển thành một **khuẩn lạc** riêng rẽ, thu được vi sinh vật thuần khiết.",
+    "Để định loại chính xác loài và quan hệ họ hàng, dùng phân tích hoá sinh, sinh học phân tử (DNA, RNA)."
+   ],
+   "ghi_chu": "Phần này chỉ nêu mục đích của phương pháp; thao tác thực hành học ở Bài 23 trên lớp."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Vi sinh vật",
+   "Sinh vật kích thước nhỏ, thường chỉ thấy dưới kính hiển vi."
+  ],
+  [
+   "Archaea",
+   "Sinh vật nhân sơ đơn bào, nhiều loài sống ở điều kiện khắc nghiệt."
+  ],
+  [
+   "Hoá tự dưỡng",
+   "Lấy năng lượng từ chất vô cơ, carbon từ CO₂."
+  ],
+  [
+   "Khuẩn lạc",
+   "Tập hợp tế bào sinh ra từ một tế bào ban đầu trên môi trường thạch, nhìn thấy bằng mắt thường."
+  ],
+  [
+   "Nhuộm Gram",
+   "Kĩ thuật nhuộm phân biệt vi khuẩn Gram dương và Gram âm."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Nhóm nào sau đây là vi sinh vật nhân sơ?",
+   "a": [
+    "Vi khuẩn và Archaea",
+    "Vi nấm và vi tảo",
+    "Động vật nguyên sinh",
+    "Nấm đơn bào và tảo đơn bào"
+   ],
+   "gt": "Hình 20.1, SGK tr. 117.",
+   "d": 0
+  },
+  {
+   "q": "Căn cứ để phân chia các kiểu dinh dưỡng của vi sinh vật là",
+   "a": [
+    "nguồn năng lượng và nguồn carbon",
+    "kích thước và hình dạng tế bào",
+    "nhiệt độ và độ pH",
+    "cấu tạo thành tế bào"
+   ],
+   "gt": "SGK tr. 118.",
+   "d": 0
+  },
+  {
+   "q": "Vi khuẩn lam có kiểu dinh dưỡng",
+   "a": [
+    "quang tự dưỡng",
+    "hoá tự dưỡng",
+    "quang dị dưỡng",
+    "hoá dị dưỡng"
+   ],
+   "gt": "Bảng 20, SGK tr. 118.",
+   "d": 0
+  },
+  {
+   "q": "Một loài vi khuẩn sống trong hang tối, chỉ cần amino acid methionine làm chất dinh dưỡng hữu cơ. Kiểu dinh dưỡng của nó là",
+   "a": [
+    "hoá dị dưỡng",
+    "quang dị dưỡng",
+    "hoá tự dưỡng",
+    "quang tự dưỡng"
+   ],
+   "gt": "Không có ánh sáng nên năng lượng lấy từ chất hữu cơ; nguồn carbon là chất hữu cơ (Bảng 20; bài tập 1 tr. 121).",
+   "d": 0
+  },
+  {
+   "q": "Vi khuẩn nitrate hoá lấy năng lượng từ chất vô cơ và carbon từ CO₂. Đây là kiểu",
+   "a": [
+    "hoá tự dưỡng",
+    "quang tự dưỡng",
+    "hoá dị dưỡng",
+    "quang dị dưỡng"
+   ],
+   "gt": "Bảng 20, SGK tr. 118.",
+   "d": 0
+  },
+  {
+   "q": "Sau khi nhuộm Gram, vi khuẩn Gram dương có màu",
+   "a": [
+    "tím",
+    "đỏ",
+    "xanh lục",
+    "không màu"
+   ],
+   "gt": "Hình 20.3, SGK tr. 119: Gram dương giữ màu tím, Gram âm có màu đỏ.",
+   "d": 0
+  },
+  {
+   "q": "Khuẩn lạc là",
+   "a": [
+    "tập hợp các tế bào sinh ra từ một tế bào ban đầu trên môi trường thạch",
+    "một tế bào vi khuẩn có kích thước lớn",
+    "nhóm nhiều loài vi khuẩn sống chung",
+    "bào tử của vi khuẩn"
+   ],
+   "gt": "SGK tr. 120.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Vì sao vi sinh vật có tốc độ trao đổi chất, sinh trưởng và sinh sản nhanh hơn thực vật và động vật? (SGK tr. 118)",
+  "Một người được chẩn đoán ban đầu là nhiễm khuẩn phổi. Theo em, bác sĩ sẽ chỉ định gì tiếp theo để kê đơn chính xác? (SGK tr. 121)",
+  "Xung quanh một khuẩn lạc to trên đĩa thạch xuất hiện vòng trong, không có vi khuẩn khác mọc. Hãy giải thích. (SGK tr. 121)",
+  "Màu xanh của ao, hồ gần nhà em vào mùa nắng có thể do nhóm vi sinh vật nào? Chúng thuộc kiểu dinh dưỡng nào?"
+ ]
+}

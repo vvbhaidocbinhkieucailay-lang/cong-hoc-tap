@@ -1,0 +1,221 @@
+{
+ "so": 17,
+ "ten": "Giảm phân",
+ "chuong": "Chương 5. Chu kì tế bào và phân bào",
+ "trang": [
+  104,
+  107
+ ],
+ "tiet": 2,
+ "lich": [
+  "10A14, 10A17: tuần 21–22 (tiết 42–43)"
+ ],
+ "mo_dau": "Cơ chế nào giúp các loài sinh sản hữu tính duy trì được bộ NST của loài qua các thế hệ?",
+ "muc_tieu": [
+  "Dựa vào cơ chế nhân đôi và phân li của NST, giải thích được giảm phân, thụ tinh cùng với nguyên phân là cơ sở của sinh sản hữu tính.",
+  "Trình bày được một số nhân tố ảnh hưởng đến giảm phân.",
+  "Lập được bảng so sánh nguyên phân và giảm phân.",
+  "Vận dụng kiến thức về nguyên phân và giảm phân để giải thích một số vấn đề thực tiễn."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Diễn biến của giảm phân",
+   "trang": "104–105",
+   "hinh": "Hình 17.1, 17.2, 17.3",
+   "y": [
+    "**Giảm phân** là hình thức phân chia của tế bào mầm sinh dục trong quá trình sản sinh giao tử, gồm hai lần phân bào liên tiếp (giảm phân I và II) nhưng NST chỉ nhân đôi một lần ở kì trung gian trước giảm phân I."
+   ],
+   "bang": {
+    "cot": [
+     "Kì",
+     "Giảm phân I",
+     "Giảm phân II"
+    ],
+    "dong": [
+     [
+      "Kì đầu",
+      "NST kép bắt đôi thành từng cặp tương đồng, co xoắn; có thể **trao đổi chéo**; thoi phân bào hình thành, màng nhân và hạch nhân tiêu biến.",
+      "NST kép co xoắn; thoi phân bào hình thành; màng nhân và hạch nhân tiêu biến."
+     ],
+     [
+      "Kì giữa",
+      "Các cặp NST kép tương đồng co xoắn cực đại, xếp **hai hàng** ở mặt phẳng xích đạo; vi ống gắn vào một phía tâm động của mỗi NST kép.",
+      "NST kép xếp **một hàng** ở mặt phẳng xích đạo; vi ống gắn vào cả hai phía tâm động."
+     ],
+     [
+      "Kì sau",
+      "Hai NST kép trong cặp tương đồng tách nhau, mỗi NST kép đi về một cực.",
+      "Hai chromatid của mỗi NST kép tách nhau, đi về hai cực."
+     ],
+     [
+      "Kì cuối",
+      "Tạo hai tế bào con có số NST giảm một nửa, ở trạng thái kép.",
+      "Tạo các tế bào con mang NST đơn."
+     ]
+    ]
+   },
+   "y2": [
+    "Kết quả: từ một tế bào tạo **bốn tế bào con** có số NST giảm một nửa, mang các tổ hợp NST khác nhau do phân li ngẫu nhiên của các cặp tương đồng và trao đổi chéo.",
+    "Ở động vật: một tế bào sinh tinh tạo bốn tinh trùng; một tế bào sinh trứng tạo một trứng và ba thể cực tiêu biến."
+   ],
+   "de_nham": "NST tương đồng (một từ bố, một từ mẹ) khác với hai chromatid chị em của một NST kép. Kì sau I tách cặp tương đồng, kì sau II mới tách chromatid."
+  },
+  {
+   "tieu_de": "II. Các yếu tố ảnh hưởng đến giảm phân",
+   "trang": "106",
+   "y": [
+    "Yếu tố di truyền và yếu tố môi trường đều ảnh hưởng đến giảm phân.",
+    "Thời tiết, chế độ chiếu sáng: nhiều loài cây chỉ ra hoa khi điều kiện thích hợp (ví dụ thắp đèn ban đêm cho thanh long ra hoa trái vụ).",
+    "Hormone sinh dục: tiêm hormone để kích thích sinh sản ở vật nuôi.",
+    "Tuổi tác: phụ nữ càng lớn tuổi, đặc biệt từ 35 trở lên, tỉ lệ sinh con mắc hội chứng Down (thừa một NST 21) càng tăng do giảm phân dễ rối loạn."
+   ]
+  },
+  {
+   "tieu_de": "III. Ý nghĩa của giảm phân",
+   "trang": "106–107",
+   "hinh": "Hình 17.4",
+   "y": [
+    "Giảm phân tạo giao tử n; thụ tinh khôi phục bộ NST 2n; hợp tử nguyên phân và biệt hoá thành cơ thể. Giảm phân kết hợp với thụ tinh và nguyên phân là cơ sở của sinh sản hữu tính, duy trì bộ NST 2n đặc trưng của loài.",
+    "Trao đổi chéo ở kì đầu I cùng sự phân li, tổ hợp ngẫu nhiên của NST tạo nhiều loại giao tử, là cơ sở của **biến dị tổ hợp**, cung cấp nguyên liệu cho tiến hoá và chọn giống."
+   ],
+   "bang": {
+    "cot": [
+     "Tiêu chí",
+     "Nguyên phân",
+     "Giảm phân"
+    ],
+    "dong": [
+     [
+      "Loại tế bào",
+      "Tế bào sinh dưỡng, tế bào sinh dục sơ khai",
+      "Tế bào mầm sinh dục khi tạo giao tử"
+     ],
+     [
+      "Số lần phân bào",
+      "1",
+      "2 (NST nhân đôi 1 lần)"
+     ],
+     [
+      "Bắt đôi, trao đổi chéo",
+      "Không",
+      "Có ở kì đầu I"
+     ],
+     [
+      "Kết quả",
+      "2 tế bào con, bộ NST giống mẹ",
+      "4 tế bào con, bộ NST giảm một nửa, khác nhau về tổ hợp NST"
+     ]
+    ]
+   },
+   "ghi_chu": "Bảng so sánh do người soạn lập từ nội dung Bài 16 và Bài 17, chờ thầy rà soát.",
+   "bang_sau": true
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Giảm phân",
+   "Phân bào tạo giao tử, hai lần phân chia liên tiếp, số NST giảm một nửa."
+  ],
+  [
+   "Cặp NST tương đồng",
+   "Hai NST giống nhau về hình dạng, kích thước, một có nguồn gốc từ bố, một từ mẹ."
+  ],
+  [
+   "Trao đổi chéo",
+   "Sự trao đổi đoạn giữa các chromatid của cặp NST tương đồng ở kì đầu I."
+  ],
+  [
+   "Thể cực",
+   "Tế bào nhỏ tạo ra khi phát sinh trứng, sau đó tiêu biến."
+  ],
+  [
+   "Biến dị tổ hợp",
+   "Tổ hợp mới các gene ở đời con do giảm phân và thụ tinh tạo ra."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Trong giảm phân, NST nhân đôi mấy lần và tế bào phân chia mấy lần?",
+   "a": [
+    "Nhân đôi 1 lần, phân chia 2 lần",
+    "Nhân đôi 2 lần, phân chia 2 lần",
+    "Nhân đôi 1 lần, phân chia 1 lần",
+    "Nhân đôi 2 lần, phân chia 1 lần"
+   ],
+   "gt": "SGK tr. 104 và Kiến thức cốt lõi tr. 107.",
+   "d": 0
+  },
+  {
+   "q": "Hiện tượng trao đổi chéo giữa các chromatid của cặp NST tương đồng xảy ra ở",
+   "a": [
+    "kì đầu I",
+    "kì giữa I",
+    "kì đầu II",
+    "kì sau II"
+   ],
+   "gt": "Hình 17.1, SGK tr. 104.",
+   "d": 0
+  },
+  {
+   "q": "Ở kì giữa I, các NST kép xếp trên mặt phẳng xích đạo thành",
+   "a": [
+    "hai hàng",
+    "một hàng",
+    "bốn hàng",
+    "không theo hàng"
+   ],
+   "gt": "Kì giữa I xếp hai hàng, kì giữa II xếp một hàng (tr. 104–105).",
+   "d": 0
+  },
+  {
+   "q": "Sự kiện làm số NST giảm đi một nửa là",
+   "a": [
+    "hai NST kép trong cặp tương đồng tách nhau về hai cực ở kì sau I",
+    "hai chromatid chị em tách nhau ở kì sau II",
+    "NST nhân đôi ở kì trung gian",
+    "trao đổi chéo ở kì đầu I"
+   ],
+   "gt": "Sau kì sau I, mỗi tế bào con chỉ nhận một NST kép của mỗi cặp (tr. 104).",
+   "d": 0
+  },
+  {
+   "q": "Một tế bào sinh trứng ở động vật qua giảm phân tạo ra",
+   "a": [
+    "1 tế bào trứng và 3 thể cực",
+    "4 tế bào trứng",
+    "2 tế bào trứng và 2 thể cực",
+    "4 thể cực"
+   ],
+   "gt": "SGK tr. 105.",
+   "d": 0
+  },
+  {
+   "q": "Ruồi giấm có 2n = 8. Số NST trong mỗi giao tử bình thường là",
+   "a": [
+    "4",
+    "8",
+    "16",
+    "2"
+   ],
+   "gt": "Giao tử mang bộ NST n = 4 (ý nghĩa của giảm phân, tr. 106).",
+   "d": 0
+  },
+  {
+   "q": "Bộ NST 2n đặc trưng của loài sinh sản hữu tính được duy trì qua các thế hệ nhờ",
+   "a": [
+    "sự kết hợp của giảm phân, thụ tinh và nguyên phân",
+    "chỉ nguyên phân",
+    "chỉ giảm phân",
+    "trao đổi chéo"
+   ],
+   "gt": "SGK tr. 106.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Bạn có một cây cam quả ngon và sai quả. Muốn nhân rộng giống cam này, bạn chọn chiết cành hay gieo hạt? Giải thích dựa trên nguyên phân và giảm phân. (SGK tr. 107)",
+  "Vì sao anh chị em ruột cùng bố mẹ (không phải sinh đôi cùng trứng) lại khác nhau về nhiều đặc điểm?",
+  "Vì sao người ta khuyên phụ nữ không nên sinh con khi đã quá lớn tuổi? Liên hệ với nội dung ở trang 106.",
+  "Nông dân thắp đèn ban đêm cho vườn thanh long. Việc này liên quan thế nào đến quá trình tạo giao tử của cây?"
+ ]
+}

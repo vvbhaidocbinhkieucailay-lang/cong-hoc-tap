@@ -1,0 +1,250 @@
+{
+ "so": 21,
+ "ten": "Trao đổi chất, sinh trưởng và sinh sản ở vi sinh vật",
+ "chuong": "Chương 6. Sinh học vi sinh vật",
+ "trang": [
+  122,
+  130
+ ],
+ "tiet": 4,
+ "lich": [
+  "10A14, 10A17: tuần 25, 27–28 (tiết 50, 53–55)",
+  "10A10: tuần 25, 27 (tiết 74–75, 79–80)"
+ ],
+ "mo_dau": "Vi khuẩn E. coli cứ 20 phút phân đôi một lần. Sau mỗi lần chụp ảnh cách nhau 20 phút, số vi khuẩn thay đổi thế nào?",
+ "muc_tieu": [
+  "Nêu được một số ví dụ về quá trình tổng hợp và phân giải các chất ở vi sinh vật.",
+  "Nêu được khái niệm sinh trưởng ở vi sinh vật; trình bày được đặc điểm các pha sinh trưởng của quần thể vi khuẩn.",
+  "Trình bày được các yếu tố ảnh hưởng đến sinh trưởng của vi sinh vật.",
+  "Trình bày được ý nghĩa của kháng sinh và tác hại của việc lạm dụng kháng sinh.",
+  "Phân biệt được các hình thức sinh sản ở vi sinh vật nhân sơ và nhân thực."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Quá trình tổng hợp và phân giải các chất",
+   "trang": "122–124",
+   "hinh": "Hình 21.1, 21.2, 21.3",
+   "y": [
+    "**Tổng hợp (đồng hoá):** tế bào dùng năng lượng liên kết các phân tử đơn giản thành phân tử hữu cơ phức tạp. Vi sinh vật tổng hợp được carbohydrate, protein, nucleic acid, lipid.",
+    "Carbohydrate: glucose được tạo qua quang hợp (vi khuẩn lam, tảo), quang khử, hoá tổng hợp; từ glucose tạo đường đa (chitin ở thành tế bào nấm, peptidoglycan ở vi khuẩn, cellulose ở tảo lục).",
+    "Protein: phần lớn vi sinh vật tự tổng hợp được đủ 20 amino acid. Lipid: từ acid béo và glycerol. Nucleic acid: từ các nucleotide.",
+    "**Phân giải:** vi sinh vật dị dưỡng hoại sinh tiết enzyme ra ngoài tế bào, phân giải chất hữu cơ phức tạp thành chất đơn giản rồi hấp thụ: protein → amino acid; đường đa → đường đơn; lipid → acid béo + glycerol; nucleic acid → nucleotide.",
+    "Trong tế bào, một phần chất đơn giản tiếp tục được phân giải bằng hô hấp hiếu khí, hô hấp kị khí hoặc lên men để tạo năng lượng."
+   ]
+  },
+  {
+   "tieu_de": "II. Sinh trưởng của quần thể vi khuẩn",
+   "trang": "124–125",
+   "hinh": "Hình 21.4",
+   "y": [
+    "**Sinh trưởng của quần thể vi sinh vật** là sự tăng số lượng tế bào trong quần thể.",
+    "**Thời gian thế hệ (g):** thời gian từ khi một tế bào sinh ra đến khi phân chia, cũng là thời gian để số tế bào tăng gấp đôi. Ví dụ E. coli ở điều kiện tối ưu g = 20 phút; vi khuẩn lao 12 giờ.",
+    "Trong điều kiện lí tưởng, sau n lần phân chia từ N₀ tế bào: **Nₜ = N₀ × 2ⁿ**, với n = t/g.",
+    "**Nuôi cấy không liên tục** (không bổ sung dinh dưỡng, không lấy sản phẩm ra) có bốn pha:"
+   ],
+   "bang": {
+    "cot": [
+     "Pha",
+     "Đặc điểm"
+    ],
+    "dong": [
+     [
+      "Tiềm phát (lag)",
+      "Vi khuẩn thích nghi với môi trường, tổng hợp vật chất chuẩn bị phân chia; số lượng chưa tăng."
+     ],
+     [
+      "Luỹ thừa (log)",
+      "Phân chia mạnh, số tế bào tăng theo luỹ thừa, đạt cực đại ở cuối pha."
+     ],
+     [
+      "Cân bằng",
+      "Dinh dưỡng giảm, chất độc hại tăng; lượng tế bào sinh ra bằng lượng tế bào chết đi."
+     ],
+     [
+      "Suy vong",
+      "Dinh dưỡng cạn kiệt, chất độc tích luỹ nhiều; số tế bào giảm dần."
+     ]
+    ]
+   },
+   "y2": [
+    "**Nuôi cấy liên tục:** thường xuyên bổ sung chất dinh dưỡng và loại bỏ sản phẩm trao đổi chất; mật độ vi sinh vật được duy trì ổn định để năng suất cao nhất. Dùng trong sản xuất sinh khối, vitamin, enzyme, kháng sinh."
+   ],
+   "de_nham": "Ở pha cân bằng số lượng không đổi không có nghĩa là mọi tế bào ngừng phân chia: số sinh ra bằng số chết đi. Mô hình bốn pha chỉ áp dụng cho nuôi cấy không liên tục."
+  },
+  {
+   "tieu_de": "III. Các yếu tố ảnh hưởng đến sinh trưởng",
+   "trang": "126–128",
+   "hinh": "Bảng 21.1, 21.2",
+   "bang": {
+    "cot": [
+     "Yếu tố",
+     "Ảnh hưởng",
+     "Ứng dụng"
+    ],
+    "dong": [
+     [
+      "Nhiệt độ",
+      "Chia nhóm ưa lạnh (dưới 15 °C), ưa ấm (20–40 °C), ưa nhiệt (55–65 °C), siêu ưa nhiệt (75–100 °C).",
+      "Nhiệt độ cao để thanh trùng; nhiệt độ thấp để kìm hãm sinh trưởng."
+     ],
+     [
+      "Độ ẩm",
+      "Nước là dung môi hoà tan chất dinh dưỡng; mỗi loài sinh trưởng trong một giới hạn độ ẩm.",
+      "Phơi khô, sấy khô để bảo quản lương thực, thực phẩm."
+     ],
+     [
+      "Độ pH",
+      "Ảnh hưởng tính thấm của màng, chuyển hoá, hoạt tính enzyme. Có nhóm ưa acid, ưa kiềm, ưa trung tính.",
+      "Điều chỉnh pH để ức chế vi sinh vật có hại, kích thích vi sinh vật có lợi."
+     ],
+     [
+      "Ánh sáng",
+      "Cần cho vi sinh vật quang tự dưỡng; tác động đến bào tử, sắc tố.",
+      "Dùng bức xạ điện từ để ức chế, tiêu diệt vi sinh vật."
+     ],
+     [
+      "Áp suất thẩm thấu",
+      "Cao gây co nguyên sinh, tế bào không phân chia được.",
+      "Ướp muối, ướp đường để bảo quản thực phẩm."
+     ]
+    ]
+   },
+   "y2": [
+    "Chất dinh dưỡng: protein, carbohydrate, lipid, ion khoáng. **Nhân tố sinh trưởng** là chất cần với lượng rất ít (một số amino acid, vitamin, vi lượng). Vi sinh vật **khuyết dưỡng** không tự tổng hợp được nhân tố sinh trưởng; **nguyên dưỡng** thì tự tổng hợp được.",
+    "Chất ức chế: phenol, cồn 70–80%, iodine, clo, kim loại nặng, aldehyde, kháng sinh… dùng để khử trùng, thanh trùng.",
+    "**Kháng sinh** ức chế hoặc tiêu diệt vi khuẩn có chọn lọc (ức chế tổng hợp thành tế bào, protein, nucleic acid), giúp chữa bệnh nhiễm khuẩn.",
+    "Dùng kháng sinh không đúng chỉ định, tự ý dùng thuốc, dùng rộng rãi trong chăn nuôi làm xuất hiện vi khuẩn **kháng thuốc**. Cần tuân thủ chỉ định của bác sĩ và hạn chế kháng sinh trong chăn nuôi."
+   ],
+   "ghi_chu": "Trang này không hướng dẫn chọn hay dùng thuốc. Khi bị bệnh, em đi khám và dùng thuốc theo đơn của bác sĩ."
+  },
+  {
+   "tieu_de": "IV. Các hình thức sinh sản ở vi sinh vật",
+   "trang": "128–129",
+   "hinh": "Hình 21.5–21.8",
+   "y": [
+    "**Phân đôi:** phổ biến nhất; một tế bào mẹ chia thành hai tế bào con giống nhau. Vi khuẩn chỉ phân đôi vô tính; một số vi sinh vật nhân thực (trùng giày) có thể phân đôi hữu tính theo cách tiếp hợp.",
+    "**Sinh sản bằng bào tử:** nấm sinh sản bằng bào tử vô tính hoặc hữu tính; vi khuẩn có ngoại bào tử, xạ khuẩn có bào tử đốt.",
+    "**Nảy chồi:** cá thể con hình thành ở một phía của cá thể mẹ rồi tách ra (nấm men, vi khuẩn quang dưỡng màu tía); một mẹ có thể nảy nhiều chồi."
+   ],
+   "de_nham": "**Nội bào tử** của vi khuẩn (Bacillus, Clostridium) không phải hình thức sinh sản, chỉ giúp vi khuẩn chống chịu điều kiện bất lợi."
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Thời gian thế hệ (g)",
+   "Thời gian để số tế bào của quần thể tăng gấp đôi."
+  ],
+  [
+   "Nuôi cấy không liên tục",
+   "Không bổ sung dinh dưỡng mới, không lấy sản phẩm trao đổi chất ra."
+  ],
+  [
+   "Nhân tố sinh trưởng",
+   "Chất cần cho sinh trưởng với lượng rất ít mà một số vi sinh vật không tự tổng hợp được."
+  ],
+  [
+   "Kháng sinh",
+   "Chất ức chế hoặc tiêu diệt vi khuẩn có chọn lọc."
+  ],
+  [
+   "Nội bào tử",
+   "Cấu trúc vỏ dày giúp vi khuẩn sống tiềm sinh khi môi trường bất lợi; không phải sinh sản."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Sinh trưởng của quần thể vi sinh vật được hiểu là",
+   "a": [
+    "sự tăng số lượng tế bào trong quần thể",
+    "sự tăng kích thước của từng tế bào",
+    "sự tăng khối lượng của một tế bào",
+    "sự hình thành bào tử"
+   ],
+   "gt": "SGK tr. 124.",
+   "d": 0
+  },
+  {
+   "q": "Trong nuôi cấy không liên tục, số lượng tế bào vi khuẩn tăng nhanh nhất ở",
+   "a": [
+    "pha luỹ thừa",
+    "pha tiềm phát",
+    "pha cân bằng",
+    "pha suy vong"
+   ],
+   "gt": "SGK tr. 125; câu 1 phần Luyện tập tr. 130.",
+   "d": 0
+  },
+  {
+   "q": "Ở pha cân bằng, số lượng tế bào trong quần thể không đổi vì",
+   "a": [
+    "lượng tế bào sinh ra bằng lượng tế bào chết đi",
+    "mọi tế bào đều ngừng phân chia",
+    "chất dinh dưỡng được bổ sung liên tục",
+    "vi khuẩn đang thích nghi với môi trường"
+   ],
+   "gt": "SGK tr. 125.",
+   "d": 0
+  },
+  {
+   "q": "Một quần thể có 100 tế bào E. coli trong điều kiện tối ưu (g = 20 phút). Sau 1 giờ, số tế bào là",
+   "a": [
+    "800",
+    "300",
+    "600",
+    "1 600"
+   ],
+   "gt": "n = 60/20 = 3; N = 100 × 2³ = 800 (công thức tr. 124).",
+   "d": 0
+  },
+  {
+   "q": "Ướp muối, ướp đường bảo quản được thực phẩm là do",
+   "a": [
+    "áp suất thẩm thấu cao gây co nguyên sinh, vi sinh vật không phân chia được",
+    "muối và đường là chất dinh dưỡng của vi sinh vật",
+    "độ pH giảm mạnh",
+    "nhiệt độ giảm"
+   ],
+   "gt": "Bảng 21.1, SGK tr. 126.",
+   "d": 0
+  },
+  {
+   "q": "Nguyên nhân chính làm xuất hiện vi khuẩn kháng thuốc kháng sinh là",
+   "a": [
+    "dùng kháng sinh không đúng chỉ định của bác sĩ hoặc tự ý dùng thuốc",
+    "rửa tay bằng xà phòng thường xuyên",
+    "tiêm vaccine đầy đủ",
+    "ăn thức ăn nấu chín"
+   ],
+   "gt": "SGK tr. 127–128.",
+   "d": 0
+  },
+  {
+   "q": "Cấu trúc nào KHÔNG phải là hình thức sinh sản của vi khuẩn?",
+   "a": [
+    "Nội bào tử",
+    "Ngoại bào tử",
+    "Bào tử đốt ở xạ khuẩn",
+    "Phân đôi"
+   ],
+   "gt": "SGK tr. 129: nội bào tử chỉ giúp vi khuẩn chống chịu điều kiện bất lợi.",
+   "d": 0
+  },
+  {
+   "q": "Nấm men Saccharomyces cerevisiae sinh sản vô tính chủ yếu bằng",
+   "a": [
+    "nảy chồi",
+    "tiếp hợp",
+    "nội bào tử",
+    "bào tử đốt"
+   ],
+   "gt": "Hình 21.8, SGK tr. 129.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Bạn A bị cảm lạnh, đau họng, ho. Để đỡ mất thời gian đi khám, bạn tự mua kháng sinh về uống. Việc đó nên hay không nên? Vì sao? (SGK tr. 130)",
+  "Vì sao có thể điều chỉnh nhiệt độ, độ ẩm, độ pH, áp suất thẩm thấu để bảo quản thực phẩm? Nêu ví dụ cách bảo quản cá, rau, trái cây ở gia đình em. (SGK tr. 130)",
+  "Vì sao bệnh do vi sinh vật dễ phát thành dịch ở vùng nhiệt đới hơn vùng ôn đới, và thực phẩm ở vùng nhiệt đới nhanh hỏng? (SGK tr. 130)",
+  "Một hũ dưa cải muối để vài ngày thì chua ngon, để quá lâu thì khú. Dùng đường cong sinh trưởng và hiểu biết về pH để giải thích."
+ ]
+}

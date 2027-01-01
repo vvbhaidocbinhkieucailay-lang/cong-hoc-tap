@@ -1,0 +1,168 @@
+{
+ "so": 24,
+ "ten": "Khái quát về virus",
+ "chuong": "Chương 7. Virus",
+ "trang": [
+  141,
+  144
+ ],
+ "tiet": 2,
+ "lich": [
+  "10A14, 10A17: tuần 31–32 (tiết 62–63)",
+  "10A10: tuần 29–30 (tiết 87–88)"
+ ],
+ "mo_dau": "Virus là gì và có cấu tạo như thế nào mà khiến con người liên tục phải đối phó với những dịch bệnh do chúng gây ra?",
+ "muc_tieu": [
+  "Nêu được khái niệm và các đặc điểm của virus. Trình bày được cấu tạo của virus.",
+  "Trình bày được các giai đoạn nhân lên của virus trong tế bào chủ."
+ ],
+ "phan": [
+  {
+   "tieu_de": "I. Virus và các đặc điểm chung của virus",
+   "trang": "141–142",
+   "hinh": "Hình 24.1",
+   "y": [
+    "**Virus** là thực thể chưa có cấu tạo tế bào, kích thước vô cùng nhỏ bé (khoảng 20–300 nm), chỉ nhân lên được trong tế bào của sinh vật sống.",
+    "Ở ngoài tế bào, virus không sinh sản và không chuyển hoá nên không được xem là vật sống hoàn chỉnh mà là **vật kí sinh bắt buộc** trong tế bào.",
+    "Cấu tạo: **lõi nucleic acid** và **vỏ protein (capsid)**. Một số virus động vật có thêm **vỏ ngoài** là lớp kép phospholipid với các gai glycoprotein giúp tiếp cận tế bào chủ. Hạt virus hoàn chỉnh gọi là virion.",
+    "Vật chất di truyền là DNA hoặc RNA, mạch kép hoặc mạch đơn. Virus RNA còn mang theo một số enzyme mà tế bào chủ thường không có (ví dụ enzyme sao chép ngược).",
+    "Hình dạng: xoắn (virus khảm thuốc lá), đa diện (Adenovirus), cầu (virus cúm), phức tạp (thể thực khuẩn).",
+    "**Phổ vật chủ:** tập hợp các loài mà một loại virus lây nhiễm được. **Ổ chứa:** nơi virus tồn tại ngoài tự nhiên; phát hiện ổ chứa và vật trung gian truyền bệnh rất quan trọng để khống chế dịch."
+   ],
+   "de_nham": "Virus không phải là tế bào và không phải vi khuẩn: không có tế bào chất, ribosome, không tự chuyển hoá."
+  },
+  {
+   "tieu_de": "II. Quá trình nhân lên của virus",
+   "trang": "143–144",
+   "hinh": "Hình 24.2",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Diễn biến"
+    ],
+    "dong": [
+     [
+      "1. Hấp phụ",
+      "Gai glycoprotein hoặc protein bề mặt của virus liên kết đặc hiệu với thụ thể trên bề mặt tế bào chủ (như chìa khoá với ổ khoá)."
+     ],
+     [
+      "2. Xâm nhập",
+      "Vật chất di truyền của virus được đưa vào tế bào chủ. Thể thực khuẩn tiêm DNA vào, vỏ protein ở lại bên ngoài; nhiều virus động vật đưa cả capsid vào rồi mới giải phóng nucleic acid."
+     ],
+     [
+      "3. Tổng hợp",
+      "Virus sử dụng enzyme, nguyên liệu của tế bào để tổng hợp nucleic acid và protein của mình."
+     ],
+     [
+      "4. Lắp ráp",
+      "Lắp lõi nucleic acid vào vỏ protein tạo hạt virus hoàn chỉnh."
+     ],
+     [
+      "5. Giải phóng",
+      "Virus thoát ra khỏi tế bào chủ."
+     ]
+    ]
+   },
+   "y2": [
+    "**Chu kì sinh tan:** virus nhân lên và làm tan tế bào chủ, gồm đủ 5 giai đoạn trên.",
+    "**Chu kì tiềm tan:** DNA virus tích hợp vào hệ gene tế bào chủ, nhân lên cùng sự phân chia của tế bào; khi gặp điều kiện bất lợi, DNA virus tách ra và chuyển sang chu kì sinh tan."
+   ]
+  }
+ ],
+ "thuat_ngu": [
+  [
+   "Capsid",
+   "Vỏ protein bao quanh lõi nucleic acid của virus."
+  ],
+  [
+   "Vỏ ngoài",
+   "Lớp kép phospholipid có gai glycoprotein ở một số virus."
+  ],
+  [
+   "Thể thực khuẩn",
+   "Virus kí sinh ở vi khuẩn (phage)."
+  ],
+  [
+   "Phổ vật chủ",
+   "Tập hợp các loài sinh vật mà một loại virus lây nhiễm được."
+  ],
+  [
+   "Chu kì tiềm tan",
+   "Kiểu nhân lên trong đó hệ gene virus tích hợp vào hệ gene tế bào chủ, chưa làm tan tế bào."
+  ]
+ ],
+ "tu_kiem_tra": [
+  {
+   "q": "Virus là",
+   "a": [
+    "thực thể chưa có cấu tạo tế bào, chỉ nhân lên trong tế bào sống",
+    "sinh vật đơn bào nhân sơ",
+    "sinh vật đơn bào nhân thực",
+    "một loại vi khuẩn kích thước nhỏ"
+   ],
+   "gt": "SGK tr. 141.",
+   "d": 0
+  },
+  {
+   "q": "Hai thành phần cấu tạo chính của mọi virus là",
+   "a": [
+    "lõi nucleic acid và vỏ protein (capsid)",
+    "màng sinh chất và tế bào chất",
+    "vỏ ngoài và ribosome",
+    "DNA và thành tế bào"
+   ],
+   "gt": "SGK tr. 141.",
+   "d": 0
+  },
+  {
+   "q": "Virus được coi là vật kí sinh bắt buộc trong tế bào vì",
+   "a": [
+    "ở ngoài tế bào chúng không sinh sản và không chuyển hoá được",
+    "chúng có kích thước rất nhỏ",
+    "chúng có vỏ ngoài",
+    "chúng chỉ gây bệnh cho người"
+   ],
+   "gt": "SGK tr. 141.",
+   "d": 0
+  },
+  {
+   "q": "Thứ tự đúng các giai đoạn nhân lên của virus là",
+   "a": [
+    "hấp phụ → xâm nhập → tổng hợp → lắp ráp → giải phóng",
+    "xâm nhập → hấp phụ → tổng hợp → lắp ráp → giải phóng",
+    "hấp phụ → tổng hợp → xâm nhập → giải phóng → lắp ráp",
+    "hấp phụ → xâm nhập → lắp ráp → tổng hợp → giải phóng"
+   ],
+   "gt": "SGK tr. 143–144.",
+   "d": 0
+  },
+  {
+   "q": "Mỗi loại virus chỉ xâm nhập được vào một số loại tế bào nhất định vì",
+   "a": [
+    "gai glycoprotein hoặc protein bề mặt của virus phải khớp đặc hiệu với thụ thể của tế bào chủ",
+    "virus quá nhỏ",
+    "tế bào chủ chủ động chọn virus",
+    "virus cần ánh sáng"
+   ],
+   "gt": "Giai đoạn hấp phụ, SGK tr. 143.",
+   "d": 0
+  },
+  {
+   "q": "Ở chu kì tiềm tan của thể thực khuẩn,",
+   "a": [
+    "DNA virus tích hợp vào hệ gene vi khuẩn và nhân lên cùng tế bào",
+    "tế bào vi khuẩn bị phá vỡ ngay",
+    "virus không đưa vật chất di truyền vào tế bào",
+    "virus tổng hợp vỏ capsid liên tục"
+   ],
+   "gt": "Hình 24.2, SGK tr. 143–144.",
+   "d": 0
+  }
+ ],
+ "van_dung": [
+  "Vì sao phun chế phẩm thể thực khuẩn lên rau, quả lại bảo vệ được rau, quả lâu hơn? Chế phẩm này có an toàn với người dùng không? Giải thích. (SGK tr. 144)",
+  "Dựa vào các giai đoạn nhân lên của virus, em hãy đề xuất cách ngăn virus xâm nhập vào tế bào. (SGK tr. 144)",
+  "Vì sao không thể nuôi virus trên môi trường thạch dinh dưỡng như nuôi vi khuẩn?",
+  "Kể tên một số vật trung gian truyền bệnh virus ở địa phương em và cách gia đình em phòng tránh."
+ ]
+}
