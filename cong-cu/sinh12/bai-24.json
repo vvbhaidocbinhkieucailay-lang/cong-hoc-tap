@@ -1,0 +1,119 @@
+{
+ "so": 24,
+ "ten": "Sinh thái học quần thể",
+ "chuong": "Phần sáu · Chương 6. Môi trường và sinh thái học quần thể",
+ "trang": [
+  128,
+  137
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Các cá thể sư tử sống trong một đàn có ưu thế và bất lợi gì so với cá thể sống đơn lẻ?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm quần thể sinh vật và giải thích được quần thể là một cấp độ tổ chức sống.",
+  "Em phân tích được quan hệ hỗ trợ và cạnh tranh trong quần thể.",
+  "Em trình bày được các đặc trưng cơ bản của quần thể và cơ chế điều hoà mật độ.",
+  "Em phân biệt được hai kiểu tăng trưởng của quần thể và nêu được đặc điểm tăng trưởng của quần thể người.",
+  "Em trình bày được các kiểu biến động số lượng cá thể và ứng dụng hiểu biết về quần thể."
+ ],
+ "doc_nhanh": [
+  "**Quần thể**: các cá thể cùng loài, cùng sống trong một không gian, thời gian xác định, có khả năng sinh sản tạo thế hệ mới.",
+  "Hai mối quan hệ: **hỗ trợ** và **cạnh tranh**.",
+  "Năm đặc trưng: **mật độ, kích thước, kiểu phân bố, tỉ lệ giới tính, nhóm tuổi**.",
+  "Tăng trưởng theo tiềm năng sinh học (chữ **J**) và trong môi trường có giới hạn (chữ **S**).",
+  "Số lượng cá thể biến động **theo chu kì** hoặc **không theo chu kì**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Quan hệ giữa các cá thể",
+   "trang": "128–130",
+   "y": [
+    "**Hỗ trợ**: tre mọc thành bụi chống gió bão; động vật sống đàn cùng kiếm ăn, chống kẻ thù.",
+    "**Cạnh tranh** khi mật độ cao, nguồn sống thiếu: giành thức ăn, giành con cái, thậm chí ăn thịt đồng loại.",
+    "Cạnh tranh làm giảm sinh sản, tăng tử vong, tăng xuất cư → giữ mật độ phù hợp với nguồn sống; đào thải cá thể kém thích nghi."
+   ],
+   "hinh": "Hình 24.1–24.3",
+   "hoi": [
+    [
+     "Vì sao cạnh tranh gay gắt không làm quần thể suy vong?",
+     "Vì nó đưa mật độ về mức phù hợp với khả năng cung cấp của môi trường và giữ lại các cá thể thích nghi hơn."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Các đặc trưng cơ bản",
+   "trang": "130–132",
+   "y": [
+    "**Mật độ**: số cá thể trên một đơn vị diện tích hoặc thể tích.",
+    "**Kích thước**: dao động giữa **tối thiểu** (dưới mức này dễ suy vong do khó gặp bạn tình, giao phối cận huyết, giảm hỗ trợ) và **tối đa** (phù hợp sức chứa môi trường).",
+    "**Tỉ lệ giới tính** thường xấp xỉ 1 : 1, thay đổi theo loài, môi trường, giai đoạn.",
+    "**Nhóm tuổi**: trước sinh sản, sinh sản, sau sinh sản; dùng tháp tuổi để dự đoán xu hướng tăng trưởng."
+   ],
+   "hinh": "Hình 24.4–24.6",
+   "bang": {
+    "cot": [
+     "Kiểu phân bố",
+     "Điều kiện",
+     "Ý nghĩa, ví dụ"
+    ],
+    "dong": [
+     [
+      "Theo nhóm",
+      "Nguồn sống phân bố không đều",
+      "Hỗ trợ nhau; đàn ngựa vằn"
+     ],
+     [
+      "Đều",
+      "Nguồn sống đều, mật độ cao, cạnh tranh gay gắt",
+      "Giảm cạnh tranh; hải âu làm tổ"
+     ],
+     [
+      "Ngẫu nhiên",
+      "Nguồn sống đều, không tương tác rõ rệt",
+      "Xương rồng trên sườn dốc"
+     ]
+    ]
+   },
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "Tăng trưởng và biến động số lượng",
+   "trang": "133–136",
+   "y": [
+    "Chữ **J**: nguồn sống vô hạn, tăng theo cấp số mũ; chỉ gặp trong thời gian ngắn (thỏ ở Úc nửa đầu thế kỉ XX).",
+    "Chữ **S**: tăng chậm dần sau điểm uốn, dao động quanh **sức chứa của môi trường**.",
+    "Tăng trưởng phụ thuộc mức sinh sản, tử vong, nhập cư, xuất cư.",
+    "Biến động theo chu kì (thỏ rừng Canada; ếch nhái nhiều vào mùa mưa) và không theo chu kì (cháy rừng, dịch bệnh, khai thác quá mức).",
+    "Ứng dụng: trồng, nuôi với mật độ hợp lí; quy định kích thước mắt lưới để không bắt cá thể non."
+   ],
+   "hinh": "Hình 24.7–24.10"
+  }
+ ],
+ "de_nham": [
+  "**Kích thước** quần thể là tổng số cá thể; **mật độ** là số cá thể trên một đơn vị diện tích hay thể tích.",
+  "Phân bố **đều** là hệ quả của cạnh tranh gay gắt, không phải của hỗ trợ."
+ ],
+ "thuat_ngu": [
+  [
+   "Mật độ cá thể",
+   "Số lượng cá thể trên một đơn vị diện tích hoặc thể tích."
+  ],
+  [
+   "Kích thước tối thiểu",
+   "Số cá thể ít nhất để quần thể tồn tại và phát triển."
+  ],
+  [
+   "Sức chứa của môi trường",
+   "Số lượng cá thể lớn nhất mà môi trường có thể nuôi dưỡng lâu dài."
+  ],
+  [
+   "Tăng trưởng theo tiềm năng sinh học",
+   "Tăng theo cấp số mũ khi nguồn sống không giới hạn; đường cong chữ J."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Vì sao trong khai thác thuỷ sản người ta quy định kích thước mắt lưới cho từng loài? (Câu 2, SGK trang 136)",
+  "goi_y": "Nhóm tuổi nào cần được giữ lại để quần thể phục hồi?"
+ }
+}

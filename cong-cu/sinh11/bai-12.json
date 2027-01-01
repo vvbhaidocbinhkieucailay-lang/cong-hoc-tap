@@ -1,0 +1,103 @@
+{
+ "so": 12,
+ "ten": "Miễn dịch ở người và động vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Quanh ta đầy vi khuẩn, virus, nhưng phần lớn thời gian ta vẫn khoẻ. Cơ thể có những 'hàng rào' nào?",
+ "muc_tieu": [
+  "Em nêu được nguyên nhân bên trong, bên ngoài gây bệnh và giải thích vì sao nguy cơ mắc bệnh lớn nhưng xác suất bị bệnh nhỏ.",
+  "Em phát biểu được khái niệm miễn dịch và mô tả khái quát hệ miễn dịch.",
+  "Em phân biệt được miễn dịch không đặc hiệu và đặc hiệu.",
+  "Em giải thích được vai trò của vaccine, cơ sở của dị ứng, và cách HIV, ung thư, bệnh tự miễn phá vỡ hệ miễn dịch."
+ ],
+ "doc_nhanh": [
+  "**Miễn dịch** là khả năng cơ thể chống lại tác nhân gây bệnh, giữ cho cơ thể khoẻ mạnh.",
+  "**Không đặc hiệu**: bẩm sinh, phản ứng nhanh, như nhau với mọi tác nhân. **Đặc hiệu**: hình thành sau khi gặp kháng nguyên, có **trí nhớ**.",
+  "Đặc hiệu gồm **miễn dịch dịch thể** (tế bào B → kháng thể) và **miễn dịch tế bào** (tế bào T độc).",
+  "Vaccine tạo **tế bào nhớ** nên lần sau đáp ứng nhanh và mạnh hơn."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Hai loại miễn dịch",
+   "bang": {
+    "cot": [
+     "",
+     "Không đặc hiệu",
+     "Đặc hiệu"
+    ],
+    "dong": [
+     [
+      "Thời điểm có",
+      "Bẩm sinh",
+      "Hình thành trong đời sống"
+     ],
+     [
+      "Thành phần",
+      "Da, niêm mạc, dịch tiết; thực bào, tế bào giết tự nhiên; viêm, sốt; protein bổ thể, interferon",
+      "Tế bào lympho B, T; kháng thể"
+     ],
+     [
+      "Tính đặc hiệu",
+      "Không phân biệt loại tác nhân",
+      "Nhận diện từng kháng nguyên"
+     ],
+     [
+      "Trí nhớ",
+      "Không",
+      "Có (tế bào nhớ)"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Đáp ứng miễn dịch đặc hiệu",
+   "y": [
+    "Tế bào trình diện kháng nguyên hoạt hoá **tế bào T hỗ trợ**.",
+    "T hỗ trợ kích thích **tế bào B** tăng sinh thành tương bào tiết **kháng thể** (dịch thể) và **tế bào T độc** tiêu diệt tế bào nhiễm bệnh (tế bào).",
+    "Một phần thành **tế bào nhớ**: lần tiếp xúc sau (đáp ứng thứ phát) nhanh và mạnh hơn lần đầu (nguyên phát)."
+   ]
+  },
+  {
+   "tieu_de": "Khi hệ miễn dịch trục trặc",
+   "y": [
+    "**Dị ứng**: phản ứng quá mức với dị nguyên (phấn hoa, thức ăn, thuốc); histamine được giải phóng gây ngứa, phù, khó thở; nặng là sốc phản vệ. Vì vậy cần thử phản ứng trước khi tiêm một số kháng sinh.",
+    "**HIV** tấn công tế bào T hỗ trợ, làm suy giảm miễn dịch.",
+    "**Ung thư**: tế bào ung thư lẩn tránh hoặc ức chế hệ miễn dịch.",
+    "**Tự miễn**: hệ miễn dịch tấn công chính tế bào của cơ thể."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Kháng nguyên** là chất lạ kích thích đáp ứng; **kháng thể** là protein do cơ thể tạo ra để chống lại kháng nguyên.",
+  "Vaccine **không phải thuốc chữa**: nó dùng để phòng, tạo trí nhớ miễn dịch trước khi nhiễm."
+ ],
+ "thuat_ngu": [
+  [
+   "Kháng nguyên",
+   "Chất lạ gây đáp ứng miễn dịch đặc hiệu."
+  ],
+  [
+   "Kháng thể",
+   "Protein do tương bào tiết ra, gắn đặc hiệu với kháng nguyên."
+  ],
+  [
+   "Tế bào nhớ",
+   "Tế bào lympho sống lâu, giúp đáp ứng nhanh ở lần nhiễm sau."
+  ],
+  [
+   "Dị nguyên",
+   "Kháng nguyên gây dị ứng."
+  ],
+  [
+   "Thực bào",
+   "Tế bào bắt giữ và tiêu hoá tác nhân lạ."
+  ]
+ ],
+ "tu_giai_thich": "Vẽ hai đường cong nồng độ kháng thể sau lần nhiễm thứ nhất và thứ hai. Giải thích vì sao đường thứ hai cao và dốc hơn.",
+ "van_dung": {
+  "cau": "Vì sao một số vaccine phải tiêm nhắc lại nhiều mũi?",
+  "goi_y": "Mỗi lần gặp lại kháng nguyên, số lượng tế bào nhớ và lượng kháng thể thay đổi thế nào?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

@@ -1,0 +1,98 @@
+{
+ "so": 6,
+ "loai": "th",
+ "ten": "Thực hành: Nhận biết một số phân tử sinh học",
+ "chuong": "Chương 1. Thành phần hoá học của tế bào",
+ "tiet": 2,
+ "tuan": "7",
+ "goi_mo": "Nhỏ một giọt iodine lên lát khoai tây và lên lát táo. Chỗ nào đổi màu, và điều đó nói lên gì?",
+ "muc_tieu": [
+  "Em làm được thí nghiệm định tính để nhận biết đường khử, tinh bột, protein, lipid trong mẫu thực phẩm.",
+  "Em đọc được kết quả từ màu sắc và rút ra kết luận mẫu có hay không có chất cần tìm."
+ ],
+ "doc_nhanh": [
+  "Mỗi chất có một **thuốc thử đặc trưng** làm đổi màu.",
+  "Luôn có **ống đối chứng** (nước cất) để so màu.",
+  "Đây là thí nghiệm **định tính**: chỉ cho biết có hay không, không cho biết bao nhiêu."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thuốc thử và dấu hiệu",
+   "bang": {
+    "cot": [
+     "Chất cần tìm",
+     "Thuốc thử",
+     "Điều kiện",
+     "Dấu hiệu dương tính"
+    ],
+    "dong": [
+     [
+      "Đường khử (glucose…)",
+      "Benedict",
+      "Đun nóng",
+      "Kết tủa đỏ gạch"
+     ],
+     [
+      "Tinh bột",
+      "Dung dịch iodine (Lugol)",
+      "Nhiệt độ phòng",
+      "Xanh tím / xanh đen"
+     ],
+     [
+      "Protein",
+      "Phản ứng Biuret (NaOH + CuSO₄ loãng)",
+      "Nhiệt độ phòng",
+      "Màu tím"
+     ],
+     [
+      "Lipid",
+      "Sudan III hoặc phép thử nhũ tương với ethanol",
+      "Nhiệt độ phòng",
+      "Giọt màu đỏ cam / dung dịch trắng đục như sữa"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Nhận biết sự có mặt của đường khử, tinh bột, protein, lipid trong một số mẫu vật.",
+  "bien": [
+   "Yếu tố thay đổi: loại mẫu vật (hoặc loại thuốc thử).",
+   "Yếu tố theo dõi: màu của hỗn hợp sau phản ứng.",
+   "Giữ nguyên: thể tích mẫu, lượng thuốc thử, thời gian và nhiệt độ đun."
+  ],
+  "doc_bang": "Ghi màu trước và sau phản ứng của từng ống, đặt cạnh ống đối chứng. Kết luận 'có' khi màu khác rõ so với đối chứng theo đúng dấu hiệu ở bảng trên.",
+  "du_doan": "Trước khi làm, em dự đoán: dịch nghiền khoai tây, lòng trắng trứng, dầu ăn, nước ép nho sẽ dương tính với thuốc thử nào? Ghi lại rồi so với kết quả thật trên lớp.",
+  "sai_so": [
+   "Ống nghiệm chưa sạch, còn dính mẫu khác.",
+   "Đun chưa đủ nóng hoặc chưa đủ lâu với Benedict.",
+   "Cho quá nhiều CuSO₄ làm màu xanh che màu tím.",
+   "Mẫu có màu sẵn gây khó so màu."
+  ],
+  "gv": "Pha hoá chất, đun nóng ống nghiệm và xử lí NaOH cần giáo viên hướng dẫn trực tiếp. Kết quả quan sát thực tế do nhóm em ghi trên lớp; trang này không cung cấp số liệu quan sát."
+ },
+ "de_nham": [
+  "Saccharose (đường mía) **không** cho kết tủa đỏ gạch với Benedict vì không phải đường khử.",
+  "Màu xanh tím với iodine là của **tinh bột**, không phải của mọi loại đường."
+ ],
+ "thuat_ngu": [
+  [
+   "Định tính",
+   "Xác định có hay không có một chất."
+  ],
+  [
+   "Đường khử",
+   "Đường có khả năng khử ion Cu²⁺ trong thuốc thử Benedict."
+  ],
+  [
+   "Đối chứng",
+   "Ống làm giống hệt nhưng thay mẫu bằng nước cất."
+  ]
+ ],
+ "tu_giai_thich": "Em hãy giải thích vì sao không thể kết luận 'mẫu có đường' nếu thiếu ống đối chứng.",
+ "van_dung": {
+  "cau": "Người ta nghi một loại sữa bột bị pha thêm bột mì. Em đề xuất phép thử đơn giản nào để kiểm tra?",
+  "goi_y": "Bột mì chứa nhiều chất nào? Thuốc thử nào đổi màu với chất đó?"
+ },
+ "hoc_ki": 1
+}

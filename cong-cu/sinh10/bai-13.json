@@ -1,0 +1,101 @@
+{
+ "so": 13,
+ "ten": "Khái quát về chuyển hoá vật chất và năng lượng",
+ "chuong": "Chương 4. Chuyển hoá năng lượng trong tế bào",
+ "tiet": 2,
+ "tuan": "15–16",
+ "goi_mo": "Nhai cơm thật lâu sẽ thấy ngọt. Cái gì trong nước bọt đã làm việc đó, và vì sao nhanh đến vậy?",
+ "muc_tieu": [
+  "Em phân biệt được các dạng năng lượng trong tế bào và giải thích vì sao tế bào dùng hoá năng.",
+  "Em mô tả được cấu tạo ATP và quá trình tổng hợp, phân giải ATP.",
+  "Em nêu được enzyme là gì, cấu trúc, cơ chế tác động và vai trò.",
+  "Em phân tích được các yếu tố ảnh hưởng đến hoạt tính enzyme."
+ ],
+ "doc_nhanh": [
+  "Năng lượng trong tế bào chủ yếu ở dạng **hoá năng**, chứa trong liên kết hoá học.",
+  "**ATP** = adenine + đường ribose + 3 nhóm phosphate; là 'đồng tiền năng lượng'. ATP ⇄ ADP + Pᵢ + năng lượng.",
+  "**Enzyme** là chất xúc tác sinh học (chủ yếu là protein), làm **giảm năng lượng hoạt hoá**, không bị tiêu hao sau phản ứng.",
+  "Cơ chất gắn vào **trung tâm hoạt động** của enzyme một cách đặc hiệu."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Năng lượng và ATP",
+   "y": [
+    "Chuyển hoá năng lượng là sự biến đổi năng lượng từ dạng này sang dạng khác, ví dụ quang năng → hoá năng ở lục lạp.",
+    "Liên kết giữa các nhóm phosphate của ATP dễ bị phá vỡ, giải phóng năng lượng cho: tổng hợp chất, vận chuyển chủ động, sinh công cơ học.",
+    "Tổng hợp ATP gắn với phân giải chất (tích luỹ năng lượng vào ATP); phân giải ATP cấp năng lượng cho hoạt động sống."
+   ]
+  },
+  {
+   "tieu_de": "Cơ chế tác động của enzyme",
+   "y": [
+    "Enzyme (E) + cơ chất (S) → phức hợp E–S → sản phẩm (P) + enzyme nguyên vẹn.",
+    "Trung tâm hoạt động thay đổi hình dạng đôi chút để khớp với cơ chất (**mô hình khớp cảm ứng**)."
+   ]
+  },
+  {
+   "tieu_de": "Yếu tố ảnh hưởng đến hoạt tính enzyme",
+   "bang": {
+    "cot": [
+     "Yếu tố",
+     "Ảnh hưởng"
+    ],
+    "dong": [
+     [
+      "Nhiệt độ",
+      "Mỗi enzyme có nhiệt độ tối ưu; quá cao thì enzyme biến tính, quá thấp thì hoạt tính giảm (thường phục hồi được)"
+     ],
+     [
+      "pH",
+      "Mỗi enzyme có pH tối ưu, ví dụ pepsin ở dạ dày hoạt động trong môi trường acid"
+     ],
+     [
+      "Nồng độ cơ chất",
+      "Tăng cơ chất thì tốc độ tăng, đến khi enzyme bão hoà thì không tăng nữa"
+     ],
+     [
+      "Nồng độ enzyme",
+      "Đủ cơ chất thì tốc độ tăng theo lượng enzyme"
+     ],
+     [
+      "Chất ức chế, chất hoạt hoá",
+      "Làm giảm hoặc tăng hoạt tính enzyme"
+     ]
+    ]
+   }
+  }
+ ],
+ "de_nham": [
+  "Enzyme **không cung cấp năng lượng** cho phản ứng; nó chỉ hạ 'hàng rào' năng lượng hoạt hoá.",
+  "Nhiệt độ thấp làm enzyme **tạm ngừng** hoạt động, còn nhiệt độ quá cao làm **biến tính**, thường không phục hồi."
+ ],
+ "thuat_ngu": [
+  [
+   "ATP",
+   "Adenosine triphosphate, hợp chất cao năng của tế bào."
+  ],
+  [
+   "Enzyme",
+   "Chất xúc tác sinh học."
+  ],
+  [
+   "Cơ chất",
+   "Chất chịu tác động của enzyme."
+  ],
+  [
+   "Trung tâm hoạt động",
+   "Vùng trên enzyme liên kết đặc hiệu với cơ chất."
+  ],
+  [
+   "Năng lượng hoạt hoá",
+   "Năng lượng cần để phản ứng bắt đầu."
+  ]
+ ],
+ "tu_giai_thich": "Vẽ đồ thị phác: trục ngang là nhiệt độ, trục dọc là hoạt tính enzyme. Giải thích bằng lời hai nhánh lên và xuống của đường cong.",
+ "van_dung": {
+  "cau": "Vì sao khi sốt cao kéo dài, người bệnh mệt lả và tiêu hoá kém?",
+  "goi_y": "Enzyme trong cơ thể người hoạt động tốt nhất ở khoảng nhiệt độ nào? Điều gì xảy ra khi vượt xa mức đó?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

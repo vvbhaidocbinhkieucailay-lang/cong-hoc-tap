@@ -1,0 +1,172 @@
+{
+ "lop": "10",
+ "bai": 13,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B13-NLC-01",
+  "S10_B13-NLC-02",
+  "S10_B13-NLC-03",
+  "S10_B13-NLC-04",
+  "S10_B13-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B13-NLC-01",
+   "loai": "nlc",
+   "q": "Dạng năng lượng chủ yếu được tích lũy và sử dụng cho các hoạt động sống trong tế bào là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hóa năng (trong các liên kết hóa học của chất dinh dưỡng và ATP) là dạng năng lượng chủ yếu tích lũy và sử dụng cho mọi hoạt động sống của tế bào.",
+   "a": [
+    "Nhiệt năng",
+    "Cơ năng",
+    "Hóa năng",
+    "Điện năng"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B13-NLC-02",
+   "loai": "nlc",
+   "q": "Phân tử ATP được cấu tạo từ 3 thành phần chính nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Cấu tạo phân tử ATP gồm 3 thành thành: 1 bazơ nitơ Adenine, 1 đường Ribose (5 carbon) và 3 gốc phosphate.",
+   "a": [
+    "Guanine, đường Deoxyribose và 3 gốc phosphate",
+    "Adenine, đường Ribose và 3 gốc phosphate",
+    "Adenine, đường Deoxyribose và 2 gốc phosphate",
+    "Cytosine, đường Ribose và 3 gốc phosphate"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B13-NLC-03",
+   "loai": "nlc",
+   "q": "Trong cấu trúc phân tử ATP, loại liên kết nào dễ bị phá vỡ để giải phóng một lượng lớn năng lượng?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hai liên kết giữa các gốc phosphate trong ATP là liên kết cao năng, rất dễ bị phá vỡ để giải phóng năng lượng.",
+   "a": [
+    "Liên kết giữa đường Ribose và Adenine",
+    "Liên kết giữa đường Ribose và gốc phosphate đầu tiên",
+    "Hai liên kết giữa các gốc phosphate liên tiếp nhau",
+    "Liên kết hydrogen giữa hai chuỗi polynucleotide"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B13-NLC-04",
+   "loai": "nlc",
+   "q": "Tập hợp các phản ứng hóa học tổng hợp các chất phức tạp từ các chất đơn giản và tiêu tốn năng lượng trong tế bào được gọi là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Đồng hóa là quá trình tổng hợp các chất phức tạp từ chất đơn giản và tiêu tốn năng lượng. Dị hóa là quá trình phân giải chất phức tạp giải phóng năng lượng.",
+   "a": [
+    "Dị hóa",
+    "Đồng hóa",
+    "Phân giải",
+    "Hấp thụ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B13-NLC-05",
+   "loai": "nlc",
+   "q": "Bản chất hóa học của hầu hết các enzyme trong tế bào sinh vật là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hầu hết các enzyme có bản chất là protein. Một số ít phân tử RNA có khả năng xúc tác được gọi là ribozyme.",
+   "a": [
+    "Carbohydrate",
+    "Lipid",
+    "Protein hoặc RNA",
+    "Steroid"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B13-NLC-06",
+   "loai": "nlc",
+   "q": "Vùng cấu trúc không gian đặc hiệu trên enzyme đảm nhận chức năng liên kết với cơ chất được gọi là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Trung tâm hoạt động là vùng cấu trúc không gian đặc hiệu trên enzyme có hình dạng tương ứng/khớp với cơ chất để liên kết và xúc tác phản ứng.",
+   "a": [
+    "Trung tâm hoạt động",
+    "Vùng điều hòa",
+    "Cofactor",
+    "Coenzyme"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B13-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về quá trình chuyển hóa vật chất và năng lượng trong tế bào, phát biểu nào đúng hay sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Chuyển hóa vật chất và năng lượng là tập hợp các phản ứng hóa sinh diễn ra trong tế bào.",
+    "Chuyển hóa vật chất và năng lượng bao gồm hai quá trình cơ bản là đồng hóa và dị hóa.",
+    "Đồng hóa là quá trình phân giải các chất phức tạp thành các chất đơn giản và giải phóng năng lượng.",
+    "Khi tế bào tổng hợp protein từ các amino acid, tế bào đang thực hiện quá trình đồng hóa và cần tiêu tốn năng lượng."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S10_B13-DS-02",
+   "loai": "ds",
+   "q": "Khi nói về quá trình đồng hóa và dị hóa trong tế bào, phát biểu nào đúng\nTrong tế bào, đồng hóa và dị hóa là hai quá trình có mối quan hệ mật thiết, tác động qua lại và không thể tách rời nhau.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Đồng hóa là quá trình tổng hợp các chất hữu cơ phức tạp từ những chất đơn giản hơn.",
+    "Dị hóa là quá trình phân giải các chất phức tạp thành các chất đơn giản hơn, thường giải phóng năng lượng.",
+    "Đồng hóa và dị hóa là hai quá trình diễn ra độc lập, không có mối quan hệ với nhau trong tế bào.",
+    "Khi một tế bào tăng cường tổng hợp các chất hữu cơ để sinh trưởng, nhu cầu năng lượng cho các hoạt động chuyển hóa cũng tăng lên."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S10_B13-TLN-01",
+   "loai": "tln",
+   "q": "Một phân tử ATP được cấu tạo từ bao nhiêu thành phần cơ bản (gồm phân tử adenine, đường ribose và các nhóm phosphate)?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  },
+  {
+   "id": "S10_B13-TLN-02",
+   "loai": "tln",
+   "q": "Phần lớn các enzyme trong cơ thể người hoạt động hiệu quả nhất ở mức nhiệt độ tối ưu là bao nhiêu °C?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B13 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "37"
+  }
+ ]
+}

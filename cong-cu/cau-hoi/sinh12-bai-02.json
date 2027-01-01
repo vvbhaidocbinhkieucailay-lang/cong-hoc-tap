@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 2,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B02-NLC-01",
+  "S12_B02-NLC-02",
+  "S12_B02-NLC-03",
+  "S12_B02-NLC-04",
+  "S12_B02-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B02-NLC-01",
+   "loai": "nlc",
+   "q": "Gene là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 9.",
+   "a": [
+    "một phân tử protein quy định tính trạng",
+    "một đoạn DNA mang thông tin quy định một sản phẩm là chuỗi polypeptide hoặc RNA",
+    "toàn bộ DNA trong tế bào",
+    "một bộ ba nucleotide trên mRNA"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B02-NLC-02",
+   "loai": "nlc",
+   "q": "Mạch khuôn của gene có đoạn 3'-TACAAG-5'. Đoạn mRNA tương ứng là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Phiên mã theo NTBS A–U, T–A, G–C, C–G; mRNA ngược chiều mạch khuôn.",
+   "a": [
+    "5'-AUGUUC-3'",
+    "5'-ATGTTC-3'",
+    "3'-AUGUUC-5'",
+    "5'-UACAAG-3'"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B02-NLC-03",
+   "loai": "nlc",
+   "q": "Loại RNA nào mang bộ ba đối mã (anticodon)?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 12: một thuỳ của tRNA chứa bộ ba đối mã.",
+   "a": [
+    "mRNA",
+    "rRNA",
+    "tRNA",
+    "Tiền mRNA"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B02-NLC-04",
+   "loai": "nlc",
+   "q": "Mã di truyền có tính thoái hoá nghĩa là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 14.",
+   "a": [
+    "mỗi bộ ba chỉ mã hoá một amino acid",
+    "nhiều bộ ba khác nhau có thể cùng quy định một amino acid",
+    "các bộ ba đọc chồng gối lên nhau",
+    "mọi sinh vật dùng chung một bảng mã"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B02-NLC-05",
+   "loai": "nlc",
+   "q": "Ở sinh vật nhân thực, tiền mRNA trở thành mRNA trưởng thành sau khi",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 11.",
+   "a": [
+    "được gắn mũ, đuôi poly A, cắt intron và nối exon",
+    "được cắt bỏ các exon",
+    "được dịch mã ở ribosome",
+    "được phiên mã ngược thành DNA"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B02-NLC-06",
+   "loai": "nlc",
+   "q": "Phiên mã ngược là quá trình tổng hợp",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 13.",
+   "a": [
+    "RNA từ khuôn DNA",
+    "protein từ khuôn mRNA",
+    "DNA từ khuôn RNA",
+    "DNA từ khuôn DNA"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B02-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về dịch mã, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 2, trang 9–17; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Dịch mã diễn ra ở ribosome.",
+    "Bộ ba kết thúc được một tRNA đặc biệt mang amino acid đến khớp.",
+    "Ribosome di chuyển trên mRNA theo chiều 5' → 3'.",
+    "Mỗi mRNA chỉ cho một ribosome dịch mã."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "gty": [
+    "SGK trang 15.",
+    "Không có tRNA nào liên kết với bộ ba kết thúc.",
+    "SGK trang 15.",
+    "Thường có nhiều ribosome cùng dịch mã (polyribosome)."
+   ]
+  }
+ ]
+}

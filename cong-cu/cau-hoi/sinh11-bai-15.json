@@ -1,0 +1,172 @@
+{
+ "lop": "11",
+ "bai": 15,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B15-NLC-01",
+  "S11_B15-NLC-03",
+  "S11_B15-NLC-04",
+  "S11_B15-NLC-09",
+  "S11_B15-NLC-11"
+ ],
+ "cau": [
+  {
+   "id": "S11_B15-NLC-01",
+   "loai": "nlc",
+   "q": "Khi nói về cảm ứng ở thực vật, phát biểu nào sau đây đúng?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Cảm ứng ở thực vật là sự tiếp nhận và trả lời của thực vật đối với các kích thích từ môi trường",
+    "Cảm ứng biểu hiện bằng sự vận động của cơ quan, bộ phận thực vật chỉ khi nhận kích thích từ một hướng xác định",
+    "Cảm ứng biểu hiện bằng sự vận động của cơ quan, bộ phận thực vật chỉ khi nhận kích thích không theo hướng xác định",
+    "Con người không thể quan sát được cảm ứng ở thực vật bằng mắt thường"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S11_B15-NLC-03",
+   "loai": "nlc",
+   "q": "Đặc điểm nổi bật của cảm ứng ở thực vật là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Xảy ra rất nhanh và có hệ thần kinh tham gia",
+    "Xảy ra chậm và không có hệ thần kinh tham gia",
+    "Chỉ xảy ra ở rễ và lá",
+    "Không chịu ảnh hưởng bởi môi trường"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B15-NLC-04",
+   "loai": "nlc",
+   "q": "Cơ chế chủ yếu gây nên ứng động sinh trưởng là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "sự phân chia tế bào diễn ra đồng đều",
+    "sự kéo dài tế bào không đồng đều",
+    "sự mất nước của tế bào",
+    "sự đóng mở khí khổng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B15-NLC-09",
+   "loai": "nlc",
+   "q": "Nguyên nhân sinh học cốt lõi gây ra phản ứng hướng sáng dương của thân cây là do",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 9 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "sự tiêu biến hoàn toàn của auxin ở phía tối làm cho tế bào phía sáng sinh trưởng kéo dài vượt trội",
+    "sự dồn nồng độ chất diệp lục về phía ánh sáng làm cho phía sáng tăng cường phân bào dãn dài tế bào",
+    "sự phân bố auxin không đều: Auxin di chuyển sang phía tối làm tế bào phía tối sinh trưởng kéo dài nhanh hơn",
+    "sự mất nước đột ngột của các tế bào phía tối làm cho thân cây bị uốn cong về phía có ánh sáng chiếu vào"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B15-NLC-11",
+   "loai": "nlc",
+   "q": "Phản ứng hướng tiếp xúc ở thực vật (như tua cuốn cây đậu, cây gấc quấn quanh cọc rào) xảy ra do:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 11 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "tế bào tại phía tiếp xúc với cọc rào sinh trưởng dãn dài nhanh hơn tế bào ở phía không tiếp xúc",
+    "sự giảm sức trương nước đột ngột của toàn bộ tế bào tua cuốn khi va chạm với vật thể cứng",
+    "tế bào tại phía không tiếp xúc sinh trưởng dãn dài nhanh hơn làm cho tua cuốn quấn quanh cọc rào",
+    "sự hủy hoại hoàn toàn các tế bào mô phân sinh ở phía tiếp xúc làm tua cuốn bị xoắn lại"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B15-NLC-12",
+   "loai": "nlc",
+   "q": "Phản ứng hướng hóa dương của rễ cây biểu hiện rõ nhất khi rễ mọc hướng về phía có",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 12 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "nồng độ các chất hóa học độc hại cao như kim loại nặng hoặc phân bón quá liều lượng gây cháy rễ",
+    "nguồn chất dinh dưỡng khoáng thích hợp (như đạm, lân, kali) phân bố bất cân đối trong đất",
+    "nồng độ khí cacbonic cực cao tích tụ trong các kẽ hở của đất sâu làm ngạt thở tế bào rễ",
+    "các hợp chất muối mặn nồng độ cao gây ra hiện tượng co nguyên sinh ở các tế bào lông hút"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B15-DS-03",
+   "loai": "ds",
+   "q": "\"Trong thực tiễn sản xuất, dựa trên hiểu biết về hướng động và ứng động, con người áp dụng các biện pháp canh tác: làm đất tơi xốp, bón phân quanh gốc, làm giàn cho cây leo, điều chỉnh ánh sáng khi gieo trồng... Kéo dài thời gian ngủ của củ và hạt bằng cách giảm nhiệt độ, độ ẩm trong kho bảo quản.\"\nMỗi nhận định sau đây là Đúng hay Sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 3 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "d) Khi trồng các loại cây thân leo như mướp, bầu, bí, việc cắm cọc hoặc làm giàn cho cây dựa hoàn toàn vào cơ chế hướng sáng mạnh mẽ của tua cuốn thân. Sai (Giải thích: Tua cuốn của cây leo hoạt động dựa trên cơ chế hướng tiếp xúc, không phải hướng sáng).",
+   "y": [
+    "Việc làm đất tơi xốp, thoáng khí và bón phân xung quanh gốc là biện pháp giúp kích thích hệ rễ cây phát triển rộng và sâu.",
+    "Để kéo dài thời gian ngủ của củ và hạt giống trong kho bảo quản, người ta thường làm giảm nhiệt độ và độ ẩm.",
+    "Trong kĩ thuật sản xuất rau mầm, việc che tối trong những ngày đầu giúp hạn chế tác dụng của hướng sáng, kích thích thân mầm vươn dài nhanh chóng.",
+    "Khi trồng các loại cây thân leo như mướp, bầu, bí, việc cắm cọc hoặc làm giàn cho cây dựa hoàn toàn vào cơ chế hướng sáng mạnh mẽ của tua cuốn thân."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B15-DS-04",
+   "loai": "ds",
+   "q": "\"Trong thực tiễn sản xuất, dựa trên các hiểu biết về hướng động, ứng động của thực vật, con người có thể điều chỉnh các yếu tố ngoại cảnh thông qua các biện pháp canh tác... Tăng kích thước bộ rễ bằng cách làm đất tơi xốp, thoáng khí, bón phân và tưới nước xung quanh gốc...\" (Nguồn ngữ liệu: Sách giáo khoa Sinh học 11 - Kết nối tri thức với cuộc sống, trang 95).\nMỗi nhận định sau đây là Đúng hay Sai về ứng dụng cảm ứng thực vật vào thực tiễn sản xuất?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 4 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "b) Để kéo dài thời gian ngủ của hạt và củ giống trong bảo quản, người ta thường trữ chúng trong môi trường có nhiệt độ và độ ẩm cao. → Sai. Để kéo dài thời gian ngủ, ức chế quá trình nảy mầm và bảo quản hạt, củ giống lâu dài, người ta phải trữ chúng trong môi trường khô ráo, thoáng mát với nhiệt độ và độ ẩm thấp",
+   "y": [
+    "Việc bón phân và tưới nước xung quanh gốc cây giúp kích thích hệ rễ sinh trưởng lan rộng nhờ tính hướng hoá dương và hướng nước dương.",
+    "Để kéo dài thời gian ngủ của hạt và củ giống trong bảo quản, người ta thường trữ chúng trong môi trường có nhiệt độ và độ ẩm cao.",
+    "Hiện tượng rễ cây sinh trưởng hướng tới vùng có nồng độ chất khoáng cao trong đất là ứng dụng của tính hướng hoá dương.",
+    "Trong quy trình làm rau mầm, việc che tối trong 2 – 3 ngày đầu giúp hạn chế tác dụng của hướng sáng, kích thích thân mầm vươn dài và tăng chiều cao nhanh chóng. (Mức độ: Vận dụng)"
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S11_B15-TLN-04",
+   "loai": "tln",
+   "q": "Cho các ví dụ sau về cảm ứng ở thực vật: (1) Lá cây trinh nữ cụp lại khi bị va chạm. (2) Tua cuốn của cây leo quấn quanh cọc rào. (3) Cây gọng vó bắt mồi khi côn trùng chạm vào lông tuyến. (4) Hoa bồ công anh nở khi có ánh sáng và cụp lại lúc chạng vạng tối. (5) Ngọn cây uốn cong về phía nguồn sáng.\nCó bao nhiêu ví dụ thuộc kiểu ứng động?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 4 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "3 (gồm các ý 1, 3 và 4).",
+   "d": "3"
+  },
+  {
+   "id": "S11_B15-TLN-05",
+   "loai": "tln",
+   "q": "Trong quá trình sống, cây xanh thường xuyên tiếp nhận các kích thích từ môi trường như ánh sáng, nước, nhiệt độ và sự tiếp xúc. Cây có thể biểu hiện những phản ứng khác nhau trước các kích thích này.\nCảm ứng ở thực vật là khả năng tiếp nhận và phản ứng với bao nhiêu loại kích thích cơ bản sau đây?\n(1) Ánh sáng. (2) Nước. (3) Tác nhân cơ học. (4) Hóa chất.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B15 · câu 5 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Cảm ứng ở thực vật là khả năng tiếp nhận kích thích và phản ứng lại các kích thích từ môi trường, giúp thực vật thích nghi với điều kiện sống. Các tác nhân kích thích được đề cập gồm: ánh sáng, nước, tác nhân cơ học và hóa chất. Có 4 loại kích thích được liệt kê.",
+   "d": "4"
+  }
+ ]
+}

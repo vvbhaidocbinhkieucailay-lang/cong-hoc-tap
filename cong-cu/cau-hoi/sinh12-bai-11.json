@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 11,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B11-NLC-01",
+  "S12_B11-NLC-02",
+  "S12_B11-NLC-03",
+  "S12_B11-NLC-04",
+  "S12_B11-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B11-NLC-01",
+   "loai": "nlc",
+   "q": "Liên kết gene là hiện tượng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 59.",
+   "a": [
+    "các gene trên cùng một NST di truyền cùng nhau",
+    "các gene trên các NST khác nhau phân li độc lập",
+    "gene trao đổi vị trí giữa hai NST không tương đồng",
+    "một gene quy định nhiều tính trạng"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B11-NLC-02",
+   "loai": "nlc",
+   "q": "Cơ sở tế bào học của hoán vị gene là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 57.",
+   "a": [
+    "sự phân li độc lập của các cặp NST",
+    "trao đổi chéo giữa các chromatid khác nguồn của cặp NST tương đồng ở kì đầu giảm phân I",
+    "đột biến chuyển đoạn",
+    "sự nhân đôi NST ở kì trung gian"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B11-NLC-03",
+   "loai": "nlc",
+   "q": "Tần số hoán vị gene luôn",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 57.",
+   "a": [
+    "lớn hơn 50 %",
+    "bằng 100 %",
+    "nhỏ hơn hoặc bằng 50 %",
+    "bằng 0"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B11-NLC-04",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm của Morgan, lai phân tích ruồi cái F₁ cho 8,5 % xám, cụt và 8,5 % đen, dài. Tần số hoán vị gene là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Tổng tỉ lệ hai kiểu tái tổ hợp.",
+   "a": [
+    "8,5 %",
+    "17 %",
+    "41,5 %",
+    "83 %"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B11-NLC-05",
+   "loai": "nlc",
+   "q": "Cơ thể AB/ab có tần số hoán vị 20 % tạo giao tử Ab với tỉ lệ",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hai loại giao tử tái tổ hợp Ab và aB, mỗi loại 10 %.",
+   "a": [
+    "10 %",
+    "20 %",
+    "40 %",
+    "50 %"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B11-NLC-06",
+   "loai": "nlc",
+   "q": "Bản đồ di truyền (bản đồ liên kết) biểu thị khoảng cách giữa các gene bằng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 58.",
+   "a": [
+    "số cặp nucleotide",
+    "tần số hoán vị gene",
+    "chiều dài NST ở kì giữa",
+    "số lượng protein"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B11-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về liên kết gene và hoán vị gene, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 11, trang 54–59; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Hoán vị gene làm tăng nguồn biến dị di truyền.",
+    "Kiểu hình tái tổ hợp luôn chiếm tỉ lệ lớn hơn kiểu hình bố mẹ.",
+    "Bản đồ vật lí và bản đồ liên kết cho cùng trật tự gene.",
+    "Morgan cho rằng các gene nằm trên NST."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 57.",
+    "Kiểu tái tổ hợp chiếm tỉ lệ nhỏ hơn.",
+    "SGK trang 58.",
+    "SGK trang 58."
+   ]
+  }
+ ]
+}

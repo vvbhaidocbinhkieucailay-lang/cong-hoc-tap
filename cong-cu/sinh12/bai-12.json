@@ -1,0 +1,122 @@
+{
+ "so": 12,
+ "ten": "Đột biến nhiễm sắc thể",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  60,
+  66
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Một người có kiểu hình nữ nhưng mang cặp NST giới tính XY, trong đó NST Y ngắn hơn bình thường. Vì sao người này có kiểu hình nữ?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm đột biến NST.",
+  "Em trình bày được nguyên nhân, cơ chế phát sinh và phân biệt được các dạng đột biến cấu trúc NST.",
+  "Em trình bày được nguyên nhân, cơ chế phát sinh và phân biệt được các dạng đột biến số lượng NST, lấy được ví dụ.",
+  "Em phân tích được tác hại và vai trò của đột biến NST.",
+  "Em phân tích được mối quan hệ giữa di truyền và biến dị."
+ ],
+ "doc_nhanh": [
+  "**Đột biến cấu trúc**: mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.",
+  "**Đột biến số lượng**: lệch bội (thay đổi ở một hoặc vài cặp NST) và đa bội (bộ đơn bội tăng lên số nguyên lần lớn hơn 2).",
+  "Cơ chế: NST bị đứt gãy và nối lại bất thường, trao đổi chéo bất thường (cấu trúc); rối loạn phân li NST trong phân bào, lai xa kèm đa bội hoá (số lượng).",
+  "Phần lớn có hại do **mất cân bằng gene**, nhưng là nguyên liệu cho tiến hoá và chọn giống."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Đột biến cấu trúc NST",
+   "trang": "60–61",
+   "y": [],
+   "hinh": "Hình 12.1",
+   "bang": {
+    "cot": [
+     "Dạng",
+     "Thay đổi",
+     "Hệ quả chính"
+    ],
+    "dong": [
+     [
+      "Mất đoạn",
+      "Một đoạn NST bị đứt, không nối lại",
+      "Mất gene, phần nhiều có hại"
+     ],
+     [
+      "Lặp đoạn",
+      "Một đoạn lặp lại một hoặc vài lần",
+      "Tăng số bản sao gene, NST dài ra"
+     ],
+     [
+      "Đảo đoạn",
+      "Một đoạn đứt ra, quay 180° rồi nối lại",
+      "Thường không mất vật chất di truyền; đổi vị trí gene"
+     ],
+     [
+      "Chuyển đoạn",
+      "Một đoạn chuyển sang vị trí khác trên cùng NST hoặc sang NST khác",
+      "Thay đổi nhóm gene liên kết"
+     ]
+    ]
+   },
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "Đột biến số lượng NST",
+   "trang": "62–64",
+   "y": [
+    "**Lệch bội**: rối loạn phân li của một hoặc vài cặp NST trong giảm phân → giao tử thừa hoặc thiếu NST. Các dạng: thể ba (2n+1), thể một (2n–1), thể không (2n–2).",
+    "Ví dụ ở người: Down (thừa NST 21), Klinefelter (XXY), Turner (XO).",
+    "**Đa bội cùng nguồn** (tự đa bội): 3n, 4n, 5n… **Đa bội khác nguồn** (song lưỡng bội): kết hợp bộ NST của hai loài nhờ lai xa kèm đa bội hoá.",
+    "Colchicine ngăn hình thành thoi phân bào nên được dùng để gây đa bội ở thực vật."
+   ],
+   "hinh": "Hình 12.2, 12.3",
+   "hoi": [
+    [
+     "Hợp tử XXY có thể hình thành theo những cách nào?",
+     "Trứng XX (do cặp X không phân li) kết hợp tinh trùng Y; hoặc trứng X kết hợp tinh trùng XY (do cặp XY không phân li ở giảm phân I)."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Tác hại và vai trò",
+   "trang": "64–65",
+   "y": [
+    "Mất đoạn vai ngắn NST số 5 gây hội chứng tiếng mèo kêu.",
+    "Đa bội lẻ (3n) thường bất thụ; đa bội chẵn ít hại hơn vì không làm mất cân bằng gene.",
+    "**Tiến hoá**: lặp đoạn tạo họ gene hemoglobin; dung hợp hai NST tạo NST số 2 ở người (người 46, tinh tinh 48); đa bội hình thành loài mới ở thực vật.",
+    "**Chọn giống**: cây tam bội cho quả không hạt (dưa hấu, nho); dâu tằm đa bội lá to, lớn nhanh.",
+    "**Nghiên cứu**: dùng mất đoạn để xác định vị trí gene trên NST."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Lệch bội** chỉ thay đổi ở một hoặc vài cặp NST (2n ± 1…), còn **đa bội** tăng cả bộ (3n, 4n…).",
+  "Hội chứng Down đa số do thừa một NST 21 (lệch bội), nhưng cũng có trường hợp do chuyển đoạn NST 21 sang NST 14."
+ ],
+ "thuat_ngu": [
+  [
+   "Đột biến lệch bội",
+   "Thay đổi số lượng ở một hoặc một vài cặp NST."
+  ],
+  [
+   "Đột biến đa bội",
+   "Bộ NST đơn bội tăng lên một số nguyên lần lớn hơn 2."
+  ],
+  [
+   "Song lưỡng bội",
+   "Thể đa bội khác nguồn, mang bộ NST lưỡng bội của hai loài."
+  ],
+  [
+   "Chuyển đoạn",
+   "Một đoạn NST chuyển sang vị trí khác trên cùng NST hoặc sang NST khác."
+  ],
+  [
+   "Mất cân bằng gene",
+   "Số bản sao của các gene lệch khỏi tỉ lệ bình thường."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Nếu muốn tạo giống cây ăn quả không hạt thì em sẽ sử dụng loại đột biến nào? Giải thích. (Câu 3, SGK trang 66)",
+  "goi_y": "Thể đa bội nào thường bất thụ? Vì sao bất thụ lại dẫn đến quả không hạt?"
+ }
+}

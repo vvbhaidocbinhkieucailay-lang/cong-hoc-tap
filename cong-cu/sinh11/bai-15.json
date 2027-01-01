@@ -1,0 +1,117 @@
+{
+ "so": 15,
+ "ten": "Cảm ứng ở thực vật",
+ "chuong": "Chương 2. Cảm ứng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Chậu cây đặt bên cửa sổ vài tuần là thân nghiêng hẳn về phía sáng. Cây không có cơ, vậy nó 'uốn' bằng cách nào?",
+ "muc_tieu": [
+  "Em nêu được khái niệm, vai trò của cảm ứng ở thực vật.",
+  "Em trình bày được đặc điểm và cơ chế cảm ứng ở thực vật.",
+  "Em phân biệt được hướng động và ứng động, kể được các kiểu của mỗi loại.",
+  "Em giải thích được một số hiện tượng và ứng dụng trong trồng trọt."
+ ],
+ "doc_nhanh": [
+  "**Hướng động**: vận động sinh trưởng của cơ quan theo **hướng kích thích** (dương: hướng tới; âm: tránh xa).",
+  "**Ứng động**: vận động trước kích thích **không định hướng**.",
+  "Thân nghiêng về sáng vì **auxin dồn về phía tối**, làm tế bào phía tối dãn dài nhanh hơn.",
+  "Cảm ứng ở thực vật thường **chậm**, do hormone điều khiển."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các kiểu hướng động",
+   "bang": {
+    "cot": [
+     "Kiểu",
+     "Tác nhân",
+     "Biểu hiện"
+    ],
+    "dong": [
+     [
+      "Hướng sáng",
+      "Ánh sáng",
+      "Thân, cành hướng sáng dương; rễ hướng sáng âm"
+     ],
+     [
+      "Hướng trọng lực",
+      "Trọng lực",
+      "Rễ hướng trọng lực dương (mọc xuống); thân hướng trọng lực âm (mọc lên)"
+     ],
+     [
+      "Hướng nước",
+      "Nước",
+      "Rễ mọc về phía nguồn nước"
+     ],
+     [
+      "Hướng hoá",
+      "Chất hoá học",
+      "Rễ mọc về phía chất khoáng cần thiết, tránh chất độc; ống phấn mọc về phía noãn"
+     ],
+     [
+      "Hướng tiếp xúc",
+      "Vật tiếp xúc",
+      "Tua cuốn, thân leo quấn quanh giá thể"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Ứng động",
+   "bang": {
+    "cot": [
+     "Loại",
+     "Cơ chế",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Ứng động sinh trưởng",
+      "Tốc độ sinh trưởng khác nhau ở hai phía của cơ quan, theo chu kì ngày đêm, nhiệt độ, ánh sáng",
+      "Hoa bồ công anh nở lúc sáng; hoa tulip nở khi ấm; lá họ Đậu khép lại ban đêm"
+     ],
+     [
+      "Ứng động không sinh trưởng",
+      "Thay đổi **sức trương nước** của tế bào chuyên hoá, hoặc lan truyền kích thích cơ học, hoá học",
+      "Lá trinh nữ cụp khi chạm; cây bắt ruồi khép lá; khí khổng đóng mở"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Cơ chế hướng sáng và ứng dụng",
+   "y": [
+    "Ánh sáng từ một phía → auxin di chuyển sang phía tối → ở thân, nồng độ auxin cao kích thích tế bào dãn dài → thân cong về phía sáng.",
+    "Rễ nhạy cảm với auxin hơn thân: nồng độ auxin cao lại **ức chế** dãn dài tế bào rễ, nên rễ cong theo chiều ngược lại.",
+    "Ứng dụng: bón phân, tưới nước quanh gốc theo hướng rễ lan; làm giàn cho cây leo; chiếu sáng để điều khiển hoa nở; trồng xen cây ưa sáng, ưa bóng."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Thân cong về phía sáng **không phải vì phía sáng mọc nhanh hơn**; ngược lại, phía **tối** mọc nhanh hơn.",
+  "Lá trinh nữ cụp là **ứng động không sinh trưởng** (do sức trương nước), không phải hướng động và không do auxin."
+ ],
+ "thuat_ngu": [
+  [
+   "Hướng động",
+   "Vận động sinh trưởng định hướng theo kích thích."
+  ],
+  [
+   "Ứng động",
+   "Vận động trước kích thích không định hướng."
+  ],
+  [
+   "Auxin",
+   "Hormone thực vật kích thích tế bào dãn dài."
+  ],
+  [
+   "Sức trương nước",
+   "Áp lực của nước trong không bào ép lên thành tế bào."
+  ]
+ ],
+ "tu_giai_thich": "Vẽ một thân cây non được chiếu sáng từ bên trái. Tô đậm phía có nhiều auxin và vẽ mũi tên chỉ hướng thân cong. Giải thích bằng ba câu.",
+ "van_dung": {
+  "cau": "Đặt một chậu cây nằm ngang vài ngày, ngọn cây cong lên còn rễ cong xuống. Giải thích bằng sự phân bố auxin.",
+  "goi_y": "Trọng lực kéo auxin dồn về mặt dưới. Thân và rễ phản ứng khác nhau thế nào với nồng độ auxin cao?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

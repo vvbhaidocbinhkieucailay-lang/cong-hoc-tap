@@ -1,0 +1,96 @@
+{
+ "so": 10,
+ "ten": "Tuần hoàn ở động vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 4,
+ "goi_mo": "Đặt tay lên cổ tay, em đếm được nhịp mạch. Cái gì khiến tim tự đập đều mà em không cần ra lệnh?",
+ "muc_tieu": [
+  "Em phân biệt được tuần hoàn hở – kín, đơn – kép dựa vào sơ đồ.",
+  "Em trình bày được cấu tạo, hoạt động của tim và giải thích tính tự động của tim.",
+  "Em mô tả được hệ mạch, huyết áp, vận tốc máu và sự trao đổi chất ở mao mạch.",
+  "Em nêu được cơ chế điều hoà tim mạch, tác hại của rượu bia và cách phòng bệnh tim mạch."
+ ],
+ "doc_nhanh": [
+  "**Hở**: máu có đoạn chảy vào khoang cơ thể, trộn với dịch mô, áp lực thấp. **Kín**: máu luôn chảy trong mạch, áp lực cao hơn.",
+  "**Đơn** (cá): máu qua tim 1 lần mỗi vòng. **Kép** (lưỡng cư, bò sát, chim, thú): qua tim 2 lần.",
+  "**Hệ dẫn truyền tim**: nút xoang nhĩ → nút nhĩ thất → bó His → mạng Purkinje.",
+  "Một chu kì tim người lúc nghỉ khoảng **0,8 s**: nhĩ co 0,1 s, thất co 0,3 s, giãn chung 0,4 s."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các dạng hệ tuần hoàn",
+   "bang": {
+    "cot": [
+     "Dạng",
+     "Đại diện",
+     "Đường đi của máu"
+    ],
+    "dong": [
+     [
+      "Hở",
+      "Chân khớp, phần lớn thân mềm",
+      "Tim → động mạch → khoang cơ thể (trao đổi trực tiếp với tế bào) → tĩnh mạch → tim"
+     ],
+     [
+      "Kín, đơn",
+      "Cá",
+      "Tim (2 ngăn) → mang → các cơ quan → tim"
+     ],
+     [
+      "Kín, kép",
+      "Lưỡng cư, bò sát, chim, thú",
+      "Vòng phổi: tim → phổi → tim; vòng hệ thống: tim → các cơ quan → tim"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Hệ mạch, huyết áp, vận tốc máu",
+   "y": [
+    "Động mạch (thành dày, đàn hồi) → mao mạch (thành một lớp tế bào, nơi trao đổi chất) → tĩnh mạch (có van, đưa máu về tim).",
+    "**Huyết áp** giảm dần từ động mạch → mao mạch → tĩnh mạch.",
+    "**Vận tốc máu** nhanh nhất ở động mạch chủ, **chậm nhất ở mao mạch** (tổng tiết diện lớn nhất), rồi tăng lại ở tĩnh mạch."
+   ]
+  },
+  {
+   "tieu_de": "Điều hoà và sức khoẻ tim mạch",
+   "y": [
+    "**Thần kinh**: trung khu điều hoà tim mạch ở hành não; thần kinh giao cảm làm tim đập nhanh, mạnh, co mạch; đối giao cảm làm tim đập chậm.",
+    "**Thể dịch**: adrenaline làm tim đập nhanh, mạnh.",
+    "Rượu bia làm tăng huyết áp, rối loạn nhịp tim, hại cơ tim; còn làm chậm phản xạ nên gây tai nạn giao thông.",
+    "Luyện tập đều: cơ tim khoẻ, thể tích tâm thu tăng, nhịp tim lúc nghỉ giảm.",
+    "Phòng bệnh tim mạch: ăn ít muối, ít mỡ; không thuốc lá; vận động; kiểm tra huyết áp định kì."
+   ]
+  }
+ ],
+ "so_do": "dong_mau",
+ "de_nham": [
+  "Vận tốc máu chậm nhất ở **mao mạch**, không phải ở tĩnh mạch; còn huyết áp thì thấp nhất ở tĩnh mạch chủ.",
+  "'Động mạch' là mạch đưa máu **rời tim**, không phải cứ chứa máu đỏ tươi: động mạch phổi chứa máu giàu CO₂."
+ ],
+ "thuat_ngu": [
+  [
+   "Hệ dẫn truyền tim",
+   "Các tế bào cơ tim biệt hoá có khả năng tự phát và dẫn xung điện."
+  ],
+  [
+   "Huyết áp",
+   "Áp lực của máu lên thành mạch."
+  ],
+  [
+   "Tâm thu / tâm trương",
+   "Pha co / pha giãn của tim."
+  ],
+  [
+   "Mao mạch",
+   "Mạch nhỏ nhất, nơi trao đổi chất giữa máu và tế bào."
+  ]
+ ],
+ "tu_giai_thich": "Che sơ đồ dòng máu bên dưới, tự vẽ lại hai vòng tuần hoàn ở người và đánh dấu đoạn nào máu giàu O₂.",
+ "van_dung": {
+  "cau": "Vận động viên chạy đường dài thường có nhịp tim lúc nghỉ thấp hơn người ít vận động. Giải thích.",
+  "goi_y": "Mỗi lần co, tim của người luyện tập đẩy được nhiều máu hơn hay ít hơn?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

@@ -1,0 +1,172 @@
+{
+ "lop": "11",
+ "bai": 3,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B03-NLC-01",
+  "S11_B03-NLC-02",
+  "S11_B03-NLC-03",
+  "S11_B03-NLC-04",
+  "S11_B03-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S11_B03-NLC-01",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm chứng minh quá trình thoát hơi nước ở lá, loại hoá chất nào sau đây được sử dụng để nhận biết sự có mặt của hơi nước?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Dung dịch xanh methylene",
+    "Dung dịch cobalt chloride",
+    "Dung dịch thuốc tím sinh học",
+    "Dung dịch cồn iodine 90 độ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B03-NLC-02",
+   "loai": "nlc",
+   "q": "Trong quy trình thí nghiệm chứng minh quá trình hấp thụ nước ở rễ, việc nhỏ một giọt dầu lên bề mặt nước trong ống nghiệm nhằm mục đích chính là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Ngăn cản sự bay hơi nước trực tiếp từ bề mặt thoáng của nước trong ống nghiệm",
+    "Tạo môi trường kị khí cho rễ cây phát triển nhanh chóng hơn",
+    "Cung cấp thêm chất dinh dưỡng dạng lipid cho cây con phát triển",
+    "Giúp rễ cây không bị nhiễm khuẩn từ môi trường không khí bên ngoài"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S11_B03-NLC-03",
+   "loai": "nlc",
+   "q": "Để tiến hành thực hành quan sát cấu tạo của khí khổng ở lá, loại mẫu vật nào sau đây thường được sử dụng do dễ dàng bóc được lớp biểu bì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Lá cây bàng trưởng thành",
+    "Lá cây thài lài tía tươi",
+    "Lá cây hoa hồng nhung",
+    "Lá cây ngô trưởng thành"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B03-NLC-04",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm chứng minh quá trình vận chuyển nước ở thân, tại sao nên ưu tiên chọn các cành hoa có màu trắng (ví dụ: hoa hồng trắng, cúc trắng)?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Hoa màu trắng có hệ thống mạch dẫn kích thước lớn nhất",
+    "Hoa màu trắng giúp dễ dàng quan sát sự đổi màu của cánh hoa",
+    "Hoa màu trắng có tốc độ hút nước nhanh hơn các loài hoa màu",
+    "Tế bào hoa trắng hoàn toàn không có chứa bào quan lục lạp"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B03-NLC-05",
+   "loai": "nlc",
+   "q": "Dựa vào nguyên lí của phương pháp thực hành trồng cây thuỷ canh, chất dinh dưỡng được cung cấp cho cây trồng dưới dạng nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Phân bón hữu cơ rải trực tiếp trên bề mặt giá thể",
+    "Các khoáng chất hoà tan trong dung dịch trồng cây",
+    "Dạng khí dinh dưỡng bốc lên từ dưới đáy chậu trồng",
+    "Các hạt khoáng rắn bám chặt ở trên hệ thống rễ cây"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B03-NLC-06",
+   "loai": "nlc",
+   "q": "Khi thực hành chứng minh thoát hơi nước, giấy tẩm dung dịch cobalt chloride khi ở trạng thái khô và khi tiếp xúc với hơi nước (ẩm) sẽ lần lượt có màu sắc như thế nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Màu hồng chuyển sang màu xanh",
+    "Màu xanh chuyển sang màu hồng",
+    "Màu đỏ tươi chuyển sang màu vàng chanh",
+    "Màu vàng chanh chuyển sang màu đỏ tươi"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B03-DS-01",
+   "loai": "ds",
+   "q": "Một nhóm học sinh thực hiện thí nghiệm chứng minh sự hấp thụ nước ở rễ và vận chuyển nước ở thân như sau: Lấy 2 cây hoa cúc trắng còn tươi, giữ nguyên bộ rễ. Cây A giữ nguyên vẹn; cây B cắt bỏ toàn bộ phần rễ và đặt trong hộp kín có độ ẩm bão hoà, trong khi cây A đặt ở nơi thoáng gió. Cắm cả hai cây vào hai bình thủy tinh chứa dung dịch màu thực phẩm đỏ có nồng độ như nhau. Sau 4 giờ quan sát thấy cánh hoa của cây A chuyển sang màu hồng nhạt, trong khi cánh hoa của cây B vẫn giữ nguyên màu trắng.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "a) Đúng (Rễ là cơ quan hấp thụ nước, thoát hơi nước ở lá tạo lực kéo đầu trên). b) Sai (Vận chuyển theo mạch gỗ). c) Sai (Bôi vaseline làm bít khí khổng, giảm thoát hơi nước nên giảm lực kéo). d) Đúng (Mạch gỗ dẫn nước và khoáng hoà tan).",
+   "y": [
+    "Sự chênh lệch màu sắc cánh hoa chứng tỏ hệ rễ nguyên vẹn kết hợp với động lực thoát hơi nước giúp cây A hấp thụ và vận chuyển dung dịch màu hiệu quả. →",
+    "Nước và chất màu được vận chuyển từ thân lên cánh hoa chủ yếu theo con đường mạch rây.",
+    "Nếu bôi một lớp vaseline phủ kín toàn bộ hai mặt lá của cây A trước khi cắm vào bình màu đỏ thì tốc độ chuyển màu của cánh hoa A sẽ diễn ra nhanh hơn. →",
+    "Khi cắt ngang thân cây A và quan sát dưới kính hiển vi, các tế bào bắt màu đỏ đậm nhất chính là các tế bào mạch gỗ (quản bào và mạch ống)."
+   ],
+   "d": [
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S11_B03-DS-04",
+   "loai": "ds",
+   "q": "Vào những ngày hè nắng nóng gay gắt, chị Lan thường có thói quen tưới thật đẫm nước lên cả lá và gốc cho vườn rau cải vào lúc 12 giờ trưa để “giải nhiệt” cho cây. Tuy nhiên, sau vài ngày áp dụng cách này, chị nhận thấy lá rau bị cháy xém, vàng úa và nhiều cây bị héo rũ.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 4 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "a) Đúng. b) Sai (Buổi trưa nhiệt độ cao, thoát hơi nước diễn ra rất mạnh). c) Đúng. d) Đúng.",
+   "y": [
+    "Tưới nước hợp lí cho cây cần dựa trên nhu cầu của từng loại cây, giai đoạn sinh trưởng và điều kiện thời tiết.",
+    "Vào buổi trưa nắng gắt, cường độ thoát hơi nước qua lá của thực vật thường giảm xuống mức thấp nhất.",
+    "Hiện tượng lá rau bị cháy xém là do các giọt nước đọng trên bề mặt lá lúc trưa nắng đóng vai trò như các thấu kính hội tụ ánh sáng mặt trời làm bỏng tế bào lá.",
+    "Thời điểm tưới nước tốt nhất cho vườn rau của chị Lan vào mùa hè là vào sáng sớm (trước 8 giờ) hoặc chiều mát (sau 16 giờ)."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S11_B03-TLN-01",
+   "loai": "tln",
+   "q": "Cho các bước thực hiện thí nghiệm chứng minh sự thoát hơi nước ở lá bằng giấy tẩm dung dịch CoCl₂:\n(1) Đặt hai mảnh giấy thấm đã tẩm dung dịch CoCl₂ và sấy khô lên mặt trên và mặt dưới của một chiếc lá tươi trên cây.\n(2) Đặt lam kính bao bên ngoài giấy ở cả mặt trên và mặt dưới lá, dùng kẹp giữ giấy và lam kính trên lá.\n(3) Chuẩn bị dung dịch CoCl₂ 5% và ngâm các mảnh giấy thấm vào dung dịch trong khoảng 3 – 5 phút, sau đó sấy khô cho giấy chuyển sang màu xanh.\n(4) Quan sát sự chuyển màu của giấy tẩm CoCl₂ ở mặt trên và mặt dưới của lá sau khoảng 30 phút thí nghiệm.\nHãy viết liền các số tương ứng với trình tự đúng của các bước tiến hành thí nghiệm trên.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3124"
+  },
+  {
+   "id": "S11_B03-TLN-02",
+   "loai": "tln",
+   "q": "Trong quy trình trồng cây khí canh, có bao nhiêu yếu tố sau đây được phun trực tiếp dưới dạng sương mù vào bộ rễ của cây đang treo lơ lửng trong không khí?\n(1) Nước.\n(2) Chất dinh dưỡng khoáng.\n(3) Đất mùn tơi xốp.\n(4) Vi sinh vật phân giải cellulose.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B03 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  }
+ ]
+}

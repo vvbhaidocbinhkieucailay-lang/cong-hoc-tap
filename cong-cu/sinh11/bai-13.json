@@ -1,0 +1,94 @@
+{
+ "so": 13,
+ "ten": "Bài tiết và cân bằng nội môi",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 3,
+ "goi_mo": "Uống nhiều nước thì đi tiểu nhiều, ăn mặn thì khát. Ai trong cơ thể đang 'cân' lượng nước và muối?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm bài tiết và vai trò của thận.",
+  "Em nêu được nội môi, cân bằng động và ví dụ về pH, đường huyết, nước.",
+  "Dựa vào sơ đồ, em giải thích được cơ chế chung điều hoà nội môi.",
+  "Em nêu được cách bảo vệ thận và ý nghĩa của xét nghiệm định kì."
+ ],
+ "doc_nhanh": [
+  "**Bài tiết**: thải chất dư thừa, chất độc sinh ra từ chuyển hoá ra khỏi cơ thể (qua thận, phổi, da, gan).",
+  "Nephron tạo nước tiểu qua: **lọc ở cầu thận → tái hấp thụ và tiết ở ống thận**.",
+  "**Cân bằng nội môi**: các chỉ số của môi trường trong dao động quanh một giá trị ổn định (**cân bằng động**).",
+  "Cơ chế chung: **bộ phận tiếp nhận → bộ phận điều khiển → bộ phận thực hiện**, có **liên hệ ngược**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thận và sự tạo nước tiểu",
+   "y": [
+    "**Lọc**: huyết tương (trừ protein và tế bào máu) từ cầu thận vào nang Bowman thành dịch lọc (nước tiểu đầu).",
+    "**Tái hấp thụ**: nước, glucose, amino acid, ion cần thiết trở về máu.",
+    "**Tiết**: chất độc, ion thừa (H⁺, K⁺) từ máu vào ống thận.",
+    "Nước tiểu chính thức → ống góp → bể thận → niệu quản → bàng quang."
+   ]
+  },
+  {
+   "tieu_de": "Ví dụ điều hoà",
+   "bang": {
+    "cot": [
+     "Chỉ số",
+     "Khi tăng",
+     "Khi giảm"
+    ],
+    "dong": [
+     [
+      "Đường huyết",
+      "Tuỵ tiết **insulin** → gan chuyển glucose thành glycogen, tế bào tăng nhận glucose",
+      "Tuỵ tiết **glucagon** → gan phân giải glycogen thành glucose"
+     ],
+     [
+      "Áp suất thẩm thấu máu (nước)",
+      "Vùng dưới đồi gây khát, tuyến yên giải phóng **ADH** → thận tái hấp thụ nước nhiều hơn",
+      "Giảm ADH → thải nhiều nước tiểu"
+     ],
+     [
+      "pH máu",
+      "Hệ đệm, phổi (thải CO₂), thận (thải H⁺, tái hấp thụ HCO₃⁻) cùng giữ pH khoảng 7,35–7,45",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Bảo vệ thận",
+   "y": [
+    "Uống đủ nước; ăn vừa phải muối, đạm.",
+    "Không lạm dụng thuốc, rượu bia; không nhịn tiểu.",
+    "Xét nghiệm định kì máu, nước tiểu (glucose, urea, creatinine, uric acid…) để phát hiện sớm rối loạn. Cách đọc kết quả theo khoảng tham chiếu in trên phiếu và tư vấn của bác sĩ."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Bài tiết** khác **thải phân**: phân chủ yếu là thức ăn chưa tiêu hoá, chưa từng tham gia chuyển hoá trong tế bào.",
+  "Cân bằng nội môi **không** có nghĩa là chỉ số đứng yên; nó dao động trong một khoảng hẹp."
+ ],
+ "thuat_ngu": [
+  [
+   "Nội môi",
+   "Môi trường bên trong cơ thể: máu, bạch huyết, dịch mô."
+  ],
+  [
+   "Liên hệ ngược",
+   "Kết quả đáp ứng tác động trở lại bộ phận tiếp nhận."
+  ],
+  [
+   "Nephron",
+   "Đơn vị cấu tạo và chức năng của thận."
+  ],
+  [
+   "ADH",
+   "Hormone chống bài niệu, làm tăng tái hấp thụ nước ở thận."
+  ]
+ ],
+ "tu_giai_thich": "Vẽ sơ đồ ba ô (tiếp nhận – điều khiển – thực hiện) cho trường hợp vừa ăn xong một bữa nhiều tinh bột. Ghi rõ cơ quan nào ở ô nào.",
+ "van_dung": {
+  "cau": "Vì sao người ăn mặn thường xuyên có nguy cơ cao bị tăng huyết áp và sỏi thận?",
+  "goi_y": "Ăn mặn → áp suất thẩm thấu máu → lượng nước giữ lại và thể tích máu; nồng độ chất khoáng trong nước tiểu."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

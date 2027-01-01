@@ -1,0 +1,98 @@
+{
+ "so": 18,
+ "ten": "Di truyền học quần thể",
+ "chuong": "Phần bốn · Chương 4. Di truyền quần thể",
+ "trang": [
+  91,
+  96
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao Luật Hôn nhân và Gia đình ở nước ta cấm những người có họ hàng gần (trong vòng 3 đời) kết hôn với nhau?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm quần thể và di truyền quần thể.",
+  "Em trình bày được các đặc trưng di truyền của quần thể: tần số allele, tần số kiểu gene.",
+  "Em nêu được cấu trúc di truyền của quần thể ngẫu phối, định luật Hardy – Weinberg và điều kiện nghiệm đúng.",
+  "Em phân tích được cấu trúc di truyền của quần thể tự thụ phấn và giao phối gần.",
+  "Em giải thích được một số vấn đề thực tiễn: hôn nhân gần, thoái hoá giống."
+ ],
+ "doc_nhanh": [
+  "**Vốn gene**: tập hợp các allele của mọi gene trong quần thể tại một thời điểm. Đặc trưng: **tần số allele** và **tần số kiểu gene**.",
+  "**Hardy – Weinberg**: p² AA + 2pq Aa + q² aa = 1, với p + q = 1.",
+  "Quần thể ngẫu phối đa dạng di truyền; chỉ cần **một lần ngẫu phối** là đạt cân bằng (gene trên NST thường).",
+  "**Tự thụ phấn, giao phối gần**: dị hợp giảm, đồng hợp tăng, **tần số allele không đổi**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Tần số allele và tần số kiểu gene",
+   "trang": "91–92",
+   "y": [
+    "Ví dụ SGK: 200 ruồi giấm gồm 80 BB, 70 Bb, 50 bb → tổng 400 allele.",
+    "Tần số B = (80 × 2 + 70)/400 = **0,575**; tần số b = **0,425**.",
+    "Tần số kiểu gene: BB = 0,4; Bb = 0,35; bb = 0,25.",
+    "Quần thể càng đa dạng di truyền càng dễ thích nghi khi môi trường biến động."
+   ],
+   "hoi": [
+    [
+     "Quần thể có 0,36 AA : 0,48 Aa : 0,16 aa. Tần số allele A là bao nhiêu?",
+     "p = 0,36 + 0,48/2 = 0,6; q = 0,4."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Quần thể ngẫu phối và định luật Hardy – Weinberg",
+   "trang": "92–93",
+   "y": [
+    "Phát biểu: tần số allele và tần số kiểu gene không đổi qua các thế hệ nếu đủ điều kiện.",
+    "Điều kiện: ngẫu phối, kích thước lớn, không đột biến, các cá thể có khả năng sinh sản như nhau, quần thể cách li với quần thể khác.",
+    "Ví dụ: p(A) = 0,4; q(a) = 0,6 → 0,16 AA : 0,48 Aa : 0,36 aa.",
+    "Ứng dụng: từ tần số người mang kiểu gene lặn gây bệnh tính được tần số allele, tần số người mang gene bệnh."
+   ],
+   "hinh": "Bảng 18.1"
+  },
+  {
+   "tieu_de": "Quần thể tự thụ phấn và giao phối gần",
+   "trang": "93–95",
+   "y": [
+    "Sau mỗi thế hệ tự thụ phấn, tần số kiểu gene **dị hợp giảm một nửa**.",
+    "Sau n thế hệ từ quần thể toàn Aa: Aa = (1/2)ⁿ; AA = aa = [1 – (1/2)ⁿ]/2.",
+    "Hệ quả: allele lặn có hại dễ về trạng thái đồng hợp → **suy thoái cận huyết** (giảm sức sống, khả năng sinh sản).",
+    "Ứng dụng: tránh cho vật nuôi cùng đàn giao phối; luật cấm kết hôn trong vòng 3 đời; tự thụ phấn để tạo dòng thuần."
+   ],
+   "hinh": "Bảng 18.2",
+   "hoi": [
+    [
+     "Quần thể gồm toàn cá thể Aa có cân bằng Hardy – Weinberg không?",
+     "Không. p = q = 0,5 thì quần thể cân bằng phải là 0,25 AA : 0,5 Aa : 0,25 aa."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "Giao phối gần làm đổi **tần số kiểu gene** nhưng **không** đổi tần số allele.",
+  "Quần thể cân bằng không có nghĩa là ba kiểu gene bằng nhau, mà là thoả mãn p² : 2pq : q²."
+ ],
+ "thuat_ngu": [
+  [
+   "Vốn gene",
+   "Tập hợp các loại allele của tất cả các gene trong quần thể tại một thời điểm."
+  ],
+  [
+   "Tần số allele",
+   "Tỉ số giữa số lượng một loại allele trên tổng số allele của gene đó trong quần thể."
+  ],
+  [
+   "Cân bằng di truyền",
+   "Trạng thái tần số allele và tần số kiểu gene không đổi qua các thế hệ."
+  ],
+  [
+   "Suy thoái cận huyết",
+   "Giảm sức sống, khả năng sinh sản do allele lặn có hại về trạng thái đồng hợp."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Trong một quần thể người cân bằng di truyền, cứ 10 000 người có 1 người bị bạch tạng (kiểu gene aa). Em hãy tính tần số allele a và tỉ lệ người mang gene bệnh nhưng không biểu hiện (Aa).",
+  "goi_y": "q² = 1/10 000. Tìm q, rồi p, rồi 2pq."
+ }
+}

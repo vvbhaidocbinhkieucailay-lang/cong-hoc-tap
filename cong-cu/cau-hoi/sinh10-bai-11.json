@@ -1,0 +1,172 @@
+{
+ "lop": "10",
+ "bai": 11,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B11-NLC-01",
+  "S10_B11-NLC-02",
+  "S10_B11-NLC-03",
+  "S10_B11-NLC-04",
+  "S10_B11-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B11-NLC-01",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm co nguyên sinh, sau khi nhỏ dung dịch NaCl 2% vào tiêu bản tế bào biểu bì củ hành tím, sẽ quan sát được hiện tượng nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Phần chất nguyên sinh của tế bào co lại, màng sinh chất tách ra khỏi thành tế bào",
+    "Phần chất nguyên sinh của tế bào co lại, màng sinh chất bám chặt vào thành tế bào",
+    "Cả tế bào co lại khiến tế bào bị mất đi hình dạng ban đầu",
+    "Cả tế bào trương lên rồi vỡ ra khiến giảm số lượng tế bào"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B11-NLC-02",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm co nguyên sinh, biện pháp nào sau đây có thể làm giảm tốc độ co nguyên sinh của tế bào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Tăng nồng độ dung dịch NaCl",
+    "Giảm nồng độ dung dịch NaCl",
+    "Bổ sung thêm dung dịch HCl",
+    "Bổ sung thêm dung dịch NaOH"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B11-NLC-03",
+   "loai": "nlc",
+   "q": "Khi ngâm rau trong nước muối có nồng độ cao, rau sẽ bị nhăn nheo là do:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "nước trong môi trường được vận chuyển vào tế bào làm tế bào trương không đều",
+    "muối trong môi trường được vận chuyển ra khỏi tế bào làm tế bào trương không đều",
+    "nước trong rau được vận chuyển ra ngoài môi trường làm tế bào mất nước",
+    "khoáng trong rau được vận chuyển ra ngoài môi trường làm tế bào mất nước"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B11-NLC-04",
+   "loai": "nlc",
+   "q": "Để quan sát hiện tượng vận chuyển các chất qua màng, một học sinh làm thí nghiệm như sau: Cho 1 lớp biểu bì lá lẻ bạn (thài lài tía) vào dung dịch muối ưu trương 8% (nồng độ muối cao hơn trong tế bào), sau 2 phút quan sát tế bào có hiện tượng …... (1)..…, học sinh này tiếp tục thay bằng dung dịch muối 10%, sau 2 phút quan sát tế bào có hiện tượng …...(2)....... Nội dung đúng của (1) và (2) lần lượt là:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "co nguyên sinh/ co nguyên sinh nhiều hơn",
+    "trương nước/ trương nước nhiều hơn",
+    "co nguyên sinh/ phản co nguyên sinh",
+    "cả tế bào co lại/ cả tế bào co lại nhiều hơn"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B11-NLC-05",
+   "loai": "nlc",
+   "q": "Khi nhỏ nước cất vào tế bào biểu bì hành tím đã co nguyên sinh nhưng không quan sát được hiện tượng phản co nguyên sinh thì nguyên nhân có thể là do",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "thời gian co nguyên sinh quá lâu dẫn tế bào bị chết",
+    "nước cất không phải là môi trường nhược trương",
+    "NaCl không di chuyển được vào trong tế bào",
+    "chất tan ở trong tế bào di chuyển ra môi trường"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B11-NLC-06",
+   "loai": "nlc",
+   "q": "Tại sao khi quan sát mẫu vật cần chọn vùng có lớp tế bào mỏng nhất vì:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Tế bào có kích thước to, dễ quan sát",
+    "Tế bào có vách dày dễ quan sát",
+    "Tế bào không chồng lên nhau, dễ quan sát",
+    "Tế bào có nhân to, dễ quan sát"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B11-DS-01",
+   "loai": "ds",
+   "q": "Trong một thí nghiệm quan sát biểu bì lá cây thài lài tía dưới kính hiển vi, một học sinh lần lượt nhỏ dung dịch đường saccharose nồng độ cao (môi trường ưu trương) vào mẫu vật, sau đó lại nhỏ tiếp nước cất (môi trường nhược trương) để rửa trôi dung dịch đường. Khi quan sát quá trình diễn ra ở các tế bào biểu bì và tế bào khí khổng, các nhận định sau đây là đúng hay sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "(TH1). Khi nhỏ dung dịch đường nồng độ cao, nước từ bên trong tế bào thẩm thấu ra ngoài làm màng sinh chất tách dần khỏi thành tế bào.",
+    "(TH2).  Ở giai đoạn tế bào đang bị co nguyên sinh cực đại, các tế bào khí khổng trương căng và mở rộng tối đa.",
+    "(TH3). Sau khi nhỏ nước cất vào mẫu vật, tế bào hút nước trở lại làm tăng sức trương nước, đưa tế bào về trạng thái ban đầu (phản co nguyên sinh).",
+    "(TH4). Nếu thay dung dịch đường nồng độ cao bằng dung dịch đường quá đặc hoặc để thời gian quá lâu làm tế bào chết, việc nhỏ nước cất sau đó vẫn giúp tế bào phục hồi lại trạng thái bình thường."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B11-DS-02",
+   "loai": "ds",
+   "q": "Trong giờ thực hành, học sinh tiến hành thí nghiệm quan sát hiện tượng co nguyên sinh trên tế bào biểu bì hành tím như sau:\n• Nhỏ dung dịch đường 10% lên mẫu tế bào.\n• Sau 2 phút, quan sát thấy màng sinh chất tách khỏi vách tế bào.\n• Sau đó giáo viên yêu cầu nhỏ tiếp một giọt nước cất vào cạnh lá kính rồi dùng giấy thấm hút dung dịch đường.\nMỗi nhận định sau đây là Đúng hay Sai",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "(TH1).  Nhỏ dung dịch đường 10% là tạo môi trường nhược trương cho tế bào → gây co nguyên sinh.",
+    "(TH2).  Khi màng sinh chất tách khỏi vách tế bào, đó là dấu hiệu của co nguyên sinh.",
+    "(TH3).  Khi thay dung dịch đường bằng nước cất, tế bào sẽ chuyển sang phản co nguyên sinh.",
+    "(TH5). Nếu tế bào được ngâm lâu trong nước cất, lượng nước đi vào quá nhiều có thể làm tế bào trương quá mức và dẫn đến vỡ màng sinh chất."
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B11-TLN-01",
+   "loai": "tln",
+   "q": "Trong thí nghiệm xác định tính thấm có chọn lọc của màng sinh chất tế bào sống, sau khi cắt miếng khoai tây tại 2 ống nghiệm (ống nghiệm 1: không đun; ống nghiệm 2: đun sôi 2 phút) và quan sát, kết quả miếng khoai tây ở ống nghiệm nào thấm màu xanh?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  },
+  {
+   "id": "S10_B11-TLN-02",
+   "loai": "tln",
+   "q": "Để khảo sát sức sống của tế bào thực vật, một học sinh lần lượt nhỏ dung dịch KNO3 ưu trương vào 4 mẫu tiêu bản biểu bì lá cây:\n• Mẫu 1: Lá cây tươi bình thường.\n• Mẫu 2: Lá cây đã đun sôi trong nước 10 phút.\n• Mẫu 3: Lá cây đã ngâm trong cồn 90° trong 30 phút.\n• Mẫu 4: Lá cây bị héo nhẹ do thiếu nước nhưng chưa chết.\nKhi quan sát dưới kính hiển vi, có bao nhiêu mẫu tế bào xuất hiện hiện tượng co nguyên sinh?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B11 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "so": 9,
+ "ten": "Mở rộng học thuyết Mendel",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  46,
+  49
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Có phải mọi tính trạng đều do một gene quy định, và allele trội luôn lấn át hoàn toàn allele lặn?",
+ "muc_tieu": [
+  "Em giải thích được sản phẩm của các allele của cùng một gene và của các gene khác nhau có thể tương tác với nhau để quy định tính trạng."
+ ],
+ "doc_nhanh": [
+  "Tương tác giữa các allele thực chất là tương tác giữa **sản phẩm** của chúng.",
+  "Cùng một gene: **trội không hoàn toàn** (dị hợp có kiểu hình trung gian), **đồng trội** (cả hai allele cùng biểu hiện).",
+  "Khác gene: sản phẩm cùng tham gia một con đường chuyển hoá, hoặc **cộng gộp** tạo tính trạng số lượng.",
+  "Một gene có thể có nhiều hơn hai allele; một tính trạng có thể do nhiều gene quy định."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Tương tác giữa các allele của cùng một gene",
+   "trang": "46–47",
+   "y": [],
+   "hinh": "Hình 9.1",
+   "bang": {
+    "cot": [
+     "Kiểu tương tác",
+     "Biểu hiện ở thể dị hợp",
+     "Ví dụ trong SGK"
+    ],
+    "dong": [
+     [
+      "Trội hoàn toàn",
+      "Giống đồng hợp trội",
+      "Hoa tím ở đậu hà lan"
+     ],
+     [
+      "Trội không hoàn toàn",
+      "Trung gian giữa hai đồng hợp",
+      "Hoa mõm chó: đỏ × trắng → F₁ hồng"
+     ],
+     [
+      "Đồng trội",
+      "Cả hai allele cùng biểu hiện",
+      "Nhóm máu AB ở người (kiểu gene IᴬIᴮ)"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Cho hoa mõm chó F₁ màu hồng tự thụ phấn, F₂ có tỉ lệ kiểu hình thế nào?",
+     "1 đỏ : 2 hồng : 1 trắng. Tỉ lệ kiểu hình trùng với tỉ lệ kiểu gene vì thể dị hợp có kiểu hình riêng."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Sản phẩm của các gene tương tác gián tiếp",
+   "trang": "47–48",
+   "y": [
+    "Hai gene A và B quy định hai enzyme của một con đường chuyển hoá tạo sắc tố nâu ở vỏ ốc.",
+    "Chỉ cần một trong hai gene mất chức năng thì không tạo được sắc tố → vỏ trắng.",
+    "Sản phẩm hai gene không trực tiếp gặp nhau nhưng kiểu hình chung phụ thuộc cả hai."
+   ],
+   "hinh": "Hình 9.2"
+  },
+  {
+   "tieu_de": "Tương tác cộng gộp và tính trạng số lượng",
+   "trang": "48",
+   "y": [
+    "Mỗi allele trội góp một lượng nhỏ sản phẩm; **tổng số allele trội** quyết định mức biểu hiện.",
+    "Ví dụ màu da người với 3 cặp gene: AaBbDd × AaBbDd → 64 tổ hợp, 7 nhóm kiểu hình tỉ lệ **1 : 6 : 15 : 20 : 15 : 6 : 1**.",
+    "Chiều cao, cân nặng, năng suất, tốc độ sinh trưởng thường là **tính trạng số lượng**."
+   ],
+   "hinh": "Hình 9.3",
+   "hoi": [
+    [
+     "Vì sao tính trạng số lượng thường biến thiên liên tục trong quần thể?",
+     "Vì do nhiều gene cộng gộp nên có rất nhiều mức số allele trội khác nhau, lại chịu ảnh hưởng của môi trường."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Đồng trội** khác **trội không hoàn toàn**: đồng trội thì cả hai sản phẩm cùng có mặt (nhóm máu AB); trội không hoàn toàn cho kiểu hình trung gian (hoa hồng).",
+  "Các gene “tương tác” không có nghĩa là DNA của chúng chạm vào nhau; tương tác là ở mức **sản phẩm** của gene."
+ ],
+ "thuat_ngu": [
+  [
+   "Trội không hoàn toàn",
+   "Thể dị hợp có kiểu hình trung gian giữa hai thể đồng hợp."
+  ],
+  [
+   "Đồng trội",
+   "Hai allele khác nhau của một gene cùng biểu hiện kiểu hình riêng ở thể dị hợp."
+  ],
+  [
+   "Tương tác cộng gộp",
+   "Mỗi allele trội của các gene khác nhau góp một phần như nhau vào kiểu hình."
+  ],
+  [
+   "Tính trạng số lượng",
+   "Tính trạng do nhiều gene quy định theo kiểu cộng gộp."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Bố nhóm máu A, mẹ nhóm máu B có thể sinh con nhóm máu O không? Viết kiểu gene để giải thích.",
+  "goi_y": "Allele Iᴼ không tạo kháng nguyên. Bố và mẹ cần mang kiểu gene nào để cùng cho giao tử Iᴼ?"
+ }
+}

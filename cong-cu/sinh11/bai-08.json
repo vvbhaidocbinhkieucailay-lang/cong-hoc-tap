@@ -1,0 +1,94 @@
+{
+ "so": 8,
+ "ten": "Dinh dưỡng và tiêu hoá ở động vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Bò chỉ ăn cỏ mà vẫn to khoẻ, còn người ăn toàn rau thì thiếu chất. Ống tiêu hoá của hai bên khác nhau ra sao?",
+ "muc_tieu": [
+  "Em trình bày được bốn giai đoạn của quá trình dinh dưỡng.",
+  "Dựa vào hình, em mô tả được tiêu hoá ở động vật chưa có cơ quan tiêu hoá, có túi tiêu hoá, có ống tiêu hoá.",
+  "Em vận dụng được để xây dựng chế độ ăn hợp lí và phòng bệnh tiêu hoá.",
+  "Em giải thích được vì sao cần dùng thực phẩm sạch."
+ ],
+ "doc_nhanh": [
+  "Dinh dưỡng gồm: **lấy thức ăn → tiêu hoá → hấp thụ → đồng hoá** (và thải chất cặn bã).",
+  "**Tiêu hoá nội bào**: trong tế bào, nhờ lysosome. **Tiêu hoá ngoại bào**: ngoài tế bào, trong túi hoặc ống tiêu hoá.",
+  "Ống tiêu hoá ưu việt hơn vì thức ăn đi **một chiều**, các bộ phận **chuyên hoá**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ba hình thức tiêu hoá",
+   "bang": {
+    "cot": [
+     "Nhóm động vật",
+     "Đại diện",
+     "Kiểu tiêu hoá"
+    ],
+    "dong": [
+     [
+      "Chưa có cơ quan tiêu hoá",
+      "Bọt biển",
+      "Nội bào: thức ăn được thực bào, tiêu hoá trong không bào tiêu hoá"
+     ],
+     [
+      "Có túi tiêu hoá",
+      "Ruột khoang (thuỷ tức), giun dẹp",
+      "Ngoại bào trong túi (nhờ enzyme), sau đó nội bào; túi chỉ có một lỗ thông"
+     ],
+     [
+      "Có ống tiêu hoá",
+      "Giun đất, côn trùng, động vật có xương sống",
+      "Ngoại bào: tiêu hoá cơ học và hoá học trong ống; có miệng và hậu môn"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Tiêu hoá ở người",
+   "y": [
+    "Miệng: nghiền, amylase nước bọt bắt đầu phân giải tinh bột.",
+    "Dạ dày: co bóp, HCl và pepsin phân giải protein.",
+    "Ruột non: dịch tuỵ, dịch mật, dịch ruột hoàn tất tiêu hoá; **hấp thụ** chủ yếu nhờ nếp gấp, lông ruột, vi nhung mao.",
+    "Ruột già: hấp thụ nước, tạo phân."
+   ]
+  },
+  {
+   "tieu_de": "Ứng dụng",
+   "y": [
+    "Chế độ ăn cân đối theo lứa tuổi, giới, mức vận động, tình trạng sức khoẻ.",
+    "Phòng bệnh tiêu hoá: ăn chín uống sôi, rửa tay, ăn đúng giờ, hạn chế rượu bia.",
+    "Thực phẩm sạch giúp tránh ngộ độc, nhiễm kí sinh trùng, tích luỹ chất độc.",
+    "Béo phì và suy dinh dưỡng đều là mất cân đối giữa năng lượng ăn vào và tiêu hao."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Tiêu hoá và hấp thụ là **hai bước khác nhau**: tiêu hoá là biến đổi thức ăn, hấp thụ là đưa chất dinh dưỡng vào máu, bạch huyết.",
+  "Ở túi tiêu hoá, thức ăn và chất thải ra vào **cùng một lỗ**; đừng nhầm với ống tiêu hoá."
+ ],
+ "thuat_ngu": [
+  [
+   "Tiêu hoá nội bào",
+   "Tiêu hoá thức ăn bên trong tế bào."
+  ],
+  [
+   "Tiêu hoá ngoại bào",
+   "Tiêu hoá thức ăn bên ngoài tế bào."
+  ],
+  [
+   "Đồng hoá",
+   "Tế bào dùng chất dinh dưỡng để tổng hợp chất riêng và tích luỹ năng lượng."
+  ],
+  [
+   "Vi nhung mao",
+   "Nếp gấp cực nhỏ trên tế bào lông ruột, làm tăng diện tích hấp thụ."
+  ]
+ ],
+ "tu_giai_thich": "Kể lại hành trình của một miếng bánh mì kẹp thịt từ miệng đến ruột già: ở mỗi chặng chất nào bị biến đổi.",
+ "van_dung": {
+  "cau": "Một bạn lớp 11 thường bỏ bữa sáng, uống nước ngọt thay cơm trưa. Em chỉ ra hai nguy cơ và đề xuất cách thay đổi.",
+  "goi_y": "Xét cân đối các nhóm chất, năng lượng và thói quen ăn đúng giờ với dạ dày."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

@@ -1,0 +1,106 @@
+{
+ "so": 3,
+ "ten": "Điều hoà biểu hiện gene",
+ "chuong": "Phần bốn · Chương 1. Di truyền phân tử",
+ "trang": [
+  18,
+  22
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Tế bào có hàng chục nghìn gene nhưng mỗi lúc chỉ một số gene hoạt động. Làm thế nào tế bào đóng, mở đúng gene vào đúng lúc?",
+ "muc_tieu": [
+  "Em trình bày được thí nghiệm trên operon lac của E. coli.",
+  "Em phân tích được ý nghĩa của điều hoà biểu hiện gene trong tế bào và trong quá trình phát triển cá thể.",
+  "Em nêu được ứng dụng của điều hoà biểu hiện gene."
+ ],
+ "doc_nhanh": [
+  "**Operon lac** gồm promoter (P), operator (O) và ba gene cấu trúc lacZ, lacY, lacA.",
+  "Gene điều hoà **lacI** tạo protein ức chế; gene này **không thuộc** operon lac.",
+  "**Không có lactose**: protein ức chế gắn vào operator → không phiên mã.",
+  "**Có lactose**: đồng phân của lactose gắn vào protein ức chế → protein này không gắn được operator → RNA polymerase phiên mã ba gene cấu trúc."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thí nghiệm của Monod và Jacob",
+   "trang": "18–19",
+   "y": [
+    "Nuôi E. coli trong môi trường **không có lactose** (đối chứng) và **có lactose** (thí nghiệm), kèm amino acid đánh dấu phóng xạ.",
+    "Kết quả: khi có lactose, lượng ba enzyme β-galactosidase, permease, transacetylase tăng mạnh.",
+    "Kết luận: lactose kích hoạt tế bào tổng hợp **đồng thời** cả ba enzyme; từ đó hai ông đề xuất thuyết operon."
+   ]
+  },
+  {
+   "tieu_de": "Cấu trúc và cơ chế điều hoà của operon lac",
+   "trang": "19–20",
+   "y": [
+    "**P (promoter)**: nơi RNA polymerase khởi động phiên mã. **O (operator)**: nơi protein ức chế liên kết.",
+    "**lacZ** → β-galactosidase (phân giải lactose); **lacY** → permease (vận chuyển lactose vào tế bào); **lacA** → transacetylase."
+   ],
+   "hinh": "Hình 3.1, 3.2",
+   "bang": {
+    "cot": [
+     "Môi trường",
+     "Protein ức chế",
+     "Phiên mã các gene cấu trúc"
+    ],
+    "dong": [
+     [
+      "Không có lactose",
+      "Gắn vào operator",
+      "Không xảy ra"
+     ],
+     [
+      "Có lactose",
+      "Bị đồng phân của lactose gắn vào, đổi cấu hình, không gắn được operator",
+      "Xảy ra; tạo enzyme phân giải lactose"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Nếu gene lacI bị đột biến làm protein ức chế mất chức năng thì operon lac hoạt động thế nào khi không có lactose?",
+     "Operator không bị khoá nên ba gene cấu trúc vẫn được phiên mã dù môi trường không có lactose."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Ý nghĩa và ứng dụng",
+   "trang": "20–21",
+   "y": [
+    "Tế bào chỉ tổng hợp sản phẩm khi cần, với lượng phù hợp → **tiết kiệm năng lượng** và thích nghi với môi trường thay đổi.",
+    "Ở sinh vật đa bào, các tế bào cùng hệ gene nhưng đóng, mở các nhóm gene khác nhau → **biệt hoá** thành các loại tế bào, mô.",
+    "Điều hoà sai lệch trong phát triển có thể làm phôi chết, dị dạng hoặc liên quan đến ung thư.",
+    "Ứng dụng: điều khiển sự biểu hiện của gene trong y học, nông nghiệp và công nghệ sinh học."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Chất gắn vào protein ức chế là **đồng phân của lactose**, và nó làm protein ức chế **mất khả năng gắn operator**, không phải gắn trực tiếp vào operator.",
+  "Gene điều hoà lacI nằm **ngoài** operon lac."
+ ],
+ "thuat_ngu": [
+  [
+   "Operon",
+   "Nhóm gene cấu trúc nằm liền nhau, có chung vùng điều hoà."
+  ],
+  [
+   "Promoter (P)",
+   "Trình tự nơi RNA polymerase liên kết để khởi động phiên mã."
+  ],
+  [
+   "Operator (O)",
+   "Trình tự nơi protein ức chế liên kết, ngăn cản phiên mã."
+  ],
+  [
+   "Protein ức chế",
+   "Sản phẩm của gene điều hoà lacI, khoá operator khi không có lactose."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Nếu môi trường nuôi E. coli không có lactose nhưng operon lac vẫn hoạt động thì có thể do đột biến ở những vùng nào? (Dựa theo câu 2, SGK trang 22)",
+  "goi_y": "Thành phần nào bình thường giữ cho operon ở trạng thái đóng? Nó cần gắn vào đâu?"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "so": 15,
+ "loai": "th",
+ "hoc_ki": 2,
+ "du_phong": true,
+ "ten": "Thực hành: Thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme và kiểm tra hoạt tính của enzyme amylase",
+ "chuong": "Chương 4. Chuyển hoá năng lượng trong tế bào",
+ "tiet": 2,
+ "tuan": "19",
+ "goi_mo": "Cùng một mẩu bánh mì: nhai ở nhiệt độ cơ thể thì ngọt dần. Nếu nước bọt đã bị đun sôi thì sao?",
+ "muc_tieu": [
+  "Em làm được thí nghiệm xem nhiệt độ, pH ảnh hưởng thế nào đến hoạt tính enzyme.",
+  "Em kiểm tra được khả năng thuỷ phân tinh bột của amylase."
+ ],
+ "doc_nhanh": [
+  "**Amylase** phân giải tinh bột. Còn tinh bột → iodine cho màu **xanh tím**; hết tinh bột → không còn màu xanh tím.",
+  "Mỗi ống chỉ khác nhau **một yếu tố** (nhiệt độ hoặc pH).",
+  "Enzyme bị đun sôi thì **biến tính**, mất hoạt tính."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ý tưởng thí nghiệm",
+   "y": [
+    "Cho amylase tác dụng với hồ tinh bột ở các điều kiện khác nhau, sau đó thử bằng iodine.",
+    "So màu giữa các ống để suy ra ở điều kiện nào enzyme hoạt động mạnh nhất."
+   ]
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Phân tích ảnh hưởng của nhiệt độ, pH đến hoạt tính enzyme; kiểm tra hoạt tính thuỷ phân tinh bột của amylase.",
+  "bien": [
+   "Yếu tố thay đổi: nhiệt độ hoặc pH.",
+   "Yếu tố theo dõi: màu với iodine (hoặc kích thước vùng tinh bột bị phân giải).",
+   "Giữ nguyên: lượng enzyme, lượng tinh bột, thời gian phản ứng."
+  ],
+  "doc_bang": "Ghi màu từng ống sau khi nhỏ iodine. Ống càng nhạt màu xanh tím thì tinh bột bị phân giải càng nhiều, tức enzyme hoạt động càng mạnh.",
+  "du_doan": "Em dự đoán ống nào nhạt màu nhất: ống ngâm nước đá, ống để nhiệt độ ấm, hay ống enzyme đã đun sôi? Vì sao?",
+  "sai_so": [
+   "Thời gian ủ các ống không bằng nhau.",
+   "Nhiệt độ ống không ổn định.",
+   "Lượng iodine nhỏ vào không đều.",
+   "Dùng chung ống hút giữa các ống."
+  ],
+  "gv": "Nguồn enzyme, nồng độ và thời gian ủ do giáo viên quyết định. Trang này không cung cấp số liệu quan sát."
+ },
+ "de_nham": [
+  "Màu xanh tím **đậm** nghĩa là tinh bột **còn nhiều**, tức enzyme hoạt động **yếu**, không phải mạnh.",
+  "Ống ngâm đá và ống đun sôi đều cho kết quả kém nhưng vì lí do khác nhau: một bên enzyme tạm ngừng, một bên enzyme biến tính."
+ ],
+ "thuat_ngu": [
+  [
+   "Amylase",
+   "Enzyme thuỷ phân tinh bột."
+  ],
+  [
+   "Hoạt tính enzyme",
+   "Mức độ xúc tác của enzyme, đo bằng lượng cơ chất bị biến đổi trong một đơn vị thời gian."
+  ]
+ ],
+ "tu_giai_thich": "Giải thích vì sao phải giữ nguyên thời gian ủ ở tất cả các ống.",
+ "van_dung": {
+  "cau": "Vì sao nước giặt chứa enzyme thường ghi 'không giặt bằng nước quá nóng'?",
+  "goi_y": "Enzyme là protein; nhiệt độ cao làm gì với protein?"
+ }
+}

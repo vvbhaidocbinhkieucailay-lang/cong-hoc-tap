@@ -1,0 +1,121 @@
+{
+ "so": 1,
+ "ten": "DNA và cơ chế tái bản DNA",
+ "chuong": "Phần bốn · Chương 1. Di truyền phân tử",
+ "trang": [
+  5,
+  8
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Một phân tử hữu cơ cần có những đặc điểm cấu trúc nào để đảm nhận được vai trò vật chất di truyền?",
+ "muc_tieu": [
+  "Em dựa vào cấu trúc hoá học của DNA để trình bày được chức năng của DNA.",
+  "Em nêu được ý nghĩa của sự kết cặp đặc hiệu A – T và G – C.",
+  "Em phân tích được tái bản DNA là quá trình tự sao thông tin di truyền từ tế bào mẹ sang tế bào con, từ thế hệ này sang thế hệ sau."
+ ],
+ "doc_nhanh": [
+  "DNA **mang, bảo quản và truyền đạt** thông tin di truyền.",
+  "Cấu trúc **đa phân** (4 loại nucleotide A, T, G, C) giúp DNA ghi được lượng thông tin lớn và đa dạng.",
+  "Tái bản theo **nguyên tắc bổ sung** và **nguyên tắc bán bảo toàn**: mỗi DNA con có một mạch cũ và một mạch mới.",
+  "Ở mỗi chạc sao chép, một mạch mới tổng hợp **liên tục**, mạch còn lại tổng hợp **gián đoạn** thành các đoạn Okazaki."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Chức năng của DNA",
+   "trang": "5–6",
+   "y": [
+    "Thông tin di truyền là **trình tự các nucleotide** trên DNA.",
+    "Cấu trúc **đa phân** với 4 loại đơn phân A, T, G, C như các “chữ cái” ghi mã thông tin.",
+    "Cấu trúc **chuỗi xoắn kép** bền vững giúp thông tin được bảo quản, ít hư hỏng.",
+    "Các nucleotide liên kết theo **nguyên tắc bổ sung (NTBS)** nên thông tin được truyền sang mRNA (phiên mã) rồi tới protein (dịch mã).",
+    "Kết cặp đặc hiệu **A – T, G – C** khi tái bản giúp thông tin truyền gần như nguyên vẹn qua các thế hệ."
+   ],
+   "hinh": "Hình 1.1",
+   "hoi": [
+    [
+     "Vì sao cấu trúc đa phân lại phù hợp với chức năng mang thông tin di truyền?",
+     "Chỉ với 4 loại nucleotide, số cách sắp xếp trình tự là rất lớn, đủ để ghi mọi thông tin về cấu trúc và chức năng của tế bào."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Khởi đầu tái bản",
+   "trang": "6",
+   "y": [
+    "Tái bản bắt đầu tại **điểm khởi đầu sao chép (Ori)** và tiến theo hai hướng ngược nhau, tạo một đơn vị tái bản.",
+    "Protein và enzyme gắn vào Ori, tách DNA thành hai mạch đơn, tạo **chạc sao chép hình chữ Y**.",
+    "Một enzyme RNA polymerase tổng hợp **đoạn mồi RNA** ngắn, cung cấp đầu 3'-OH cho DNA polymerase."
+   ],
+   "hinh": "Hình 1.2"
+  },
+  {
+   "tieu_de": "Tổng hợp mạch mới",
+   "trang": "7",
+   "y": [
+    "DNA polymerase gắn nucleotide vào đầu 3' của đoạn mồi theo NTBS với mạch khuôn; mạch mới luôn kéo dài theo chiều **5' → 3'**.",
+    "Hai mạch DNA ngược chiều nhau nên một mạch mới tổng hợp **liên tục**, mạch kia tổng hợp thành các **đoạn Okazaki**.",
+    "DNA polymerase loại bỏ đoạn mồi và tổng hợp đoạn DNA thay thế; **enzyme nối** gắn các đoạn Okazaki lại.",
+    "Kết quả: 1 DNA mẹ → 2 DNA con giống nhau và giống mẹ, mỗi phân tử có **một mạch cũ, một mạch mới**."
+   ],
+   "hinh": "Hình 1.3",
+   "bang": {
+    "cot": [
+     "",
+     "Sinh vật nhân sơ",
+     "Sinh vật nhân thực"
+    ],
+    "dong": [
+     [
+      "Điểm khởi đầu sao chép",
+      "Một điểm trên mỗi phân tử DNA",
+      "Nhiều điểm, tái bản đồng thời ở nhiều vùng"
+     ],
+     [
+      "Loại DNA polymerase",
+      "Ít loại hơn",
+      "Nhiều loại hơn"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Vì sao ở mỗi chạc sao chép chỉ một mạch được tổng hợp liên tục?",
+     "DNA polymerase chỉ kéo dài mạch mới theo chiều 5' → 3', trong khi hai mạch khuôn ngược chiều nhau; mạch mới ngược hướng mở chạc phải tổng hợp từng đoạn."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Bán bảo toàn** không có nghĩa là giữ lại một nửa số phân tử DNA cũ, mà là **mỗi** DNA con giữ một mạch của DNA mẹ.",
+  "Đoạn mồi là **RNA**, không phải DNA; về sau nó được thay bằng DNA."
+ ],
+ "thuat_ngu": [
+  [
+   "Nguyên tắc bổ sung (NTBS)",
+   "A liên kết với T, G liên kết với C giữa hai mạch DNA."
+  ],
+  [
+   "Nguyên tắc bán bảo toàn",
+   "Mỗi DNA con gồm một mạch của DNA mẹ và một mạch mới tổng hợp."
+  ],
+  [
+   "Điểm khởi đầu sao chép (Ori)",
+   "Vị trí trên DNA nơi quá trình tái bản bắt đầu."
+  ],
+  [
+   "Đoạn Okazaki",
+   "Đoạn DNA ngắn của mạch được tổng hợp gián đoạn."
+  ],
+  [
+   "Đoạn mồi",
+   "Đoạn RNA ngắn cung cấp đầu 3'-OH để DNA polymerase bắt đầu tổng hợp."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Nhiều enzyme và protein của bộ máy tái bản DNA ở vi khuẩn khác với loại tương ứng ở tế bào người. Dựa vào điều đó, hãy đề xuất hướng tìm thuốc trị bệnh nhiễm khuẩn ít gây hại cho người bệnh. (Câu 3, Luyện tập và vận dụng, SGK trang 8)",
+  "goi_y": "Thuốc cần ức chế đặc hiệu thành phần nào, để vi khuẩn không nhân lên được mà tế bào người không bị ảnh hưởng?"
+ }
+}

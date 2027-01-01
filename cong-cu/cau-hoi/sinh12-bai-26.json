@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 26,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B26-NLC-01",
+  "S12_B26-NLC-02",
+  "S12_B26-NLC-03",
+  "S12_B26-NLC-04",
+  "S12_B26-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B26-NLC-01",
+   "loai": "nlc",
+   "q": "Loài có số lượng cá thể hoặc sinh khối lớn nhất trong quần xã gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 142.",
+   "a": [
+    "loài đặc trưng",
+    "loài ưu thế",
+    "loài chủ chốt",
+    "loài ngoại lai"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B26-NLC-02",
+   "loai": "nlc",
+   "q": "Trên đồng cỏ châu Phi, sư tử được coi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 142–143.",
+   "a": [
+    "loài ưu thế",
+    "loài đặc trưng",
+    "loài chủ chốt",
+    "sinh vật sản xuất"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B26-NLC-03",
+   "loai": "nlc",
+   "q": "Quan hệ giữa nấm và tảo trong địa y là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Bảng 26.1.",
+   "a": [
+    "hội sinh",
+    "cộng sinh",
+    "kí sinh",
+    "cạnh tranh"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B26-NLC-04",
+   "loai": "nlc",
+   "q": "Dương xỉ tổ chim sống bám trên thân cây gỗ lớn để lấy ánh sáng, cây gỗ không bị ảnh hưởng. Đây là quan hệ",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Bảng 26.1.",
+   "a": [
+    "cộng sinh",
+    "hợp tác",
+    "hội sinh",
+    "kí sinh"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B26-NLC-05",
+   "loai": "nlc",
+   "q": "Sự phân tầng của thực vật trong rừng mưa nhiệt đới có ý nghĩa",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 144.",
+   "a": [
+    "tăng cạnh tranh giữa các loài",
+    "giảm cạnh tranh và tận dụng tốt nguồn sống",
+    "giảm độ đa dạng",
+    "làm các loài loại trừ nhau"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B26-NLC-06",
+   "loai": "nlc",
+   "q": "Vì sao ốc bươu vàng gây hại lớn khi du nhập vào Việt Nam?",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 147.",
+   "a": [
+    "Vì sinh trưởng nhanh, đẻ nhiều, ăn nhiều loài thực vật và thiếu loài kiểm soát",
+    "Vì là loài chủ chốt của quần xã bản địa",
+    "Vì cộng sinh với cây lúa",
+    "Vì có ổ sinh thái rất hẹp"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B26-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về ổ sinh thái, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 26, trang 141–149; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Cạnh tranh là nguyên nhân quan trọng dẫn đến phân li ổ sinh thái.",
+    "Phân li ổ sinh thái làm giảm cạnh tranh giữa các loài.",
+    "Ổ sinh thái của loài chính là nơi ở của loài đó.",
+    "Hai loài có ổ sinh thái giống nhau có thể loại trừ lẫn nhau."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "gty": [
+    "SGK trang 146.",
+    "SGK trang 146.",
+    "Ổ sinh thái là tổ hợp giới hạn của các nhân tố sinh thái.",
+    "SGK trang 146."
+   ]
+  }
+ ]
+}

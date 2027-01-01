@@ -1,0 +1,105 @@
+{
+ "so": 28,
+ "ten": "Hệ sinh thái",
+ "chuong": "Phần sáu · Chương 7. Sinh thái học quần xã",
+ "trang": [
+  152,
+  154
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Ở một hồ tự nhiên, khi nhiệt độ, nồng độ oxygen hay muối khoáng trong nước thay đổi thì quần xã sinh vật trong hồ bị ảnh hưởng thế nào?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm hệ sinh thái.",
+  "Em phân biệt được các thành phần cấu trúc của hệ sinh thái.",
+  "Em phân biệt được các kiểu hệ sinh thái chủ yếu: tự nhiên (trên cạn, dưới nước) và nhân tạo."
+ ],
+ "doc_nhanh": [
+  "**Hệ sinh thái** = **quần xã sinh vật** + **sinh cảnh**, tác động qua lại như một thể thống nhất tương đối ổn định.",
+  "Là **hệ thống mở**, tự điều chỉnh; có vòng tuần hoàn vật chất và dòng năng lượng.",
+  "Hệ sinh thái **tự nhiên**: nhiều loài, ổn định cao, tự điều chỉnh.",
+  "Hệ sinh thái **nhân tạo**: do con người tạo ra, ổn định thấp, phải được con người duy trì."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Khái niệm và thành phần cấu trúc",
+   "trang": "152–153",
+   "y": [
+    "Quần xã: sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân giải.",
+    "Sinh cảnh: yếu tố khí hậu (ánh sáng, nhiệt độ, mưa, gió), chất vô cơ, chất hữu cơ (vật rơi rụng, xác, chất thải).",
+    "Kích thước rất khác nhau: từ một vườn hoa đến một khu rừng; lớn nhất là **sinh quyển**."
+   ],
+   "hinh": "Hình 28.1",
+   "hoi": [
+    [
+     "Vì sao một hồ tự nhiên được coi là một hệ sinh thái?",
+     "Vì có quần xã (tảo, thực vật thuỷ sinh, động vật nổi, cá, tôm…) tương tác với nhau và với sinh cảnh (nhiệt độ, ánh sáng, oxygen, muối khoáng) thành một thể thống nhất, có trao đổi vật chất và năng lượng."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Các kiểu hệ sinh thái",
+   "trang": "153–154",
+   "y": [],
+   "hinh": "Hình 28.2, 28.3",
+   "bang": {
+    "cot": [
+     "Tiêu chí",
+     "Hệ sinh thái tự nhiên",
+     "Hệ sinh thái nhân tạo"
+    ],
+    "dong": [
+     [
+      "Nguồn gốc",
+      "Hình thành trong tự nhiên, ít hoặc không có can thiệp của con người",
+      "Do con người tạo ra"
+     ],
+     [
+      "Số loài",
+      "Lớn",
+      "Ít; con người kiểm soát thành phần loài"
+     ],
+     [
+      "Tính ổn định",
+      "Cao, tự điều chỉnh",
+      "Thấp, phải được con người duy trì"
+     ],
+     [
+      "Vật chất, năng lượng",
+      "Dùng nguồn có sẵn trong môi trường",
+      "Thường được bổ sung (phân bón, thức ăn, nước tưới…)"
+     ],
+     [
+      "Ví dụ",
+      "Rừng mưa nhiệt đới, rạn san hô, sa mạc, hồ, sông",
+      "Ruộng lúa, ao nuôi cá, rừng trồng, công viên, thành phố"
+     ]
+    ]
+   },
+   "bang_sau": true
+  }
+ ],
+ "de_nham": [
+  "Sinh cảnh gồm cả **chất hữu cơ** không sống (lá rụng, xác, chất thải), không chỉ chất vô cơ.",
+  "Rừng trồng là hệ sinh thái **nhân tạo** dù trông giống rừng tự nhiên."
+ ],
+ "thuat_ngu": [
+  [
+   "Hệ sinh thái",
+   "Cấp độ tổ chức sống gồm quần xã sinh vật và sinh cảnh của nó."
+  ],
+  [
+   "Sinh cảnh",
+   "Phần môi trường vô sinh của hệ sinh thái."
+  ],
+  [
+   "Sinh quyển",
+   "Hệ sinh thái lớn nhất, gồm toàn bộ sinh vật và môi trường sống trên Trái Đất."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Một vườn cam là hệ sinh thái nhân tạo. Để hạn chế tối đa phân bón hoá học và thuốc bảo vệ thực vật, người trồng có thể làm gì? (Dựa theo câu 3, SGK trang 154)",
+  "goi_y": "Nghĩ đến thiên địch, cây che phủ, phân hữu cơ và việc tăng số loài có ích trong vườn."
+ }
+}

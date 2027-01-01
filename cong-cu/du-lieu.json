@@ -1,24 +1,120 @@
 {
-  "goc_cu": "https://vvbhaidocbinhkieucailay-lang.github.io/",
-  "muc": [
-    {"ma": "10", "ten": "Lớp 10", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 10."},
-    {"ma": "11", "ten": "Lớp 11", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 11."},
-    {"ma": "12", "ten": "Lớp 12", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 12."},
-    {"ma": "hsg", "ten": "Học sinh giỏi", "nhom": "khac", "mo_ta": "Tài liệu bồi dưỡng học sinh giỏi Sinh học."},
-    {"ma": "thi", "ten": "Luyện thi", "nhom": "khac", "mo_ta": "Đề ôn tập và đề luyện theo từng kì kiểm tra."},
-    {"ma": "lab", "ten": "Phòng thí nghiệm", "nhom": "khac", "mo_ta": "Thí nghiệm và mô phỏng Sinh học."},
-    {"ma": "cong-nghe", "ten": "Công nghệ 12", "nhom": "khac", "mo_ta": "Ôn thi tốt nghiệp Công nghệ 12 – Lâm nghiệp, Thuỷ sản: kiến thức nền và luyện đề."},
-    {"ma": "english", "ten": "Tiếng Anh", "nhom": "khac", "mo_ta": "Tự học tiếng Anh."}
-  ],
-  "hoc_lieu": [
-    {"url": "../cong-nghe-12/", "ten": "Luyện đề Công nghệ 12 – 9 đề, 252 câu", "loai": "Luyện đề", "mo_ta": "8 đề ôn luyện và đề tốt nghiệp THPT 2025, có chấm điểm, ôn câu sai, thống kê. Bài làm lưu trên trình duyệt của em.", "muc": ["cong-nghe"]},
-    {"kho": "sinh-hoc-10-on-tap-cki-2026", "ten": "Ôn tập cuối kì I – Sinh học 10", "loai": "Ôn tập", "mo_ta": "Ứng dụng ôn tập theo sách Kết nối tri thức. Bài làm lưu trên trình duyệt của em.", "muc": ["10"]},
-    {"kho": "biolab10-sinh-hoc-10-cki-2026", "ten": "BioLab 10 – Ôn tập khoa học cuối kì I", "loai": "Ôn tập", "mo_ta": "Bài 5–13: lí thuyết, sơ đồ, câu tự luận và câu hỏi luyện tập.", "muc": ["10"]},
-    {"kho": "on-tap-sinh-hoc-10", "ten": "Đề ôn tập số 01 – cuối kì I", "loai": "Đề luyện", "mo_ta": "40 câu, thang 10 điểm. Bài làm lưu trên trình duyệt của em.", "muc": ["10", "thi"]},
-    {"kho": "vuot-vach-10-cau-tu-luan-sinh10", "ten": "Vượt vạch 10 câu tự luận", "loai": "Trò chơi", "mo_ta": "Ôn 10 câu tự luận cuối kì I, có giọng đọc tiếng Việt.", "muc": ["10"]},
-    {"kho": "dua-da-dieu-sinh10", "ten": "Đua đà điểu – Khám phá Sinh học 10", "loai": "Trò chơi", "mo_ta": "Luyện tập và thi đua với 60 câu hỏi.", "muc": ["10"]},
-    {"kho": "BIO10_Learning_Journal", "ten": "BIO10 Learning Journal", "loai": "Dự án", "mo_ta": "Cổng học liệu Dự án 1 Sinh học 10: việc cần làm, quy trình, rubric.", "muc": ["10"]},
-    {"kho": "vong-quay", "ten": "Vòng quay chọn thứ tự báo cáo", "loai": "Công cụ", "mo_ta": "Quay chọn thứ tự nhóm báo cáo chuyên đề Sinh học 10.", "muc": ["10"]},
-    {"kho": "astra-moi-ngay", "ten": "Astra English", "loai": "Tự học", "mo_ta": "Website tự học tiếng Anh cho người Việt, bắt đầu từ mất gốc.", "muc": ["english"]}
-  ]
+ "goc_cu": "https://vvbhaidocbinhkieucailay-lang.github.io/",
+ "cau_hinh": {
+   "_ghi_chu": "Thầy đổi các giá trị ở đây rồi chạy lại: python cong-cu/tao_trang.py",
+   "hoc_ki_mac_dinh": 1,
+   "hoc_ki_ghi_de": {
+     "10-15": 2
+   },
+   "phien_ban_cau_hoi": 1,
+   "dung_cau_cho_duyet": true,
+   "on_tong_hop": [
+     {
+       "bo": "sinh10-hk1-giua-ki",
+       "ten": "Ôn tập tổng hợp giữa học kì I",
+       "dot": "Giữa kì",
+       "lop": "10",
+       "hk": 1,
+       "bai": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7
+       ],
+       "so_cau": 20
+     },
+     {
+       "bo": "sinh10-hk1-cuoi-ki",
+       "ten": "Ôn tập tổng hợp cuối học kì I",
+       "dot": "Cuối kì",
+       "lop": "10",
+       "hk": 1,
+       "bai": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14
+       ],
+       "so_cau": 28
+     },
+     {
+       "bo": "sinh11-hk1-giua-ki",
+       "ten": "Ôn tập tổng hợp giữa học kì I",
+       "dot": "Giữa kì",
+       "lop": "11",
+       "hk": 1,
+       "bai": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9
+       ],
+       "so_cau": 18
+     },
+     {
+       "bo": "sinh11-hk1-cuoi-ki",
+       "ten": "Ôn tập tổng hợp cuối học kì I",
+       "dot": "Cuối kì",
+       "lop": "11",
+       "hk": 1,
+       "bai": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         14,
+         15
+       ],
+       "so_cau": 30
+     }
+   ]
+ },
+ "muc": [
+  {"ma": "10", "ten": "Lớp 10", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 10."},
+  {"ma": "11", "ten": "Lớp 11", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 11."},
+  {"ma": "12", "ten": "Lớp 12", "nhom": "lop", "mo_ta": "Học liệu và bài ôn tập Sinh học 12."},
+  {"ma": "hsg", "ten": "Học sinh giỏi", "nhom": "khac", "mo_ta": "Chuyên đề, bài tự luận, đề luyện và hướng dẫn giải bồi dưỡng học sinh giỏi Sinh học."},
+  {"ma": "thi", "ten": "Luyện thi", "nhom": "khac", "mo_ta": "Chọn lớp, học kì và đợt kiểm tra để làm bộ ôn tập, xem kết quả."},
+  {"ma": "lab", "ten": "Phòng thí nghiệm", "nhom": "khac", "mo_ta": "Video, mô phỏng, nhiệm vụ quan sát và câu hỏi vận dụng theo bài."},
+  {"ma": "cong-nghe", "ten": "Công nghệ 12", "nhom": "khac", "mo_ta": "Ôn thi tốt nghiệp Công nghệ 12 – Lâm nghiệp, Thuỷ sản: kiến thức nền và luyện đề."},
+  {"ma": "english", "ten": "Tiếng Anh", "nhom": "khac", "mo_ta": "Tự học tiếng Anh."}
+ ],
+ "hoc_lieu": [
+  {"url": "../cong-nghe-12/", "ten": "Luyện đề Công nghệ 12 – 9 đề, 252 câu", "loai": "Luyện đề", "mo_ta": "8 đề ôn luyện và đề tốt nghiệp THPT 2025, có chấm điểm, ôn câu sai, thống kê. Bài làm lưu trên trình duyệt của em.", "muc": ["cong-nghe"]},
+  {"kho": "sinh-hoc-10-on-tap-cki-2026", "ten": "Ôn tập cuối kì I – Sinh học 10", "loai": "Ôn tập", "mo_ta": "Ứng dụng ôn tập theo sách Kết nối tri thức. Bài làm lưu trên trình duyệt của em.", "muc": ["10"], "hoc_ki": 1},
+  {"kho": "biolab10-sinh-hoc-10-cki-2026", "ten": "BioLab 10 – Ôn tập khoa học cuối kì I", "loai": "Ôn tập", "mo_ta": "Bài 5–13: lí thuyết, sơ đồ, câu tự luận và câu hỏi luyện tập.", "muc": ["10"], "hoc_ki": 1},
+  {"kho": "on-tap-sinh-hoc-10", "ten": "Đề ôn tập số 01 – cuối kì I", "loai": "Đề luyện", "mo_ta": "40 câu, thang 10 điểm. Bài làm lưu trên trình duyệt của em.", "muc": ["10", "thi"], "hoc_ki": 1},
+  {"kho": "vuot-vach-10-cau-tu-luan-sinh10", "ten": "Vượt vạch 10 câu tự luận", "loai": "Trò chơi", "mo_ta": "Ôn 10 câu tự luận cuối kì I, có giọng đọc tiếng Việt.", "muc": ["10"], "hoc_ki": 1},
+  {"kho": "dua-da-dieu-sinh10", "ten": "Đua đà điểu – Khám phá Sinh học 10", "loai": "Trò chơi", "mo_ta": "Luyện tập và thi đua với 60 câu hỏi.", "muc": ["10"]},
+  {"kho": "BIO10_Learning_Journal", "ten": "BIO10 Learning Journal", "loai": "Dự án", "mo_ta": "Cổng học liệu Dự án 1 Sinh học 10: việc cần làm, quy trình, rubric.", "muc": ["10"]},
+  {"kho": "vong-quay", "ten": "Vòng quay chọn thứ tự báo cáo", "loai": "Công cụ", "mo_ta": "Quay chọn thứ tự nhóm báo cáo chuyên đề Sinh học 10.", "muc": ["10"]},
+  {"kho": "astra-moi-ngay", "ten": "Astra English", "loai": "Tự học", "mo_ta": "Website tự học tiếng Anh cho người Việt, bắt đầu từ mất gốc.", "muc": ["english"]}
+ ]
 }

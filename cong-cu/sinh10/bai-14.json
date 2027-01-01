@@ -1,0 +1,102 @@
+{
+ "so": 14,
+ "ten": "Phân giải và tổng hợp các chất trong tế bào",
+ "chuong": "Chương 4. Chuyển hoá năng lượng trong tế bào",
+ "tiet": 3,
+ "tuan": "16–17",
+ "goi_mo": "Chạy nhanh 100 m xong bắp chân mỏi nhừ, còn đi bộ cả giờ thì không. Tế bào cơ đã lấy năng lượng theo hai cách nào?",
+ "muc_tieu": [
+  "Em nêu được khái niệm phân giải, tổng hợp các chất và lấy được ví dụ.",
+  "Em trình bày được ba giai đoạn hô hấp tế bào và quá trình lên men.",
+  "Em nêu được vai trò của quang hợp, hoá tổng hợp, quang khử.",
+  "Em giải thích được tổng hợp và phân giải liên hệ với nhau thế nào."
+ ],
+ "doc_nhanh": [
+  "**Phân giải**: chất phức tạp → chất đơn giản, **giải phóng** năng lượng. **Tổng hợp**: chất đơn giản → chất phức tạp, **tích luỹ** năng lượng.",
+  "Hô hấp tế bào (hiếu khí): **đường phân → chu trình Krebs → chuỗi truyền electron**.",
+  "Thiếu O₂: **lên men**, chỉ thu được ít ATP từ đường phân.",
+  "**Quang hợp**: 6CO₂ + 6H₂O + ánh sáng → C₆H₁₂O₆ + 6O₂."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ba giai đoạn hô hấp tế bào",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Nơi diễn ra",
+     "Nguyên liệu → sản phẩm chính",
+     "ATP thu được"
+    ],
+    "dong": [
+     [
+      "Đường phân",
+      "Tế bào chất",
+      "1 glucose → 2 pyruvate, 2 NADH",
+      "2 ATP"
+     ],
+     [
+      "Oxi hoá pyruvate và chu trình Krebs",
+      "Chất nền ti thể",
+      "2 pyruvate → 6 CO₂, NADH, FADH₂",
+      "2 ATP"
+     ],
+     [
+      "Chuỗi truyền electron",
+      "Màng trong ti thể",
+      "NADH, FADH₂, O₂ → H₂O",
+      "Nhiều nhất (khoảng 26–28 ATP)"
+     ]
+    ]
+   },
+   "y2": [
+    "Tổng cộng khoảng 30–32 ATP từ 1 glucose (giáo viên xác nhận con số theo sách đang dùng)."
+   ]
+  },
+  {
+   "tieu_de": "Lên men",
+   "y": [
+    "Khi không có O₂, pyruvate ở lại tế bào chất và bị biến đổi: **lên men lactic** (tạo lactate – ở cơ, vi khuẩn lactic) hoặc **lên men rượu** (tạo ethanol và CO₂ – ở nấm men).",
+    "Chỉ thu 2 ATP từ 1 glucose."
+   ]
+  },
+  {
+   "tieu_de": "Tổng hợp các chất",
+   "y": [
+    "**Quang hợp** ở lục lạp: pha sáng (thylakoid) tạo ATP, NADPH, O₂; pha tối / chu trình Calvin (chất nền) dùng ATP, NADPH để khử CO₂ thành đường.",
+    "**Hoá tổng hợp** ở một số vi khuẩn: dùng năng lượng từ oxi hoá chất vô cơ để tổng hợp chất hữu cơ.",
+    "**Quang khử** ở một số vi khuẩn: quang hợp không thải O₂ vì chất cho electron không phải nước (ví dụ H₂S).",
+    "Sản phẩm của tổng hợp là nguyên liệu cho phân giải; năng lượng từ phân giải (ATP) lại dùng cho tổng hợp."
+   ]
+  }
+ ],
+ "so_do": "quang_hop_ho_hap",
+ "de_nham": [
+  "Lên men **không dùng O₂** và cho rất ít ATP; đừng gọi lên men là 'hô hấp hiếu khí yếu'.",
+  "O₂ thải ra trong quang hợp có nguồn gốc từ **nước**, không phải từ CO₂."
+ ],
+ "thuat_ngu": [
+  [
+   "Hô hấp tế bào",
+   "Phân giải hiếu khí chất hữu cơ thành CO₂ và H₂O, giải phóng năng lượng."
+  ],
+  [
+   "Đường phân",
+   "Giai đoạn đầu, biến glucose thành pyruvate ở tế bào chất."
+  ],
+  [
+   "Lên men",
+   "Phân giải kị khí, chất nhận electron cuối là chất hữu cơ."
+  ],
+  [
+   "Hoá tổng hợp",
+   "Tổng hợp chất hữu cơ nhờ năng lượng từ phản ứng oxi hoá chất vô cơ."
+  ]
+ ],
+ "tu_giai_thich": "Lập sơ đồ mũi tên nối: glucose, pyruvate, CO₂, NADH, O₂, H₂O, ATP qua ba giai đoạn hô hấp. Tự nói to từng bước.",
+ "van_dung": {
+  "cau": "Vì sao làm sữa chua phải đậy kín hũ và ủ ấm, còn làm bánh mì thì bột nở phồng?",
+  "goi_y": "Vi khuẩn lactic và nấm men lên men theo kiểu nào? Sản phẩm nào làm sữa đông lại, sản phẩm nào làm bột nở?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

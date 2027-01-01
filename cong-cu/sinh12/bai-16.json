@@ -1,0 +1,92 @@
+{
+ "so": 16,
+ "ten": "Tương tác giữa kiểu gene với môi trường và thành tựu chọn giống",
+ "chuong": "Phần bốn · Chương 3. Mở rộng học thuyết di truyền nhiễm sắc thể",
+ "trang": [
+  83,
+  87
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Năng lực học tập của mỗi người là do gene hay do môi trường quyết định?",
+ "muc_tieu": [
+  "Em phân tích được sự tương tác giữa kiểu gene và môi trường.",
+  "Em nêu được khái niệm mức phản ứng và lấy được ví dụ.",
+  "Em trình bày được bản chất di truyền là di truyền mức phản ứng.",
+  "Em vận dụng hiểu biết về thường biến, mức phản ứng để giải thích ứng dụng trong thực tiễn.",
+  "Em nêu được một số thành tựu chọn, tạo giống cây trồng và vật nuôi."
+ ],
+ "doc_nhanh": [
+  "**Kiểu hình** là kết quả tương tác giữa **kiểu gene** và **môi trường**.",
+  "**Thường biến**: cùng một kiểu gene cho kiểu hình khác nhau ở môi trường khác nhau.",
+  "**Mức phản ứng**: tập hợp các kiểu hình của cùng một kiểu gene.",
+  "Bố mẹ không truyền cho con tính trạng có sẵn mà truyền **mức phản ứng** của kiểu gene.",
+  "Giống tốt được chọn từ biến dị tổ hợp có sẵn hoặc tạo ra bằng lai kết hợp chọn lọc."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Kiểu gene, môi trường và kiểu hình",
+   "trang": "83",
+   "y": [
+    "Gene cung cấp thông tin tạo protein; môi trường cung cấp nguyên liệu và tín hiệu điều hoà biểu hiện gene.",
+    "Hoa phù dung: buổi sáng màu trắng, buổi chiều chuyển hồng.",
+    "Người sinh đôi cùng trứng sống ở môi trường khác nhau có nhiều đặc điểm khác nhau."
+   ],
+   "hinh": "Hình 16.1"
+  },
+  {
+   "tieu_de": "Mức phản ứng và vận dụng",
+   "trang": "84",
+   "y": [
+    "Ruồi giấm đồng hợp đột biến cánh cụt: nuôi ấu trùng dưới 29 °C thì cánh cụt, ở 31 °C cánh dài gần như bình thường.",
+    "**Y học**: trẻ mang gene gây phenylketon niệu nếu phát hiện sớm và ăn hạn chế phenylalanine thì triệu chứng giảm hoặc không biểu hiện.",
+    "**Nông nghiệp**: giống là kiểu gene, điều kiện canh tác là môi trường, năng suất là kiểu hình. Cần trồng đúng thời vụ, bón phân đúng loại, đúng lượng.",
+    "**Giáo dục**: cần dinh dưỡng, vận động và môi trường học tập phù hợp để phát huy hết khả năng do kiểu gene quy định."
+   ],
+   "hoi": [
+    [
+     "Nói “tính trạng được di truyền từ bố mẹ sang con” có thật chính xác không?",
+     "Không hẳn. Bố mẹ truyền cho con kiểu gene, tức là truyền mức phản ứng; tính trạng cụ thể còn tuỳ môi trường."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Thành tựu chọn, tạo giống bằng lai hữu tính",
+   "trang": "85–86",
+   "y": [
+    "Các bước tạo giống: (1) tạo các dòng thuần khác nhau → (2) lai các dòng để tìm tổ hợp đặc tính mong muốn → (3) nhân giống, chọn lọc ra giống thuần.",
+    "Lai các dòng thuần còn để tìm tổ hợp cho **ưu thế lai** cao (lai kinh tế).",
+    "Vật nuôi: gà Đông Tảo (Hưng Yên), lợn Landrace, bò BBB.",
+    "Cây trồng: lúa ST25 (Sóc Trăng), Đài thơm 8, nhãn lồng Hưng Yên, bưởi da xanh."
+   ],
+   "hinh": "Hình 16.2, 16.3"
+  }
+ ],
+ "de_nham": [
+  "Thường biến **không** làm thay đổi kiểu gene nên không di truyền; cái di truyền là mức phản ứng.",
+  "Giống tốt chưa đủ: năng suất còn phụ thuộc kĩ thuật canh tác, chăm sóc."
+ ],
+ "thuat_ngu": [
+  [
+   "Thường biến",
+   "Biến đổi kiểu hình của cùng một kiểu gene dưới tác động của môi trường."
+  ],
+  [
+   "Mức phản ứng",
+   "Tập hợp các kiểu hình của cùng một kiểu gene ứng với các môi trường khác nhau."
+  ],
+  [
+   "Ưu thế lai",
+   "Con lai có năng suất, sức chống chịu cao hơn hẳn các dòng bố mẹ."
+  ],
+  [
+   "Dòng thuần",
+   "Nhóm cá thể đồng hợp, mang đặc điểm riêng đã ổn định qua các thế hệ."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Thỏ himalaya nuôi ở 25 °C hoặc thấp hơn có tai, mõm, đuôi, đầu các chi màu đen, thân trắng; nuôi ở từ 30 °C trở lên thì lông trắng hoàn toàn. Em hãy nêu giả thuyết giải thích và đề xuất thí nghiệm kiểm chứng. (Câu 1, SGK trang 87)",
+  "goi_y": "Các phần đầu mút cơ thể có nhiệt độ thế nào so với thân? Thử nghĩ đến việc thay đổi nhiệt độ tại một vùng lông."
+ }
+}

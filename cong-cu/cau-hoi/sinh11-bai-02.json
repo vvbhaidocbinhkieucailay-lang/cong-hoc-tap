@@ -1,0 +1,172 @@
+{
+ "lop": "11",
+ "bai": 2,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B02-NLC-01",
+  "S11_B02-NLC-02",
+  "S11_B02-NLC-03",
+  "S11_B02-NLC-04",
+  "S11_B02-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S11_B02-NLC-01",
+   "loai": "nlc",
+   "q": "Thành phần nước chiếm khoảng bao nhiêu phần trăm khối lượng tươi của thực vật?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "50 – 60%",
+    "60 – 70%",
+    "70 – 90%",
+    "90 – 98%"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B02-NLC-02",
+   "loai": "nlc",
+   "q": "Thực vật trên cạn hấp thụ nước và ion khoáng từ đất chủ yếu qua bộ phận nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Miền chóp rễ",
+    "Các tế bào lông hút ở rễ",
+    "Tế bào khí khổng ở lá",
+    "Hệ thống mạch rây ở thân"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B02-NLC-03",
+   "loai": "nlc",
+   "q": "Nhóm nguyên tố khoáng nào sau đây thuộc nhóm nguyên tố đa lượng ở thực vật?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "N, P, K, Ca, Mg, S",
+    "Fe, Mn, Zn, Cu, Mo",
+    "C, H, O, Fe, Zn, Cu",
+    "N, P, K, Mo, B, Cl"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S11_B02-NLC-04",
+   "loai": "nlc",
+   "q": "Sự vận chuyển nước và các chất khoáng hoà tan từ rễ lên thân và lá được thực hiện chủ yếu qua",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "mạch rây",
+    "mạch gỗ",
+    "tầng sinh vỏ",
+    "biểu bì thân"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B02-NLC-05",
+   "loai": "nlc",
+   "q": "Các tế bào cấu tạo nên mạch gỗ của cây gồm",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "ống rây và tế bào kèm",
+    "quản bào và mạch ống",
+    "tế bào nhu mô và ống rây",
+    "tế bào kèm và quản bào"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B02-NLC-06",
+   "loai": "nlc",
+   "q": "Ở thực vật, phần lớn lượng nước thoát ra ngoài môi trường không khí qua bộ phận nào của lá?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Lớp cutin trên bề mặt phiến lá",
+    "Các tế bào khí khổng",
+    "Hệ thống gân lá",
+    "Lớp biểu bì trên của lá"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B02-DS-01",
+   "loai": "ds",
+   "q": "Khi tìm hiểu về vai trò của nước và các nguyên tố dinh dưỡng khoáng đối với cơ thể thực vật:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Nước chiếm khoảng 70 - 90% khối lượng tươi, vừa là thành phần cấu tạo tế bào vừa là dung môi hòa tan các chất. → Đúng",
+    "Các nguyên tố khoáng vi lượng như Fe, Mn, Zn tuy cây có nhu cầu rất nhỏ nhưng không thể thay thế vì chúng hoạt hóa enzyme thiết yếu. → Đúng",
+    "Khi thiếu hụt nguyên tố Magnesium (Mg), quá trình tổng hợp sắc tố diệp lục bị đình trệ làm lá cây chuyển sang màu vàng úa hoặc đỏ tía giữa các gân lá. → Đúng",
+    "Khi trồng cây cà chua trong điều kiện thiếu hẳn nguyên tố Calcium (Ca), người làm vườn có thể phun bổ sung phân đạm Urea đậm đặc để khắc phục hoàn toàn hiện tượng thối đỉnh quả non. → Sai"
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B02-DS-02",
+   "loai": "ds",
+   "q": "Khi tìm hiểu về cơ chế hấp thụ nước và ion khoáng từ đất vào hệ thống mạch dẫn của rễ thực vật:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Thực vật trên cạn hấp thụ nước và các ion khoáng từ dung dịch đất vào rễ chủ yếu nhờ các tế bào lông hút. → Đúng",
+    "Nước thẩm thấu một chiều từ đất vào tế bào lông hút là do nồng độ chất tan trong không bào lông hút luôn cao hơn dung dịch đất (ưu trương so với dịch đất). → Đúng",
+    "Dòng nước và ion khoáng đi theo con đường gian bào khi đến lớp nội bì sẽ bị chặn lại bởi đai Caspary, buộc phải chuyển sang con đường tế bào chất giúp cây điều tiết lượng khoáng đi vào. → Đúng",
+    "Khi bón một lượng phân khoáng hóa học quá liều lượng trực tiếp vào sát gốc cây trong ngày nắng nóng, rễ cây sẽ tăng tốc độ hút nước bù lại để tránh hiện tượng cháy lá. → Sai"
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B02-TLN-01",
+   "loai": "tln",
+   "q": "Trong số các nguyên tố hóa học cấu tạo nên cơ thể thực vật, các nhà khoa học đã xác định có bao nhiêu nguyên tố được xếp vào nhóm nguyên tố thiết yếu cho sự sinh trưởng và hoàn thành chu kì sống của cây trồng?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "17"
+  },
+  {
+   "id": "S11_B02-TLN-02",
+   "loai": "tln",
+   "q": "Quá trình trao đổi nước trong cơ thể thực vật trên cạn diễn ra tuần tự qua bao nhiêu giai đoạn chính?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B02 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 22,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B22-NLC-01",
+  "S12_B22-NLC-02",
+  "S12_B22-NLC-03",
+  "S12_B22-NLC-04",
+  "S12_B22-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B22-NLC-01",
+   "loai": "nlc",
+   "q": "Giai đoạn hình thành các hợp chất hữu cơ từ chất vô cơ gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 114.",
+   "a": [
+    "tiến hoá hoá học",
+    "tiến hoá tiền sinh học",
+    "tiến hoá sinh học",
+    "tiến hoá nhỏ"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B22-NLC-02",
+   "loai": "nlc",
+   "q": "Thí nghiệm của Miller và Urey chứng minh",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 114.",
+   "a": [
+    "tế bào nhân thực sinh ra từ nhân sơ",
+    "chất hữu cơ đơn giản có thể hình thành từ chất vô cơ trong điều kiện khí quyển nguyên thuỷ",
+    "loài người xuất hiện ở châu Phi",
+    "khủng long tuyệt chủng do thiên thạch"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B22-NLC-03",
+   "loai": "nlc",
+   "q": "Điểm khác của tiến hoá lớn so với tiến hoá nhỏ là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 113.",
+   "a": [
+    "chỉ xảy ra trong quần thể",
+    "hình thành các đơn vị phân loại trên loài, diễn ra trong thời gian rất dài",
+    "không cần biến dị di truyền",
+    "chỉ xảy ra ở vi khuẩn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B22-NLC-04",
+   "loai": "nlc",
+   "q": "Theo SGK, hoá thạch tế bào nhân sơ cổ nhất có tuổi khoảng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 115.",
+   "a": [
+    "1,8 tỉ năm",
+    "2,5 tỉ năm",
+    "3,5 tỉ năm",
+    "4,5 tỉ năm"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B22-NLC-05",
+   "loai": "nlc",
+   "q": "Thứ tự đúng trong quá trình phát sinh loài người là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 118.",
+   "a": [
+    "Homo → Australopithecus → Ardipithecus",
+    "Ardipithecus → Australopithecus → Homo",
+    "Australopithecus → Ardipithecus → Homo",
+    "Ardipithecus → Homo → Australopithecus"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B22-NLC-06",
+   "loai": "nlc",
+   "q": "Ti thể có DNA vòng riêng giống vi khuẩn. Điều này ủng hộ giả thuyết nào?",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Vận dụng SGK trang 115 và Bài 15.",
+   "a": [
+    "Súp tiền sinh học",
+    "Nội cộng sinh",
+    "Chất hữu cơ đến từ vũ trụ",
+    "Di truyền pha trộn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B22-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về sự phát sinh và phát triển sự sống, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 22, trang 113–120; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Sinh giới được chia thành ba lãnh giới.",
+    "Cây sự sống là kết luận cuối cùng, không thay đổi.",
+    "Hiện nay chỉ còn một loài thuộc chi Homo tồn tại.",
+    "Loài người xuất hiện ở kỉ Đệ tứ."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 117.",
+    "Chỉ là giả thuyết, có thể thay đổi.",
+    "SGK trang 119.",
+    "Bảng 22.1."
+   ]
+  }
+ ]
+}

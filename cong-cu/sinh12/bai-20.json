@@ -1,0 +1,85 @@
+{
+ "so": 20,
+ "ten": "Quan niệm của Darwin về chọn lọc tự nhiên và hình thành loài",
+ "chuong": "Phần năm · Chương 5. Bằng chứng và các học thuyết tiến hoá",
+ "trang": [
+  101,
+  105
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao dùng thuốc kháng sinh lâu dài dễ làm vi khuẩn gây bệnh trở nên kháng thuốc?",
+ "muc_tieu": [
+  "Em nêu được phương pháp Darwin dùng để xây dựng học thuyết về chọn lọc tự nhiên và hình thành loài: quan sát, hình thành giả thuyết, kiểm chứng giả thuyết."
+ ],
+ "doc_nhanh": [
+  "Quy trình của Darwin: **quan sát** → **đề xuất giả thuyết** → **kiểm chứng** bằng thực nghiệm.",
+  "Hai quan sát then chốt: các cá thể có **biến dị cá thể**; sinh vật sinh ra nhiều con hơn mức môi trường nuôi được.",
+  "**Chọn lọc tự nhiên**: quá trình làm tăng dần tần số cá thể mang đặc điểm thích nghi qua các thế hệ.",
+  "Các loài hình thành từ tổ tiên chung theo kiểu phân nhánh (“hậu duệ có biến đổi”)."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Quan sát",
+   "trang": "101–103",
+   "y": [
+    "Chuyến đi 5 năm trên tàu Beagle từ năm 1831; thu hàng nghìn mẫu vật.",
+    "Chim trên quần đảo Galapagos giống chim đất liền Nam Mỹ gần nhất, nhưng mỗi đảo khác nhau về kích thước, hình dạng mỏ tuỳ loại thức ăn.",
+    "**Chọn lọc nhân tạo**: con người giữ lại biến dị ưa thích, nhân giống riêng → bắp cải, su hào, súp lơ từ cải hoang dại; các giống bồ câu từ bồ câu núi."
+   ],
+   "hinh": "Hình 20.1, 20.2"
+  },
+  {
+   "tieu_de": "Giả thuyết chọn lọc tự nhiên",
+   "trang": "103–104",
+   "y": [
+    "Trong quần thể luôn có sẵn biến dị di truyền.",
+    "Cá thể mang biến dị làm tăng khả năng sống sót và sinh sản để lại nhiều con hơn → tần số cá thể mang biến dị đó tăng dần.",
+    "Qua thời gian dài, chọn lọc tự nhiên tạo quần thể thích nghi và làm xuất hiện loài mới; loài không thích nghi thì tuyệt chủng."
+   ],
+   "hinh": "Hình 20.3",
+   "hoi": [
+    [
+     "Chọn lọc nhân tạo và chọn lọc tự nhiên giống nhau ở điểm nào?",
+     "Đều cần có biến dị cá thể di truyền được; đều giữ lại một số biến dị và loại bỏ biến dị khác. Khác ở tác nhân chọn: con người hay môi trường."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Kiểm chứng giả thuyết",
+   "trang": "104",
+   "y": [
+    "Ngâm hạt giống lâu trong nước biển rồi thử nảy mầm → hạt nhiều loài vẫn nảy mầm, ủng hộ ý cây trên đảo phát tán từ đất liền.",
+    "Nhỏ nước đường, lipid, protein lên lá cây nắp ấm → cây chỉ tiêu thụ protein, ủng hộ giả thuyết thích nghi với môi trường nghèo nitrogen.",
+    "Wallace độc lập đưa ra cùng ý tưởng; học thuyết mang tên Darwin vì ông có lượng bằng chứng rất lớn."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Theo Darwin, môi trường **không tạo ra** biến dị có lợi; biến dị có sẵn, môi trường chỉ chọn lọc.",
+  "Darwin chưa biết cơ chế di truyền và biến dị; khái niệm gene, allele là của di truyền học sau này."
+ ],
+ "thuat_ngu": [
+  [
+   "Biến dị cá thể",
+   "Những đặc điểm khác nhau giữa các cá thể cùng bố mẹ, cùng loài."
+  ],
+  [
+   "Đặc điểm thích nghi",
+   "Biến dị giúp sinh vật sống sót và sinh sản tốt hơn."
+  ],
+  [
+   "Chọn lọc nhân tạo",
+   "Con người giữ lại và nhân giống các biến dị mình ưa thích."
+  ],
+  [
+   "Chọn lọc tự nhiên",
+   "Quá trình tự nhiên làm tăng dần tần số cá thể mang đặc điểm thích nghi qua các thế hệ."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Một bạn đề xuất: “Muốn biết một đặc điểm có phải là đặc điểm thích nghi, chỉ cần xác định tỉ lệ sống sót của cá thể mang đặc điểm đó có cao hơn cá thể không mang hay không.” Đề xuất này đủ chưa? (Câu 2, SGK trang 105)",
+  "goi_y": "Đặc điểm thích nghi giúp sinh vật làm tốt hơn hai việc nào?"
+ }
+}

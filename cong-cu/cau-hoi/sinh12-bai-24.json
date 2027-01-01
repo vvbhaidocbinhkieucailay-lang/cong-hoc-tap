@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 24,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B24-NLC-01",
+  "S12_B24-NLC-02",
+  "S12_B24-NLC-03",
+  "S12_B24-NLC-04",
+  "S12_B24-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B24-NLC-01",
+   "loai": "nlc",
+   "q": "Tập hợp nào sau đây là một quần thể sinh vật?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Cùng loài, cùng nơi sống, có khả năng sinh sản (SGK trang 128, 137).",
+   "a": [
+    "Các con cá trong một ao",
+    "Các cây thông nhựa trên một đồi thông",
+    "Các loài chim trong một khu rừng",
+    "Các con gà bán ở chợ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B24-NLC-02",
+   "loai": "nlc",
+   "q": "Kiểu phân bố thường gặp khi nguồn sống phân bố không đồng đều là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 132.",
+   "a": [
+    "phân bố đều",
+    "phân bố theo nhóm",
+    "phân bố ngẫu nhiên",
+    "phân bố thẳng đứng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B24-NLC-03",
+   "loai": "nlc",
+   "q": "Khi kích thước quần thể xuống dưới mức tối thiểu, quần thể có nguy cơ suy vong vì",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 131.",
+   "a": [
+    "nguồn sống cạn kiệt",
+    "hiệu quả sinh sản giảm, giao phối cận huyết tăng, hỗ trợ giảm",
+    "cạnh tranh quá gay gắt",
+    "ô nhiễm tăng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B24-NLC-04",
+   "loai": "nlc",
+   "q": "Đường cong tăng trưởng hình chữ S thể hiện quần thể",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 133.",
+   "a": [
+    "tăng trưởng trong môi trường có nguồn sống giới hạn",
+    "tăng theo cấp số mũ không ngừng",
+    "đang suy vong",
+    "không thay đổi kích thước"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B24-NLC-05",
+   "loai": "nlc",
+   "q": "Yếu tố nào làm tăng kích thước quần thể?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 133–134.",
+   "a": [
+    "Mức tử vong và xuất cư",
+    "Mức sinh sản và nhập cư",
+    "Mức tử vong và nhập cư",
+    "Mức sinh sản và xuất cư"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B24-NLC-06",
+   "loai": "nlc",
+   "q": "Một tháp tuổi có đáy rất rộng (nhóm trước sinh sản chiếm tỉ lệ lớn). Dự đoán hợp lí là quần thể sẽ",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 132, Hình 24.6.",
+   "a": [
+    "giảm mạnh",
+    "tăng trưởng nhanh",
+    "ổn định lâu dài",
+    "tuyệt chủng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B24-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về quan hệ trong quần thể, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 24, trang 128–137; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Cạnh tranh cùng loài góp phần điều hoà mật độ quần thể.",
+    "Quan hệ hỗ trợ chỉ có ở động vật.",
+    "Ăn thịt đồng loại là một biểu hiện của cạnh tranh gay gắt.",
+    "Khi mật độ quá cao, tỉ lệ tử vong và xuất cư tăng."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 130.",
+    "Thực vật cũng có, ví dụ tre mọc thành bụi.",
+    "SGK trang 130.",
+    "SGK trang 130."
+   ]
+  }
+ ]
+}

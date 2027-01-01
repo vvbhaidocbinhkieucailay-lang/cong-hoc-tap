@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 18,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B18-NLC-01",
+  "S12_B18-NLC-02",
+  "S12_B18-NLC-03",
+  "S12_B18-NLC-04",
+  "S12_B18-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B18-NLC-01",
+   "loai": "nlc",
+   "q": "Tập hợp các loại allele của tất cả các gene trong quần thể tại một thời điểm gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 92.",
+   "a": [
+    "kiểu gene",
+    "vốn gene",
+    "hệ gene",
+    "kiểu hình"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B18-NLC-02",
+   "loai": "nlc",
+   "q": "Quần thể ruồi giấm có 80 BB, 70 Bb, 50 bb. Tần số allele B là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 92.",
+   "a": [
+    "0,4",
+    "0,425",
+    "0,575",
+    "0,75"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B18-NLC-03",
+   "loai": "nlc",
+   "q": "Quần thể ngẫu phối có p(A) = 0,4. Khi cân bằng, tần số kiểu gene Aa là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "2pq = 2 × 0,4 × 0,6.",
+   "a": [
+    "0,16",
+    "0,24",
+    "0,48",
+    "0,36"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B18-NLC-04",
+   "loai": "nlc",
+   "q": "Điều kiện nào **không** thuộc điều kiện nghiệm đúng của định luật Hardy – Weinberg?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 92.",
+   "a": [
+    "Quần thể có kích thước lớn",
+    "Các cá thể giao phối ngẫu nhiên",
+    "Đột biến xảy ra thường xuyên",
+    "Quần thể cách li với quần thể khác"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B18-NLC-05",
+   "loai": "nlc",
+   "q": "Quần thể toàn cây Aa tự thụ phấn qua 3 thế hệ. Tần số kiểu gene Aa còn lại là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Bảng 18.2: mỗi thế hệ giảm một nửa.",
+   "a": [
+    "1/2",
+    "1/4",
+    "1/8",
+    "1/16"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B18-NLC-06",
+   "loai": "nlc",
+   "q": "Giao phối cận huyết qua nhiều thế hệ làm",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 94.",
+   "a": [
+    "tăng tần số kiểu gene dị hợp",
+    "thay đổi tần số allele",
+    "tăng tần số kiểu gene đồng hợp, tần số allele không đổi",
+    "tăng đa dạng di truyền"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B18-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về di truyền quần thể, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 18, trang 91–96; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Quần thể 0,25 AA : 0,5 Aa : 0,25 aa đang cân bằng di truyền.",
+    "Tự thụ phấn liên tục tạo ra các dòng thuần.",
+    "Suy thoái cận huyết do allele lặn có hại trở về trạng thái đồng hợp.",
+    "Quần thể ngẫu phối kém đa dạng di truyền hơn quần thể tự thụ phấn."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    false
+   ],
+   "gty": [
+    "p = q = 0,5.",
+    "SGK trang 94.",
+    "SGK trang 94.",
+    "Ngược lại."
+   ]
+  }
+ ]
+}

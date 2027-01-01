@@ -1,0 +1,103 @@
+{
+ "so": 1,
+ "ten": "Khái quát về trao đổi chất và chuyển hoá năng lượng",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Bát cơm em ăn sáng nay: năng lượng trong đó vốn từ đâu đến, và sau khi em chạy nhảy thì nó đi đâu?",
+ "muc_tieu": [
+  "Em phân tích được vì sao sinh vật phải trao đổi chất và chuyển hoá năng lượng.",
+  "Em nêu được các dấu hiệu đặc trưng của quá trình này.",
+  "Dựa vào sơ đồ, em tóm tắt được ba giai đoạn chuyển hoá năng lượng trong sinh giới.",
+  "Em phân biệt được tự dưỡng, dị dưỡng và nêu được vai trò của sinh vật tự dưỡng."
+ ],
+ "doc_nhanh": [
+  "Trao đổi chất và chuyển hoá năng lượng **luôn đi kèm nhau**, là điều kiện để sinh vật tồn tại, lớn lên, sinh sản.",
+  "Ba giai đoạn chuyển hoá năng lượng: **tổng hợp → phân giải → huy động năng lượng**.",
+  "**Tự dưỡng**: tự tổng hợp chất hữu cơ từ chất vô cơ. **Dị dưỡng**: lấy chất hữu cơ có sẵn."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Dấu hiệu đặc trưng",
+   "y": [
+    "Thu nhận các chất từ môi trường và vận chuyển các chất.",
+    "Biến đổi các chất kèm chuyển hoá năng lượng ở tế bào.",
+    "Thải các chất ra môi trường.",
+    "Điều hoà các quá trình trên cho phù hợp nhu cầu cơ thể."
+   ]
+  },
+  {
+   "tieu_de": "Ba giai đoạn chuyển hoá năng lượng trong sinh giới",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Điều xảy ra",
+     "Dạng năng lượng"
+    ],
+    "dong": [
+     [
+      "Tổng hợp",
+      "Sinh vật quang tự dưỡng dùng ánh sáng tổng hợp chất hữu cơ",
+      "Quang năng → hoá năng trong chất hữu cơ"
+     ],
+     [
+      "Phân giải",
+      "Hô hấp tế bào phân giải chất hữu cơ",
+      "Hoá năng trong chất hữu cơ → hoá năng dễ dùng trong ATP (một phần thành nhiệt)"
+     ],
+     [
+      "Huy động năng lượng",
+      "ATP bị phân giải để cấp năng lượng cho hoạt động sống",
+      "Hoá năng trong ATP → công và nhiệt"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Tự dưỡng và dị dưỡng",
+   "y": [
+    "Tự dưỡng gồm **quang tự dưỡng** (thực vật, tảo, vi khuẩn lam) và **hoá tự dưỡng** (một số vi khuẩn).",
+    "Dị dưỡng: động vật, nấm, phần lớn vi khuẩn.",
+    "Sinh vật tự dưỡng cung cấp chất hữu cơ và O₂ cho sinh giới, hấp thụ CO₂, là mắt xích mở đầu các chuỗi thức ăn."
+   ]
+  },
+  {
+   "tieu_de": "Quan hệ giữa cấp tế bào và cấp cơ thể",
+   "y": [
+    "Cơ thể lấy và vận chuyển nguyên liệu đến tế bào; tế bào chuyển hoá, tạo năng lượng và chất cần thiết cho cơ thể; chất thải được cơ thể đưa ra ngoài."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Năng lượng **không quay vòng** như vật chất: cuối cùng nó thoát ra môi trường dưới dạng nhiệt.",
+  "Thực vật là sinh vật tự dưỡng nhưng **vẫn hô hấp** để phân giải chất hữu cơ lấy ATP."
+ ],
+ "thuat_ngu": [
+  [
+   "Trao đổi chất",
+   "Cơ thể lấy các chất từ môi trường, biến đổi chúng và thải chất không cần thiết."
+  ],
+  [
+   "Đồng hoá",
+   "Tổng hợp chất phức tạp từ chất đơn giản, tích luỹ năng lượng."
+  ],
+  [
+   "Dị hoá",
+   "Phân giải chất phức tạp thành chất đơn giản, giải phóng năng lượng."
+  ],
+  [
+   "Tự dưỡng",
+   "Tự tổng hợp chất hữu cơ từ chất vô cơ."
+  ],
+  [
+   "Dị dưỡng",
+   "Lấy chất hữu cơ từ sinh vật khác."
+  ]
+ ],
+ "tu_giai_thich": "Lần theo đường đi của năng lượng: Mặt Trời → cây lúa → hạt cơm → cơ thể em → …? Nói rõ ở mỗi mũi tên năng lượng đổi dạng thế nào.",
+ "van_dung": {
+  "cau": "Nếu tất cả sinh vật tự dưỡng trên Trái Đất biến mất, điều gì xảy ra với sinh vật dị dưỡng? Giải thích theo cả vật chất và năng lượng.",
+  "goi_y": "Ai tạo ra chất hữu cơ đầu tiên và O₂? Ai hấp thụ CO₂?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

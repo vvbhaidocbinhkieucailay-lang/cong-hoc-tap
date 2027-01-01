@@ -1,0 +1,88 @@
+{
+ "so": 3,
+ "loai": "th",
+ "ten": "Thực hành: Trao đổi nước và khoáng ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 1,
+ "goi_mo": "Cắm một cành hoa trắng vào cốc nước pha màu đỏ. Sau vài giờ cánh hoa sẽ ra sao, và điều đó chứng minh gì?",
+ "muc_tieu": [
+  "Em quan sát được cấu tạo khí khổng ở lá.",
+  "Em làm được thí nghiệm chứng minh rễ hút nước, thân vận chuyển nước, lá thoát hơi nước.",
+  "Em biết cách tưới nước chăm sóc cây và trồng cây bằng thuỷ canh, khí canh."
+ ],
+ "doc_nhanh": [
+  "Khí khổng gồm **hai tế bào hình hạt đậu**; quan sát trên lớp biểu bì lá bóc mỏng.",
+  "Nước màu đi lên theo **mạch gỗ**, làm cánh hoa trắng đổi màu.",
+  "**Thuỷ canh**: rễ ngâm trong dung dịch dinh dưỡng. **Khí canh**: rễ treo trong không khí, được phun sương dinh dưỡng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các thí nghiệm trong bài",
+   "bang": {
+    "cot": [
+     "Thí nghiệm",
+     "Điều cần thấy"
+    ],
+    "dong": [
+     [
+      "Quan sát khí khổng",
+      "Hình dạng tế bào khí khổng, lỗ khí mở hay đóng"
+     ],
+     [
+      "Hút nước ở rễ",
+      "Mực nước trong bình có cây thay đổi so với bình đối chứng"
+     ],
+     [
+      "Vận chuyển nước ở thân",
+      "Màu của dung dịch xuất hiện ở cánh hoa, gân lá; lát cắt ngang thân thấy mạch dẫn nhuộm màu"
+     ],
+     [
+      "Thoát hơi nước ở lá",
+      "Hơi nước đọng trong túi trùm lá; giấy tẩm cobalt chloride đổi màu"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Quan sát khí khổng; chứng minh sự hút nước, vận chuyển nước và thoát hơi nước; làm quen thuỷ canh, khí canh.",
+  "bien": [
+   "Yếu tố thay đổi: có hay không có rễ, lá; điều kiện chiếu sáng, gió.",
+   "Yếu tố theo dõi: mực nước, màu cánh hoa, lượng hơi nước đọng.",
+   "Giữ nguyên: loại cây, lượng nước ban đầu, thời gian."
+  ],
+  "doc_bang": "Ghi mực nước đầu và cuối ở từng bình, thời điểm thấy cánh hoa đổi màu, so với đối chứng. Ghi kèm điều kiện ánh sáng, nhiệt độ lúc làm.",
+  "du_doan": "Cành có nhiều lá và cành đã ngắt hết lá: cành nào làm cánh hoa đổi màu nhanh hơn? Vì sao?",
+  "sai_so": [
+   "Nước bay hơi trực tiếp từ mặt thoáng của bình (cần phủ lớp dầu).",
+   "Cành bị tắc mạch do cắt trong không khí.",
+   "Thời gian theo dõi quá ngắn.",
+   "Cây thí nghiệm và đối chứng không tương đương."
+  ],
+  "gv": "Pha dung dịch thuỷ canh, dùng dao lam bóc biểu bì cần giáo viên hướng dẫn. Trang này không cung cấp số liệu quan sát."
+ },
+ "de_nham": [
+  "Cánh hoa đổi màu chứng minh nước **được vận chuyển** lên, còn muốn chứng minh rễ **hút** nước phải theo dõi mực nước.",
+  "Thuỷ canh không phải 'trồng trong nước lã': cây cần **dung dịch dinh dưỡng** đủ khoáng."
+ ],
+ "thuat_ngu": [
+  [
+   "Thuỷ canh",
+   "Trồng cây trong dung dịch dinh dưỡng, không dùng đất."
+  ],
+  [
+   "Khí canh",
+   "Trồng cây với rễ trong không khí, được phun sương dinh dưỡng."
+  ],
+  [
+   "Khí khổng",
+   "Lỗ thoát hơi nước và trao đổi khí trên lá."
+  ]
+ ],
+ "tu_giai_thich": "Vì sao phải phủ một lớp dầu lên mặt nước trong thí nghiệm rễ hút nước?",
+ "van_dung": {
+  "cau": "Khi cắm hoa, người ta thường cắt vát cuống trong nước. Giải thích cách làm này.",
+  "goi_y": "Bọt khí chui vào mạch gỗ thì cột nước liên tục còn không?"
+ },
+ "hoc_ki": 1
+}

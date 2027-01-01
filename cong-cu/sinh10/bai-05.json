@@ -1,0 +1,110 @@
+{
+ "so": 5,
+ "ten": "Các phân tử sinh học",
+ "chuong": "Chương 1. Thành phần hoá học của tế bào",
+ "tiet": 4,
+ "tuan": "5–6",
+ "goi_mo": "Cùng là 'chất bột' nhưng ăn cơm thì no lâu, còn uống nước đường thì tỉnh nhanh. Khác nhau ở đâu?",
+ "muc_tieu": [
+  "Em nêu được phân tử sinh học là gì.",
+  "Với carbohydrate, lipid, protein, nucleic acid, em nói được: gồm nguyên tố nào, đơn phân là gì, làm nhiệm vụ gì.",
+  "Em chỉ ra được cấu tạo phù hợp với vai trò như thế nào.",
+  "Em kể được nguồn thực phẩm cung cấp từng loại và giải thích được vài hiện tượng thực tế."
+ ],
+ "doc_nhanh": [
+  "Bốn nhóm phân tử sinh học: **carbohydrate, lipid, protein, nucleic acid**.",
+  "Ba nhóm là **polymer** (đa phân): carbohydrate (đơn phân là đường đơn), protein (amino acid), nucleic acid (nucleotide). **Lipid không có cấu trúc đa phân.**",
+  "Cấu tạo quyết định vai trò: trình tự amino acid quyết định cấu trúc không gian, từ đó quyết định chức năng protein."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Bảng tổng hợp bốn nhóm",
+   "bang": {
+    "cot": [
+     "Nhóm",
+     "Nguyên tố",
+     "Đơn phân",
+     "Vai trò chính",
+     "Thực phẩm"
+    ],
+    "dong": [
+     [
+      "Carbohydrate",
+      "C, H, O",
+      "Đường đơn (glucose, fructose…)",
+      "Nguồn và dự trữ năng lượng (tinh bột, glycogen); cấu trúc (cellulose, chitin)",
+      "Cơm, khoai, trái cây, mật ong"
+     ],
+     [
+      "Lipid",
+      "C, H, O (phospholipid có thêm P)",
+      "Không đa phân; mỡ, dầu gồm glycerol + acid béo",
+      "Dự trữ năng lượng; cấu tạo màng (phospholipid, cholesterol); một số hormone, vitamin",
+      "Dầu, mỡ, bơ, các loại hạt"
+     ],
+     [
+      "Protein",
+      "C, H, O, N (thường có S)",
+      "Amino acid (khoảng 20 loại)",
+      "Cấu trúc, xúc tác (enzyme), vận chuyển, bảo vệ (kháng thể), thụ thể, điều hoà…",
+      "Thịt, cá, trứng, sữa, đậu"
+     ],
+     [
+      "Nucleic acid",
+      "C, H, O, N, P",
+      "Nucleotide",
+      "DNA: lưu giữ, truyền đạt thông tin di truyền; RNA: tham gia tổng hợp protein",
+      "Có trong mọi tế bào của thực phẩm"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Carbohydrate và lipid",
+   "y": [
+    "Đường đơn (6 carbon: glucose, fructose, galactose) → đường đôi (saccharose, lactose, maltose) → đường đa (tinh bột, glycogen, cellulose).",
+    "Lipid **kị nước**. Mỡ động vật thường chứa acid béo no; dầu thực vật thường chứa acid béo không no."
+   ]
+  },
+  {
+   "tieu_de": "Protein và nucleic acid",
+   "y": [
+    "Protein có tối đa 4 bậc cấu trúc; nhiệt độ cao, pH không phù hợp làm protein **biến tính**, mất chức năng.",
+    "DNA thường gồm 2 mạch xoắn kép, liên kết theo **nguyên tắc bổ sung**: A – T (2 liên kết hydrogen), G – C (3 liên kết hydrogen). RNA thường 1 mạch, có U thay T, đường ribose."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Cellulose cũng từ glucose như tinh bột nhưng kiểu liên kết khác, nên người **không tiêu hoá** được cellulose.",
+  "DNA và RNA khác nhau ở **đường** (deoxyribose/ribose), **base** (T/U) và thường ở **số mạch**, không chỉ ở tên gọi."
+ ],
+ "thuat_ngu": [
+  [
+   "Polymer (đa phân)",
+   "Phân tử lớn gồm nhiều đơn phân liên kết với nhau."
+  ],
+  [
+   "Amino acid",
+   "Đơn phân của protein."
+  ],
+  [
+   "Nucleotide",
+   "Đơn phân của nucleic acid, gồm đường 5 carbon, nhóm phosphate và base."
+  ],
+  [
+   "Biến tính",
+   "Protein mất cấu trúc không gian nên mất chức năng."
+  ],
+  [
+   "Nguyên tắc bổ sung",
+   "A liên kết với T (hoặc U), G liên kết với C."
+  ]
+ ],
+ "tu_giai_thich": "Một mạch DNA có trình tự A–T–G–C–C. Em viết mạch bổ sung và giải thích vì sao đoạn nhiều cặp G–C bền với nhiệt hơn.",
+ "van_dung": {
+  "cau": "Vì sao nấu canh cua thì gạch cua đóng thành mảng nổi lên?",
+  "goi_y": "Gạch cua giàu protein. Nhiệt độ cao làm gì với cấu trúc không gian của protein?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

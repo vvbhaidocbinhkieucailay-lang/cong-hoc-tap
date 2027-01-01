@@ -1,0 +1,137 @@
+{
+ "so": 26,
+ "ten": "Quần xã sinh vật",
+ "chuong": "Phần sáu · Chương 7. Sinh thái học quần xã",
+ "trang": [
+  141,
+  149
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Trên một cây to có nhiều loài cùng sinh sống. Tất cả các sinh vật đó có được gọi là một quần xã không?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm quần xã sinh vật.",
+  "Em phân tích được các đặc trưng cơ bản của quần xã: thành phần loài, độ đa dạng, cấu trúc không gian, cấu trúc dinh dưỡng.",
+  "Em phân biệt được các mối quan hệ giữa các loài trong quần xã.",
+  "Em trình bày được khái niệm ổ sinh thái và vai trò của cạnh tranh trong phân li ổ sinh thái.",
+  "Em phân tích được tác động của loài ngoại lai và nêu được biện pháp bảo vệ quần xã."
+ ],
+ "doc_nhanh": [
+  "**Quần xã**: các quần thể khác loài cùng sống trong một không gian, thời gian, gắn bó qua quan hệ dinh dưỡng và nơi ở.",
+  "Đặc trưng: **thành phần loài** (loài ưu thế, đặc trưng, chủ chốt), **độ đa dạng**, **cấu trúc không gian**, **cấu trúc dinh dưỡng**.",
+  "Quan hệ **hỗ trợ** (cộng sinh, hợp tác, hội sinh) và **đối kháng** (cạnh tranh, kí sinh, sinh vật ăn sinh vật, ức chế – cảm nhiễm).",
+  "Cạnh tranh dẫn đến **phân li ổ sinh thái**, giúp các loài cùng tồn tại.",
+  "Quần xã càng đa dạng thì càng ổn định."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các đặc trưng cơ bản",
+   "trang": "142–144",
+   "y": [
+    "**Loài ưu thế**: số lượng hoặc sinh khối lớn nhất (cây gỗ ở rừng mưa nhiệt đới).",
+    "**Loài đặc trưng**: chỉ có hoặc tập trung nhiều ở một sinh cảnh (đước, sú, vẹt ở rừng ngập mặn).",
+    "**Loài chủ chốt**: kiểm soát loài khác nhờ vai trò dinh dưỡng, không phải nhờ số lượng (sư tử trên đồng cỏ).",
+    "Độ đa dạng giảm dần từ vĩ độ thấp lên vĩ độ cao, từ chân núi lên đỉnh núi, từ bờ ra khơi xa.",
+    "Phân bố theo chiều thẳng đứng (phân tầng ở rừng) và theo chiều ngang; đều giúp giảm cạnh tranh.",
+    "Ba nhóm dinh dưỡng: sinh vật sản xuất, tiêu thụ, phân giải."
+   ],
+   "hinh": "Hình 26.2–26.4"
+  },
+  {
+   "tieu_de": "Quan hệ giữa các loài",
+   "trang": "145–146",
+   "y": [],
+   "hinh": "Bảng 26.1, Hình 26.5",
+   "bang": {
+    "cot": [
+     "Quan hệ",
+     "Đặc điểm",
+     "Ví dụ trong SGK"
+    ],
+    "dong": [
+     [
+      "Cộng sinh",
+      "Các loài đều có lợi, gắn bó không thể tách rời",
+      "Nấm và tảo trong địa y; vi khuẩn phân giải cellulose trong ống tiêu hoá động vật ăn cỏ"
+     ],
+     [
+      "Hợp tác",
+      "Các loài đều có lợi nhưng không bắt buộc",
+      "—"
+     ],
+     [
+      "Hội sinh",
+      "Một loài có lợi, loài kia không lợi không hại",
+      "Dương xỉ tổ chim trên cây gỗ lớn"
+     ],
+     [
+      "Cạnh tranh",
+      "Cả hai loài đều bị hại",
+      "Thỏ và cừu tranh thức ăn; linh cẩu và sư tử tranh con mồi"
+     ],
+     [
+      "Kí sinh",
+      "Vật kí sinh lấy dinh dưỡng, không giết ngay vật chủ",
+      "—"
+     ],
+     [
+      "Sinh vật ăn sinh vật",
+      "Loài này dùng loài kia làm thức ăn",
+      "Trâu ăn cỏ; hổ ăn hươu; cây nắp ấm bắt ruồi"
+     ],
+     [
+      "Ức chế – cảm nhiễm",
+      "Một loài tiết chất gây độc cho loài khác",
+      "Tảo giáp nở hoa; tỏi ức chế vi sinh vật"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Cộng sinh khác hợp tác ở điểm nào?",
+     "Cả hai đều cùng có lợi, nhưng cộng sinh là gắn bó bắt buộc, còn hợp tác thì không nhất thiết cần cho sự tồn tại của mỗi loài."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Ổ sinh thái, loài ngoại lai và bảo vệ quần xã",
+   "trang": "146–148",
+   "y": [
+    "**Ổ sinh thái**: không gian sinh thái mà ở đó mọi nhân tố sinh thái nằm trong giới hạn cho phép loài tồn tại, phát triển lâu dài.",
+    "Hai loài có ổ sinh thái trùng nhau sẽ cạnh tranh; nếu cùng tồn tại thì ít nhất một loài đã thay đổi ổ sinh thái.",
+    "**Loài ngoại lai** thiếu loài kiểm soát nên tăng nhanh, lấn át loài bản địa: ốc bươu vàng, trinh nữ móc.",
+    "Bảo vệ: lập khu bảo tồn, vườn quốc gia; khai thác hợp lí; kiểm soát sinh học thay hoá học; kiểm soát loài ngoại lai."
+   ],
+   "hinh": "Hình 26.6, 26.7"
+  }
+ ],
+ "de_nham": [
+  "Loài **chủ chốt** không nhất thiết là loài đông nhất; loài **ưu thế** mới là loài có số lượng hoặc sinh khối lớn nhất.",
+  "**Ổ sinh thái** không phải là **nơi ở**: hai loài có thể cùng nơi ở nhưng khác ổ sinh thái.",
+  "Các con vật nuôi nhốt chung trong vườn thú không phải là quần xã vì không gắn bó tự nhiên qua dinh dưỡng và nơi ở."
+ ],
+ "thuat_ngu": [
+  [
+   "Loài ưu thế",
+   "Loài có số lượng lớn nhất hoặc sinh khối cao nhất trong quần xã."
+  ],
+  [
+   "Loài chủ chốt",
+   "Loài kiểm soát sự phát triển của loài khác, quyết định sự ổn định của quần xã."
+  ],
+  [
+   "Ổ sinh thái",
+   "Không gian sinh thái mà các nhân tố sinh thái đều nằm trong giới hạn cho phép loài tồn tại lâu dài."
+  ],
+  [
+   "Loài ngoại lai",
+   "Loài xuất hiện ở khu vực vốn không phải môi trường sống tự nhiên của nó."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Trong vườn cây ăn quả, kiến đen tha rệp từ lá già sang lá non và ăn đường do rệp tiết ra. Em hãy xác định mối quan hệ giữa: kiến đen và rệp; rệp và cây; kiến đen và cây. (Câu 3, SGK trang 149)",
+  "goi_y": "Với mỗi cặp, hỏi: loài nào được lợi, loài nào bị hại?"
+ }
+}

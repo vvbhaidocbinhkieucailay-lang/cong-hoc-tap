@@ -1,0 +1,172 @@
+{
+ "lop": "11",
+ "bai": 13,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B13-NLC-01",
+  "S11_B13-NLC-02",
+  "S11_B13-NLC-03",
+  "S11_B13-NLC-04",
+  "S11_B13-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S11_B13-NLC-01",
+   "loai": "nlc",
+   "q": "Quá trình loại bỏ ra khỏi cơ thể các chất sinh ra từ quá trình chuyển hoá mà cơ thể không sử dụng, các chất độc hại và các chất dư thừa được gọi là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Tiêu hoá",
+    "Hô hấp",
+    "Bài tiết",
+    "Đồng hoá"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B13-NLC-02",
+   "loai": "nlc",
+   "q": "Ở người, cơ quan chính đảm nhận chức năng lọc máu tạo nước tiểu là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Gan",
+    "Phổi",
+    "Thận",
+    "Da"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B13-NLC-03",
+   "loai": "nlc",
+   "q": "Cơ quan làm nhiệm vụ điều hòa lượng đường glucose trong máu là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "tim",
+    "thận",
+    "gan",
+    "phổi"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B13-NLC-04",
+   "loai": "nlc",
+   "q": "Ở người bình thường, nồng độ glucose trong máu khoảng",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "6,4 – 10 mmol/L",
+    "3,0 – 3,5 mmol/L",
+    "3,9 – 6,4 mmol/L",
+    "7,35 – 7,45 mmol/L"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B13-NLC-05",
+   "loai": "nlc",
+   "q": "Mỗi nephron ở thận bao gồm các bộ phận chính nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Cầu thận và ống thận",
+    "Bể thận và niệu quản",
+    "Bàng quang và niệu đạo",
+    "Vỏ thận và tuỷ thận"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S11_B13-NLC-06",
+   "loai": "nlc",
+   "q": "Sản phẩm bài tiết chính của hệ hô hấp ở người là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Urea",
+    "CO2",
+    "Uric acid",
+    "Bilirubin"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B13-DS-01",
+   "loai": "ds",
+   "q": "Cho các nhận định sau về vai trò của bài tiết và các cơ quan bài tiết ở người. Nhận định nào là đúng, sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Bài tiết giúp loại bỏ các chất độc hại, chất thừa sinh ra từ quá trình chuyển hoá ra khỏi cơ thể.",
+    "Phổi là cơ quan bài tiết sản phẩm chính là CO2 và nước dạng hơi.",
+    "Gan bài tiết sắc tố mật bilirubin từ sự phân huỷ hemoglobin.",
+    "Nếu các chất bài tiết tích tụ trong cơ thể sẽ gây rối loạn cân bằng nội môi."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S11_B13-DS-03",
+   "loai": "ds",
+   "q": "Khi nói về cân bằng nội môi, các phát biểu dưới đây là đúng hay sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 3 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Cân bằng nội môi là duy trì sự ổn định của môi trường trong cơ thể.",
+    "Cơ thể có thể duy trì cân bằng nội môi mà không cần phải có bộ phận tiếp nhận kích thích.",
+    "Nội môi là môi trường bên trong tế bào được tạo bởi chất nguyên sinh.",
+    "Khi một bộ phận của hệ thống điều hòa cân bằng nội môi hoạt động không bình thường sẽ dẫn đến sinh ra các bệnh lí khác nhau."
+   ],
+   "d": [
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S11_B13-TLN-01",
+   "loai": "tln",
+   "q": "Một hệ thống điều hoà cân bằng nội môi tiêu chuẩn được cấu tạo bởi bao nhiêu thành phần chính?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  },
+  {
+   "id": "S11_B13-TLN-02",
+   "loai": "tln",
+   "q": "Có bao nhiêu dịch sinh học chính cấu tạo nên môi trường bên trong (nội môi) của cơ thể người?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B13 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  }
+ ]
+}

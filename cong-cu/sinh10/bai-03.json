@@ -1,0 +1,87 @@
+{
+ "so": 3,
+ "ten": "Các cấp độ tổ chức của thế giới sống",
+ "chuong": "Phần mở đầu",
+ "tiet": 2,
+ "tuan": "3",
+ "goi_mo": "Một con cá, một đàn cá và cả cái ao: đâu là 'một đơn vị sống'?",
+ "muc_tieu": [
+  "Em phát biểu được thế nào là cấp độ tổ chức sống.",
+  "Em nêu được ba đặc điểm chung của các cấp độ tổ chức sống.",
+  "Nhìn sơ đồ, em gọi đúng tên từng cấp độ.",
+  "Em giải thích được các cấp độ liên hệ với nhau như thế nào."
+ ],
+ "doc_nhanh": [
+  "Các cấp độ cơ bản: **tế bào → cơ thể → quần thể → quần xã – hệ sinh thái**.",
+  "Ba đặc điểm chung: tổ chức theo **nguyên tắc thứ bậc**; là **hệ thống mở và tự điều chỉnh**; **liên tục tiến hoá**.",
+  "Tế bào là cấp độ nhỏ nhất có đầy đủ biểu hiện của sự sống."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thứ tự các cấp độ",
+   "y": [
+    "Đầy đủ: nguyên tử → phân tử → bào quan → **tế bào** → mô → cơ quan → hệ cơ quan → **cơ thể** → **quần thể** → **quần xã – hệ sinh thái** → sinh quyển.",
+    "Nguyên tử, phân tử, bào quan chưa phải là cấp độ tổ chức sống vì không thể hiện đầy đủ đặc tính sống khi đứng riêng."
+   ]
+  },
+  {
+   "tieu_de": "Ba đặc điểm chung",
+   "bang": {
+    "cot": [
+     "Đặc điểm",
+     "Nghĩa là",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Nguyên tắc thứ bậc",
+      "Cấp dưới là nền xây nên cấp trên; cấp trên có **đặc tính nổi trội** mà cấp dưới không có",
+      "Từng tế bào thần kinh không suy nghĩ được, nhưng bộ não thì có"
+     ],
+     [
+      "Hệ mở, tự điều chỉnh",
+      "Luôn trao đổi chất, năng lượng với môi trường và tự giữ cân bằng",
+      "Trời nóng, cơ thể toát mồ hôi để hạ nhiệt"
+     ],
+     [
+      "Liên tục tiến hoá",
+      "Thông tin di truyền được truyền lại và biến đổi, tạo nên sự đa dạng",
+      "Vi khuẩn kháng thuốc xuất hiện và lan rộng"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Quan hệ giữa các cấp độ",
+   "y": [
+    "Quan hệ về **cấu trúc**: cấp thấp tạo nên cấp cao.",
+    "Quan hệ về **chức năng**: hoạt động của cấp cao dựa trên hoạt động phối hợp của cấp thấp, ví dụ tế bào hô hấp tốt thì cơ thể mới khoẻ."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Quần thể** gồm các cá thể cùng loài; **quần xã** gồm nhiều quần thể khác loài cùng sống.",
+  "Đặc tính nổi trội **không** phải tổng cộng đặc tính của các phần; nó chỉ xuất hiện khi các phần tương tác với nhau."
+ ],
+ "thuat_ngu": [
+  [
+   "Cấp độ tổ chức sống",
+   "Các đơn vị cấu tạo và chức năng của thế giới sống, sắp xếp theo thứ bậc."
+  ],
+  [
+   "Đặc tính nổi trội",
+   "Đặc điểm chỉ có ở cấp cao nhờ tương tác giữa các thành phần cấp thấp."
+  ],
+  [
+   "Hệ thống mở",
+   "Hệ thống luôn trao đổi vật chất và năng lượng với môi trường."
+  ]
+ ],
+ "tu_giai_thich": "Từ chính cơ thể em, hãy kể một ví dụ cho mỗi cấp: tế bào, mô, cơ quan, hệ cơ quan. Sau đó nói thêm: em thuộc quần thể nào?",
+ "van_dung": {
+  "cau": "Vì sao nói tế bào là cấp độ tổ chức sống cơ bản nhất, trong khi phân tử DNA cũng mang thông tin di truyền?",
+  "goi_y": "So sánh: tách riêng DNA ra ống nghiệm thì nó có tự trao đổi chất, lớn lên, sinh sản được không?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

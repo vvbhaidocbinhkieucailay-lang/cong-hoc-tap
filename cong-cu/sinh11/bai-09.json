@@ -1,0 +1,90 @@
+{
+ "so": 9,
+ "ten": "Hô hấp ở động vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Ao tôm phải chạy quạt nước suốt đêm; ếch đưa lên cạn mà da khô thì chết. Hai chuyện này liên quan gì nhau?",
+ "muc_tieu": [
+  "Em phân tích được vai trò của hô hấp: trao đổi khí với môi trường và hô hấp tế bào.",
+  "Dựa vào hình, em trình bày được bốn hình thức trao đổi khí.",
+  "Em giải thích được các hiện tượng thực tế: sục khí ao nuôi, giữ ẩm khi nuôi ếch.",
+  "Em nêu được tác hại của thuốc lá, ô nhiễm không khí và lợi ích của thể dục."
+ ],
+ "doc_nhanh": [
+  "Bề mặt trao đổi khí hiệu quả: **rộng, mỏng và ẩm ướt, nhiều mao mạch và sắc tố hô hấp, có sự lưu thông khí** tạo chênh lệch nồng độ.",
+  "Bốn hình thức: qua **bề mặt cơ thể, hệ thống ống khí, mang, phổi**.",
+  "Khí O₂ và CO₂ qua bề mặt trao đổi bằng **khuếch tán**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Bốn hình thức trao đổi khí",
+   "bang": {
+    "cot": [
+     "Hình thức",
+     "Đại diện",
+     "Đặc điểm"
+    ],
+    "dong": [
+     [
+      "Qua bề mặt cơ thể",
+      "Giun đất, ruột khoang, giun dẹp; da ếch",
+      "Da mỏng, luôn ẩm, nhiều mao mạch dưới da"
+     ],
+     [
+      "Hệ thống ống khí",
+      "Côn trùng",
+      "Ống khí phân nhánh đến tận tế bào; khí không cần máu vận chuyển; thông với ngoài qua lỗ thở"
+     ],
+     [
+      "Mang",
+      "Cá, tôm, cua, trai",
+      "Phiến mang mỏng, nhiều mao mạch; ở cá xương, nước chảy một chiều và **ngược chiều** dòng máu"
+     ],
+     [
+      "Phổi",
+      "Lưỡng cư, bò sát, chim, thú",
+      "Phổi thú có rất nhiều phế nang; phổi chim có hệ túi khí, khí qua phổi một chiều nên trao đổi khí hiệu quả nhất trên cạn"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Hô hấp và sức khoẻ",
+   "y": [
+    "Khói thuốc lá chứa nicotine, CO, hắc ín: làm tê liệt lông rung đường dẫn khí, giảm khả năng vận chuyển O₂ của máu, tăng nguy cơ ung thư phổi.",
+    "Ô nhiễm không khí (bụi mịn, khí độc) gây viêm, giảm chức năng phổi.",
+    "Tập thể dục đều làm tăng dung tích sống, cơ hô hấp khoẻ hơn.",
+    "Phòng bệnh hô hấp: đeo khẩu trang, không hút thuốc, tiêm phòng, giữ ấm."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Cá lên cạn chết **không phải vì thiếu O₂ trong không khí** mà vì phiến mang dính lại, khô đi, diện tích trao đổi khí giảm mạnh.",
+  "Ở côn trùng, máu **không** vận chuyển O₂; ống khí đưa khí đến tận tế bào."
+ ],
+ "thuat_ngu": [
+  [
+   "Bề mặt trao đổi khí",
+   "Nơi O₂ và CO₂ khuếch tán giữa cơ thể và môi trường."
+  ],
+  [
+   "Phế nang",
+   "Túi khí nhỏ ở phổi thú, nơi trao đổi khí."
+  ],
+  [
+   "Dòng chảy ngược chiều",
+   "Nước và máu chảy ngược chiều nhau qua mang, tăng hiệu quả lấy O₂."
+  ],
+  [
+   "Dung tích sống",
+   "Lượng khí lớn nhất thở ra sau khi hít vào gắng sức."
+  ]
+ ],
+ "tu_giai_thich": "Dùng bốn đặc điểm của bề mặt trao đổi khí để giải thích vì sao nuôi ếch phải giữ môi trường ẩm ướt.",
+ "van_dung": {
+  "cau": "Vì sao ao nuôi tôm mật độ cao phải có quạt nước hoặc máy sục khí, nhất là ban đêm và gần sáng?",
+  "goi_y": "Lượng O₂ hoà tan trong nước vốn thấp; ban đêm tảo trong ao không quang hợp mà vẫn hô hấp."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

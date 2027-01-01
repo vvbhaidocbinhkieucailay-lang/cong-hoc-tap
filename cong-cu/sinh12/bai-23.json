@@ -1,0 +1,111 @@
+{
+ "so": 23,
+ "ten": "Môi trường và các nhân tố sinh thái",
+ "chuong": "Phần sáu · Chương 6. Môi trường và sinh thái học quần thể",
+ "trang": [
+  122,
+  127
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Một người khoẻ mạnh bay từ đông bán cầu sang tây bán cầu, những ngày đầu có thể mất ngủ ban đêm, buồn ngủ ban ngày. Vì sao?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm môi trường sống của sinh vật.",
+  "Em nêu được khái niệm nhân tố sinh thái, phân biệt được nhân tố vô sinh và hữu sinh, lấy được ví dụ về tác động và sự thích nghi.",
+  "Em trình bày được các quy luật tác động của nhân tố sinh thái.",
+  "Em phát biểu được khái niệm nhịp sinh học và giải thích được đó là sự thích nghi với thay đổi có chu kì của môi trường."
+ ],
+ "doc_nhanh": [
+  "**Môi trường** gồm toàn bộ các nhân tố xung quanh sinh vật; sinh vật cũng làm thay đổi môi trường.",
+  "**Nhân tố sinh thái**: nhân tố môi trường tác động trực tiếp hoặc gián tiếp lên sinh vật; gồm **vô sinh** và **hữu sinh**.",
+  "Ba quy luật: **giới hạn sinh thái**, **tác động tổng hợp**, **tác động không đồng đều**.",
+  "**Nhịp sinh học**: phản ứng nhịp nhàng của sinh vật trước thay đổi có tính chu kì của môi trường."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Môi trường và nhân tố sinh thái",
+   "trang": "122–124",
+   "y": [
+    "Sinh vật làm thay đổi môi trường: giun đất làm đất tơi xốp; động vật gặm cỏ duy trì đồng cỏ, hạn chế rừng phát triển.",
+    "Vô sinh: khí hậu, thổ nhưỡng, nước… Hữu sinh: các sinh vật cùng sống; **con người** ảnh hưởng lớn đến cả hai nhóm.",
+    "**Ánh sáng**: lá xếp so le để ít che nhau; cây mọc nơi quang đãng thân to, tán rộng; khỉ cú hoạt động đêm có mắt lớn.",
+    "**Nhiệt độ**: sinh vật đẳng nhiệt (chim, thú) và biến nhiệt (bò sát, lưỡng cư, động vật không xương sống, thực vật). Động vật đẳng nhiệt ở vùng lạnh cơ thể lớn hơn, tai, đuôi, chi nhỏ hơn, lông dày hơn."
+   ],
+   "hinh": "Hình 23.1–23.4"
+  },
+  {
+   "tieu_de": "Các quy luật sinh thái",
+   "trang": "125–126",
+   "y": [],
+   "hinh": "Hình 23.5",
+   "bang": {
+    "cot": [
+     "Quy luật",
+     "Nội dung",
+     "Ví dụ trong SGK"
+    ],
+    "dong": [
+     [
+      "Giới hạn sinh thái",
+      "Mỗi loài chỉ tồn tại trong một khoảng giá trị của nhân tố; gồm khoảng thuận lợi và khoảng ức chế",
+      "Thực vật quang hợp tốt ở 20 – 30 °C"
+     ],
+     [
+      "Tác động tổng hợp",
+      "Các nhân tố tác động đồng thời và ảnh hưởng lẫn nhau",
+      "Bón đủ phân nhưng thiếu nước thì cây không hấp thụ được"
+     ],
+     [
+      "Tác động không đồng đều",
+      "Mỗi giai đoạn sống có yêu cầu khác nhau với cùng một nhân tố",
+      "Tôm he: trứng, ấu trùng mới nở và con trưởng thành ở biển khơi; sau ấu trùng sống ở nước lợ"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Loài có giới hạn sinh thái rộng với nhiều nhân tố thì vùng phân bố thế nào?",
+     "Phân bố rộng, ví dụ chuột, ruồi, muỗi. Loài có giới hạn hẹp thì phân bố hẹp."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Nhịp sinh học",
+   "trang": "126",
+   "y": [
+    "Ví dụ: hoa mười giờ nở khoảng 10 giờ sáng; gấu ngủ đông; chim, thú thay lông trước mùa đông.",
+    "Ở người: nhịp thức ngủ, thân nhiệt, nhịp tim (ngủ sâu nhịp tim chậm nhất, khoảng 40 – 50 nhịp/phút).",
+    "Nhịp sinh học hình thành dưới tác dụng của chọn lọc tự nhiên nên là **đặc điểm thích nghi**.",
+    "Là cơ sở để xây dựng thời gian biểu học tập, lao động hợp lí."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Con người là nhân tố **hữu sinh**, không phải một nhóm nhân tố thứ ba.",
+  "Ngoài khoảng thuận lợi sinh vật chưa chết ngay; hoạt động sinh lí bị ức chế, chỉ chết khi vượt quá điểm gây chết."
+ ],
+ "thuat_ngu": [
+  [
+   "Nhân tố sinh thái",
+   "Nhân tố môi trường tác động trực tiếp hoặc gián tiếp đến đời sống sinh vật."
+  ],
+  [
+   "Giới hạn sinh thái",
+   "Khoảng giá trị của một nhân tố sinh thái mà sinh vật tồn tại và phát triển ổn định."
+  ],
+  [
+   "Khoảng thuận lợi",
+   "Khoảng giá trị mà sinh vật sinh trưởng, phát triển tốt nhất."
+  ],
+  [
+   "Nhịp sinh học",
+   "Phản ứng nhịp nhàng của sinh vật trước thay đổi có tính chu kì của môi trường."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Vì sao dùng điện thoại trước giờ đi ngủ lại gây khó ngủ? Em nên làm gì để giữ nhịp sinh học ổn định cho giấc ngủ? (Câu 3, SGK trang 127)",
+  "goi_y": "Nhân tố sinh thái nào chi phối mạnh nhất nhịp ngày đêm? Màn hình phát ra gì?"
+ }
+}

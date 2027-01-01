@@ -1,0 +1,114 @@
+{
+ "so": 22,
+ "ten": "Tiến hoá lớn và quá trình phát sinh chủng loại",
+ "chuong": "Phần năm · Chương 5. Bằng chứng và các học thuyết tiến hoá",
+ "trang": [
+  113,
+  120
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Loài người chúng ta đã được hình thành như thế nào?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm tiến hoá lớn và phân biệt được với tiến hoá nhỏ.",
+  "Em vẽ được sơ đồ ba giai đoạn phát sinh sự sống trên Trái Đất.",
+  "Em trình bày được các đại địa chất và biến cố lớn thể hiện sự phát triển của sinh vật.",
+  "Em trình bày được sinh giới có nguồn gốc chung dựa vào sơ đồ cây sự sống.",
+  "Em vẽ được sơ đồ các giai đoạn chính trong quá trình phát sinh loài người."
+ ],
+ "doc_nhanh": [
+  "**Tiến hoá lớn**: hình thành loài và các đơn vị phân loại trên loài, diễn ra ở quy mô lớn, thời gian rất dài.",
+  "Sự sống phát sinh qua ba giai đoạn: **tiến hoá hoá học** → **tiến hoá tiền sinh học** → **tiến hoá sinh học**.",
+  "Biến đổi địa chất lớn làm nhiều loài tuyệt chủng, sau đó nhiều loài mới phát sinh.",
+  "**Cây sự sống** là giả thuyết về quan hệ tiến hoá; sinh giới gồm ba lãnh giới có chung nguồn gốc.",
+  "Loài người tiến hoá từ vượn người; *Homo sapiens* hình thành cách đây khoảng 300 000 – 200 000 năm."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Tiến hoá lớn và ba giai đoạn phát sinh sự sống",
+   "trang": "113–115",
+   "y": [],
+   "hinh": "Hình 22.1, 22.2",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Nội dung",
+     "Bằng chứng, mốc thời gian theo SGK"
+    ],
+    "dong": [
+     [
+      "Tiến hoá hoá học",
+      "Hình thành hợp chất hữu cơ từ chất vô cơ",
+      "Hơn 4 tỉ năm trước; thí nghiệm Miller – Urey; chất hữu cơ trong thiên thạch"
+     ],
+     [
+      "Tiến hoá tiền sinh học",
+      "Hình thành tế bào sơ khai từ các protobiont có màng lipid bao bọc",
+      "Khoảng 4,2 – 3,8 tỉ năm trước"
+     ],
+     [
+      "Tiến hoá sinh học",
+      "Từ tế bào nhân sơ đến nhân thực, đa bào",
+      "Hoá thạch nhân sơ cổ nhất 3,5 tỉ năm; nhân thực 1,8 tỉ năm"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Theo thuyết nội cộng sinh, ti thể và lục lạp có nguồn gốc từ đâu?",
+     "Tế bào nhân thực sơ khai thực bào vi khuẩn hiếu khí (thành ti thể) và vi khuẩn lam (thành lục lạp)."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Sinh vật qua các đại địa chất",
+   "trang": "116",
+   "y": [
+    "Trôi dạt lục địa và các biến cố địa chất làm điều kiện sống thay đổi mạnh → tuyệt chủng hàng loạt rồi phát sinh loài mới.",
+    "Kỉ Cambrian: “bùng nổ” động vật không xương sống. Kỉ Carboniferous (Than đá): lưỡng cư ngự trị, xuất hiện bò sát.",
+    "Kỉ Jurassic: khủng long ngự trị, xuất hiện chim cổ. Cuối kỉ Cretaceous (Phấn trắng): khủng long tuyệt diệt.",
+    "Kỉ Đệ tam: phát sinh linh trưởng, thực vật có hoa ngự trị. Kỉ Đệ tứ: xuất hiện loài người."
+   ],
+   "hinh": "Bảng 22.1"
+  },
+  {
+   "tieu_de": "Cây sự sống và phát sinh loài người",
+   "trang": "117–119",
+   "y": [
+    "Ba lãnh giới: Vi khuẩn, Archaea, Sinh vật nhân thực; phân chia dựa trên bằng chứng phân tử (rRNA).",
+    "Cây sự sống chỉ là giả thuyết, có thể thay đổi khi có bằng chứng mới.",
+    "Phát sinh loài người: *Ardipithecus* (khoảng 4,4 triệu năm) → *Australopithecus* (4 – 2,5 triệu năm, “Lucy”) → chi *Homo* (não lớn, dùng công cụ đá).",
+    "Nhánh Neanderthal/Denisova và nhánh *Homo sapiens* tách từ tổ tiên chung; nay chỉ còn *Homo sapiens*."
+   ],
+   "hinh": "Hình 22.3, 22.4"
+  }
+ ],
+ "de_nham": [
+  "Loài người **không** tiến hoá từ tinh tinh hay vượn ngày nay; người và các loài đó có **tổ tiên chung**.",
+  "Tiến hoá nhỏ và tiến hoá lớn không tách rời: phát sinh chủng loại là kết quả của cả hai."
+ ],
+ "thuat_ngu": [
+  [
+   "Tiến hoá lớn",
+   "Quá trình hình thành loài và các đơn vị phân loại trên loài ở quy mô lớn."
+  ],
+  [
+   "Protobiont",
+   "Cấu trúc có màng lipid bao bọc các phân tử hữu cơ, tiền thân của tế bào sơ khai."
+  ],
+  [
+   "Thuyết nội cộng sinh",
+   "Giả thuyết ti thể, lục lạp bắt nguồn từ vi khuẩn bị tế bào nhân thực sơ khai thực bào."
+  ],
+  [
+   "Phát sinh chủng loại",
+   "Quá trình sinh giới tiến hoá từ tổ tiên chung thành các nhóm loài."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Mỗi người chúng ta có thể làm gì để giảm thiểu sự tuyệt chủng của các loài sinh vật trong tự nhiên? (Câu 2, SGK trang 120)",
+  "goi_y": "Nghĩ đến nơi ở của sinh vật, việc mua bán động vật hoang dã, rác thải và tiêu dùng hằng ngày."
+ }
+}

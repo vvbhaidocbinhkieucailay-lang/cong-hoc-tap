@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 29,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B29-NLC-01",
+  "S12_B29-NLC-02",
+  "S12_B29-NLC-03",
+  "S12_B29-NLC-04",
+  "S12_B29-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B29-NLC-01",
+   "loai": "nlc",
+   "q": "Trong chuỗi thức ăn Cỏ → Thỏ → Rắn → Đại bàng, thỏ thuộc",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 157.",
+   "a": [
+    "bậc dinh dưỡng cấp 1",
+    "bậc dinh dưỡng cấp 2",
+    "bậc dinh dưỡng cấp 3",
+    "sinh vật tiêu thụ bậc 2"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-NLC-02",
+   "loai": "nlc",
+   "q": "Chuỗi thức ăn khởi đầu bằng sinh vật ăn mùn bã hữu cơ có mắt xích đầu tiên là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 156.",
+   "a": [
+    "cỏ",
+    "giun đất",
+    "đại bàng",
+    "tảo"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-NLC-03",
+   "loai": "nlc",
+   "q": "Theo lí thuyết, hiệu suất sinh thái trung bình giữa hai bậc dinh dưỡng kế tiếp khoảng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 158–159.",
+   "a": [
+    "1 %",
+    "10 %",
+    "50 %",
+    "90 %"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-NLC-04",
+   "loai": "nlc",
+   "q": "Vì sao chuỗi thức ăn trong hệ sinh thái thường chỉ có ít bậc dinh dưỡng?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 159.",
+   "a": [
+    "Vì số loài ít",
+    "Vì năng lượng thất thoát rất lớn qua mỗi bậc",
+    "Vì vật chất không tuần hoàn",
+    "Vì sinh vật phân giải hoạt động yếu"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-NLC-05",
+   "loai": "nlc",
+   "q": "Bậc dinh dưỡng cấp 2 tích luỹ 2 000 kcal, cấp 3 tích luỹ 180 kcal. Hiệu suất sinh thái giữa hai bậc là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "180/2 000 × 100 % = 9 %.",
+   "a": [
+    "0,9 %",
+    "9 %",
+    "11 %",
+    "18 %"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-NLC-06",
+   "loai": "nlc",
+   "q": "Năng lượng thoát ra khỏi hệ sinh thái chủ yếu dưới dạng",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 158.",
+   "a": [
+    "ánh sáng",
+    "nhiệt",
+    "chất hữu cơ",
+    "chất vô cơ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B29-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về trao đổi vật chất và năng lượng, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 29, trang 155–160; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Lưới thức ăn càng phức tạp thì quần xã càng ổn định.",
+    "Một loài có thể thuộc hai bậc dinh dưỡng khác nhau trong lưới thức ăn.",
+    "Năng lượng được tuần hoàn trong hệ sinh thái giống như vật chất.",
+    "Nuôi loài ăn thực vật tận dụng năng lượng hiệu quả hơn nuôi loài ăn thịt."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "gty": [
+    "SGK trang 156.",
+    "SGK trang 157.",
+    "Năng lượng truyền một chiều.",
+    "SGK trang 159."
+   ]
+  }
+ ]
+}

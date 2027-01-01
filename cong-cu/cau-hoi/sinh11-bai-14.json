@@ -1,0 +1,167 @@
+{
+ "lop": "11",
+ "bai": 14,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B14-NLC-01",
+  "S11_B14-NLC-02",
+  "S11_B14-NLC-03",
+  "S11_B14-NLC-04",
+  "S11_B14-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S11_B14-NLC-01",
+   "loai": "nlc",
+   "q": "Cảm ứng ở sinh vật là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Sự gia tăng kích thước và khối lượng của cơ thể sinh vật do sự gia tăng số lượng và kích thước tế bào, giúp cơ thể lớn lên và phát triển",
+    "Sự tiếp nhận và phản ứng của sinh vật đối với những thay đổi của môi trường, đảm bảo cho sinh vật thích ứng với môi trường sống",
+    "Sự biến đổi về cấu trúc và chức năng của tế bào, cơ quan trong quá trình phát triển cá thể",
+    "Quá trình trao đổi chất và chuyển hóa năng lượng giữa cơ thể sinh vật với môi trường bên ngoài"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-02",
+   "loai": "nlc",
+   "q": "Cảm ứng có vai trò quan trọng như thế nào đối với đời sống của sinh vật?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Giúp sinh vật thực hiện quá trình phân giải các chất hữu cơ nhằm giải phóng năng lượng ATP cho mọi hoạt động sống",
+    "Là đặc điểm thích nghi với những thay đổi của môi trường, đảm bảo cho sinh vật tồn tại và phát triển",
+    "Giúp sinh vật duy trì kích thước cơ thể không đổi trước mọi điều kiện ngoại cảnh",
+    "Đảm bảo cho quá trình truyền thông tin di truyền qua các thế hệ tế bào"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-03",
+   "loai": "nlc",
+   "q": "So với cảm ứng ở động vật, cảm ứng ở thực vật thường có đặc điểm là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "diễn ra nhanh, đa dạng và dễ nhận thấy bằng mắt thường",
+    "diễn ra chậm, khó nhận thấy, biểu hiện bằng các cử động dinh dưỡng hoặc sinh trưởng",
+    "có tính chính xác rất cao, dễ nhận thấy, nhờ sự điều khiển của hệ thần kinh dạng ống",
+    "chỉ phản ứng với tác nhân hóa học, không phản ứng với nhiệt độ và ánh sáng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-04",
+   "loai": "nlc",
+   "q": "Trình tự các bộ phận tham gia vào cơ chế cảm ứng chung ở sinh vật là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Xử lí thông tin → Tiếp nhận kích thích → Dẫn truyền thông tin → Đáp ứng",
+    "Tiếp nhận kích thích → Dẫn truyền thông tin kích thích → Xử lí thông tin → Đáp ứng",
+    "Dẫn truyền thông tin → Tiếp nhận kích thích → Đáp ứng → Xử lí thông tin",
+    "Tiếp nhận kích thích → Đáp ứng → Dẫn truyền thông tin → Xử lí thông tin"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-05",
+   "loai": "nlc",
+   "q": "Ở động vật có hệ thần kinh, cảm ứng được thực hiện dựa trên cấu trúc nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Dòng mạch gỗ",
+    "Cung phản xạ",
+    "Thụ thể màng tế bào rễ",
+    "Phiến lá và cuống lá"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-06",
+   "loai": "nlc",
+   "q": "Ví dụ nào sau đây minh họa cho vai trò bảo vệ cơ thể của hiện tượng cảm ứng ở người?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Ngọn cây xanh mọc cong về phía cửa sổ có ánh sáng",
+    "Đồng tử của mắt co lại khi ánh sáng mạnh chiếu vào để tránh làm mắt bị tổn thương",
+    "Tăng nhịp tim và tăng tần số hô hấp khi cơ thể luyện tập thể dục thể thao vận động mạnh",
+    "Cây trinh nữ cụp lá khi có sự va chạm cơ học"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B14-NLC-07",
+   "loai": "nlc",
+   "q": "Ý nghĩa sinh học quan trọng nhất của phản ứng cảm ứng đối với sinh vật là:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 7 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "giúp sinh vật duy trì ổn định tuyệt đối cấu trúc tế bào trước các biến động của môi trường",
+    "giúp sinh vật giải phóng toàn bộ năng lượng dư thừa ra ngoài môi trường thông qua vận động",
+    "giúp sinh vật tăng cường khả năng tự tổng hợp các chất dinh dưỡng hữu cơ phức tạp cho cơ thể",
+    "giúp sinh vật thích ứng linh hoạt với sự thay đổi của môi trường để tồn tại và phát triển"
+   ],
+   "d": 3
+  },
+  {
+   "id": "S11_B14-DS-01",
+   "loai": "ds",
+   "q": "Trong buổi thực hành Sinh học, học sinh quan sát hai hiện tượng: (1) Một chậu cây đậu được đặt bên cửa sổ, sau vài ngày ngọn cây mọc cong về phía ánh sáng mặt trời; (2) Khi dùng tay chạm nhẹ vào lá cây trinh nữ, các lá chét lập tức cụp lại.\nMỗi nhận định sau đây là Đúng hay Sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "a) Đúng. Đây là hiện tượng cảm ứng (hướng sáng) giúp cây thu nhận ánh sáng cho quang hợp.\nb) Sai. Kích thích ở cây trinh nữ là tác nhân cơ học (va chạm), còn ngọn cây hướng cửa sổ là tác nhân ánh sáng.\nc) Đúng. Đây là vai trò thích nghi quan trọng của cảm ứng giúp cây tồn tại và phát triển tốt hơn.\nd) Sai. Thực vật chưa có hệ thần kinh và tủy sống. Thông tin ở cây trinh nữ được truyền qua tế bào chất dưới dạng dòng điện tử hoặc chất hóa học làm thay đổi sức trương nước của tế bào.",
+   "y": [
+    "Hiện tượng ngọn cây mọc cong về phía ánh sáng là một ví dụ minh họa cho cảm ứng ở thực vật.",
+    "Kích thích gây ra phản ứng ở cây trinh nữ là tác nhân ánh sáng, còn ở ngọn cây hướng ra cửa sổ là tác nhân cơ học (va chạm).",
+    "Cảm ứng giúp thực vật thích nghi với môi trường, chẳng hạn ngọn cây hướng sáng giúp cây nhận được nhiều ánh sáng hơn cho quá trình quang hợp.",
+    "Cơ chế cụp lá ở cây trinh nữ được điều khiển và xử lí thông tin bởi tủy sống nằm trong hệ thần kinh dạng chuỗi hạch."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B14-TLN-01",
+   "loai": "tln",
+   "q": "Cơ chế cảm ứng chung ở sinh vật bao gồm bao nhiêu giai đoạn (bước) chính?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Cơ chế cảm ứng chung ở sinh vật gồm đúng 4 bước/giai đoạn chính: (1) Thu nhận kích thích -> (2) Dẫn truyền thông tin kích thích -> (3) Xử lý thông tin -> (4) Đáp ứng. Do đó đáp án điền số là 4.",
+   "d": "4"
+  },
+  {
+   "id": "S11_B14-TLN-02",
+   "loai": "tln",
+   "q": "Cho các hiện tượng sau:\n(1) Ngọn cây đậu uốn cong về phía ánh sáng.\n(2) Lá cây trinh nữ cụp lại khi bị chạm vào.\n(3) Rễ cây uốn cong về nguồn nước trong đất.\n(4) Đồng tử co lại khi gặp ánh sáng mạnh.\n(5) Người rụt tay lại khi chạm vào vật nóng.\nCó bao nhiêu hiện tượng là cảm ứng ở thực vật?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B14 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Các hiện tượng cảm ứng ở thực vật gồm: (1) Ngọn cây đậu hướng sáng, (2) Lá cây trinh nữ cụp lại, (3) Rễ cây uốn cong hướng nước -> Có tổng cộng 3 hiện tượng. (Hiện tượng (4) và (5) thuộc về động vật/người).",
+   "d": "3"
+  }
+ ]
+}

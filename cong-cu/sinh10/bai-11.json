@@ -1,0 +1,76 @@
+{
+ "so": 11,
+ "loai": "th",
+ "ten": "Thực hành: Thí nghiệm co và phản co nguyên sinh",
+ "chuong": "Chương 3. Trao đổi chất qua màng và truyền tin tế bào",
+ "tiet": 2,
+ "tuan": "13–14",
+ "goi_mo": "Tế bào vảy hành tím đang căng mọng. Nhỏ nước muối vào, phần màu tím sẽ thay đổi thế nào?",
+ "muc_tieu": [
+  "Em làm được thí nghiệm và quan sát được co, phản co nguyên sinh.",
+  "Em làm được thí nghiệm chứng tỏ màng sinh chất của tế bào sống có tính thấm chọn lọc."
+ ],
+ "doc_nhanh": [
+  "Nhỏ dung dịch **ưu trương** (nước muối, nước đường) → nước ra khỏi tế bào → **co nguyên sinh**.",
+  "Thay bằng **nước cất** → nước vào lại → **phản co nguyên sinh**.",
+  "Tế bào **sống** mới co và phản co được; tế bào chết mất tính thấm chọn lọc."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Trình tự thí nghiệm",
+   "y": [
+    "Làm tiêu bản biểu bì (vảy hành tím, lá thài lài tía) trong nước cất, quan sát trạng thái ban đầu.",
+    "Nhỏ dung dịch muối ở một mép lamen, đặt giấy thấm ở mép đối diện để kéo dung dịch qua mẫu; quan sát.",
+    "Làm lại với nước cất để thay dung dịch muối; quan sát tiếp."
+   ]
+  },
+  {
+   "tieu_de": "Tính thấm chọn lọc",
+   "y": [
+    "Tế bào sống không cho một số thuốc nhuộm đi qua màng; tế bào đã chết (đun sôi) thì bắt màu.",
+    "Từ đó suy ra màng của tế bào sống kiểm soát chất đi qua."
+   ]
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Quan sát co và phản co nguyên sinh; chứng minh tính thấm chọn lọc của màng tế bào sống.",
+  "bien": [
+   "Yếu tố thay đổi: loại dung dịch (nước cất, dung dịch muối các nồng độ) hoặc trạng thái tế bào (sống, đã đun sôi).",
+   "Yếu tố theo dõi: vị trí của khối nguyên sinh chất so với thành tế bào; sự bắt màu.",
+   "Giữ nguyên: loại mẫu, thời gian chờ, độ phóng đại."
+  ],
+  "doc_bang": "Lập bảng ba cột: dung dịch – hình vẽ tế bào – mức độ co (chưa co, co ở góc, co hoàn toàn). Ghi cả thời gian từ lúc nhỏ dung dịch đến lúc thấy thay đổi.",
+  "du_doan": "Nếu tăng nồng độ muối, em dự đoán tốc độ và mức độ co nguyên sinh thay đổi ra sao? Nếu để tế bào trong muối quá đậm thật lâu, phản co còn xảy ra không?",
+  "sai_so": [
+   "Mẫu bóc dày, khó thấy từng tế bào.",
+   "Dung dịch chưa thấm đều qua mẫu.",
+   "Quan sát quá sớm hoặc quá muộn.",
+   "Tế bào bị dập, chết trong lúc bóc mẫu."
+  ],
+  "gv": "Nồng độ dung dịch, thời gian chờ và thí nghiệm với tế bào máu do giáo viên hướng dẫn. Trang này không cung cấp số liệu quan sát; em ghi kết quả thật của nhóm."
+ },
+ "de_nham": [
+  "Khi co nguyên sinh, **thành tế bào gần như không co**; chỉ khối nguyên sinh chất bên trong tách khỏi thành.",
+  "Phản co nguyên sinh là tế bào **hút nước trở lại**, không phải tế bào 'lớn lên'."
+ ],
+ "thuat_ngu": [
+  [
+   "Co nguyên sinh",
+   "Khối nguyên sinh chất co lại, tách khỏi thành tế bào do mất nước."
+  ],
+  [
+   "Phản co nguyên sinh",
+   "Khối nguyên sinh chất trở lại trạng thái ban đầu khi tế bào hút nước."
+  ],
+  [
+   "Tính thấm chọn lọc",
+   "Màng chỉ cho một số chất nhất định đi qua."
+  ]
+ ],
+ "tu_giai_thich": "Vẽ ba hình tế bào: trước khi nhỏ muối, sau khi nhỏ muối, sau khi thay nước cất. Dùng mũi tên chỉ chiều đi của nước.",
+ "van_dung": {
+  "cau": "Bón phân quá nhiều một lúc, cây có thể bị héo ('cháy' phân). Dùng hiểu biết từ bài thực hành để giải thích.",
+  "goi_y": "Nồng độ chất tan trong đất so với trong tế bào lông hút lúc đó thế nào?"
+ },
+ "hoc_ki": 1
+}

@@ -1,0 +1,100 @@
+{
+ "so": 13,
+ "ten": "Di truyền học người và di truyền y học",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  68,
+  74
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Làm thế nào biết được một bệnh di truyền ở người do gene trội hay gene lặn quy định, khi không thể làm thí nghiệm lai trên người?",
+ "muc_tieu": [
+  "Em nêu được khái niệm và vai trò của di truyền học người, di truyền y học.",
+  "Em nêu được một số phương pháp nghiên cứu di truyền người, xây dựng được phả hệ.",
+  "Em nêu được khái niệm và cơ sở của y học tư vấn; giải thích được vì sao cần tư vấn trước kết hôn và sàng lọc trước sinh.",
+  "Em nêu được khái niệm liệu pháp gene, một số thành tựu và ứng dụng."
+ ],
+ "doc_nhanh": [
+  "**Di truyền học người** nghiên cứu sự di truyền và biến dị ở người; **di truyền y học** nghiên cứu cơ chế phát sinh, di truyền của bệnh để phòng và chữa.",
+  "**Phả hệ** là sơ đồ ghi lại sự di truyền của một tính trạng qua các thế hệ trong một dòng họ.",
+  "**Y học tư vấn** cung cấp thông tin về nguyên nhân, khả năng mắc bệnh và cách phòng tránh bệnh di truyền.",
+  "**Liệu pháp gene**: thay gene bệnh bằng gene bình thường hoặc chỉnh sửa gene bệnh; hiện chủ yếu còn thử nghiệm."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Phương pháp phả hệ",
+   "trang": "69",
+   "y": [
+    "Kí hiệu: nam hình vuông, nữ hình tròn; người mang đặc điểm đang xét được tô đen.",
+    "Từ phả hệ suy ra tính trạng trội hay lặn, gene trên NST thường hay NST giới tính.",
+    "Hạn chế: mỗi gia đình ít con nên phải nghiên cứu nhiều phả hệ."
+   ],
+   "hinh": "Hình 13.1",
+   "hoi": [
+    [
+     "Bố mẹ bình thường sinh con gái bị bệnh. Bệnh do gene trội hay lặn, nằm trên NST nào?",
+     "Gene lặn (bố mẹ bình thường mà con bệnh) trên NST thường (nếu trên X thì bố phải bị bệnh mới có con gái bệnh)."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Phương pháp di truyền tế bào",
+   "trang": "70–71",
+   "y": [
+    "Nuôi cấy bạch cầu, dùng colchicine giữ tế bào ở kì giữa, làm tiêu bản và lập **NST đồ (karyotype)**.",
+    "So sánh với bộ NST bình thường để phát hiện bất thường về số lượng, cấu trúc NST.",
+    "Dùng trong chẩn đoán trước sinh và phát hiện một số bệnh ung thư."
+   ],
+   "hinh": "Hình 13.2"
+  },
+  {
+   "tieu_de": "Y học tư vấn",
+   "trang": "71–72",
+   "y": [
+    "Cơ sở: quy luật di truyền và di truyền quần thể (tính xác suất); xét nghiệm NST, sinh hoá từ dịch ối hoặc nhau thai; kĩ thuật phân tử xác định gene bệnh.",
+    "Nếu hai vợ chồng cùng dị hợp về gene lặn gây bệnh, xác suất con bị bệnh là **1/4**.",
+    "Tránh kết hôn giữa người có họ hàng gần vì xác suất gene lặn gây bệnh trở về trạng thái đồng hợp cao.",
+    "Sàng lọc sơ sinh giúp can thiệp sớm (ví dụ chế độ ăn hạn chế lactose cho trẻ bị galactose huyết)."
+   ],
+   "hinh": "Hình 13.3"
+  },
+  {
+   "tieu_de": "Liệu pháp gene",
+   "trang": "73",
+   "y": [
+    "Hiện mới thử nghiệm trên **tế bào soma**, chủ yếu với bệnh do một gene quy định.",
+    "Ví dụ: dùng virus mang gene RPE65 bình thường cải thiện thị lực cho bệnh nhân mù do đột biến gene; dùng CRISPR-Cas9 chỉnh sửa gene gây bệnh hồng cầu hình liềm.",
+    "Tế bào gốc tuỷ xương là đối tượng thích hợp vì phân chia suốt đời.",
+    "Còn rào cản kĩ thuật và quan ngại đạo đức về chỉnh sửa hệ gene người."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Sàng lọc trước sinh chỉ **phát hiện** bất thường, không chữa được bệnh di truyền.",
+  "Liệu pháp gene trên tế bào soma không làm thay đổi gene truyền cho đời con."
+ ],
+ "thuat_ngu": [
+  [
+   "Phả hệ",
+   "Sơ đồ ghi lại sự di truyền của tính trạng qua các thế hệ của một dòng họ."
+  ],
+  [
+   "NST đồ (karyotype)",
+   "Hình ảnh bộ NST được xếp theo cặp tương đồng, kích thước giảm dần."
+  ],
+  [
+   "Y học tư vấn",
+   "Lĩnh vực cung cấp thông tin, lời khuyên về bệnh di truyền cho người có nguy cơ."
+  ],
+  [
+   "Liệu pháp gene",
+   "Chữa bệnh di truyền bằng cách thay thế hoặc chỉnh sửa gene bệnh."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Vì sao nên đến cơ sở tư vấn di truyền trước khi kết hôn và làm sàng lọc trước sinh? Những ai đặc biệt cần làm việc này?",
+  "goi_y": "Nghĩ đến gia đình có người mắc bệnh di truyền, người có họ hàng gần, phụ nữ mang thai lớn tuổi (SGK trang 71–72)."
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "so": 12,
+ "ten": "Truyền tin tế bào",
+ "chuong": "Chương 3. Trao đổi chất qua màng và truyền tin tế bào",
+ "tiet": 2,
+ "tuan": "14–15",
+ "goi_mo": "Em giật mình, tim đập nhanh chỉ sau một giây. Tế bào cơ tim 'biết' phải đập nhanh bằng cách nào?",
+ "muc_tieu": [
+  "Em nêu được thông tin giữa các tế bào là gì.",
+  "Dựa vào sơ đồ, em trình bày được ba giai đoạn: tiếp nhận, truyền tin, đáp ứng."
+ ],
+ "doc_nhanh": [
+  "Truyền tin tế bào: tế bào **phát** tín hiệu, tế bào đích **nhận và đáp ứng**.",
+  "Ba giai đoạn: **tiếp nhận → truyền tin nội bào → đáp ứng**.",
+  "Chỉ tế bào có **thụ thể phù hợp** mới đáp ứng với một tín hiệu."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ba giai đoạn",
+   "bang": {
+    "cot": [
+     "Giai đoạn",
+     "Điều xảy ra"
+    ],
+    "dong": [
+     [
+      "1. Tiếp nhận",
+      "Phân tử tín hiệu gắn vào protein thụ thể đặc hiệu, làm thụ thể thay đổi hình dạng"
+     ],
+     [
+      "2. Truyền tin nội bào",
+      "Chuỗi tương tác giữa các phân tử chuyển tiếp tín hiệu từ thụ thể tới phân tử đích trong tế bào"
+     ],
+     [
+      "3. Đáp ứng",
+      "Tế bào thay đổi hoạt động: điều hoà phiên mã, dịch mã, hoạt tính enzyme, phân chia…"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Các kiểu truyền tin giữa tế bào",
+   "y": [
+    "**Tiếp xúc trực tiếp**: qua cầu nối giữa hai tế bào cạnh nhau.",
+    "**Cận tiết**: tín hiệu tác động lên tế bào ở gần.",
+    "**Nội tiết**: hormone theo máu đến tế bào đích ở xa.",
+    "**Qua synapse**: giữa các tế bào thần kinh hoặc với tế bào cơ."
+   ]
+  },
+  {
+   "tieu_de": "Vị trí thụ thể",
+   "y": [
+    "**Thụ thể màng**: cho tín hiệu ưa nước, không qua được màng (ví dụ insulin, adrenaline).",
+    "**Thụ thể nội bào**: cho tín hiệu tan trong lipid, đi qua màng (ví dụ hormone steroid như testosterone, estrogen)."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Phân tử tín hiệu **không nhất thiết đi vào** tế bào; nhiều tín hiệu chỉ gắn thụ thể trên màng.",
+  "Cùng một tín hiệu có thể gây **đáp ứng khác nhau** ở các loại tế bào khác nhau vì thụ thể và con đường truyền tin khác nhau."
+ ],
+ "thuat_ngu": [
+  [
+   "Thụ thể",
+   "Protein nhận biết và gắn đặc hiệu với phân tử tín hiệu."
+  ],
+  [
+   "Phân tử tín hiệu",
+   "Chất mang thông tin giữa các tế bào (hormone, chất dẫn truyền thần kinh…)."
+  ],
+  [
+   "Tế bào đích",
+   "Tế bào có thụ thể phù hợp với tín hiệu."
+  ]
+ ],
+ "tu_giai_thich": "So sánh truyền tin tế bào với việc nhận tin nhắn điện thoại: cái gì là tín hiệu, cái gì là thụ thể, cái gì là đáp ứng?",
+ "van_dung": {
+  "cau": "Người bệnh tiểu đường type 2 vẫn có insulin trong máu nhưng tế bào lấy glucose kém. Theo em, trục trặc có thể nằm ở giai đoạn nào của truyền tin?",
+  "goi_y": "Xét lần lượt: thụ thể có nhận insulin không, chuỗi truyền tin bên trong có hoạt động không."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

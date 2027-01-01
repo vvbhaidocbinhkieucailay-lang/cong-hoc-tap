@@ -1,0 +1,119 @@
+{
+ "so": 30,
+ "ten": "Diễn thế sinh thái",
+ "chuong": "Phần sáu · Chương 7. Sinh thái học quần xã",
+ "trang": [
+  161,
+  164
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Một khu rừng bị cháy trụi sẽ tự tái sinh như thế nào?",
+ "muc_tieu": [
+  "Em nêu được khái niệm diễn thế sinh thái và phân biệt được các dạng diễn thế.",
+  "Em phân tích được nguyên nhân và tầm quan trọng của diễn thế sinh thái.",
+  "Em nêu được một số hiện tượng ảnh hưởng đến hệ sinh thái: ấm lên toàn cầu, phì dưỡng, sa mạc hoá."
+ ],
+ "doc_nhanh": [
+  "**Diễn thế sinh thái**: thành phần loài của quần xã thay đổi dần theo thời gian, tương ứng với biến đổi của môi trường.",
+  "Ba giai đoạn: quần xã **tiên phong** → các quần xã **trung gian** → quần xã **đỉnh cực**.",
+  "**Nguyên sinh**: bắt đầu từ môi trường trống trơn. **Thứ sinh**: bắt đầu từ nơi quần xã cũ bị huỷ diệt, còn đất và sinh vật.",
+  "Nguyên nhân bên ngoài (thiên tai, con người) và bên trong (cạnh tranh giữa các loài, quần xã làm biến đổi sinh cảnh)."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Khái niệm và các loại diễn thế",
+   "trang": "161–162",
+   "y": [
+    "Ví dụ: đảo Krakatau sau núi lửa năm 1883 → vi khuẩn, địa y, tảo → cỏ ưa sáng (1897) → cây gỗ (1906) → rừng nhiệt đới (1919)."
+   ],
+   "hinh": "Hình 30.1",
+   "bang": {
+    "cot": [
+     "Tiêu chí",
+     "Diễn thế nguyên sinh",
+     "Diễn thế thứ sinh"
+    ],
+    "dong": [
+     [
+      "Môi trường khởi đầu",
+      "Trống trơn, không đất mùn, không sinh vật",
+      "Nơi quần xã cũ bị diệt vong, còn đất và sinh vật"
+     ],
+     [
+      "Loài tiên phong",
+      "Vi khuẩn, địa y, tảo, rêu",
+      "Cỏ ưa sáng, phát tán mạnh, sinh sản nhanh"
+     ],
+     [
+      "Thời gian",
+      "Rất dài",
+      "Ngắn hơn nhiều"
+     ],
+     [
+      "Kết quả",
+      "Quần xã đỉnh cực",
+      "Quần xã đỉnh cực hoặc quần xã suy thoái"
+     ],
+     [
+      "Ví dụ",
+      "Sau núi lửa phun, sau băng tan",
+      "Sau cháy rừng U Minh Thượng năm 2002"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Vì sao diễn thế thứ sinh diễn ra nhanh hơn diễn thế nguyên sinh?",
+     "Vì đã có sẵn lớp đất có dinh dưỡng và còn sinh vật, hạt giống; không phải chờ hình thành đất từ đá."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Nguyên nhân và ứng dụng",
+   "trang": "162–163",
+   "y": [
+    "Bên trong: loài ưu thế phát triển mạnh làm biến đổi điều kiện sống, tạo chỗ cho loài mới đến cạnh tranh và thay thế (địa y tạo mùn → rêu thay thế địa y).",
+    "Ứng dụng: đánh giá tác động môi trường trước khi xây đập thuỷ điện, khu công nghiệp.",
+    "Rút ngắn thời gian phục hồi: trồng trang, bần làm cây tiên phong trên đất ngập mặn, sau đó trồng bổ sung đước, vẹt."
+   ]
+  },
+  {
+   "tieu_de": "Các hiện tượng ảnh hưởng đến hệ sinh thái",
+   "trang": "163–164",
+   "y": [
+    "**Phì dưỡng (phú dưỡng)**: nước thừa nitrogen, phosphorus → vi khuẩn lam, tảo bùng phát → thiếu oxygen, động vật thuỷ sinh chết hàng loạt.",
+    "**Ấm lên toàn cầu**: nhiệt độ trung bình Trái Đất tăng trong thời gian dài do chặt phá rừng, phát thải khí nhà kính.",
+    "**Sa mạc hoá**: quá trình thoái hoá đất ở vùng khô hạn, do biến đổi khí hậu và canh tác lạc hậu, chăn thả quá mức, khai thác rừng quá mức (SGK trang 164)."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Diễn thế thứ sinh **không** luôn dẫn đến quần xã đỉnh cực; nếu đất bị thoái hoá dần sẽ thành quần xã suy thoái.",
+  "Cháy rừng thường mở đầu diễn thế **thứ sinh**, vì đất và một phần sinh vật vẫn còn."
+ ],
+ "thuat_ngu": [
+  [
+   "Diễn thế sinh thái",
+   "Quá trình thay đổi dần thành phần loài của quần xã theo thời gian."
+  ],
+  [
+   "Quần xã tiên phong",
+   "Quần xã đầu tiên định cư ở giai đoạn mở đầu của diễn thế."
+  ],
+  [
+   "Quần xã đỉnh cực",
+   "Quần xã tương đối ổn định ở giai đoạn cuối của diễn thế."
+  ],
+  [
+   "Phì dưỡng",
+   "Hiện tượng nước thừa chất dinh dưỡng làm tảo, vi khuẩn lam phát triển quá mức."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Để phủ xanh đất trống, đồi trọc, người ta thường trồng cây họ Đậu trước. Vì sao đây là lựa chọn phù hợp cho giai đoạn đầu? (Câu 2, SGK trang 164)",
+  "goi_y": "Rễ cây họ Đậu có gì đặc biệt liên quan đến nitrogen?"
+ }
+}

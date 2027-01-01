@@ -1,0 +1,83 @@
+{
+ "so": 14,
+ "ten": "Khái quát về cảm ứng ở sinh vật",
+ "chuong": "Chương 2. Cảm ứng ở sinh vật",
+ "tiet": 1,
+ "goi_mo": "Chạm vào lá trinh nữ thì lá cụp lại; chạm tay vào cốc nước nóng thì em rụt tay. Hai phản ứng giống và khác nhau ở đâu?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm cảm ứng ở sinh vật.",
+  "Em trình bày được vai trò của cảm ứng.",
+  "Em nêu được bốn khâu của cơ chế cảm ứng."
+ ],
+ "doc_nhanh": [
+  "**Cảm ứng** là sự thu nhận và trả lời của cơ thể sinh vật đối với kích thích từ môi trường, giúp sinh vật tồn tại và phát triển.",
+  "Cơ chế: **thu nhận kích thích → dẫn truyền kích thích → phân tích và tổng hợp (xử lí) → trả lời kích thích**.",
+  "Thực vật trả lời **chậm**, thường bằng sinh trưởng; động vật có hệ thần kinh trả lời **nhanh, chính xác**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "So sánh cảm ứng ở thực vật và động vật",
+   "bang": {
+    "cot": [
+     "",
+     "Thực vật",
+     "Động vật có hệ thần kinh"
+    ],
+    "dong": [
+     [
+      "Bộ phận thu nhận",
+      "Thụ thể trên tế bào",
+      "Thụ thể, cơ quan cảm giác"
+     ],
+     [
+      "Dẫn truyền",
+      "Chất hoá học (hormone), tín hiệu điện chậm",
+      "Xung thần kinh"
+     ],
+     [
+      "Xử lí",
+      "Ở mức tế bào, mô",
+      "Trung ương thần kinh"
+     ],
+     [
+      "Trả lời",
+      "Vận động sinh trưởng hoặc thay đổi sức trương nước; thường chậm",
+      "Co cơ, tiết dịch; nhanh"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Vai trò",
+   "y": [
+    "Giúp sinh vật thích ứng với thay đổi của môi trường: tìm thức ăn, ánh sáng, nước; tránh nguy hiểm.",
+    "Đảm bảo sinh vật tồn tại, sinh trưởng và sinh sản."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Thực vật **có** cảm ứng dù không có hệ thần kinh; chỉ là phản ứng thường chậm và khó thấy.",
+  "Cảm ứng gồm **cả** thu nhận lẫn trả lời; chỉ nhận mà không trả lời thì chưa gọi là cảm ứng."
+ ],
+ "thuat_ngu": [
+  [
+   "Cảm ứng",
+   "Thu nhận và trả lời kích thích."
+  ],
+  [
+   "Kích thích",
+   "Yếu tố của môi trường tác động lên sinh vật."
+  ],
+  [
+   "Thụ thể",
+   "Cấu trúc thu nhận kích thích."
+  ]
+ ],
+ "tu_giai_thich": "Với phản xạ rụt tay khi chạm vật nóng, em chỉ ra bốn khâu của cơ chế cảm ứng tương ứng với bộ phận nào của cơ thể.",
+ "van_dung": {
+  "cau": "Hoa hướng dương non quay theo Mặt Trời. Đây có phải cảm ứng không? Kích thích và sự trả lời là gì?",
+  "goi_y": "Xác định tác nhân (ánh sáng), bộ phận phản ứng và lợi ích cho cây."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

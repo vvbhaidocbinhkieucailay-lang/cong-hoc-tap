@@ -1,0 +1,92 @@
+{
+ "so": 5,
+ "loai": "th",
+ "ten": "Thực hành: Quang hợp ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 1,
+ "goi_mo": "Lá cây màu xanh. Vậy trong lá có sắc tố vàng, cam không, và làm sao nhìn thấy chúng?",
+ "muc_tieu": [
+  "Em quan sát được lục lạp và tách chiết, nhận biết được các sắc tố trong lá.",
+  "Em thiết kế và làm được thí nghiệm chứng minh quang hợp tạo tinh bột và thải oxygen."
+ ],
+ "doc_nhanh": [
+  "Sắc tố quang hợp **không tan trong nước**, tan trong dung môi hữu cơ (cồn, acetone).",
+  "**Sắc kí giấy** tách các sắc tố thành các vạch màu khác nhau.",
+  "Phần lá **được chiếu sáng** có tinh bột → bắt màu xanh tím với iodine; phần bị che thì không."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các thí nghiệm trong bài",
+   "bang": {
+    "cot": [
+     "Thí nghiệm",
+     "Cách làm tóm tắt",
+     "Điều cần thấy"
+    ],
+    "dong": [
+     [
+      "Quan sát lục lạp",
+      "Tiêu bản lá rong, lá thài lài tía",
+      "Hạt màu lục trong tế bào"
+     ],
+     [
+      "Tách chiết và sắc kí sắc tố",
+      "Nghiền lá với dung môi, chấm dịch chiết lên giấy sắc kí",
+      "Các vạch màu của chlorophyll a, b, carotene, xanthophyll"
+     ],
+     [
+      "Sự tạo thành tinh bột",
+      "Để cây trong tối, che một phần lá, chiếu sáng, tẩy diệp lục bằng cồn đun cách thuỷ, thử iodine",
+      "Phần lá được chiếu sáng có màu xanh tím"
+     ],
+     [
+      "Sự thải O₂",
+      "Cành rong trong nước dưới phễu và ống nghiệm úp ngược, chiếu sáng",
+      "Bọt khí nổi lên, khí tụ ở đáy ống nghiệm"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Quan sát lục lạp, tách sắc tố; chứng minh quang hợp tạo tinh bột và thải O₂.",
+  "bien": [
+   "Yếu tố thay đổi: có hay không có ánh sáng (che lá); cường độ ánh sáng với cành rong.",
+   "Yếu tố theo dõi: màu lá sau khi thử iodine; số bọt khí trong một phút.",
+   "Giữ nguyên: loại cây, nhiệt độ nước, thời gian chiếu sáng."
+  ],
+  "doc_bang": "Ghi màu từng vùng lá sau khi thử iodine kèm sơ đồ vị trí băng giấy đen. Với cành rong, đếm bọt khí trong cùng một khoảng thời gian ở mỗi điều kiện.",
+  "du_doan": "Nếu đưa đèn lại gần cành rong hơn, số bọt khí mỗi phút thay đổi thế nào? Có tăng mãi không?",
+  "sai_so": [
+   "Chưa để cây trong tối đủ lâu nên lá còn tinh bột cũ.",
+   "Băng giấy che không kín.",
+   "Tẩy diệp lục chưa sạch.",
+   "Nhiệt độ nước thay đổi khi đèn ở gần."
+  ],
+  "gv": "Đun cồn **chỉ đun cách thuỷ**, do giáo viên trực tiếp hướng dẫn vì dễ cháy. Dung môi sắc kí độc, dễ bay hơi. Trang này không cung cấp số liệu quan sát."
+ },
+ "de_nham": [
+  "Phải để cây trong tối trước để **dùng hết tinh bột cũ**, nếu không sẽ không biết tinh bột là do lần chiếu sáng này tạo ra.",
+  "Đun lá trong cồn là để **tẩy diệp lục** cho dễ thấy màu iodine, không phải để 'làm chín' lá."
+ ],
+ "thuat_ngu": [
+  [
+   "Sắc kí",
+   "Phương pháp tách các chất trong hỗn hợp dựa vào tốc độ di chuyển khác nhau trên giấy."
+  ],
+  [
+   "Chlorophyll",
+   "Diệp lục, sắc tố màu lục."
+  ],
+  [
+   "Carotenoid",
+   "Nhóm sắc tố vàng, cam, gồm carotene và xanthophyll."
+  ]
+ ],
+ "tu_giai_thich": "Giải thích vì sao mùa thu ở xứ lạnh lá cây chuyển vàng, dựa vào kết quả sắc kí.",
+ "van_dung": {
+  "cau": "Một bạn thử iodine thấy cả phần lá bị che cũng có màu xanh tím. Em nêu hai nguyên nhân có thể.",
+  "goi_y": "Xem lại bước để cây trong tối và độ kín của băng giấy."
+ },
+ "hoc_ki": 1
+}

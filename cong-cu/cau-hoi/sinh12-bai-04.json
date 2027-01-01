@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 4,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B04-NLC-01",
+  "S12_B04-NLC-02",
+  "S12_B04-NLC-03",
+  "S12_B04-NLC-04",
+  "S12_B04-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B04-NLC-01",
+   "loai": "nlc",
+   "q": "Đột biến điểm là đột biến",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 23.",
+   "a": [
+    "làm thay đổi một cặp nucleotide trong gene",
+    "làm mất một đoạn NST",
+    "làm thay đổi số lượng NST",
+    "chỉ xảy ra ở vùng điều hoà của gene"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B04-NLC-02",
+   "loai": "nlc",
+   "q": "Thể đột biến là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 23.",
+   "a": [
+    "mọi cá thể mang gene đột biến",
+    "cá thể mang gene đột biến đã biểu hiện kiểu hình khác thường",
+    "cá thể có bộ NST bình thường",
+    "cá thể mang allele trội"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B04-NLC-03",
+   "loai": "nlc",
+   "q": "Chất 5-bromouracil gây ra dạng đột biến nào?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 24, Hình 4.1.",
+   "a": [
+    "Mất một cặp nucleotide",
+    "Thêm một cặp nucleotide",
+    "Thay thế cặp A – T bằng cặp G – C",
+    "Đảo đoạn NST"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B04-NLC-04",
+   "loai": "nlc",
+   "q": "Tia UV thường gây đột biến gene do",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 24.",
+   "a": [
+    "làm hai T trên cùng một mạch liên kết với nhau",
+    "làm đứt tâm động của NST",
+    "thay toàn bộ A bằng G",
+    "ức chế enzyme phiên mã"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B04-NLC-05",
+   "loai": "nlc",
+   "q": "Bố và mẹ đều điếc bẩm sinh do đột biến gene lặn nhưng tất cả các con đều nghe bình thường. Kết luận phù hợp là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 25: AAbb × aaBB cho con AaBb bình thường.",
+   "a": [
+    "đột biến ở bố và mẹ thuộc cùng một gene",
+    "đột biến ở bố và mẹ thuộc hai gene khác nhau",
+    "bệnh không di truyền",
+    "các con mang đột biến trội"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B04-NLC-06",
+   "loai": "nlc",
+   "q": "Vì sao đột biến gene được coi là nguồn nguyên liệu của tiến hoá?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 25.",
+   "a": [
+    "Vì đột biến luôn có lợi",
+    "Vì đột biến tạo ra các allele mới",
+    "Vì đột biến làm giảm số gene",
+    "Vì đột biến chỉ xảy ra ở tế bào sinh dưỡng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B04-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về đột biến gene, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 4, trang 23–26; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Đột biến gene có thể phát sinh tự phát do sai sót khi tái bản DNA.",
+    "Mọi đột biến gene đều biểu hiện ngay ra kiểu hình.",
+    "Đột biến gene có thể là trung tính.",
+    "Chỉ tác nhân hoá học mới gây được đột biến gene."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ],
+   "gty": [
+    "SGK trang 24.",
+    "Đột biến lặn ở thể dị hợp không biểu hiện.",
+    "SGK trang 23.",
+    "Còn tác nhân vật lí và sinh học."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "so": 4,
+ "ten": "Quang hợp ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 3,
+ "goi_mo": "Ruộng mía mọc tốt giữa nắng gắt, còn cây xương rồng sống được ở nơi khô cằn. Chúng 'quang hợp khác' cây lúa ở điểm nào?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm, viết được phương trình và nêu vai trò của quang hợp.",
+  "Em trình bày được vai trò của sắc tố và sản phẩm của pha sáng (ATP, NADPH).",
+  "Em so sánh được ba con đường đồng hoá carbon C₃, C₄, CAM.",
+  "Em phân tích được ảnh hưởng của ánh sáng, CO₂, nhiệt độ và liên hệ với năng suất cây trồng."
+ ],
+ "doc_nhanh": [
+  "Phương trình: **6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O** (cần ánh sáng, diệp lục).",
+  "**Pha sáng** ở thylakoid: quang phân li nước, tạo **ATP, NADPH, O₂**.",
+  "**Pha tối** ở chất nền lục lạp: dùng ATP, NADPH để khử CO₂ thành đường (chu trình Calvin).",
+  "Quang hợp quyết định khoảng **90–95 %** năng suất cây trồng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Hệ sắc tố quang hợp",
+   "y": [
+    "**Diệp lục** (a và b) hấp thụ mạnh ánh sáng đỏ và xanh tím; **carotenoid** (carotene, xanthophyll) hấp thụ ánh sáng xanh tím.",
+    "Năng lượng truyền theo chiều: carotenoid → diệp lục b → diệp lục a → diệp lục a ở trung tâm phản ứng.",
+    "Chỉ diệp lục a ở trung tâm phản ứng trực tiếp chuyển hoá năng lượng ánh sáng thành hoá năng."
+   ]
+  },
+  {
+   "tieu_de": "Ba con đường đồng hoá CO₂",
+   "bang": {
+    "cot": [
+     "",
+     "C₃",
+     "C₄",
+     "CAM"
+    ],
+    "dong": [
+     [
+      "Đại diện",
+      "Lúa, đậu, khoai…",
+      "Ngô, mía, cao lương, rau dền…",
+      "Xương rồng, thanh long, dứa, thuốc bỏng…"
+     ],
+     [
+      "Chất nhận CO₂ đầu tiên",
+      "RuBP",
+      "PEP",
+      "PEP"
+     ],
+     [
+      "Sản phẩm ổn định đầu tiên",
+      "3-PGA (3 carbon)",
+      "Hợp chất 4 carbon (OAA)",
+      "Hợp chất 4 carbon (OAA)"
+     ],
+     [
+      "Nơi, lúc cố định CO₂",
+      "Tế bào mô giậu, ban ngày",
+      "Hai loại tế bào: mô giậu và bao bó mạch, ban ngày",
+      "Một loại tế bào; lần đầu ban đêm, chu trình Calvin ban ngày"
+     ],
+     [
+      "Thích nghi",
+      "Khí hậu ôn hoà",
+      "Nắng nóng, ánh sáng mạnh",
+      "Khô hạn: khí khổng mở ban đêm để tiết kiệm nước"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Yếu tố ảnh hưởng và năng suất",
+   "y": [
+    "**Ánh sáng**: cường độ và thành phần quang phổ; điểm bù ánh sáng là mức mà quang hợp bằng hô hấp.",
+    "**CO₂**: tăng nồng độ thì quang hợp tăng đến điểm bão hoà.",
+    "**Nhiệt độ**: ảnh hưởng chủ yếu đến các phản ứng enzyme của pha tối.",
+    "Biện pháp tăng năng suất: tăng diện tích lá, tăng cường độ quang hợp (nước, phân, giống), tăng hệ số kinh tế; trồng cây dưới đèn LED trong nhà kính."
+   ]
+  }
+ ],
+ "so_do": "quang_hop_ho_hap",
+ "de_nham": [
+  "Pha tối **không** diễn ra 'trong bóng tối'; nó không trực tiếp cần ánh sáng nhưng cần ATP và NADPH từ pha sáng nên chủ yếu diễn ra ban ngày.",
+  "O₂ thoát ra từ quang hợp có nguồn gốc từ **H₂O**, không phải từ CO₂."
+ ],
+ "thuat_ngu": [
+  [
+   "Quang phân li nước",
+   "Nước bị tách dưới tác dụng của ánh sáng, tạo H⁺, electron và O₂."
+  ],
+  [
+   "Chu trình Calvin",
+   "Chuỗi phản ứng khử CO₂ thành đường ở chất nền lục lạp."
+  ],
+  [
+   "Điểm bù ánh sáng",
+   "Cường độ ánh sáng mà tại đó cường độ quang hợp bằng cường độ hô hấp."
+  ],
+  [
+   "Thực vật CAM",
+   "Thực vật cố định CO₂ ban đêm, thích nghi khô hạn."
+  ]
+ ],
+ "tu_giai_thich": "Dùng bảng C₃ – C₄ – CAM để giải thích cho bạn: vì sao cây thanh long mở khí khổng vào ban đêm mà vẫn quang hợp được ban ngày?",
+ "van_dung": {
+  "cau": "Trồng rau trong nhà kính, người ta dùng đèn LED đỏ và xanh tím thay cho đèn trắng thông thường. Giải thích cơ sở của cách làm này.",
+  "goi_y": "Diệp lục hấp thụ mạnh nhất vùng ánh sáng nào?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

@@ -1,0 +1,124 @@
+{
+ "so": 21,
+ "ten": "Học thuyết tiến hoá tổng hợp hiện đại",
+ "chuong": "Phần năm · Chương 5. Bằng chứng và các học thuyết tiến hoá",
+ "trang": [
+  106,
+  112
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Tần số allele và tần số kiểu gene của quần thể có được giữ ổn định qua các thế hệ không? Yếu tố nào làm chúng thay đổi?",
+ "muc_tieu": [
+  "Em nêu được khái niệm tiến hoá nhỏ và quần thể là đơn vị tiến hoá nhỏ.",
+  "Em trình bày được các nhân tố tiến hoá.",
+  "Em phát biểu được khái niệm thích nghi, cơ chế hình thành đặc điểm thích nghi và giải thích được tính hợp lí tương đối.",
+  "Em phát biểu được khái niệm loài sinh học và giải thích được cơ chế hình thành loài."
+ ],
+ "doc_nhanh": [
+  "**Tiến hoá nhỏ**: thay đổi tần số allele và tần số kiểu gene của quần thể qua các thế hệ; **quần thể** là đơn vị tiến hoá nhỏ.",
+  "Năm **nhân tố tiến hoá**: đột biến, phiêu bạt di truyền, dòng gene, chọn lọc tự nhiên, giao phối không ngẫu nhiên.",
+  "Chỉ **chọn lọc tự nhiên** làm thay đổi tần số allele theo một hướng xác định, tạo quần thể thích nghi.",
+  "**Loài mới** hình thành khi dòng gene bị ngăn cản, vốn gene phân hoá đến mức xuất hiện **cách li sinh sản**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các nhân tố tiến hoá",
+   "trang": "106–108",
+   "y": [],
+   "hinh": "Hình 21.1",
+   "bang": {
+    "cot": [
+     "Nhân tố",
+     "Tác động lên tần số allele",
+     "Đa dạng di truyền"
+    ],
+    "dong": [
+     [
+      "Đột biến",
+      "Thay đổi rất chậm; tạo allele mới",
+      "Tăng (nguồn nguyên liệu)"
+     ],
+     [
+      "Phiêu bạt di truyền",
+      "Thay đổi ngẫu nhiên; mạnh khi quần thể nhỏ",
+      "Giảm"
+     ],
+     [
+      "Dòng gene",
+      "Thay đổi không theo hướng xác định",
+      "Có thể tăng khi đưa allele mới vào"
+     ],
+     [
+      "Chọn lọc tự nhiên",
+      "Thay đổi theo một hướng xác định",
+      "Thường giảm"
+     ],
+     [
+      "Giao phối không ngẫu nhiên",
+      "**Không đổi**; chỉ đổi tần số kiểu gene (tăng đồng hợp)",
+      "Giảm"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Chọn lọc tự nhiên làm thay đổi tần số allele trội hay allele lặn nhanh hơn?",
+     "Allele trội, vì nó biểu hiện ra kiểu hình ngay cả ở thể dị hợp nên chịu tác động trực tiếp của chọn lọc; allele lặn ẩn trong thể dị hợp."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Hình thành đặc điểm thích nghi",
+   "trang": "108–109",
+   "y": [
+    "Đột biến cung cấp nguyên liệu; chọn lọc tự nhiên giữ lại cá thể mang đột biến làm tăng khả năng sống sót, sinh sản.",
+    "Ví dụ: đột biến kháng penicillin xuất hiện ngẫu nhiên **trước** khi có thuốc; thuốc chỉ chọn lọc vi khuẩn kháng.",
+    "Thích nghi chỉ **hợp lí tương đối**: chọn lọc chỉ chọn trong số biến dị có sẵn; đặc điểm mang tính dung hoà (công đực sặc sỡ dễ bị săn); có lợi ở môi trường này có thể có hại ở môi trường khác."
+   ]
+  },
+  {
+   "tieu_de": "Loài và cơ chế hình thành loài",
+   "trang": "109–111",
+   "y": [
+    "**Loài sinh học** (Ernst Mayr): nhóm quần thể có khả năng giao phối với nhau trong tự nhiên, sinh con hữu thụ và cách li sinh sản với nhóm khác.",
+    "**Khác khu vực địa lí**: trở ngại địa lí ngăn dòng gene → các nhân tố tiến hoá làm vốn gene phân hoá → cách li sinh sản. Đây là con đường phổ biến.",
+    "**Cùng khu vực địa lí**: thường nhờ đa bội hoá hoặc lai xa kèm đa bội hoá; hay gặp ở thực vật. Ví dụ lúa mì *Triticum aestivum*."
+   ],
+   "hinh": "Hình 21.2, 21.3"
+  }
+ ],
+ "de_nham": [
+  "Kháng sinh **không gây ra** đột biến kháng thuốc; nó là tác nhân chọn lọc.",
+  "Cách li địa lí là điều kiện cần nhưng **chưa đủ**; loài mới chỉ hình thành khi có cách li sinh sản.",
+  "Cá thể không tiến hoá; chỉ quần thể mới có tần số allele thay đổi qua các thế hệ."
+ ],
+ "thuat_ngu": [
+  [
+   "Tiến hoá nhỏ",
+   "Quá trình thay đổi tần số allele và tần số kiểu gene của quần thể qua các thế hệ."
+  ],
+  [
+   "Phiêu bạt di truyền",
+   "Sự thay đổi tần số allele do các yếu tố ngẫu nhiên."
+  ],
+  [
+   "Dòng gene",
+   "Sự di chuyển allele vào hoặc ra khỏi quần thể qua cá thể hoặc giao tử."
+  ],
+  [
+   "Giá trị thích nghi",
+   "Số con sống sót đến tuổi sinh sản mà một cá thể để lại."
+  ],
+  [
+   "Cách li sinh sản",
+   "Đặc điểm sinh học ngăn các cá thể giao phối hoặc sinh con hữu thụ."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Em hãy nêu điểm khác biệt về sự biến động tần số allele do chọn lọc tự nhiên và do phiêu bạt di truyền gây ra. (Câu 1, SGK trang 112)",
+  "goi_y": "So sánh về hướng thay đổi, loại allele bị ảnh hưởng và vai trò của kích thước quần thể."
+ }
+}

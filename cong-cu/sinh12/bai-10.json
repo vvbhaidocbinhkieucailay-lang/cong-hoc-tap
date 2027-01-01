@@ -1,0 +1,129 @@
+{
+ "so": 10,
+ "ten": "Di truyền giới tính và di truyền liên kết với giới tính",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  50,
+  53
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao tỉ lệ đực : cái ở nhiều loài động vật thường xấp xỉ 1 : 1?",
+ "muc_tieu": [
+  "Em nêu được khái niệm NST giới tính và di truyền giới tính.",
+  "Em phân tích được cơ chế di truyền xác định giới tính và giải thích được tỉ lệ giới tính 1 : 1.",
+  "Em trình bày được thí nghiệm của Morgan và khái niệm di truyền liên kết với giới tính.",
+  "Em vận dụng hiểu biết về di truyền giới tính và liên kết giới tính để giải thích vấn đề thực tiễn.",
+  "Em trình bày được quan điểm của bản thân về việc điều khiển giới tính ở người."
+ ],
+ "doc_nhanh": [
+  "**NST giới tính** mang gene quy định giới tính và cả gene quy định tính trạng thường.",
+  "Ở người: XX là nữ, XY là nam; gene **SRY** trên NST Y quyết định giới tính nam.",
+  "**Di truyền liên kết với giới tính**: tính trạng do gene trên NST giới tính quy định; kết quả lai thuận khác lai nghịch, kiểu hình phân bố khác nhau ở hai giới.",
+  "Gene lặn trên X biểu hiện chủ yếu ở giới XY vì chỉ cần một allele."
+ ],
+ "phan": [
+  {
+   "tieu_de": "NST giới tính và các kiểu xác định giới tính",
+   "trang": "50–51",
+   "y": [
+    "Cặp XY ở người chỉ tương đồng ở hai vùng đầu mút (PAR1, PAR2); phần còn lại không tương đồng."
+   ],
+   "hinh": "Hình 10.1, Bảng 10.1",
+   "bang": {
+    "cot": [
+     "Kiểu",
+     "Giới cái",
+     "Giới đực",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "XX – XY",
+      "XX",
+      "XY",
+      "Người, động vật có vú, ruồi giấm"
+     ],
+     [
+      "ZZ – ZW",
+      "ZW",
+      "ZZ",
+      "Chim, một số loài cá và côn trùng"
+     ],
+     [
+      "XX – XO",
+      "XX",
+      "XO",
+      "Châu chấu, dế"
+     ],
+     [
+      "Mức bội thể",
+      "Lưỡng bội (trứng thụ tinh)",
+      "Đơn bội (trứng không thụ tinh)",
+      "Một số loài ong, kiến"
+     ],
+     [
+      "Nhiệt độ ấp trứng",
+      "—",
+      "—",
+      "Rùa, cá sấu"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Vì sao theo lí thuyết xác suất sinh con trai và con gái đều là 50 %?",
+     "Mẹ XX chỉ cho một loại trứng mang X; bố XY cho hai loại tinh trùng X và Y với tỉ lệ ngang nhau; thụ tinh ngẫu nhiên cho 1 XX : 1 XY."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Thí nghiệm của Morgan: gene trên NST X",
+   "trang": "51–52",
+   "y": [
+    "Năm 1910, Morgan phát hiện một ruồi đực mắt trắng.",
+    "Lai thuận (cái mắt đỏ × đực mắt trắng): F₁ toàn mắt đỏ. Lai nghịch (cái mắt trắng × đực mắt đỏ): F₁ cái mắt đỏ, đực mắt trắng.",
+    "Giả thuyết: gene màu mắt nằm trên **NST X**, ở vùng không tương đồng với Y.",
+    "Ở người: máu khó đông, mù màu do allele lặn trên X; còi xương do giảm phosphate máu do allele trội trên X."
+   ],
+   "hinh": "Hình 10.2"
+  },
+  {
+   "tieu_de": "Gene trên NST Y và ứng dụng",
+   "trang": "52–53",
+   "y": [
+    "Liên kết với Y hiếm gặp; tính trạng chỉ truyền **từ bố cho con trai** (ví dụ túm lông trên vành tai).",
+    "Ứng dụng: dùng tính trạng do gene trên NST giới tính làm dấu chuẩn để phân biệt sớm đực, cái (ví dụ màu trứng tằm để chọn tằm đực cho nhiều tơ).",
+    "Phòng trừ côn trùng bằng thả con đực bất dục."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Ở chim, giới **cái** mới là giới dị giao tử (ZW), ngược với người.",
+  "Con trai nhận NST X từ **mẹ**, nên bệnh do gene lặn trên X ở con trai là do mẹ truyền, không phải bố."
+ ],
+ "thuat_ngu": [
+  [
+   "NST giới tính",
+   "NST chứa gene quy định giới tính của sinh vật."
+  ],
+  [
+   "Di truyền liên kết với giới tính",
+   "Sự di truyền tính trạng do gene nằm trên NST giới tính quy định."
+  ],
+  [
+   "Lai thuận nghịch",
+   "Hai phép lai đổi vai trò bố, mẹ cho nhau."
+  ],
+  [
+   "Gene SRY",
+   "Gene trên NST Y có vai trò quyết định giới tính nam ở người."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Vì sao bệnh do allele lặn nằm trên NST X ở người biểu hiện chủ yếu ở nam giới? (Câu 2, SGK trang 53)",
+  "goi_y": "Nam có mấy NST X? Nữ cần mấy allele lặn để biểu hiện bệnh?"
+ }
+}

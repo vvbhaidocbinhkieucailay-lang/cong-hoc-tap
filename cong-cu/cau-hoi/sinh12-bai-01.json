@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 1,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B01-NLC-01",
+  "S12_B01-NLC-02",
+  "S12_B01-NLC-03",
+  "S12_B01-NLC-04",
+  "S12_B01-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B01-NLC-01",
+   "loai": "nlc",
+   "q": "Chức năng của DNA là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 5: DNA có chức năng mang, bảo quản và truyền đạt thông tin di truyền.",
+   "a": [
+    "xúc tác các phản ứng trong tế bào",
+    "mang, bảo quản và truyền đạt thông tin di truyền",
+    "vận chuyển amino acid tới ribosome",
+    "cấu tạo nên màng sinh chất"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B01-NLC-02",
+   "loai": "nlc",
+   "q": "Trong tái bản DNA, mạch mới luôn được kéo dài theo chiều",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "DNA polymerase chỉ gắn nucleotide vào đầu 3' nên mạch mới kéo dài theo chiều 5' → 3' (SGK trang 7).",
+   "a": [
+    "3' → 5'",
+    "5' → 3'",
+    "cả hai chiều tuỳ mạch khuôn",
+    "từ giữa ra hai đầu của đoạn mồi"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B01-NLC-03",
+   "loai": "nlc",
+   "q": "Nguyên tắc bán bảo toàn trong tái bản DNA được hiểu là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 7: mỗi phân tử có một mạch cũ và một mạch mới.",
+   "a": [
+    "chỉ một nửa số gene được sao chép",
+    "một DNA con gồm hai mạch cũ, DNA con kia gồm hai mạch mới",
+    "mỗi DNA con có một mạch của DNA mẹ và một mạch mới tổng hợp",
+    "một nửa số nucleotide của mạch khuôn được thay mới"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B01-NLC-04",
+   "loai": "nlc",
+   "q": "Một mạch khuôn có trình tự 3'-TACGGA-5'. Đoạn mạch mới được tổng hợp tương ứng là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Mạch mới bổ sung (A–T, G–C) và ngược chiều với mạch khuôn.",
+   "a": [
+    "5'-ATGCCT-3'",
+    "5'-AUGCCU-3'",
+    "3'-ATGCCT-5'",
+    "5'-TACGGA-3'"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B01-NLC-05",
+   "loai": "nlc",
+   "q": "Vai trò của đoạn mồi trong tái bản DNA là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 6: đoạn mồi RNA cung cấp đầu 3'-OH cho DNA polymerase.",
+   "a": [
+    "tách hai mạch của DNA mẹ",
+    "nối các đoạn Okazaki",
+    "cung cấp đầu 3'-OH để DNA polymerase tổng hợp mạch mới",
+    "đánh dấu điểm kết thúc tái bản"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B01-NLC-06",
+   "loai": "nlc",
+   "q": "So với sinh vật nhân sơ, tái bản DNA ở sinh vật nhân thực khác ở điểm nào?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 7: DNA nhân thực có nhiều điểm khởi đầu sao chép.",
+   "a": [
+    "Không theo nguyên tắc bổ sung",
+    "Có nhiều điểm khởi đầu sao chép trên một phân tử DNA",
+    "Không cần đoạn mồi",
+    "Cả hai mạch mới đều tổng hợp liên tục"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B01-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về quá trình tái bản DNA, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 1, trang 5–8; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Ở mỗi chạc sao chép, cả hai mạch mới đều được tổng hợp liên tục.",
+    "Enzyme nối gắn các đoạn Okazaki lại với nhau.",
+    "Hai phân tử DNA con giống nhau và giống DNA mẹ.",
+    "Đoạn mồi là một đoạn DNA ngắn."
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    false
+   ],
+   "gty": [
+    "Một mạch liên tục, một mạch gián đoạn.",
+    "SGK trang 7.",
+    "Nhờ NTBS và nguyên tắc bán bảo toàn.",
+    "Đoạn mồi là RNA."
+   ]
+  }
+ ]
+}

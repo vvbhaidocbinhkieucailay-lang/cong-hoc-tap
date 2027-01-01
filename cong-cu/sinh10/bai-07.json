@@ -1,0 +1,93 @@
+{
+ "so": 7,
+ "ten": "Tế bào nhân sơ",
+ "chuong": "Chương 2. Cấu trúc tế bào",
+ "tiet": 2,
+ "tuan": "8",
+ "goi_mo": "Sữa để ngoài tủ lạnh một buổi là chua. Vi khuẩn bé xíu làm sao 'làm việc' nhanh đến thế?",
+ "muc_tieu": [
+  "Em mô tả được kích thước của tế bào nhân sơ và lợi thế của kích thước nhỏ.",
+  "Em gọi tên được các thành phần của tế bào nhân sơ và nói được chức năng của từng phần."
+ ],
+ "doc_nhanh": [
+  "Tế bào nhân sơ rất nhỏ (khoảng 1–5 µm), **chưa có màng nhân**, không có bào quan có màng.",
+  "Nhỏ → tỉ lệ **S/V lớn** → trao đổi chất nhanh, sinh trưởng và sinh sản nhanh.",
+  "Ba phần chính: **màng sinh chất, tế bào chất, vùng nhân**; ngoài ra có thể có thành tế bào, vỏ nhầy, lông, roi."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thành phần và chức năng",
+   "bang": {
+    "cot": [
+     "Thành phần",
+     "Cấu tạo",
+     "Chức năng"
+    ],
+    "dong": [
+     [
+      "Thành tế bào",
+      "Peptidoglycan",
+      "Giữ hình dạng, bảo vệ tế bào"
+     ],
+     [
+      "Màng sinh chất",
+      "Lớp kép phospholipid và protein",
+      "Trao đổi chất có chọn lọc; nơi diễn ra một số quá trình chuyển hoá"
+     ],
+     [
+      "Tế bào chất",
+      "Bào tương, ribosome 70S, hạt dự trữ, plasmid",
+      "Nơi diễn ra các phản ứng sinh hoá; ribosome tổng hợp protein"
+     ],
+     [
+      "Vùng nhân",
+      "Thường là một phân tử DNA vòng, mạch kép, không có màng bao",
+      "Mang thông tin di truyền, điều khiển hoạt động sống"
+     ],
+     [
+      "Vỏ nhầy, lông, roi",
+      "Có ở một số vi khuẩn",
+      "Bảo vệ, bám dính; roi giúp di chuyển"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Gram dương và Gram âm",
+   "y": [
+    "Dựa vào cấu tạo thành tế bào, vi khuẩn chia hai nhóm: Gram dương (lớp peptidoglycan dày, bắt màu tím khi nhuộm Gram) và Gram âm (lớp peptidoglycan mỏng, có thêm màng ngoài, bắt màu đỏ).",
+    "Biết nhóm vi khuẩn giúp chọn kháng sinh phù hợp."
+   ]
+  }
+ ],
+ "so_do": "nhan_so_thuc",
+ "de_nham": [
+  "'Nhân sơ' **không** có nghĩa là không có vật chất di truyền; DNA vẫn có, chỉ là không được màng nhân bao bọc.",
+  "**Plasmid** là DNA vòng nhỏ nằm ngoài vùng nhân, không phải là vùng nhân; tế bào vẫn sống nếu mất plasmid."
+ ],
+ "thuat_ngu": [
+  [
+   "Vùng nhân",
+   "Vùng chứa DNA của tế bào nhân sơ, không có màng bao."
+  ],
+  [
+   "Plasmid",
+   "Phân tử DNA vòng nhỏ, nhân đôi độc lập."
+  ],
+  [
+   "Peptidoglycan",
+   "Chất cấu tạo nên thành tế bào vi khuẩn."
+  ],
+  [
+   "Tỉ lệ S/V",
+   "Tỉ lệ diện tích bề mặt trên thể tích tế bào."
+  ]
+ ],
+ "tu_giai_thich": "Cắt một củ khoai thành 1 khối to và 8 khối nhỏ cùng tổng thể tích. Em giải thích vì sao 8 khối nhỏ ngấm muối nhanh hơn, rồi liên hệ với vi khuẩn.",
+ "van_dung": {
+  "cau": "Vì sao thức ăn để ở nhiệt độ phòng vài giờ có thể đã chứa lượng vi khuẩn rất lớn?",
+  "goi_y": "Kích thước nhỏ → S/V lớn → trao đổi chất nhanh → thời gian một lần phân chia ngắn."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

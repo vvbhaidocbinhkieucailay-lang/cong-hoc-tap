@@ -1,0 +1,132 @@
+{
+ "so": 10,
+ "ten": "Trao đổi chất qua màng tế bào",
+ "chuong": "Chương 3. Trao đổi chất qua màng và truyền tin tế bào",
+ "tiet": 2,
+ "tuan": "12–13",
+ "goi_mo": "Rau sống ngâm nước muối đậm một lúc là héo rũ, ngâm lại nước sạch thì tươi hơn. Nước đã đi đâu?",
+ "muc_tieu": [
+  "Em nêu được trao đổi chất ở tế bào là gì.",
+  "Em phân biệt được vận chuyển thụ động và chủ động, nêu ví dụ và ý nghĩa.",
+  "Em mô tả được nhập bào, xuất bào qua sự biến dạng màng.",
+  "Em giải thích được hiện tượng muối dưa, muối cà, rau héo khi ngâm nước muối."
+ ],
+ "doc_nhanh": [
+  "**Thụ động**: chất đi từ nơi nồng độ cao đến thấp, **không tốn năng lượng**.",
+  "**Chủ động**: chất đi ngược chiều nồng độ, **cần protein bơm và ATP**.",
+  "**Thẩm thấu**: nước đi qua màng từ nơi ít chất tan (nhiều nước tự do) đến nơi nhiều chất tan.",
+  "Chất kích thước lớn vào, ra bằng **nhập bào, xuất bào** nhờ màng biến dạng, có tốn năng lượng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "So sánh các hình thức",
+   "bang": {
+    "cot": [
+     "Hình thức",
+     "Chiều",
+     "Năng lượng",
+     "Qua đâu",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Khuếch tán đơn giản",
+      "Cao → thấp",
+      "Không",
+      "Trực tiếp qua lớp kép phospholipid",
+      "O₂, CO₂"
+     ],
+     [
+      "Khuếch tán tăng cường",
+      "Cao → thấp",
+      "Không",
+      "Kênh protein hoặc protein mang",
+      "Glucose, ion; nước qua aquaporin"
+     ],
+     [
+      "Vận chuyển chủ động",
+      "Thấp → cao",
+      "Có (ATP)",
+      "Bơm protein",
+      "Bơm Na⁺–K⁺; rễ hút khoáng từ đất"
+     ],
+     [
+      "Nhập bào, xuất bào",
+      "Không phụ thuộc chiều nồng độ",
+      "Có",
+      "Màng biến dạng tạo túi",
+      "Bạch cầu thực bào vi khuẩn; tiết hormone"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Tế bào trong ba loại môi trường",
+   "bang": {
+    "cot": [
+     "Môi trường",
+     "Nồng độ chất tan so với trong tế bào",
+     "Nước đi",
+     "Tế bào thực vật",
+     "Tế bào động vật"
+    ],
+    "dong": [
+     [
+      "Ưu trương",
+      "Cao hơn",
+      "Ra ngoài",
+      "Co nguyên sinh",
+      "Teo lại"
+     ],
+     [
+      "Đẳng trương",
+      "Bằng nhau",
+      "Ra = vào",
+      "Bình thường",
+      "Bình thường"
+     ],
+     [
+      "Nhược trương",
+      "Thấp hơn",
+      "Vào trong",
+      "Trương nước, không vỡ nhờ thành tế bào",
+      "Trương, có thể vỡ"
+     ]
+    ]
+   }
+  }
+ ],
+ "de_nham": [
+  "Nước muối là môi trường **ưu trương** so với tế bào rau nên nước **đi ra** khỏi tế bào; không phải muối 'hút' rau theo nghĩa đi vào làm héo.",
+  "Khuếch tán tăng cường **cần protein** nhưng **không cần ATP**; đừng nhầm với vận chuyển chủ động."
+ ],
+ "thuat_ngu": [
+  [
+   "Thẩm thấu",
+   "Sự khuếch tán của nước qua màng bán thấm."
+  ],
+  [
+   "Ưu trương",
+   "Môi trường có nồng độ chất tan cao hơn trong tế bào."
+  ],
+  [
+   "Nhược trương",
+   "Môi trường có nồng độ chất tan thấp hơn trong tế bào."
+  ],
+  [
+   "Co nguyên sinh",
+   "Tế bào thực vật mất nước, khối nguyên sinh chất tách khỏi thành tế bào."
+  ],
+  [
+   "Thực bào",
+   "Nhập bào các vật thể rắn, kích thước lớn."
+  ]
+ ],
+ "tu_giai_thich": "Dùng các từ 'ưu trương', 'thẩm thấu', 'co nguyên sinh' để giải thích cho bạn vì sao rau ngâm nước muối đậm bị héo.",
+ "van_dung": {
+  "cau": "Khi muối dưa cải, lúc đầu nước trong hũ dâng lên và dưa quắt lại. Giải thích. Vì sao muối đủ mặn thì dưa ít bị hỏng?",
+  "goi_y": "Xét chiều đi của nước giữa tế bào cải và nước muối; điều tương tự xảy ra với tế bào vi khuẩn gây thối."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

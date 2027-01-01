@@ -1,0 +1,93 @@
+{
+ "so": 29,
+ "ten": "Trao đổi vật chất và chuyển hoá năng lượng trong hệ sinh thái",
+ "chuong": "Phần sáu · Chương 7. Sinh thái học quần xã",
+ "trang": [
+  155,
+  160
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao vùng biển có chất vô cơ ở đáy cuộn lên bề mặt thường có tổng sinh khối lớn hơn vùng biển lặng?",
+ "muc_tieu": [
+  "Em trình bày được khái niệm chuỗi thức ăn, lưới thức ăn, bậc dinh dưỡng và vẽ được sơ đồ.",
+  "Em trình bày được dòng năng lượng trong hệ sinh thái.",
+  "Em nêu được khái niệm hiệu suất sinh thái, tháp sinh thái; phân biệt được các dạng tháp và tính được hiệu suất sinh thái.",
+  "Em giải thích được ý nghĩa của hiệu suất sinh thái và tháp sinh thái trong thực tiễn."
+ ],
+ "doc_nhanh": [
+  "**Chuỗi thức ăn**: dãy các loài có quan hệ dinh dưỡng; khởi đầu bằng sinh vật sản xuất hoặc sinh vật ăn mùn bã hữu cơ.",
+  "**Lưới thức ăn**: các chuỗi nối với nhau qua mắt xích chung; càng nhiều loài càng ổn định.",
+  "Vật chất **tuần hoàn**, năng lượng truyền **một chiều** và thất thoát dần dưới dạng nhiệt.",
+  "**Hiệu suất sinh thái** giữa hai bậc kế tiếp trung bình khoảng 10 % (thực tế 5 – 20 %).",
+  "Ba loại **tháp sinh thái**: số lượng, sinh khối, năng lượng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Chuỗi thức ăn, lưới thức ăn, bậc dinh dưỡng",
+   "trang": "156–157",
+   "y": [
+    "Ví dụ: Cỏ → Thỏ → Rắn → Đại bàng.",
+    "Bậc dinh dưỡng cấp 1: sinh vật sản xuất; cấp 2: sinh vật tiêu thụ bậc 1; cấp 3: sinh vật tiêu thụ bậc 2…",
+    "Trong lưới thức ăn, một loài có thể thuộc hai bậc dinh dưỡng khác nhau.",
+    "Chuỗi khởi đầu bằng sinh vật sản xuất giữ vai trò chính; chất thải của nó nuôi chuỗi mùn bã."
+   ],
+   "hinh": "Hình 29.2, 29.3",
+   "hoi": [
+    [
+     "Trong chuỗi Cỏ → Thỏ → Rắn → Đại bàng, rắn là sinh vật tiêu thụ bậc mấy và thuộc bậc dinh dưỡng cấp mấy?",
+     "Sinh vật tiêu thụ bậc 2, bậc dinh dưỡng cấp 3."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Dòng năng lượng",
+   "trang": "157–158",
+   "y": [
+    "Khoảng 50 % bức xạ mặt trời bị khí quyển hấp thụ, tán xạ, phản xạ.",
+    "Chỉ khoảng 1 % ánh sáng nhìn thấy tới mặt đất được sinh vật sản xuất dùng cho quang hợp.",
+    "Ở mỗi bậc: phần lớn năng lượng mất qua hô hấp; một phần mất qua vật rơi rụng, chất thải; phần nhỏ tích luỹ thành sinh khối.",
+    "Năng lượng đi vào dưới dạng ánh sáng, thoát ra dưới dạng nhiệt."
+   ],
+   "hinh": "Hình 29.4, 29.5"
+  },
+  {
+   "tieu_de": "Hiệu suất sinh thái và tháp sinh thái",
+   "trang": "158–160",
+   "y": [
+    "Hiệu suất sinh thái = tỉ lệ % năng lượng chuyển từ bậc dinh dưỡng thấp lên bậc kế tiếp.",
+    "Vì thất thoát lớn nên chuỗi thức ăn chỉ có ít bậc.",
+    "Ứng dụng: nuôi loài ăn thực vật hoặc ăn tạp (trâu, bò, gà, cá trắm cỏ, lợn) cho hiệu quả năng lượng cao hơn.",
+    "Tháp năng lượng luôn có đáy rộng, đỉnh hẹp; tháp số lượng và tháp sinh khối có thể không như vậy."
+   ],
+   "hinh": "Hình 29.6"
+  }
+ ],
+ "de_nham": [
+  "**Bậc dinh dưỡng** và **bậc tiêu thụ** lệch nhau một đơn vị: sinh vật tiêu thụ bậc 1 thuộc bậc dinh dưỡng cấp 2.",
+  "Năng lượng **không tuần hoàn**; chỉ vật chất mới quay vòng."
+ ],
+ "thuat_ngu": [
+  [
+   "Chuỗi thức ăn",
+   "Dãy các loài có mối quan hệ dinh dưỡng với nhau."
+  ],
+  [
+   "Bậc dinh dưỡng",
+   "Vị trí của loài trong chuỗi thức ăn."
+  ],
+  [
+   "Hiệu suất sinh thái",
+   "Tỉ lệ phần trăm năng lượng chuyển hoá giữa các bậc dinh dưỡng."
+  ],
+  [
+   "Tháp sinh thái",
+   "Biểu đồ hình tháp thể hiện số lượng, sinh khối hoặc năng lượng ở mỗi bậc dinh dưỡng."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Sinh vật sản xuất tích luỹ 10 000 kcal, sinh vật tiêu thụ bậc 1 tích luỹ 1 200 kcal, sinh vật tiêu thụ bậc 2 tích luỹ 96 kcal. Em hãy tính hiệu suất sinh thái giữa các bậc và nhận xét. (Số liệu giả định để luyện tập)",
+  "goi_y": "Lấy năng lượng của bậc sau chia cho bậc ngay trước rồi nhân 100 %."
+ }
+}

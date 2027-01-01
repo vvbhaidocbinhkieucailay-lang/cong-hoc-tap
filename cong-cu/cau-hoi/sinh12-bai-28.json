@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 28,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B28-NLC-01",
+  "S12_B28-NLC-02",
+  "S12_B28-NLC-03",
+  "S12_B28-NLC-04",
+  "S12_B28-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B28-NLC-01",
+   "loai": "nlc",
+   "q": "Hệ sinh thái bao gồm",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 152.",
+   "a": [
+    "quần thể và sinh cảnh",
+    "quần xã sinh vật và sinh cảnh",
+    "các quần xã khác nhau",
+    "sinh vật sản xuất và sinh vật tiêu thụ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B28-NLC-02",
+   "loai": "nlc",
+   "q": "Thành phần nào thuộc sinh cảnh?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hình 28.1, SGK trang 153.",
+   "a": [
+    "Nấm",
+    "Vi khuẩn",
+    "Xác sinh vật và lá rụng",
+    "Động vật ăn thực vật"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B28-NLC-03",
+   "loai": "nlc",
+   "q": "Hệ sinh thái nào là hệ sinh thái nhân tạo?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 153.",
+   "a": [
+    "Rạn san hô",
+    "Rừng mưa nhiệt đới",
+    "Ruộng lúa",
+    "Đồng rêu hàn đới"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B28-NLC-04",
+   "loai": "nlc",
+   "q": "Hệ sinh thái lớn nhất trên Trái Đất là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 152.",
+   "a": [
+    "đại dương",
+    "rừng mưa nhiệt đới",
+    "sinh quyển",
+    "sa mạc"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B28-NLC-05",
+   "loai": "nlc",
+   "q": "Hệ sinh thái tự nhiên ổn định hơn hệ sinh thái nhân tạo chủ yếu vì",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 153–154.",
+   "a": [
+    "có ít loài hơn",
+    "có nhiều loài, các thành phần tương tác chặt chẽ và tự điều chỉnh",
+    "được con người chăm sóc",
+    "không có sinh vật phân giải"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B28-NLC-06",
+   "loai": "nlc",
+   "q": "Nếu ngừng chăm sóc một ruộng lúa trong thời gian dài, điều dễ xảy ra là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Hệ nhân tạo được duy trì nhờ tác động của con người (SGK trang 154).",
+   "a": [
+    "ruộng lúa giữ nguyên như cũ",
+    "cỏ dại và các loài khác xâm lấn, thành phần loài thay đổi",
+    "năng suất lúa tăng",
+    "sinh cảnh biến mất"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B28-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về hệ sinh thái, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 28, trang 152–154; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Hệ sinh thái là một hệ thống kín, không trao đổi với bên ngoài.",
+    "Trong hệ sinh thái có vòng tuần hoàn vật chất và dòng năng lượng.",
+    "Một vườn hoa cũng có thể coi là một hệ sinh thái.",
+    "Rừng ngập mặn là hệ sinh thái tự nhiên."
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "gty": [
+    "Là hệ thống mở.",
+    "SGK trang 152.",
+    "SGK trang 152.",
+    "SGK trang 153."
+   ]
+  }
+ ]
+}

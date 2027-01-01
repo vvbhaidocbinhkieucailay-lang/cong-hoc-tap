@@ -1,0 +1,172 @@
+{
+ "lop": "10",
+ "bai": 15,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B15-NLC-01",
+  "S10_B15-NLC-02",
+  "S10_B15-NLC-03",
+  "S10_B15-NLC-04",
+  "S10_B15-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B15-NLC-01",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme phân hủy protein, mẫu vật nào sau đây được dùng để cung cấp enzyme protease?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Lòng trắng trứng gà sống",
+    "Bột sắn hoặc bột đao",
+    "Nước ép lõi dứa hoặc dịch nghiền vỏ đu đủ xanh",
+    "Dịch nghiền mầm lúa hoặc mầm ngô"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B15-NLC-02",
+   "loai": "nlc",
+   "q": "Mục đích chính của việc sử dụng nước vôi trong ở ống nghiệm số 2 trong cả hai thí nghiệm của bài thực hành là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Cung cấp ion Ca²⁺ làm chất hoạt hóa cho enzyme",
+    "Tạo môi trường kiềm (pH cao) để khảo sát ảnh hưởng của pH đến hoạt tính enzyme",
+    "Kết tủa toàn bộ protein có trong dung dịch lòng trắng trứng",
+    "Hạ thấp nhiệt độ của dung dịch xuống mức tối ưu"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B15-NLC-03",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm kiểm tra hoạt tính thủy phân tinh bột của enzyme amylase, việc đun sôi ống nghiệm số 3 trong 10 phút rồi để nguội về nhiệt độ phòng trước khi nhỏ lên đĩa tinh bột nhằm mục đích gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Tăng tốc độ khuếch tán của enzyme trên bề mặt thạch tinh bột",
+    "Làm biến tính cấu trúc không gian của enzyme amylase do nhiệt độ cao",
+    "Loại bỏ các tạp chất không tan có trong dịch nghiền mầm lúa",
+    "Kích thích enzyme amylase hoạt động mạnh hơn khi đưa về nhiệt độ phòng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B15-NLC-04",
+   "loai": "nlc",
+   "q": "Ở thí nghiệm phân tích hoạt tính enzyme phân hủy protein, ống nghiệm nào đóng vai trò là ống đối chứng (điều kiện bình thường về nhiệt độ và pH)?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Ống nghiệm số 1 (thêm nước cất, để ở nhiệt độ phòng)",
+    "Ống nghiệm số 2 (thêm nước vôi trong, để ở nhiệt độ phòng)",
+    "Ống nghiệm số 3 (thêm nước cất, đặt trong cốc nước sôi)",
+    "Ống nghiệm số 4 (thêm nước cất, đặt trong cốc nước đá)"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B15-NLC-05",
+   "loai": "nlc",
+   "q": "Dấu hiệu nào chứng tỏ enzyme phân hủy protein trong nước ép lõi dứa đã hoạt động phân giải cơ chất albumin trong ống nghiệm?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Dung dịch chuyển từ màu trắng đục sang màu xanh tím",
+    "Dung dịch từ trạng thái đục chuyển sang trong suốt",
+    "Xuất hiện lớp váng kết tủa trắng nổi lên trên bề mặt",
+    "Dung dịch sủi bọt khí mạnh và tỏa nhiệt"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B15-NLC-06",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm kiểm tra hoạt tính enzyme amylase, sau 15 phút nhỏ dịch từ 4 ống nghiệm lên đĩa Petri chứa tinh bột, vết lõm trên bề mặt tinh bột xuất hiện rõ và có đường kính lớn nhất ở vị trí tương ứng với ống nghiệm nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Ống nghiệm số 1",
+    "Ống nghiệm số 2",
+    "Ống nghiệm số 3",
+    "Ống nghiệm số 4"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B15-DS-01",
+   "loai": "ds",
+   "q": "Khi tiến hành thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme phân hủy protein từ nước ép lõi dứa (hoặc vỏ đu đủ xanh), hãy xác định tính đúng/sai của các nhận định sau:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Nước ép lõi dứa và dịch nghiền vỏ đu đủ xanh đều chứa enzyme protease có khả năng xúc tác phân giải protein.",
+    "Ở ống nghiệm số 3 (đặt trong cốc nước sôi 10 phút), dung dịch lòng trắng trứng chuyển sang trong suốt nhanh nhất do nhiệt độ cao làm tăng tốc độ phản ứng. (Giải thích: Nhiệt độ sôi làm enzyme biến tính mất hoạt tính và làm protein lòng trắng trứng bị đông tụ, vón cục chứ không trong suốt).",
+    "Dung dịch lòng trắng trứng ban đầu có màu đục do các phân tử protein albumin có kích thước lớn khuếch tán ánh sáng; khi bị phân giải thành các peptide ngắn và amino acid thì dung dịch trở nên trong suốt.",
+    "Việc thêm nước vôi trong vào ống nghiệm số 2 nhằm tạo môi trường acid mạnh giúp enzyme bromelain hoạt động tối ưu. (Giải thích: Nước vôi trong tạo môi trường kiềm, làm thay đổi pH ra khỏi khoảng tối ưu của enzyme)."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B15-DS-02",
+   "loai": "ds",
+   "q": "Dựa vào quy trình và kết quả thí nghiệm kiểm tra hoạt tính thủy phân tinh bột của enzyme amylase từ mầm lúa (hoặc mầm ngô), hãy cho biết mỗi nhận định sau đây là đúng hay sai:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Hạt lúa hoặc hạt ngô được ủ cho lên mầm khoảng 2 cm nhằm kích thích hạt tổng hợp lượng lớn enzyme amylase để huy động chất dự trữ nuôi mầm.",
+    "Trên đĩa Petri chứa tinh bột, tại vị trí nhỏ dịch của ống nghiệm số 3 (đã đun sôi 10 phút) sẽ xuất hiện vết lõm sâu và rộng nhất. (Giải thích: Enzyme amylase bị biến tính ở nhiệt độ sôi nên mất khả năng thủy phân tinh bột, không tạo vết lõm).",
+    "Đường kính vết lõm trên đĩa tinh bột tỉ lệ thuận với mức độ hoạt động (hoạt tính) của enzyme amylase trong từng ống nghiệm.",
+    "Ống nghiệm số 4 được đặt trong nước đá sẽ làm enzyme amylase bị biến tính vĩnh viễn giống như ở ống nghiệm số 3. (Giải thích: Nhiệt độ thấp chỉ làm giảm hoặc ức chế tạm thời hoạt tính của enzyme chứ không làm biến tính cấu trúc không gian của enzyme)."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B15-TLN-01",
+   "loai": "tln",
+   "q": "Trong quy trình thực hành Bài 15, hạt lúa hoặc hạt ngô cần được ủ cho lên mầm dài khoảng bao nhiêu xentimét (cm) trước khi đem nghiền để lấy dịch enzyme amylase?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  },
+  {
+   "id": "S10_B15-TLN-02",
+   "loai": "tln",
+   "q": "Ở thí nghiệm phân tích ảnh hưởng của các yếu tố đến hoạt tính enzyme phân hủy protein, ống nghiệm số mấy chứa nước cất và được đặt trong cốc nước sôi 10 phút?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B15 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 16,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B16-NLC-01",
+  "S12_B16-NLC-02",
+  "S12_B16-NLC-03",
+  "S12_B16-NLC-04",
+  "S12_B16-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B16-NLC-01",
+   "loai": "nlc",
+   "q": "Tập hợp các kiểu hình của cùng một kiểu gene ứng với các môi trường khác nhau gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 84.",
+   "a": [
+    "thường biến",
+    "mức phản ứng",
+    "biến dị tổ hợp",
+    "ưu thế lai"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B16-NLC-02",
+   "loai": "nlc",
+   "q": "Hoa phù dung buổi sáng màu trắng, buổi chiều màu hồng là ví dụ về",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 83.",
+   "a": [
+    "đột biến gene",
+    "thường biến",
+    "hoán vị gene",
+    "đột biến NST"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B16-NLC-03",
+   "loai": "nlc",
+   "q": "Bản chất của sự di truyền tính trạng là bố mẹ truyền cho con",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 84.",
+   "a": [
+    "kiểu hình có sẵn",
+    "mức phản ứng của kiểu gene",
+    "môi trường sống",
+    "các thường biến"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B16-NLC-04",
+   "loai": "nlc",
+   "q": "Trẻ mang kiểu gene gây phenylketon niệu có thể không biểu hiện bệnh nếu",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 84.",
+   "a": [
+    "được ăn chế độ hạn chế phenylalanine từ sớm",
+    "được truyền máu",
+    "tập thể dục nhiều",
+    "uống kháng sinh"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B16-NLC-05",
+   "loai": "nlc",
+   "q": "Trong sản xuất nông nghiệp, yếu tố đóng vai trò “kiểu gene” là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 84.",
+   "a": [
+    "phân bón",
+    "giống",
+    "thời vụ",
+    "nước tưới"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B16-NLC-06",
+   "loai": "nlc",
+   "q": "Giống lúa ST25 là thành tựu chọn, tạo giống của địa phương nào?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 86.",
+   "a": [
+    "Hưng Yên",
+    "Sóc Trăng",
+    "Thái Bình",
+    "An Giang"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B16-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về thường biến và mức phản ứng, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 16, trang 83–87; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Thường biến làm thay đổi kiểu gene của cơ thể.",
+    "Cùng một kiểu gene có thể cho các kiểu hình khác nhau.",
+    "Người sinh đôi cùng trứng có cùng kiểu gene.",
+    "Để giống cho năng suất tối ưu cần tuân thủ điều kiện canh tác phù hợp."
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    true
+   ],
+   "gty": [
+    "Chỉ thay đổi kiểu hình.",
+    "SGK trang 84.",
+    "SGK trang 83.",
+    "SGK trang 84."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 15,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B15-NLC-01",
+  "S12_B15-NLC-02",
+  "S12_B15-NLC-03",
+  "S12_B15-NLC-04",
+  "S12_B15-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B15-NLC-01",
+   "loai": "nlc",
+   "q": "Correns phát hiện di truyền theo dòng mẹ khi nghiên cứu",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 78.",
+   "a": [
+    "đậu hà lan",
+    "cây hoa bốn giờ",
+    "ruồi giấm",
+    "vi khuẩn E. coli"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B15-NLC-02",
+   "loai": "nlc",
+   "q": "Ở cây hoa bốn giờ, lấy hạt phấn của cành lá xanh thụ phấn cho hoa trên cành lá trắng thì đời con có",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Bảng 15.1: con giống mẹ.",
+   "a": [
+    "lá xanh",
+    "lá trắng",
+    "lá khảm",
+    "1 xanh : 1 trắng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B15-NLC-03",
+   "loai": "nlc",
+   "q": "Vì sao gene trong ti thể chỉ được truyền từ mẹ cho con?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 79.",
+   "a": [
+    "Vì bố không có ti thể",
+    "Vì hợp tử hầu như chỉ nhận tế bào chất từ tế bào trứng",
+    "Vì gene ti thể nằm trên NST X",
+    "Vì ti thể của bố bị đột biến"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B15-NLC-04",
+   "loai": "nlc",
+   "q": "Đặc điểm nào **không** đúng với di truyền gene ngoài nhân?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 80.",
+   "a": [
+    "Lai thuận nghịch cho kết quả khác nhau",
+    "Tính trạng biểu hiện ở cả hai giới",
+    "Gene tồn tại thành từng cặp allele",
+    "Vai trò chủ yếu thuộc về tế bào chất của giao tử cái"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B15-NLC-05",
+   "loai": "nlc",
+   "q": "Một người đàn ông mắc bệnh do gene ti thể lấy vợ không mang gene bệnh. Theo lí thuyết, con của họ",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Con chỉ nhận ti thể từ mẹ.",
+   "a": [
+    "đều bị bệnh",
+    "không bị bệnh do gene này",
+    "chỉ con trai bị bệnh",
+    "chỉ con gái bị bệnh"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B15-NLC-06",
+   "loai": "nlc",
+   "q": "Dòng lúa bất dục đực tế bào chất giúp ích gì cho việc tạo giống lúa lai?",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 81.",
+   "a": [
+    "Không cần khử bao phấn ở cây mẹ",
+    "Làm cây không cần thụ phấn",
+    "Làm tăng số NST",
+    "Giúp cây tự thụ phấn tốt hơn"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B15-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về ứng dụng của di truyền gene ngoài nhân, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 15, trang 78–82; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "DNA ti thể được dùng để truy tìm nguồn gốc loài người.",
+    "Giải trình tự gene ti thể được dùng trong pháp y.",
+    "Bất dục đực tế bào chất làm cây không tạo được trứng.",
+    "Có kĩ thuật giúp người mẹ mang gene bệnh ở ti thể sinh con không mang gene bệnh."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "gty": [
+    "SGK trang 81.",
+    "SGK trang 81.",
+    "Chỉ không tạo hạt phấn hữu thụ.",
+    "SGK trang 80, Hình 15.3."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 12,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B12-NLC-01",
+  "S12_B12-NLC-02",
+  "S12_B12-NLC-03",
+  "S12_B12-NLC-04",
+  "S12_B12-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B12-NLC-01",
+   "loai": "nlc",
+   "q": "Dạng đột biến cấu trúc NST làm tăng số bản sao của gene trên NST là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 61.",
+   "a": [
+    "mất đoạn",
+    "lặp đoạn",
+    "đảo đoạn",
+    "chuyển đoạn trong một NST"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B12-NLC-02",
+   "loai": "nlc",
+   "q": "Thể ba có bộ NST là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 63.",
+   "a": [
+    "2n – 1",
+    "2n + 1",
+    "3n",
+    "2n + 2"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B12-NLC-03",
+   "loai": "nlc",
+   "q": "Hội chứng tiếng mèo kêu ở người do",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 64.",
+   "a": [
+    "thừa một NST 21",
+    "mất một đoạn vai ngắn NST số 5",
+    "kiểu NST giới tính XO",
+    "chuyển đoạn giữa NST 9 và 22"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B12-NLC-04",
+   "loai": "nlc",
+   "q": "Colchicine gây đột biến đa bội vì",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 63.",
+   "a": [
+    "làm đứt gãy NST",
+    "ngăn cản sự hình thành thoi phân bào",
+    "thay thế base trong DNA",
+    "ức chế phiên mã"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B12-NLC-05",
+   "loai": "nlc",
+   "q": "Vì sao cây tam bội thường cho quả không hạt?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 64–65.",
+   "a": [
+    "Vì không ra hoa",
+    "Vì bộ NST 3n làm giảm phân rối loạn, thường bất thụ",
+    "Vì không quang hợp được",
+    "Vì mất hết gene tạo hạt"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B12-NLC-06",
+   "loai": "nlc",
+   "q": "Lúa mì lục bội hình thành do lai xa kèm đa bội hoá là ví dụ về",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 64.",
+   "a": [
+    "lệch bội",
+    "đa bội cùng nguồn",
+    "đa bội khác nguồn",
+    "lặp đoạn"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B12-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về đột biến NST, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 12, trang 60–66; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Đảo đoạn thường không làm mất vật chất di truyền.",
+    "Ở người, mọi thể lệch bội đều sống được đến tuổi trưởng thành.",
+    "Người có 46 NST, tinh tinh có 48 NST, liên quan đến sự dung hợp hai NST.",
+    "Đa bội chẵn thường ít gây hại hơn đa bội lẻ."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 61.",
+    "Hầu hết gây chết thai, trừ lệch bội NST giới tính hay thừa NST 21.",
+    "SGK trang 65.",
+    "SGK trang 64."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "so": 34,
+ "ten": "Phát triển bền vững",
+ "chuong": "Phần sáu · Chương 8. Sinh thái học phục hồi, bảo tồn và phát triển bền vững",
+ "trang": [
+  180,
+  187
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Em hiểu gì về các mục tiêu phát triển bền vững do Liên hợp quốc phát động cho giai đoạn 2015 – 2030?",
+ "muc_tieu": [
+  "Em trình bày được khái niệm phát triển bền vững và mối tương tác kinh tế – xã hội – môi trường.",
+  "Em nêu được khái niệm và vai trò của nông nghiệp bền vững.",
+  "Em phân tích được biện pháp sử dụng hợp lí tài nguyên, hạn chế ô nhiễm, vai trò của chính sách dân số và giáo dục môi trường.",
+  "Em đề xuất được việc bản thân có thể làm."
+ ],
+ "doc_nhanh": [
+  "**Phát triển bền vững** (Liên hợp quốc, 1987): đáp ứng nhu cầu hiện tại mà không tổn hại khả năng đáp ứng nhu cầu của các thế hệ tương lai.",
+  "Ba trụ cột phải hài hoà: **kinh tế – xã hội – môi trường**.",
+  "Tài nguyên: **tái tạo**, **không tái tạo**, **khí hậu**; mỗi nhóm có cách khai thác hợp lí riêng.",
+  "Hạn chế ô nhiễm: giáo dục và khuyến khích; ngăn ngừa bằng luật; khắc phục và nâng cao khả năng chịu đựng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Khái niệm và ba trụ cột",
+   "trang": "180–181",
+   "y": [
+    "Liên hợp quốc phát động 17 mục tiêu toàn cầu cho giai đoạn 2015 – 2030.",
+    "Nếu ưu tiên một lĩnh vực phát triển nhanh hơn, cả hệ thống mất cân bằng.",
+    "Kinh tế bền vững tạo việc làm và nguồn lực; xã hội phát triển tạo lao động chất lượng và ý thức bảo vệ môi trường; môi trường bền vững cung cấp nguồn lực thiên nhiên."
+   ],
+   "hinh": "Hình 34.1"
+  },
+  {
+   "tieu_de": "Nông nghiệp bền vững và hạn chế ô nhiễm",
+   "trang": "182–183",
+   "y": [
+    "**Nông nghiệp bền vững**: canh tác đáp ứng nhu cầu hiện tại mà không ảnh hưởng khả năng đáp ứng của thế hệ tương lai.",
+    "Ba điều kiện: tôn trọng môi trường; thu nhập công bằng, đầy đủ cho nông dân; không ảnh hưởng thế hệ sau.",
+    "Ngăn ngừa ô nhiễm: Luật Bảo vệ môi trường, quy chuẩn xả thải, đánh giá tác động môi trường, quan trắc.",
+    "Khắc phục: xử lí vùng ô nhiễm, cải tạo đất thoái hoá, phục hồi rừng phòng hộ, rừng ngập mặn."
+   ],
+   "hinh": "Hình 34.2"
+  },
+  {
+   "tieu_de": "Tài nguyên, dân số và giáo dục môi trường",
+   "trang": "183–186",
+   "y": [
+    "Dân số tăng nhanh tạo gánh nặng về việc làm, lương thực, y tế, giáo dục; dân số ổn định, phù hợp tạo nguồn lao động cho phát triển.",
+    "Giáo dục môi trường hướng đến ba mục tiêu: nhận thức, trách nhiệm – thái độ, khả năng hành động.",
+    "Học sinh có thể: tìm hiểu kiến thức, thể hiện thái độ đúng, tham gia và tổ chức hoạt động bảo vệ môi trường."
+   ],
+   "hinh": "Hình 34.3, 34.4",
+   "bang": {
+    "cot": [
+     "Nhóm tài nguyên",
+     "Ví dụ",
+     "Cách sử dụng hợp lí"
+    ],
+    "dong": [
+     [
+      "Tái tạo",
+      "Sinh vật, nguồn nước, đất đai",
+      "Khai thác phù hợp tốc độ tái tạo; tránh mùa sinh sản, tránh con non"
+     ],
+     [
+      "Không tái tạo",
+      "Khoáng sản, dầu mỏ",
+      "Đánh giá trữ lượng, khai thác tiết kiệm, có chiến lược; tìm nguồn thay thế"
+     ],
+     [
+      "Khí hậu",
+      "Gió, bức xạ mặt trời, thuỷ triều, sóng",
+      "Nghiên cứu để khai thác tối đa, an toàn, hiệu quả (điện gió Tuy Phong)"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Vì sao đánh bắt cá phải tránh mùa sinh sản và cá con?",
+     "Để quần thể kịp tái tạo; khai thác không vượt quá tốc độ tái tạo thì nguồn lợi mới duy trì lâu dài."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "Phát triển bền vững **không** có nghĩa là ngừng phát triển kinh tế để bảo vệ môi trường, mà là phát triển hài hoà cả ba lĩnh vực.",
+  "Tài nguyên tái tạo **vẫn có thể cạn kiệt** nếu khai thác nhanh hơn tốc độ tái tạo."
+ ],
+ "thuat_ngu": [
+  [
+   "Phát triển bền vững",
+   "Sự phát triển đáp ứng nhu cầu hiện tại mà không tổn hại khả năng đáp ứng nhu cầu của thế hệ tương lai."
+  ],
+  [
+   "Nông nghiệp bền vững",
+   "Phương thức canh tác đáp ứng nhu cầu hiện tại mà không ảnh hưởng đến thế hệ tương lai."
+  ],
+  [
+   "Tài nguyên tái tạo",
+   "Tài nguyên có khả năng phục hồi như sinh vật, nước, đất."
+  ],
+  [
+   "Giáo dục môi trường",
+   "Hoạt động tạo ra công dân có nhận thức, trách nhiệm và khả năng hành động vì môi trường."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Là học sinh trung học phổ thông, em có thể làm những gì để góp phần hạn chế ô nhiễm môi trường? (Câu 2, SGK trang 187)",
+  "goi_y": "Bắt đầu từ việc hằng ngày: rác, điện, nước, túi nylon, tuyên truyền."
+ }
+}

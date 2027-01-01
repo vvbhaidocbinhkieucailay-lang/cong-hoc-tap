@@ -1,0 +1,172 @@
+{
+ "lop": "11",
+ "bai": 4,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B04-NLC-01",
+  "S11_B04-NLC-03",
+  "S11_B04-NLC-06",
+  "S11_B04-NLC-09",
+  "S11_B04-NLC-11"
+ ],
+ "cau": [
+  {
+   "id": "S11_B04-NLC-01",
+   "loai": "nlc",
+   "q": "Quang hợp ở thực vật là:",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Quá trình lục lạp hấp thụ và sử dụng năng lượng hóa học để tổng hợp các chất hữu cơ từ các chất vô cơ",
+    "Quá trình ti thể hấp thụ và sử dụng năng lượng ánh sáng để tổng hợp các chất hữu cơ từ các chất vô cơ",
+    "Quá trình lục lạp hấp thụ và sử dụng năng lượng ánh sáng để tổng hợp các chất hữu cơ từ các chất vô cơ",
+    "Quá trình lục lạp hấp thụ và sử dụng năng lượng ánh sáng để phân giải chất hữu cơ sinh năng lượng"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B04-NLC-03",
+   "loai": "nlc",
+   "q": "Trong phương trình tổng quát của quang hợp, cây lấy phân tử CO₂ từ đâu?",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "đất qua tế bào lông hút của rễ",
+    "không khí qua khí khổng của lá",
+    "nước qua tế bào lông hút của rễ",
+    "chất hữu cơ bởi quá trình tổng hợp của cây"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B04-NLC-06",
+   "loai": "nlc",
+   "q": "Trình tự giai đoạn trong chu trình Calvin là",
+   "muc": "thông hiểu",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "cố định CO₂ → tái tạo chất nhận → khử",
+    "cố định CO₂ → khử → tái tạo chất nhận",
+    "khử → cố định CO₂ → tái tạo chất nhận",
+    "khử → tái tạo chất nhận → cố định CO₂"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B04-NLC-09",
+   "loai": "nlc",
+   "q": "Cho phương trình quang phân li nước sau đây. Chất [3] là chất nào trong các hợp chất dưới đây?\n2H₂O → 4H⁺ + 4e⁻ + [3]",
+   "muc": "thông hiểu",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 9 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "NADPH",
+    "ATP",
+    "CO₂",
+    "O₂"
+   ],
+   "d": 3
+  },
+  {
+   "id": "S11_B04-NLC-11",
+   "loai": "nlc",
+   "q": "Khi nói về ảnh hưởng của các nhân tố môi trường đến quá trình quang hợp ở thực vật, phát biểu nào sau đây sai?",
+   "muc": "thông hiểu",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 11 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Quang hợp bị giảm mạnh và có thể bị ngừng trệ khi cây bị thiếu nước",
+    "CO₂ ảnh hưởng đến quang hợp vì CO₂ là nguyên liệu của pha tối",
+    "Cường độ quang hợp luôn tỉ lệ thuận với cường độ ánh sáng",
+    "Nhiệt độ ảnh hưởng đến quang hợp thông qua ảnh hưởng đến các phản ứng enzim trong quang hợp"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B04-NLC-13",
+   "loai": "nlc",
+   "q": "Ở các loại rau củ, lá, quả có màu đỏ , cam, tím.…. (cà rốt, cà chua, rau dền, củ dền…) chứa sắc tố nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 13 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Carotenoid",
+    "Cytokinin",
+    "Diệp lục (chlorophyll)",
+    "Phicobilin"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S11_B04-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về pha sáng quang hợp, các phát biểu sau đây là đúng hay sai?",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Chuyển năng lượng ánh sáng được diệp lục hấp thụ thành năng lượng trong ATP và NADPH.",
+    "Diễn ra ở chất nền lục lạp.",
+    "Diễn ra trước pha tối và cần tới sản phẩm của pha tối.",
+    "Khác nhau ở các nhóm thực vật C₃, C₄ và CAM."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B04-DS-02",
+   "loai": "ds",
+   "q": "Mỗi nhận định sau là đúng hay sai khi nói về quang hợp ở thực vật?",
+   "muc": "thông hiểu",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Bản chất của quá trình quang hợp là chuyển quang năng thành nhiệt năng.",
+    "Carotenoid hấp thụ ánh sáng ở vùng vàng cam, truyền năng lượng ánh sáng cho diệp lục.",
+    "Chlorophyll hấp thụ ánh sáng ở vùng xanh tím và đỏ.",
+    "Năng lượng được hấp thụ và truyền từ carotenoid → chlorophyll a → chlorophyll b → chlorophyll b ở trung tâm phản ứng."
+   ],
+   "d": [
+    false,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S11_B04-TLN-01",
+   "loai": "tln",
+   "q": "Đối với sinh giới nói chung, quang hợp có bao nhiêu vai trò trong các vai trò dưới đây?\n- Cung cấp chất hữu cơ để xây dựng tế bào và cơ thể.\n- Cung cấp nguyên liệu cho công nghiệp, xây dựng, dược liệu.\n- Đảm bảo cân bằng O₂/CO₂ khí quyển; giảm hiệu ứng nhà kính\n- Cung cấp O₂ và năng lượng cho hầu hết sinh vật trên Trái Đất",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  },
+  {
+   "id": "S11_B04-TLN-02",
+   "loai": "tln",
+   "q": "Trong các sắc tố sau: Chlorophyll a, chlorophyll b, carotenoid. Các bao nhiêu sắc tố hấp thụ ánh sáng đỏ?",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B04 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  }
+ ]
+}

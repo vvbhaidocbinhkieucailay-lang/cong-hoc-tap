@@ -1,0 +1,172 @@
+{
+ "lop": "10",
+ "bai": 14,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B14-NLC-01",
+  "S10_B14-NLC-02",
+  "S10_B14-NLC-03",
+  "S10_B14-NLC-04",
+  "S10_B14-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B14-NLC-01",
+   "loai": "nlc",
+   "q": "Tổng hợp các chất trong tế bào là quá trình",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "phá vỡ các liên kết hóa học trong các phân tử hữu cơ để giải phóng năng lượng",
+    "tổng hợp các phân tử phức tạp từ các phân tử nhỏ hơn, đồng thời tiêu tốn năng lượng",
+    "vận chuyển các chất dinh dưỡng từ môi trường ngoài vào bên trong tế bào chất",
+    "phân giải các đại phân tử sinh học thành các đơn phân đơn giản không cần năng lượng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B14-NLC-02",
+   "loai": "nlc",
+   "q": "Ví dụ nào sau đây biểu hiện cho quá trình tổng hợp các chất trong tế bào sinh vật?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Quá trình phân giải đường glucose trong hô hấp hiếu khí để tạo năng lượng ATP",
+    "Quá trình thủy phân tinh bột thành đường maltose nhờ enzyme trong ống tiêu hóa",
+    "Quá trình tổng hợp protein từ các amino acid nhờ quá trình dịch mã ở ribosome",
+    "Quá trình phân giải protein thành các peptide nhỏ trong tế bào"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B14-NLC-03",
+   "loai": "nlc",
+   "q": "Ở thực vật, nguồn năng lượng chủ yếu được sử dụng để cung cấp cho quá trình tổng hợp các chất hữu cơ trong quang hợp là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "năng lượng nhiệt từ môi trường không khí",
+    "năng lượng ánh sáng mặt trời",
+    "năng lượng hóa học từ các liên kết phosphate của ATP",
+    "năng lượng nhiệt phát sinh từ quá trình hô hấp tế bào"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B14-NLC-04",
+   "loai": "nlc",
+   "q": "Vai trò quyết định của quang hợp đối với sinh giới là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Biến đổi năng lượng ánh sáng thành năng lượng hóa học tích lũy trong các hợp chất hữu cơ và cung cấp O₂​",
+    "Tiêu thụ lượng lớn khí CO₂​ làm tăng hiệu ứng nhà kính giúp trái đất ấm lên",
+    "Làm giảm nhiệt độ bề mặt lá cây trong những ngày nắng gắt",
+    "Trực tiếp giải phóng năng lượng ATP để cung cấp cho các hoạt động vận chuyển chủ động của rễ"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B14-NLC-05",
+   "loai": "nlc",
+   "q": "Ở một số loài vi khuẩn không có diệp lục, quá trình tổng hợp các chất hữu cơ từ các chất vô cơ sử dụng năng lượng hóa học sinh ra từ sự oxi hóa các hợp chất vô cơ được gọi là quá trình",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "quang hợp",
+    "hóa tổng hợp",
+    "lên men lactic",
+    "phân giải hiếu khí"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B14-NLC-06",
+   "loai": "nlc",
+   "q": "Phát biểu nào sau đây đúng khi nói về quá trình phân giải các chất trong tế bào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Là quá trình tổng hợp các đại phân tử từ các chất đơn giản và giải phóng năng lượng",
+    "Là quá trình phá vỡ các liên kết trong các phân tử sinh học để tạo ra các phân tử nhỏ hơn, đồng thời giải phóng năng lượng",
+    "Là quá trình diễn ra độc lập, không liên quan gì đến quá trình tổng hợp các chất",
+    "Là quá trình chỉ xảy ra ở động vật mà không diễn ra ở thực vật và vi sinh vật"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B14-DS-01",
+   "loai": "ds",
+   "q": "Quá trình tổng hợp các chất trong tế bào",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Tổng hợp các chất là quá trình tạo ra các phân tử hữu cơ phức tạp từ các nguyên liệu đơn giản.",
+    "Quá trình tổng hợp lipid trong tế bào diễn ra chủ yếu bằng cách liên kết glycerol với các axit béo.",
+    "Quá trình tổng hợp các chất luôn đi đôi với việc tiêu tốn năng lượng cung cấp từ ATP và tích lũy năng lượng trong các liên kết hóa học.",
+    "Nhờ quá trình tổng hợp các chất, tế bào có thể xây dựng nên các bào quan, sinh trưởng và dự trữ các chất cần thiết."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S10_B14-DS-02",
+   "loai": "ds",
+   "q": "Vai trò của quang hợp, hóa tổng hợp và quang khử",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Quang hợp ở thực vật sử dụng năng lượng ánh sáng để tổng hợp chất hữu cơ từ CO₂​ và H₂​O.",
+    "Vi khuẩn lưu huỳnh sử dụng chất khử là H₂​S thay vì H₂​O trong quá trình quang khử.",
+    "Hóa tổng hợp giúp một số loài vi khuẩn tự dưỡng tổng hợp chất hữu cơ mà không cần nhờ đến năng lượng ánh sáng mặt trời.",
+    "Sản phẩm của quá trình quang hợp không chỉ cung cấp chất hữu cơ cho sinh giới mà còn duy trì ổn định nồng độ khí O₂​ và CO₂​ trong khí quyển."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S10_B14-TLN-01",
+   "loai": "tln",
+   "q": "Số lượng nhóm phosphate chính tham gia cấu trúc tạo nên phân tử \"đồng tiền năng lượng\" (ATP) của tế bào là bao nhiêu?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 1 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  },
+  {
+   "id": "S10_B14-TLN-03",
+   "loai": "tln",
+   "q": "Ở vi khuẩn lưu huỳnh màu lục và màu tía, quá trình quang khử sử dụng chất khử chính là số mấy loại hợp chất vô cơ chứa lưu huỳnh ?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B14 · câu 3 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "1"
+  }
+ ]
+}

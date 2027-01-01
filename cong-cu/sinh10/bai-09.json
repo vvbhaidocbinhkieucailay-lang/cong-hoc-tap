@@ -1,0 +1,93 @@
+{
+ "so": 9,
+ "loai": "th",
+ "ten": "Thực hành: Quan sát tế bào",
+ "chuong": "Chương 2. Cấu trúc tế bào",
+ "tiet": 1,
+ "tuan": "12",
+ "goi_mo": "Bóc một lớp vảy hành mỏng như giấy bóng. Dưới kính hiển vi, em nghĩ sẽ thấy gì?",
+ "muc_tieu": [
+  "Em làm được tiêu bản và quan sát được tế bào nhân sơ (vi khuẩn).",
+  "Em làm được tiêu bản tế bào nhân thực (biểu bì thực vật, niêm mạc miệng) và nhận ra nhân, một số bào quan."
+ ],
+ "doc_nhanh": [
+  "Luôn bắt đầu với **vật kính nhỏ (10×)**, tìm được mẫu rồi mới chuyển vật kính lớn.",
+  "Đặt lamen **nghiêng khoảng 45°** rồi hạ từ từ để tránh bọt khí.",
+  "Thuốc nhuộm (ví dụ xanh methylene) giúp **nhân** bắt màu, dễ thấy."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Các bước làm tiêu bản tạm thời",
+   "y": [
+    "Nhỏ một giọt nước (hoặc thuốc nhuộm) lên lam kính.",
+    "Đặt mẫu thật mỏng vào giọt nước, trải phẳng.",
+    "Đậy lamen nghiêng, hạ từ từ; thấm nước thừa bằng giấy thấm.",
+    "Quan sát ở vật kính 10×, sau đó 40×; vẽ và chú thích hình quan sát được."
+   ]
+  },
+  {
+   "tieu_de": "Nhận biết hình ảnh",
+   "bang": {
+    "cot": [
+     "Mẫu",
+     "Điểm dễ nhận ra"
+    ],
+    "dong": [
+     [
+      "Vi khuẩn (ví dụ trong nước dưa chua, sữa chua)",
+      "Rất nhỏ, hình que hoặc cầu; không thấy nhân"
+     ],
+     [
+      "Biểu bì vảy hành / lá thài lài tía",
+      "Tế bào xếp sít nhau, có thành tế bào rõ; thấy nhân"
+     ],
+     [
+      "Tế bào niêm mạc miệng",
+      "Hình dạng không đều, không có thành; nhân bắt màu"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Làm tiêu bản tạm thời và quan sát, so sánh tế bào nhân sơ với tế bào nhân thực.",
+  "bien": [
+   "Yếu tố thay đổi: loại mẫu vật và độ phóng đại.",
+   "Yếu tố theo dõi: hình dạng, kích thước tương đối, có thấy nhân hay không.",
+   "Giữ nguyên: cách làm tiêu bản, cách chỉnh kính."
+  ],
+  "doc_bang": "Với mỗi mẫu, ghi: vật kính đã dùng, hình dạng tế bào, có thành tế bào không, có thấy nhân không. Vẽ hình đúng tỉ lệ em nhìn thấy, không vẽ theo sách.",
+  "du_doan": "Trước khi nhìn vào kính, em dự đoán: tế bào nào to nhất, tế bào nào có hình dạng đều đặn nhất? Vì sao?",
+  "sai_so": [
+   "Mẫu dày nên các lớp tế bào chồng lên nhau.",
+   "Bọt khí (hình tròn, viền đen) bị nhầm là tế bào.",
+   "Dùng ngay vật kính lớn nên không tìm thấy mẫu.",
+   "Nhuộm quá đậm hoặc quá nhạt."
+  ],
+  "gv": "Cách dùng dao lam, lấy mẫu niêm mạc miệng và điều chỉnh kính hiển vi cần giáo viên hướng dẫn trực tiếp. Hình quan sát thực tế do em tự vẽ trên lớp."
+ },
+ "de_nham": [
+  "Bọt khí có viền đen đậm, bên trong trống; tế bào thì có ranh giới mảnh và có cấu trúc bên trong.",
+  "Độ phóng đại = số trên thị kính × số trên vật kính, không phải chỉ số của vật kính."
+ ],
+ "thuat_ngu": [
+  [
+   "Tiêu bản tạm thời",
+   "Mẫu vật đặt giữa lam kính và lamen để quan sát ngay."
+  ],
+  [
+   "Vật kính",
+   "Thấu kính gần mẫu vật."
+  ],
+  [
+   "Thị kính",
+   "Thấu kính gần mắt người quan sát."
+  ]
+ ],
+ "tu_giai_thich": "Giải thích vì sao phải hạ lamen nghiêng thay vì úp thẳng xuống.",
+ "van_dung": {
+  "cau": "Một bạn quan sát ở vật kính 40× nhưng chỉ thấy một màu trắng mờ. Em gợi ý bạn kiểm tra những gì?",
+  "goi_y": "Đã tìm mẫu ở vật kính 10× chưa? Mẫu có nằm giữa trường nhìn không? Ánh sáng và ốc vi cấp đã chỉnh chưa?"
+ },
+ "hoc_ki": 1
+}

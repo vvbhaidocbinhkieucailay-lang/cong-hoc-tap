@@ -1,0 +1,83 @@
+{
+ "so": 7,
+ "loai": "th",
+ "ten": "Thực hành: Hô hấp ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 1,
+ "goi_mo": "Nước vôi trong để cạnh hạt đang nảy mầm trong bình kín sẽ có thay đổi gì?",
+ "muc_tieu": [
+  "Em làm được thí nghiệm chứng minh hô hấp ở thực vật thải CO₂, hấp thụ O₂ và toả nhiệt."
+ ],
+ "doc_nhanh": [
+  "Dùng **hạt đang nảy mầm** vì chúng hô hấp rất mạnh.",
+  "CO₂ làm **nước vôi trong vẩn đục**.",
+  "Hạt nảy mầm dùng hết O₂ trong bình → nến, que diêm đang cháy đưa vào sẽ tắt.",
+  "Nhiệt kế trong bình giữ nhiệt chứa hạt nảy mầm chỉ nhiệt độ cao hơn bình đối chứng."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ba dấu hiệu cần chứng minh",
+   "bang": {
+    "cot": [
+     "Dấu hiệu",
+     "Cách phát hiện",
+     "Đối chứng"
+    ],
+    "dong": [
+     [
+      "Thải CO₂",
+      "Dẫn khí trong bình qua nước vôi trong",
+      "Bình chứa hạt đã luộc chín"
+     ],
+     [
+      "Hấp thụ O₂",
+      "Đưa nến hoặc que diêm đang cháy vào bình",
+      "Bình chứa hạt đã luộc chín"
+     ],
+     [
+      "Toả nhiệt",
+      "Cắm nhiệt kế vào bình giữ nhiệt chứa hạt",
+      "Bình chứa hạt đã luộc chín (hoặc hạt khô)"
+     ]
+    ]
+   }
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Chứng minh hô hấp ở thực vật hấp thụ O₂, thải CO₂ và toả nhiệt.",
+  "bien": [
+   "Yếu tố thay đổi: hạt sống đang nảy mầm hay hạt đã chết (luộc chín).",
+   "Yếu tố theo dõi: độ đục của nước vôi, ngọn lửa, nhiệt độ.",
+   "Giữ nguyên: khối lượng hạt, thể tích bình, thời gian."
+  ],
+  "doc_bang": "Ghi nhiệt độ hai bình theo từng mốc thời gian vào bảng, rồi so hiệu số. Với nước vôi và ngọn lửa, ghi hiện tượng ở bình thí nghiệm và bình đối chứng cạnh nhau.",
+  "du_doan": "Nếu thay hạt nảy mầm bằng hạt khô, em dự đoán ba dấu hiệu trên thay đổi thế nào?",
+  "sai_so": [
+   "Bình không kín, không khí ngoài lọt vào.",
+   "Hạt luộc bị nhiễm vi sinh vật cũng hô hấp.",
+   "Nhiệt kế chạm thành bình.",
+   "Thời gian chờ quá ngắn."
+  ],
+  "gv": "Thao tác với lửa và nước vôi cần giáo viên giám sát. Trang này không cung cấp số liệu quan sát."
+ },
+ "de_nham": [
+  "Nước vôi đục chứng minh có **CO₂**, không chứng minh trực tiếp O₂ bị hấp thụ.",
+  "Phải luộc chín hạt ở bình đối chứng để chắc rằng khác biệt là do **hạt sống hô hấp**."
+ ],
+ "thuat_ngu": [
+  [
+   "Hạt nảy mầm",
+   "Hạt đang hút nước, hô hấp mạnh để phôi phát triển."
+  ],
+  [
+   "Nước vôi trong",
+   "Dung dịch Ca(OH)₂, vẩn đục khi gặp CO₂."
+  ]
+ ],
+ "tu_giai_thich": "Vì sao thí nghiệm dùng hạt nảy mầm mà không dùng lá cây xanh đặt ngoài sáng?",
+ "van_dung": {
+  "cau": "Vì sao không nên để nhiều hoa, cây xanh trong phòng ngủ đóng kín cửa ban đêm? Mức độ ảnh hưởng thực tế có lớn không?",
+  "goi_y": "Ban đêm cây chỉ hô hấp, không quang hợp. So lượng khí một chậu cây trao đổi với thể tích phòng và với chính người ngủ; phần này nên hỏi thêm thầy."
+ },
+ "hoc_ki": 1
+}

@@ -1,0 +1,98 @@
+{
+ "so": 8,
+ "ten": "Học thuyết di truyền của Mendel",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  40,
+  45
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Phương pháp nghiên cứu của Mendel có gì đặc biệt mà ông tìm ra nhân tố di truyền khi chưa có kính hiển vi điện tử?",
+ "muc_tieu": [
+  "Em nêu được bối cảnh ra đời thí nghiệm của Mendel.",
+  "Em trình bày được cách bố trí và tiến hành thí nghiệm của Mendel.",
+  "Em nêu được tính quy luật của hiện tượng di truyền và giải thích được thí nghiệm của Mendel.",
+  "Em trình bày được cơ sở tế bào học của các quy luật Mendel.",
+  "Em nêu được vì sao Mendel được coi là người đặt nền móng cho di truyền học hiện đại."
+ ],
+ "doc_nhanh": [
+  "Mendel bác bỏ **thuyết di truyền pha trộn**: nhân tố di truyền tồn tại riêng rẽ, không hoà trộn.",
+  "**Quy luật phân li**: mỗi tính trạng do một cặp nhân tố di truyền quy định; khi tạo giao tử, mỗi nhân tố phân li về một giao tử.",
+  "**Quy luật phân li độc lập**: các cặp nhân tố di truyền quy định các tính trạng khác nhau phân li độc lập khi hình thành giao tử.",
+  "Cơ sở tế bào học: sự phân li của các cặp allele trên các cặp NST tương đồng trong giảm phân và tổ hợp ngẫu nhiên khi thụ tinh."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Bối cảnh và đối tượng nghiên cứu",
+   "trang": "40–41",
+   "y": [
+    "Đầu thế kỉ XIX, nhiều người tin vật chất di truyền của bố và mẹ pha trộn như chất lỏng.",
+    "Mendel được học cách làm thực nghiệm và dùng toán học để giải thích hiện tượng tự nhiên.",
+    "Đậu hà lan: tự thụ phấn, thời gian thế hệ ngắn, nhiều giống thuần chủng khác biệt rõ, dễ lai, một cây cho nhiều hạt."
+   ]
+  },
+  {
+   "tieu_de": "Lai một tính trạng và quy luật phân li",
+   "trang": "41–42",
+   "y": [
+    "Tạo dòng thuần bằng tự thụ phấn qua nhiều thế hệ; lai thuận và lai nghịch; theo dõi 7 tính trạng.",
+    "P thuần chủng hoa tím × hoa trắng → F₁ toàn hoa tím → F₂ xấp xỉ **3 tím : 1 trắng**; về cấu trúc di truyền F₂ là **1 : 2 : 1**.",
+    "Kiểm chứng bằng **lai phân tích** (F₁ × hoa trắng) → 1 tím : 1 trắng, chứng tỏ F₁ tạo hai loại giao tử tỉ lệ bằng nhau."
+   ],
+   "hinh": "Hình 8.1, 8.2",
+   "hoi": [
+    [
+     "Vì sao F₂ tái xuất hiện hoa trắng lại bác bỏ được thuyết di truyền pha trộn?",
+     "Nếu vật chất di truyền hoà trộn thì đặc tính trắng không thể xuất hiện lại nguyên vẹn; nó xuất hiện lại chứng tỏ nhân tố di truyền tồn tại riêng rẽ."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Lai hai tính trạng và quy luật phân li độc lập",
+   "trang": "43–44",
+   "y": [
+    "P thuần chủng hạt vàng, trơn × hạt xanh, nhăn → F₁ vàng, trơn → F₂ **9 : 3 : 3 : 1**.",
+    "F₁ tạo 4 loại giao tử với xác suất ngang nhau; thụ tinh ngẫu nhiên tạo 16 tổ hợp.",
+    "Lai phân tích F₁ cho tỉ lệ **1 : 1 : 1 : 1**.",
+    "Điều kiện: các cặp allele nằm trên các **cặp NST tương đồng khác nhau**."
+   ],
+   "hinh": "Hình 8.3"
+  },
+  {
+   "tieu_de": "Cách tiếp cận khoa học của Mendel",
+   "trang": "44",
+   "y": [
+    "Chọn đối tượng phù hợp → quan sát → đề xuất giả thuyết → làm thí nghiệm kiểm chứng → dùng toán xác suất giải thích kết quả.",
+    "Di truyền học hiện đại xác nhận nhân tố di truyền là gene, cặp nhân tố là cặp allele; vì vậy Mendel được coi là người đặt nền móng cho di truyền học."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Tỉ lệ 3 : 1 là tỉ lệ **kiểu hình** ở F₂; tỉ lệ **kiểu gene** là 1 : 2 : 1.",
+  "Phân li độc lập chỉ đúng khi các gene nằm trên các cặp NST khác nhau; gene cùng NST thì liên kết (Bài 11)."
+ ],
+ "thuat_ngu": [
+  [
+   "Dòng thuần chủng",
+   "Dòng mà đặc tính đang xét không đổi qua các thế hệ tự thụ phấn."
+  ],
+  [
+   "Lai phân tích",
+   "Lai cá thể mang kiểu hình trội với cá thể lặn thuần chủng để kiểm tra kiểu gene."
+  ],
+  [
+   "Quy luật phân li",
+   "Mỗi giao tử chỉ nhận một trong hai nhân tố di truyền của cặp."
+  ],
+  [
+   "Quy luật phân li độc lập",
+   "Các cặp nhân tố di truyền phân li độc lập với nhau khi tạo giao tử."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Làm thế nào khẳng định được một cây hoặc một con vật có kiểu hình trội là thuần chủng hay không? (Dựa theo câu 3, SGK trang 45)",
+  "goi_y": "Phép lai nào Mendel dùng để kiểm chứng giả thuyết? Đời con sẽ thế nào trong mỗi trường hợp?"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "lop": "11",
+ "bai": 8,
+ "phien_ban": 1,
+ "nhanh": [
+  "S11_B08-NLC-01",
+  "S11_B08-NLC-02",
+  "S11_B08-NLC-04",
+  "S11_B08-NLC-05",
+  "S11_B08-NLC-06"
+ ],
+ "cau": [
+  {
+   "id": "S11_B08-NLC-01",
+   "loai": "nlc",
+   "q": "Các giai đoạn dinh dưỡng theo trình tự là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "lấy thức ăn → hấp thụ dinh dưỡng → tiêu hóa thức ăn → đồng hóa dinh dưỡng → thải",
+    "lấy thức ăn → tiêu hóa thức ăn → hấp thụ dinh dưỡng → đồng hóa dinh dưỡng → thải",
+    "lấy thức ăn → đồng hóa dinh dưỡng → tiêu hóa thức ăn → hấp thụ dinh dưỡng → thải",
+    "lấy thức ăn → tiêu hóa thức ăn → đồng hóa dinh dưỡng → hấp thụ dinh dưỡng → thải"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B08-NLC-02",
+   "loai": "nlc",
+   "q": "Loài động vật nào dưới đây chưa có cơ quan tiêu hóa?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Thủy tức",
+    "Giun đất",
+    "Trùng amip",
+    "Cào cào"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B08-NLC-04",
+   "loai": "nlc",
+   "q": "Động vật nào sau đây không có ống tiêu hóa?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Thân mềm",
+    "Ruột khoang",
+    "Da gai",
+    "Giun đất"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B08-NLC-05",
+   "loai": "nlc",
+   "q": "Tiêu chảy thường do một loại virus hoặc đôi khi do thực phẩm nhiễm bẩn gây ra. Trong trường hợp ít gặp hơn, đây có thể là dấu hiệu của một tình trạng rối loạn khác, chẳng hạn như bệnh viêm ruột hoặc hội chứng ruột kích thích. Các triệu chứng bao gồm thường xuyên đi ngoài phân lỏng, có nước và đau bụng. Nguyên nhân gây ra bệnh tiêu chảy không phải là ……..(1)……\nTừ/Cụm từ (1) là:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "ô nhiễm thực phẩm",
+    "nhịn đại tiện",
+    "ô nhiễm nguồn nước",
+    "sử dụng thuốc kháng sinh sai chỉ dẫn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B08-NLC-06",
+   "loai": "nlc",
+   "q": "Ở động vật có ống tiêu hoá, quá trình tiêu hoá hoá học diễn ra chủ yếu ở",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "thực quản",
+    "dạ dày",
+    "ruột non",
+    "ruột già"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S11_B08-NLC-07",
+   "loai": "nlc",
+   "q": "Ở động vật có ống tiêu hoá, cơ quan tiêu hóa nào là nơi trực tiếp hấp thụ chất dinh dưỡng?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 7 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "manh tràng",
+    "ruột non",
+    "dạ dày",
+    "ruột già"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S11_B08-DS-01",
+   "loai": "ds",
+   "q": "Sơ đồ dưới đây mô tả ống tiêu hóa và các tuyến tiêu hóa ở người:\n\nMỗi nhận định sau đây là Đúng hay Sai về sơ đồ tiêu hóa này?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "hinh": [
+    "S11-B08-DS-01-image2.png"
+   ],
+   "y": [
+    ". Đây là ống tiêu hóa của người.",
+    ". Chỉ có tiêu hóa ngoại bào mà không có tiêu hóa nội bào.",
+    ". [3] Chỉ diễn ra tiêu hóa hóa học.",
+    ". Nếu người bệnh phải cắt bỏ một phần của dạ dày thì khả năng sản sinh enzyme pepsin, acid hydrochloric sẽ bị ảnh hưởng làm ảnh hưởng khả năng tiêu hóa thức ăn."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S11_B08-DS-03",
+   "loai": "ds",
+   "q": "Khi nói về cấu tạo và quá trình biến đổi thức ăn trong dạ dày 4 ngăn ở động vật nhai lại, hãy xác định mỗi nhận định sau đây là Đúng hay Sai:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 4 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    ". Dạ cỏ là nơi có thể tích lớn nhất và là nơi diễn ra quá trình tiêu hóa sinh học nhờ hệ vi sinh vật cộng sinh.",
+    ". Khi động vật ợ thức ăn lên miệng để nhai lại, thức ăn này được đẩy lên chủ yếu từ dạ múi khế.",
+    ". Dạ tổ ong có chức năng chính là hấp thụ bớt nước và các ion khoáng từ thức ăn trước khi chuyển qua ngăn tiếp theo.",
+    ". Thú nhai lại có thể tận dụng nguồn protein từ chính các vi sinh vật cộng sinh khi chúng bị đẩy xuống và tiêu hóa tại dạ múi khế."
+   ],
+   "d": [
+    true,
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S11_B08-TLN-04",
+   "loai": "tln",
+   "q": "Cho các sinh vật sau: Hàu, sò, rệp, nhện, ong, thằn lằn, cá chép, cá voi sát thủ, đại bàng. Có bao nhiêu động vật thuộc nhóm ăn thức ăn rắn?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 4 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "4"
+  },
+  {
+   "id": "S11_B08-TLN-05",
+   "loai": "tln",
+   "q": "Trong các động vật sau: Ngựa, thỏ, trâu, bò, cừu, dê, hươu, nai. Có bao nhiêu động vật có dạ dày đơn?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH11_B08 · câu 5 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  }
+ ]
+}

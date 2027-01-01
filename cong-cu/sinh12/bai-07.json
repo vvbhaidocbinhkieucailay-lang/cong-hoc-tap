@@ -1,0 +1,92 @@
+{
+ "so": 7,
+ "ten": "Cấu trúc và chức năng của nhiễm sắc thể",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  36,
+  39
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "46 phân tử DNA trong một tế bào người dài tổng cộng khoảng 2 m. Làm thế nào chúng nằm gọn trong nhân mà gene vẫn hoạt động được?",
+ "muc_tieu": [
+  "Em trình bày được cấu trúc siêu hiển vi của NST dựa vào sơ đồ.",
+  "Em mô tả được cách sắp xếp gene trên NST, mỗi gene ở một locus xác định.",
+  "Em giải thích được vai trò của nguyên phân, giảm phân và thụ tinh trong truyền đạt thông tin di truyền.",
+  "Em phân tích được sự vận động của NST là cơ sở của sự vận động của gene."
+ ],
+ "doc_nhanh": [
+  "DNA quấn quanh protein histone tạo **nucleosome**; chuỗi nucleosome có đường kính khoảng **10 nm**.",
+  "NST co xoắn dần từ kì đầu, cực đại ở kì giữa; mỗi chromatid rộng khoảng **700 nm**.",
+  "Mỗi gene chiếm một vị trí xác định trên NST gọi là **locus**.",
+  "NST nhân đôi, phân li, tổ hợp trong nguyên phân, giảm phân, thụ tinh → gene được truyền qua các thế hệ dưới dạng các tổ hợp khác nhau."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Cấu trúc siêu hiển vi của NST",
+   "trang": "36–37",
+   "y": [
+    "Dưới kính hiển vi quang học, NST rõ nhất ở **kì giữa**; theo vị trí tâm động có dạng tâm mút, tâm lệch, tâm giữa.",
+    "**Kì trung gian**: chuỗi nucleosome 10 nm; vùng nucleosome sát nhau là **dị nhiễm sắc** (không chứa gene hoặc gene bị bất hoạt), vùng nucleosome thưa là **nguyên nhiễm sắc** (gene đang hoạt động).",
+    "**Kì đầu → kì giữa**: sợi 10 nm co xoắn nhờ các protein condensin, NST ngắn lại và dày lên đến mức cực đại."
+   ],
+   "hinh": "Hình 7.1",
+   "hoi": [
+    [
+     "Vì sao ở kì trung gian NST cần dãn xoắn, còn ở kì giữa lại co xoắn tối đa?",
+     "Dãn xoắn để gene phiên mã và DNA tái bản được; co xoắn để NST gọn, dễ phân li đều về hai cực mà không bị rối, đứt."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "NST mang thông tin di truyền",
+   "trang": "38",
+   "y": [
+    "Các gene nằm kế tiếp nhau dọc theo chiều dài NST.",
+    "Cùng một locus trên cặp NST tương đồng có thể mang các trình tự khác nhau, gọi là các **allele** của một gene.",
+    "Ngoài gene, NST có trình tự **đầu mút** bảo vệ NST và trình tự **tâm động** gắn với thoi phân bào."
+   ],
+   "hinh": "Hình 7.2"
+  },
+  {
+   "tieu_de": "NST truyền đạt thông tin di truyền",
+   "trang": "38–39",
+   "y": [
+    "**Nguyên phân**: NST nhân đôi và chia đều → thông tin truyền nguyên vẹn qua các thế hệ tế bào.",
+    "**Giảm phân**: các cặp NST phân li, tổ hợp tự do và trao đổi chéo → giao tử mang các tổ hợp gene khác nhau.",
+    "**Thụ tinh**: kết hợp giao tử, khôi phục bộ NST lưỡng bội và tạo tổ hợp gene mới ở đời con."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Locus** là vị trí; **allele** là các dạng khác nhau của gene tại vị trí đó. Hai khái niệm không thay cho nhau.",
+  "Nucleosome có ở kì trung gian chứ không chỉ khi NST co xoắn."
+ ],
+ "thuat_ngu": [
+  [
+   "Nucleosome",
+   "Đơn vị cấu trúc gồm đoạn DNA liên kết với các protein histone."
+  ],
+  [
+   "Nguyên nhiễm sắc",
+   "Vùng NST có nucleosome thưa, thường chứa gene đang hoạt động."
+  ],
+  [
+   "Dị nhiễm sắc",
+   "Vùng NST có nucleosome xếp sát, không chứa gene hoặc gene bị bất hoạt."
+  ],
+  [
+   "Locus",
+   "Vị trí của gene trên NST."
+  ],
+  [
+   "Allele",
+   "Các trạng thái (trình tự) khác nhau của cùng một gene."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Vì sao mỗi gene có hai bản sao trong tế bào lưỡng bội lại có lợi cho cơ thể khi một bản bị đột biến?",
+  "goi_y": "Bản còn lại có thể vẫn tạo đủ sản phẩm bình thường không? (SGK trang 38)"
+ }
+}

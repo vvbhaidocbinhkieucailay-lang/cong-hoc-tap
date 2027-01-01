@@ -1,0 +1,87 @@
+{
+ "so": 4,
+ "ten": "Đột biến gene",
+ "chuong": "Phần bốn · Chương 1. Di truyền phân tử",
+ "trang": [
+  23,
+  26
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Đột biến gene xảy ra bằng cách nào, và có cách nào phòng tránh đột biến gây bệnh ở người?",
+ "muc_tieu": [
+  "Em nêu được khái niệm đột biến gene.",
+  "Em phân biệt được các dạng đột biến gene.",
+  "Em phân tích được nguyên nhân, cơ chế phát sinh đột biến gene.",
+  "Em trình bày được vai trò của đột biến gene trong tiến hoá, chọn giống và nghiên cứu di truyền."
+ ],
+ "doc_nhanh": [
+  "**Đột biến gene** là sự thay đổi trình tự nucleotide trong gene; thay đổi một cặp nucleotide gọi là **đột biến điểm**.",
+  "Ba dạng đột biến điểm: **thay thế**, **thêm**, **mất** một cặp nucleotide.",
+  "Nguyên nhân: sai sót khi tái bản DNA (tự phát) hoặc tác nhân vật lí, hoá học, sinh học.",
+  "Đột biến gene là **nguồn nguyên liệu** cho tiến hoá và chọn giống, là công cụ nghiên cứu di truyền."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Khái niệm và các dạng",
+   "trang": "23",
+   "y": [
+    "Sinh vật mang gene đột biến **đã biểu hiện** kiểu hình khác thường gọi là **thể đột biến**.",
+    "Đột biến còn được phân loại theo tiêu chí khác: trội/lặn; có lợi, có hại hay trung tính; có làm đổi trình tự amino acid hay không."
+   ],
+   "de_nham": "Mang gene đột biến chưa chắc là thể đột biến: đột biến lặn ở trạng thái dị hợp không biểu hiện ra kiểu hình."
+  },
+  {
+   "tieu_de": "Nguyên nhân và cơ chế phát sinh",
+   "trang": "24",
+   "y": [
+    "**Thêm/mất cặp nucleotide**: khi tái bản, một nucleotide được dùng làm khuôn hai lần (thêm) hoặc bị bỏ qua (mất). Tia UV làm hai T cùng mạch liên kết với nhau; acridine orange, dioxin chèn vào DNA cũng gây thêm/mất.",
+    "**Thay thế cặp nucleotide**: chất có cấu trúc giống base bình thường gắn vào mạch mới. Ví dụ 5-bromouracil (5-BrU) gây thay cặp **A – T bằng G – C** qua các lần tái bản.",
+    "Tia X, tia gamma thường làm đứt hai mạch DNA, dẫn đến đột biến cấu trúc NST."
+   ],
+   "hinh": "Hình 4.1",
+   "hoi": [
+    [
+     "Vì sao đột biến thêm hoặc mất một cặp nucleotide trong vùng mã hoá thường gây hậu quả nặng hơn thay thế một cặp?",
+     "Vì mã di truyền đọc liên tục từng bộ ba nên thêm/mất một cặp làm lệch khung đọc từ điểm đột biến trở đi, còn thay thế chỉ ảnh hưởng một bộ ba. (Suy luận từ đặc điểm mã di truyền ở Bài 2.)"
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Vai trò của đột biến gene",
+   "trang": "25",
+   "y": [
+    "**Nghiên cứu di truyền**: lai các dòng đột biến để xác định tính trạng trội, lặn, xác định hai đột biến thuộc cùng một gene hay hai gene khác nhau.",
+    "**Chọn giống**: con người chọn lọc các thể đột biến tự nhiên, ví dụ các loại súp lơ, giống lợn siêu nạc.",
+    "**Tiến hoá**: đột biến tạo allele mới, là nguồn nguyên liệu cho chọn lọc tự nhiên."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Đột biến điểm chỉ liên quan **một cặp** nucleotide, còn đột biến gene nói chung có thể liên quan nhiều cặp.",
+  "Không phải mọi đột biến gene đều có hại: có đột biến trung tính hoặc có lợi, tuỳ môi trường và tổ hợp gene."
+ ],
+ "thuat_ngu": [
+  [
+   "Đột biến gene",
+   "Sự thay đổi trình tự nucleotide trong gene."
+  ],
+  [
+   "Đột biến điểm",
+   "Đột biến làm thay đổi một cặp nucleotide."
+  ],
+  [
+   "Thể đột biến",
+   "Sinh vật mang gene đột biến đã biểu hiện kiểu hình khác thường."
+  ],
+  [
+   "Tác nhân đột biến",
+   "Yếu tố vật lí, hoá học, sinh học làm tăng tần số đột biến."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Ung thư da có thể do da tiếp xúc nhiều với tia UV trong ánh nắng. Em hãy giải thích cơ chế và đề xuất cách phòng tránh. (Dựa theo câu 3, SGK trang 26)",
+  "goi_y": "Tia UV tác động thế nào lên hai T cạnh nhau trên một mạch DNA? Khi nào trong ngày tia UV mạnh nhất?"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 23,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B23-NLC-01",
+  "S12_B23-NLC-02",
+  "S12_B23-NLC-03",
+  "S12_B23-NLC-04",
+  "S12_B23-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B23-NLC-01",
+   "loai": "nlc",
+   "q": "Nhân tố nào sau đây là nhân tố hữu sinh?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 123.",
+   "a": [
+    "Nhiệt độ",
+    "Độ ẩm",
+    "Vật ăn thịt",
+    "Ánh sáng"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B23-NLC-02",
+   "loai": "nlc",
+   "q": "Khoảng giá trị của nhân tố sinh thái mà sinh vật có thể tồn tại và phát triển ổn định gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 125.",
+   "a": [
+    "khoảng thuận lợi",
+    "giới hạn sinh thái",
+    "khoảng ức chế",
+    "điểm gây chết"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B23-NLC-03",
+   "loai": "nlc",
+   "q": "Bón đủ phân nhưng thiếu nước thì cây không hấp thụ được. Ví dụ này minh hoạ quy luật",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 125.",
+   "a": [
+    "giới hạn sinh thái",
+    "tác động tổng hợp",
+    "tác động không đồng đều",
+    "nhịp sinh học"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B23-NLC-04",
+   "loai": "nlc",
+   "q": "Tôm he sống ở biển khơi khi trưởng thành nhưng giai đoạn sau ấu trùng sống ở rừng ngập mặn. Đây là ví dụ về quy luật",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 125–126.",
+   "a": [
+    "giới hạn sinh thái",
+    "tác động tổng hợp",
+    "tác động không đồng đều",
+    "cạnh tranh cùng loài"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B23-NLC-05",
+   "loai": "nlc",
+   "q": "So với cá thể cùng loài ở vùng nhiệt đới, thú sống ở vùng lạnh thường có",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 124.",
+   "a": [
+    "tai và đuôi dài hơn",
+    "lông dày hơn, các phần thò ra như tai, đuôi nhỏ hơn",
+    "cơ thể nhỏ hơn",
+    "lớp mỡ mỏng hơn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B23-NLC-06",
+   "loai": "nlc",
+   "q": "Muỗi vằn phân bố từ vĩ độ cao đến vĩ độ thấp. Nhận xét hợp lí về giới hạn nhiệt độ của loài này là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Loài phân bố rộng có giới hạn sinh thái rộng, SGK trang 125.",
+   "a": [
+    "rất hẹp",
+    "rộng",
+    "chỉ gồm khoảng ức chế",
+    "không có giới hạn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B23-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về nhịp sinh học, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 23, trang 122–127; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Gấu ngủ đông là một ví dụ về nhịp sinh học theo mùa.",
+    "Nhịp sinh học là đặc điểm thích nghi hình thành qua chọn lọc tự nhiên.",
+    "Ở người, nhịp tim khi ngủ sâu nhanh hơn ban ngày.",
+    "Ánh sáng là nhân tố có vai trò đặc biệt với nhịp sinh học."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "gty": [
+    "SGK trang 126.",
+    "SGK trang 126.",
+    "Chậm nhất khi ngủ sâu.",
+    "SGK trang 126."
+   ]
+  }
+ ]
+}

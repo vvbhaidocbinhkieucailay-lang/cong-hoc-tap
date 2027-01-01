@@ -1,0 +1,110 @@
+{
+ "so": 15,
+ "ten": "Di truyền gene ngoài nhân",
+ "chuong": "Phần bốn · Chương 3. Mở rộng học thuyết di truyền nhiễm sắc thể",
+ "trang": [
+  78,
+  82
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Ở người, bệnh cơ ti thể phụ thuộc hoàn toàn vào mẹ: mẹ bị bệnh thì các con đều bị bệnh, bất kể bố có bệnh hay không. Vì sao?",
+ "muc_tieu": [
+  "Em trình bày được bối cảnh ra đời và thí nghiệm của Correns.",
+  "Em giải thích được gene không chỉ có trong nhân mà còn có ở ti thể, lạp thể.",
+  "Em trình bày được đặc điểm di truyền của gene ngoài nhân và một số ứng dụng."
+ ],
+ "doc_nhanh": [
+  "Gene còn nằm ngoài nhân, trong **ti thể** và **lục lạp**.",
+  "Tính trạng do gene ngoài nhân quy định **di truyền theo dòng mẹ**; lai thuận và lai nghịch cho kết quả khác nhau.",
+  "Hợp tử hầu như chỉ nhận tế bào chất từ **trứng**, nên vai trò chủ yếu thuộc về tế bào chất của giao tử cái.",
+  "Ứng dụng trong y học, nông nghiệp, nghiên cứu tiến hoá, pháp y."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Thí nghiệm của Correns",
+   "trang": "78–79",
+   "y": [
+    "Năm 1909, Correns nghiên cứu cây hoa bốn giờ (*Mirabilis jalapa*) có ba loại cành: lá xanh, lá trắng, lá khảm.",
+    "Ông lấy hạt phấn từ hoa trên cành này thụ phấn cho hoa trên cành kia theo các tổ hợp khác nhau.",
+    "Kết quả: màu lá đời con **phụ thuộc hoàn toàn vào cây mẹ**, không chịu ảnh hưởng của cây bố."
+   ],
+   "hinh": "Hình 15.1, Bảng 15.1",
+   "bang": {
+    "cot": [
+     "Bố",
+     "Mẹ",
+     "Đời con"
+    ],
+    "dong": [
+     [
+      "Lá trắng",
+      "Lá xanh",
+      "Lá xanh"
+     ],
+     [
+      "Lá xanh",
+      "Lá trắng",
+      "Lá trắng"
+     ],
+     [
+      "Lá xanh hoặc lá trắng",
+      "Lá khảm",
+      "Lá khảm, lá xanh, lá trắng"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Vì sao cây mẹ lá khảm cho đời con có cả ba kiểu lá?",
+     "Tế bào mẹ có cả lục lạp bình thường và lục lạp mang allele đột biến; khi phân bào, lục lạp chia ngẫu nhiên và không đều về các tế bào con (Hình 15.2)."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Đặc điểm di truyền của gene ngoài nhân",
+   "trang": "80",
+   "y": [
+    "Kết quả lai thuận nghịch khác nhau; tính trạng di truyền theo dòng mẹ và **biểu hiện ở cả hai giới**.",
+    "Gene nằm trên DNA vòng nhỏ trong ti thể, lục lạp; **không tồn tại thành cặp allele** nên chỉ cần một allele là biểu hiện.",
+    "Các con cùng mẹ có thể nhận số lượng allele khác nhau nên kiểu hình có thể khác nhau.",
+    "Không có tái tổ hợp gene ngoài nhân khi thụ tinh."
+   ],
+   "hinh": "Hình 15.2"
+  },
+  {
+   "tieu_de": "Ứng dụng",
+   "trang": "80–81",
+   "y": [
+    "**Y học**: kĩ thuật loại trừ gene gây bệnh trong ti thể ở đời con (chuyển nhân trứng của mẹ sang tế bào trứng đã loại nhân của người cho có ti thể bình thường).",
+    "**Nông nghiệp**: dùng dòng **bất dục đực tế bào chất** để tạo giống lai, không phải khử bao phấn thủ công (ví dụ lúa lai).",
+    "**Tiến hoá, pháp y**: giải trình tự DNA ti thể để xây dựng cây phát sinh, truy tìm nguồn gốc loài người, xác định danh tính hài cốt và quan hệ huyết thống."
+   ],
+   "hinh": "Hình 15.3"
+  }
+ ],
+ "de_nham": [
+  "Di truyền theo dòng mẹ **khác** di truyền liên kết giới tính: gene ngoài nhân biểu hiện ở cả con đực và con cái, miễn là nhận từ mẹ.",
+  "Con không phải lúc nào cũng giống hệt mẹ: mẹ lá khảm có thể cho con lá xanh, trắng hoặc khảm."
+ ],
+ "thuat_ngu": [
+  [
+   "Gene ngoài nhân",
+   "Gene nằm trong ti thể, lục lạp ở tế bào chất."
+  ],
+  [
+   "Di truyền theo dòng mẹ",
+   "Tính trạng của con do tế bào chất của giao tử cái quyết định."
+  ],
+  [
+   "Bất dục đực tế bào chất",
+   "Cây không tạo hạt phấn hữu thụ do đột biến gene trong ti thể, trứng vẫn bình thường."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Đặc điểm nào của hệ gene ti thể khiến các nhà khoa học thường giải trình tự hệ gene này khi nghiên cứu tiến hoá? (Câu hỏi SGK trang 82)",
+  "goi_y": "Nghĩ đến số lượng bản sao và cách hệ gene này được truyền qua các thế hệ (SGK trang 81)."
+ }
+}

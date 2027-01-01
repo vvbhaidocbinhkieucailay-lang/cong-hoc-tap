@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 7,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B07-NLC-01",
+  "S12_B07-NLC-02",
+  "S12_B07-NLC-03",
+  "S12_B07-NLC-04",
+  "S12_B07-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B07-NLC-01",
+   "loai": "nlc",
+   "q": "Đơn vị cấu trúc cơ bản của NST gồm DNA quấn quanh protein histone được gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 36.",
+   "a": [
+    "nucleotide",
+    "nucleosome",
+    "ribosome",
+    "chromatid"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B07-NLC-02",
+   "loai": "nlc",
+   "q": "Vị trí của một gene trên NST được gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 38.",
+   "a": [
+    "allele",
+    "locus",
+    "tâm động",
+    "đầu mút"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B07-NLC-03",
+   "loai": "nlc",
+   "q": "NST co xoắn cực đại và quan sát rõ nhất ở",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 36.",
+   "a": [
+    "kì trung gian",
+    "kì đầu",
+    "kì giữa",
+    "kì cuối"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B07-NLC-04",
+   "loai": "nlc",
+   "q": "Vùng nguyên nhiễm sắc có đặc điểm nào?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 36.",
+   "a": [
+    "Nucleosome xếp sát nhau, gene bị bất hoạt",
+    "Nucleosome nằm cách xa nhau, thường chứa gene đang hoạt động",
+    "Không chứa DNA",
+    "Chỉ có ở tâm động"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B07-NLC-05",
+   "loai": "nlc",
+   "q": "Quá trình nào đảm bảo các tế bào sinh dưỡng của cơ thể có bộ NST giống nhau?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 38.",
+   "a": [
+    "Giảm phân",
+    "Thụ tinh",
+    "Nguyên phân",
+    "Trao đổi chéo"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B07-NLC-06",
+   "loai": "nlc",
+   "q": "Chuỗi nucleosome ở kì trung gian có đường kính khoảng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 36, 39.",
+   "a": [
+    "2 nm",
+    "10 nm",
+    "300 nm",
+    "700 nm"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B07-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về NST, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 7, trang 36–39; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Các gene nằm kế tiếp nhau dọc theo chiều dài NST.",
+    "Hai allele của một gene nằm ở hai locus khác nhau trên cùng một NST.",
+    "Trình tự đầu mút có vai trò bảo vệ NST.",
+    "Giảm phân và thụ tinh tạo ra các tổ hợp gene khác nhau ở đời con."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 38.",
+    "Chúng ở cùng một locus trên cặp NST tương đồng.",
+    "SGK trang 38.",
+    "SGK trang 38–39."
+   ]
+  }
+ ]
+}

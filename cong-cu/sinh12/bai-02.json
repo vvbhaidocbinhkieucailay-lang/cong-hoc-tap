@@ -1,0 +1,153 @@
+{
+ "so": 2,
+ "ten": "Gene, quá trình truyền đạt thông tin di truyền và hệ gene",
+ "chuong": "Phần bốn · Chương 1. Di truyền phân tử",
+ "trang": [
+  9,
+  17
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Thông tin trên gene được truyền tới protein qua những bước nào ở cấp phân tử?",
+ "muc_tieu": [
+  "Em nêu được khái niệm, cấu trúc của gene và phân biệt được các loại gene.",
+  "Em phân biệt được các loại RNA; phân tích được phiên mã là tổng hợp RNA dựa trên DNA.",
+  "Em nêu được khái niệm và ý nghĩa của phiên mã ngược.",
+  "Em nêu được khái niệm, đặc điểm của mã di truyền và trình bày được quá trình dịch mã.",
+  "Em vẽ và giải thích được sơ đồ DNA – RNA – protein.",
+  "Em phát biểu được khái niệm hệ gene và nêu được ứng dụng của giải trình tự hệ gene người."
+ ],
+ "doc_nhanh": [
+  "**Gene** là một đoạn DNA mang thông tin quy định một sản phẩm là chuỗi polypeptide hoặc RNA; gồm vùng điều hoà, vùng mã hoá, vùng kết thúc.",
+  "**Hệ gene** là tập hợp tất cả vật chất di truyền (DNA) trong tế bào của một sinh vật.",
+  "**Phiên mã** tổng hợp RNA từ mạch khuôn của gene; **dịch mã** tổng hợp protein ở ribosome dựa trên mRNA.",
+  "Thông tin chủ yếu đi theo chiều **DNA → RNA → protein**; phiên mã ngược đi theo chiều RNA → DNA.",
+  "Có **61 bộ ba mã hoá** amino acid và **3 bộ ba kết thúc**; AUG là bộ ba mở đầu."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Gene: khái niệm, cấu trúc, phân loại",
+   "trang": "9–10",
+   "y": [
+    "Chỉ **mạch khuôn** của gene được dùng để tổng hợp RNA; mạch còn lại là mạch mã hoá.",
+    "**Vùng điều hoà** (đầu 3' mạch khuôn) có promoter, nơi enzyme phiên mã bám vào; **vùng mã hoá** chứa thông tin về trình tự amino acid hoặc RNA; **vùng kết thúc** (đầu 5' mạch khuôn) mang tín hiệu kết thúc phiên mã.",
+    "Theo chức năng: **gene cấu trúc** và **gene điều hoà**.",
+    "Theo vùng mã hoá: **gene không phân mảnh** (không có intron) và **gene phân mảnh** (exon xen kẽ intron, phần lớn ở sinh vật nhân thực)."
+   ],
+   "hinh": "Hình 2.1, 2.2",
+   "hoi": [
+    [
+     "Gene ở sinh vật nhân sơ và nhân thực khác nhau thế nào về vùng mã hoá?",
+     "Nhân sơ: vùng mã hoá liên tục, các gene thường xếp thành nhóm chung vùng điều hoà. Nhân thực: phần lớn gene có exon xen kẽ intron, mỗi gene thường có vùng điều hoà riêng."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Hệ gene và giải trình tự hệ gene người",
+   "trang": "10–11",
+   "y": [
+    "Hệ gene người có hơn **3,2 tỉ cặp nucleotide** trên 23 cặp NST; khoảng gần **21 300 gene** mã hoá protein.",
+    "Phần mã hoá (exon và vùng mã hoá rRNA, tRNA) chỉ chiếm khoảng **1,5 %** hệ gene.",
+    "Ứng dụng y học: phát hiện gene bệnh, chọn thuốc hướng đích; pháp y: xác định danh tính, quan hệ họ hàng.",
+    "Ứng dụng nghiên cứu tiến hoá: hệ gene càng giống nhau thì quan hệ họ hàng càng gần."
+   ],
+   "de_nham": "Hệ gene là **toàn bộ DNA** của tế bào, không chỉ là tập hợp các gene."
+  },
+  {
+   "tieu_de": "Phiên mã và các loại RNA",
+   "trang": "11–13",
+   "y": [
+    "Ba bước: khởi đầu (RNA polymerase bám promoter), kéo dài (tổng hợp RNA chiều 5' → 3' theo NTBS A–U, T–A, G–C, C–G), kết thúc.",
+    "Nhân sơ: phiên mã đến đâu dịch mã đến đó. Nhân thực: tiền mRNA được gắn mũ ở đầu 5', đuôi poly A ở đầu 3', cắt intron, nối exon thành **mRNA trưởng thành**."
+   ],
+   "hinh": "Hình 2.3, 2.4",
+   "bang": {
+    "cot": [
+     "Loại RNA",
+     "Cấu trúc",
+     "Chức năng"
+    ],
+    "dong": [
+     [
+      "mRNA",
+      "Mạch đơn, dạng thẳng",
+      "Làm khuôn cho dịch mã"
+     ],
+     [
+      "tRNA",
+      "Mạch đơn có vùng tự bắt đôi, ba thuỳ, một thuỳ mang bộ ba đối mã",
+      "Vận chuyển amino acid tới ribosome"
+     ],
+     [
+      "rRNA",
+      "Mạch đơn",
+      "Cấu tạo nên ribosome"
+     ]
+    ]
+   },
+   "bang_sau": true
+  },
+  {
+   "tieu_de": "Phiên mã ngược",
+   "trang": "13",
+   "y": [
+    "Là quá trình tổng hợp **DNA dựa trên mạch khuôn RNA**, nhờ enzyme phiên mã ngược.",
+    "Gặp ở một số virus có vật chất di truyền là RNA (ví dụ HIV); enzyme telomerase kéo dài đầu mút NST cũng hoạt động theo kiểu này.",
+    "Ứng dụng: tạo **cDNA** từ mRNA trưởng thành để chuyển gene không còn intron vào vi khuẩn; xét nghiệm virus RNA."
+   ],
+   "hinh": "Hình 2.5"
+  },
+  {
+   "tieu_de": "Mã di truyền và dịch mã",
+   "trang": "14–16",
+   "y": [
+    "Mã di truyền là **mã bộ ba**, đọc liên tục từ bộ ba mở đầu, **không chồng gối**.",
+    "**Tính thoái hoá**: nhiều bộ ba cùng quy định một amino acid. **Tính đặc hiệu**: mỗi bộ ba chỉ mã hoá một amino acid. **Tính phổ biến**: dùng chung cho hầu hết sinh vật.",
+    "Dịch mã gồm khởi đầu (tiểu phần nhỏ gắn AUG), kéo dài (tRNA lần lượt qua các vị trí A → P → E, ribosome trượt trên mRNA chiều 5' → 3'), kết thúc (gặp bộ ba kết thúc, yếu tố giải phóng tách chuỗi polypeptide).",
+    "Nhiều ribosome cùng dịch mã trên một mRNA tạo **polyribosome**."
+   ],
+   "hinh": "Bảng 2.1, Hình 2.6–2.9",
+   "hoi": [
+    [
+     "Vì sao tổng hợp protein được gọi là dịch mã?",
+     "Vì trình tự các bộ ba nucleotide trên mRNA được chuyển thành trình tự các amino acid của chuỗi polypeptide."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Thoái hoá** (nhiều bộ ba → một amino acid) ngược với **đặc hiệu** (một bộ ba → một amino acid); hai tính chất này không mâu thuẫn.",
+  "Ba bộ ba kết thúc **không** mã hoá amino acid; không có tRNA nào khớp với chúng."
+ ],
+ "thuat_ngu": [
+  [
+   "Gene",
+   "Đoạn DNA mang thông tin quy định một sản phẩm là chuỗi polypeptide hoặc RNA."
+  ],
+  [
+   "Hệ gene",
+   "Tập hợp tất cả vật chất di truyền (DNA) trong tế bào của một sinh vật."
+  ],
+  [
+   "Phiên mã",
+   "Quá trình tổng hợp RNA dựa trên mạch khuôn của gene."
+  ],
+  [
+   "Dịch mã",
+   "Quá trình tổng hợp protein dựa trên trình tự nucleotide của mRNA."
+  ],
+  [
+   "Codon",
+   "Một bộ ba nucleotide trên mRNA, đơn vị của mã di truyền."
+  ],
+  [
+   "Phiên mã ngược",
+   "Quá trình tổng hợp DNA dựa trên mạch khuôn RNA."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Một bạn định nghĩa: “Bất cứ trình tự nucleotide nào mang thông tin cũng là gene”. Dựa vào khái niệm gene trong bài, em hãy nhận xét định nghĩa này. (Dựa theo câu 1, SGK trang 17)",
+  "goi_y": "Gene phải quy định một loại sản phẩm nào? Promoter có mang thông tin nhưng có tạo ra sản phẩm không?"
+ }
+}

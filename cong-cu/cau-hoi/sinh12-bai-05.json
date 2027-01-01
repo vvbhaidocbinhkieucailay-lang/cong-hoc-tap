@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 5,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B05-NLC-01",
+  "S12_B05-NLC-02",
+  "S12_B05-NLC-03",
+  "S12_B05-NLC-04",
+  "S12_B05-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B05-NLC-01",
+   "loai": "nlc",
+   "q": "Công nghệ DNA tái tổ hợp là quy trình kĩ thuật",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 31.",
+   "a": [
+    "tạo phân tử DNA từ hai nguồn khác nhau rồi chuyển vào tế bào nhận",
+    "gây đột biến đa bội ở cây trồng",
+    "nhân bản vô tính động vật",
+    "lai hai loài khác nhau bằng thụ phấn"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B05-NLC-02",
+   "loai": "nlc",
+   "q": "Thuốc insulin người sản xuất bằng công nghệ DNA tái tổ hợp được tạo ra nhờ",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 28.",
+   "a": [
+    "vi khuẩn mang gene insulin của người",
+    "cừu chuyển gene",
+    "cây lúa chuyển gene",
+    "tế bào tuỵ nuôi cấy"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B05-NLC-03",
+   "loai": "nlc",
+   "q": "Để tạo động vật chuyển gene, gene thường được tiêm vào",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 29.",
+   "a": [
+    "tế bào da trưởng thành",
+    "trứng vừa mới được thụ tinh",
+    "tinh trùng đã chết",
+    "tế bào hồng cầu"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B05-NLC-04",
+   "loai": "nlc",
+   "q": "So với tạo vi khuẩn chuyển gene, tạo cây chuyển gene cần thêm công nghệ nào?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 31.",
+   "a": [
+    "Thụ tinh nhân tạo",
+    "Nuôi cấy tế bào để tái sinh thành cây",
+    "Gây đột biến bằng tia X",
+    "Lai xa"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B05-NLC-05",
+   "loai": "nlc",
+   "q": "“Lúa vàng” là giống lúa chuyển gene có khả năng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 30.",
+   "a": [
+    "kháng thuốc diệt cỏ",
+    "tổng hợp tiền chất của vitamin A",
+    "cố định nitrogen",
+    "chịu mặn"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B05-NLC-06",
+   "loai": "nlc",
+   "q": "Một quan ngại về môi trường khi trồng cây biến đổi gene kháng thuốc diệt cỏ là",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 30.",
+   "a": [
+    "cây không ra hoa",
+    "gene kháng có thể truyền sang cây hoang dại tạo “siêu cỏ dại”",
+    "đất bị mất hết vi sinh vật",
+    "cây không quang hợp được"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B05-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về công nghệ gene, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 5, trang 27–31; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Động vật và thực vật biến đổi gene đều dựa trên công nghệ DNA tái tổ hợp.",
+    "Cừu chuyển gene có thể tiết protein của người vào sữa.",
+    "Chỉnh sửa hệ gene người được tự do thực hiện ở mọi quốc gia.",
+    "Nhiều chính phủ yêu cầu ghi nhãn thực phẩm biến đổi gene."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ],
+   "gty": [
+    "SGK trang 31.",
+    "Antithrombin, SGK trang 30.",
+    "Bị cấm nghiên cứu ở nhiều quốc gia.",
+    "SGK trang 30."
+   ]
+  }
+ ]
+}

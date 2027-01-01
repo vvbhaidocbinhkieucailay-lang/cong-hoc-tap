@@ -1,0 +1,175 @@
+{
+ "lop": "10",
+ "bai": 8,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B08-NLC-01",
+  "S10_B08-NLC-02",
+  "S10_B08-NLC-03",
+  "S10_B08-NLC-04",
+  "S10_B08-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B08-NLC-01",
+   "loai": "nlc",
+   "q": "Đặc điểm không có ở tế bào nhân thực là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Có màng nhân, có hệ thống các bào quan",
+    "Có thành tế bào bằng peptidoglycan",
+    "Các bào quan có màng bao bọc",
+    "Tế bào chất được chia thành nhiều xoang riêng biệt"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B08-NLC-02",
+   "loai": "nlc",
+   "q": "Ở động vật, bào quan có chức năng cung cấp năng lượng cho tế bào là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "lục lạp",
+    "ribosome",
+    "ti thể",
+    "nhân"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B08-NLC-03",
+   "loai": "nlc",
+   "q": "Nhân của tế bào nhân thực không có đặc điểm nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Màng nhân có nhiều lỗ nhỏ để trao đổi chất với ngoài nhân",
+    "Nhân chứa nhiều phân tử DNA dạng vòng",
+    "Nhân chứa chất nhiễm sắc gồm DNA liên kết với protein",
+    "Nhân được bao bọc bởi lớp màng kép"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B08-NLC-04",
+   "loai": "nlc",
+   "q": "Trong cơ thể người, tế bào có lưới nội chất hạt phát triển mạnh nhất là tế bào:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Hồng cầu",
+    "Bạch cầu",
+    "Biểu bì",
+    "Cơ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B08-NLC-05",
+   "loai": "nlc",
+   "q": "Thành phần chính của tế bào chất bao gồm",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "dung dịch protein và lipid",
+    "bào tương, khung xương và các bào quan",
+    "DNA và RNA",
+    "nước và ion vô cơ"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B08-NLC-06",
+   "loai": "nlc",
+   "q": "Tế bào chất của tế bào nhân thực gồm các thành phần nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Chất nguyên sinh và nhân tế bào",
+    "Bào tương, khung xương tế bào và các bào quan",
+    "Bào tương và khung xương tế bào",
+    "Khung xương tế bào, nhân và các bào quan"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B08-DS-01",
+   "loai": "ds",
+   "q": "Hình bên mô tả một phần trong cấu trúc màng sinh chất của tế bào sinh vật, trong đó có sự sắp xếp của các thành phần hóa học. Mỗi nhận định sau đây là Đúng hay Sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "a. Biết  Màng sinh chất gồm một lớp kép phospholipid chứ không phải \"hai lớp kép\".\nb. Hiểu\nc. Biết\nd. Vận dụng\nS - S - Đ - Đ",
+   "hinh": [
+    "S10-B08-DS-01-image1.png"
+   ],
+   "y": [
+    "Màng sinh chất có hai lớp phospholipid kép.",
+    "Đây là màng sinh chất ở tế bào thực vật.",
+    "Chú thích A, F (hay G) là các thành phần chính cấu tạo nên màng sinh chất.",
+    "Khi ghép mô hay cơ quan, các bác sĩ quan tâm đến sự tương thích thành phần chú thích C giữa người cho và người nhận."
+   ],
+   "d": [
+    false,
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S10_B08-DS-03",
+   "loai": "ds",
+   "q": "Một nhà sinh học đã tiến hành lấy nhân của tế bào sinh dưỡng thuộc một loài ếch rồi cấy vào tế bào trứng của một loài ếch khác đã bị hủy nhân. Sau nhiều lần thí nghiệm, ông đã thu được những con ếch con từ các tế bào trứng ếch chuyển nhân. Em hay cho biết những nhận định sau đây là đúng hay sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 3 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "a) Sai. Nhân không phải là thành phần cấu tạo nên tế bào nhân thực. Vì nhân tế bào (có màng nhân bao bọc) chính là một trong ba thành phần cơ bản và quan trọng nhất của tế bào nhân thực, cùng với màng sinh chất và tế bào chất.\nb) Đúng.\nc) Đúng.\nd. Đúng. Nhờ khả năng chứa toàn bộ thông tin di truyền và \"lập trình lại\" của nhân tế bào, các nhà khoa học đã sử dụng kỹ thuật chuyển nhân tế bào soma để nhân bản vô tính động vật (như cừu Dolly, bò, lợn, ngựa), tạo ra cá thể giống hệt về mặt di truyền, giúp bảo tồn giống quý, nhân nhanh vật nuôi, và hướng tới mục tiêu tạo cơ quan nội tạng cho người, dù phương pháp này đối mặt với nhiều thách thức kỹ thuật và đạo đức.",
+   "y": [
+    "Nhân không phải là thành phần cấu tạo nên tế bào nhân thực.",
+    "Các con ếch con có đặc điểm chủ yếu của loài ếch cho nhân.",
+    "Thí nghiệm này chứng minh nhân của tế bào mang NST chứa DNA là vật chất di truyền của loài quy định các đặc điểm mang tính đặc trưng cho loài.",
+    "Nhờ chức năng quan trọng của nhân tế bào mà các nhà khoa học mà các nhà khoa học đã sử dụng phương pháp nhân bản vô tính và có thể tạo ra những động vật nhân bản vô tính ở nhiều loài như: Cừu Dolly, ếch, bò, lợn, cừu, ngưa, …"
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S10_B08-TLN-02",
+   "loai": "tln",
+   "q": "Cho các thành phần cấu tạo của tế bào nhân thực sau đây: (1). Nhân tế bào; (2). Lưới nội chất; (3). Lysosome; (4). Lục lạp; (5). Ti thể; (6) Màng sinh chất; (7). Bộ máy golgi; (8). Trung thể; (9). Ribosome. Bào quan nào được cấu tạo từ 2 lớp màng? (Viết liền các số theo thứ tự đúng tăng dần)",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "145"
+  },
+  {
+   "id": "S10_B08-TLN-04",
+   "loai": "tln",
+   "q": "Nhận định nào sau đây là đúng về sự khác nhau giữa tế bào nhân sơ và nhân thực?\n1. Tế bào nhân sơ có kích thước lớn hơn tế bào nhân thực.\n2. Tế bào nhân sơ có hệ thống nội màng, tế bào nhân thực thì không.\n3. Tế bào nhân sơ chưa có màng nhân, tế bào nhân thực có màng nhân.\n4. Tế bào nhân sơ có các bào quan có màng, tế bào nhân thực chỉ có ribosome",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B08 · câu 4 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  }
+ ]
+}

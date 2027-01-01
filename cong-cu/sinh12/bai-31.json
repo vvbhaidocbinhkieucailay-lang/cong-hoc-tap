@@ -1,0 +1,97 @@
+{
+ "so": 31,
+ "ten": "Sinh quyển, khu sinh học và chu trình sinh – địa – hoá",
+ "chuong": "Phần sáu · Chương 7. Sinh thái học quần xã",
+ "trang": [
+  165,
+  171
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao việc dùng nhiên liệu hoá thạch ở mỗi quốc gia đều góp phần làm Trái Đất ấm lên?",
+ "muc_tieu": [
+  "Em phát biểu được khái niệm sinh quyển và giải thích được sinh quyển là cấp độ tổ chức sống lớn nhất.",
+  "Em phát biểu được khái niệm khu sinh học và trình bày được đặc điểm các khu sinh học chủ yếu.",
+  "Em trình bày được biện pháp bảo vệ sinh quyển và tài nguyên sinh học.",
+  "Em phát biểu được khái niệm chu trình sinh – địa – hoá và trình bày được chu trình nước, carbon, nitrogen."
+ ],
+ "doc_nhanh": [
+  "**Sinh quyển**: hệ sinh thái lớn nhất, gồm toàn bộ các hệ sinh thái trên Trái Đất.",
+  "**Khu sinh học (biome)**: khu vực lớn có khí hậu tương tự và cùng kiểu thảm thực vật đặc trưng; gồm khu trên cạn và dưới nước.",
+  "**Chu trình sinh – địa – hoá**: sự tuần hoàn vật chất qua các dạng khác nhau giữa sinh vật và môi trường.",
+  "Carbon vào quần xã dưới dạng **CO₂** qua quang hợp; chỉ một số vi sinh vật **cố định đạm** dùng được N₂."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Sinh quyển và khu sinh học",
+   "trang": "165–168",
+   "y": [
+    "Các hệ sinh thái gắn kết nhau qua khí hậu và sự lưu chuyển các chất → thay đổi ở một nơi có thể ảnh hưởng toàn cầu.",
+    "**Rừng mưa nhiệt đới**: 25 – 29 °C, mưa 2 000 – 4 000 mm/năm, nhiều tầng, cây lá rộng thường xanh.",
+    "**Rừng rụng lá ôn đới**: mùa đông khoảng 0 °C; cây lá rộng rụng lá theo mùa; động vật ngủ đông hoặc di cư.",
+    "**Nước ngọt**: nước chảy (sông, suối) và nước đứng (ao, hồ, đất ngập nước).",
+    "**Nước mặn**: vùng ven bờ (cửa sông, rừng ngập mặn, rạn san hô) và vùng khơi (chiếm khoảng 70 % bề mặt Trái Đất).",
+    "Bảo vệ: giảm tác động có hại (tiết kiệm, tái chế, năng lượng tái tạo, giảm khí nhà kính) song song với bảo tồn, phục hồi; cần hợp tác quốc tế."
+   ],
+   "hinh": "Hình 31.1–31.3"
+  },
+  {
+   "tieu_de": "Chu trình carbon",
+   "trang": "168–170",
+   "y": [
+    "Quang hợp cố định CO₂ thành chất hữu cơ; hô hấp và phân giải trả CO₂ về khí quyển.",
+    "Một phần carbon lắng đọng thành than bùn, than đá, dầu mỏ và tạm rời khỏi chu trình.",
+    "Đốt nhiên liệu hoá thạch đưa carbon lắng đọng trở lại khí quyển nhanh hơn lượng được cố định → tăng hiệu ứng nhà kính."
+   ],
+   "hinh": "Hình 31.4, 31.5",
+   "hoi": [
+    [
+     "Quá trình nào trong chu trình carbon làm giảm CO₂ trong khí quyển?",
+     "Quang hợp của sinh vật sản xuất (và sự lắng đọng carbon thành trầm tích)."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Chu trình nitrogen và chu trình nước",
+   "trang": "170",
+   "y": [
+    "Vi sinh vật cố định đạm (sống tự do hoặc cộng sinh) chuyển N₂ thành NH₄⁺; vi khuẩn nitrate hoá tạo NO₃⁻; thực vật hấp thụ NH₄⁺, NO₃⁻.",
+    "Vi khuẩn phản nitrate hoá chuyển NO₃⁻ thành N₂ trong điều kiện yếm khí.",
+    "Bón thừa phân đạm → rửa trôi gây phú dưỡng, ô nhiễm nước ngầm.",
+    "Nước: bốc hơi → mây → mưa → dòng chảy, nước ngầm → về đại dương; thực vật góp phần qua thoát hơi nước."
+   ],
+   "hinh": "Hình 31.6, 31.7"
+  }
+ ],
+ "de_nham": [
+  "Thực vật **không** hấp thụ trực tiếp N₂ từ không khí; chúng cần NH₄⁺ hoặc NO₃⁻.",
+  "Nước trên Trái Đất không mất đi nhưng **nước sạch dùng được** thì có thể thiếu do ô nhiễm và phân bố không đều."
+ ],
+ "thuat_ngu": [
+  [
+   "Sinh quyển",
+   "Cấp tổ chức sống lớn nhất, gồm toàn bộ các hệ sinh thái trên Trái Đất."
+  ],
+  [
+   "Khu sinh học",
+   "Khu vực lớn có khí hậu tương tự và cùng một kiểu thảm thực vật đặc trưng."
+  ],
+  [
+   "Chu trình sinh – địa – hoá",
+   "Sự tuần hoàn vật chất giữa sinh vật và môi trường."
+  ],
+  [
+   "Cố định đạm",
+   "Quá trình vi sinh vật chuyển N₂ thành NH₄⁺."
+  ],
+  [
+   "Phản nitrate hoá",
+   "Quá trình vi khuẩn chuyển NO₃⁻ thành N₂ trong điều kiện yếm khí."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Chặt phá rừng tác động thế nào đến chu trình nước và gây hại gì cho đời sống con người? (Câu 2, SGK trang 171)",
+  "goi_y": "Rừng giữ nước bằng cách nào? Mất rừng thì nước mưa đi đâu?"
+ }
+}

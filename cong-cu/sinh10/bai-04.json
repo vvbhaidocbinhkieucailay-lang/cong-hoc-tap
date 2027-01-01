@@ -1,0 +1,84 @@
+{
+ "so": 4,
+ "ten": "Các nguyên tố hoá học và nước",
+ "chuong": "Chương 1. Thành phần hoá học của tế bào",
+ "tiet": 2,
+ "tuan": "4",
+ "goi_mo": "Vì sao khi tìm sự sống ngoài Trái Đất, các nhà khoa học tìm dấu vết của nước trước tiên?",
+ "muc_tieu": [
+  "Em nêu được nội dung chính của học thuyết tế bào và giải thích tế bào là đơn vị cấu trúc, chức năng của cơ thể sống.",
+  "Em kể được các nguyên tố chính trong tế bào và vai trò của nguyên tố đa lượng, vi lượng.",
+  "Em nói được vì sao carbon đặc biệt quan trọng.",
+  "Em giải thích được cấu tạo phân tử nước dẫn đến tính chất và vai trò của nước."
+ ],
+ "doc_nhanh": [
+  "**Học thuyết tế bào**: mọi sinh vật đều cấu tạo từ tế bào; tế bào là đơn vị cấu trúc và chức năng của sự sống; tế bào sinh ra từ tế bào có trước.",
+  "C, H, O, N chiếm khoảng 96 % khối lượng cơ thể sống.",
+  "**Carbon** có 4 electron hoá trị nên tạo được mạch, vòng – bộ khung của các chất hữu cơ.",
+  "Nước **phân cực** nên là dung môi tốt và có liên kết hydrogen giữa các phân tử."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Nguyên tố đa lượng và vi lượng",
+   "bang": {
+    "cot": [
+     "Nhóm",
+     "Tỉ lệ",
+     "Ví dụ",
+     "Vai trò chính"
+    ],
+    "dong": [
+     [
+      "Đa lượng",
+      "Lượng lớn",
+      "C, H, O, N, P, S, K, Ca, Mg…",
+      "Cấu tạo nên các phân tử sinh học và các thành phần của tế bào"
+     ],
+     [
+      "Vi lượng",
+      "Dưới 0,01 % khối lượng cơ thể",
+      "Fe, Zn, Cu, I, Mn…",
+      "Thành phần của enzyme và nhiều chất cần cho hoạt động sống"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Nước: từ cấu tạo đến vai trò",
+   "y": [
+    "Phân tử H₂O có đầu oxygen mang điện âm một phần, đầu hydrogen mang điện dương một phần → **phân cực**.",
+    "Các phân tử nước hút nhau bằng **liên kết hydrogen**, tạo sức căng bề mặt và giúp nước giữ nhiệt tốt.",
+    "Vai trò: thành phần cấu tạo tế bào, dung môi hoà tan, nguyên liệu và môi trường của phản ứng, điều hoà nhiệt."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Vi lượng cần **rất ít** nhưng **không thể thiếu**: thiếu iodine gây bướu cổ, thiếu sắt gây thiếu máu.",
+  "Liên kết hydrogen giữa các phân tử nước là liên kết **yếu** giữa các phân tử, khác liên kết cộng hoá trị O–H **bên trong** một phân tử."
+ ],
+ "thuat_ngu": [
+  [
+   "Nguyên tố đa lượng",
+   "Nguyên tố chiếm lượng lớn trong cơ thể sống."
+  ],
+  [
+   "Nguyên tố vi lượng",
+   "Nguyên tố chiếm lượng rất nhỏ nhưng cần thiết."
+  ],
+  [
+   "Tính phân cực",
+   "Sự phân bố điện tích không đều trong phân tử."
+  ],
+  [
+   "Liên kết hydrogen",
+   "Lực hút giữa nguyên tử H mang điện dương một phần với nguyên tử mang điện âm một phần của phân tử khác."
+  ]
+ ],
+ "tu_giai_thich": "Em hãy giải thích cho một bạn lớp 6: vì sao con gọng vó đứng được trên mặt nước? Dùng các từ 'phân cực' và 'liên kết hydrogen'.",
+ "van_dung": {
+  "cau": "Vì sao khi sốt cao hoặc vận động nhiều, cơ thể toát mồ hôi lại giúp hạ nhiệt?",
+  "goi_y": "Nước bay hơi cần lấy nhiệt từ đâu? Liên hệ với việc phải phá vỡ liên kết hydrogen."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

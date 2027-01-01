@@ -1,0 +1,178 @@
+{
+ "lop": "10",
+ "bai": 6,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B06-NLC-01",
+  "S10_B06-NLC-02",
+  "S10_B06-NLC-03",
+  "S10_B06-NLC-05",
+  "S10_B06-NLC-06"
+ ],
+ "cau": [
+  {
+   "id": "S10_B06-NLC-01",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm nhận biết glucose bằng thuốc thử Benedict, hiện tượng nào sau đây chứng tỏ mẫu thử có chứa glucose?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Dung dịch chuyển sang màu tím",
+    "Dung dịch xuất hiện kết tủa màu trắng",
+    "Dung dịch xuất hiện kết tủa màu đỏ gạch sau khi đun nóng",
+    "Dung dịch giữ nguyên màu xanh ban đầu"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B06-NLC-02",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm nhận biết lipid bằng phép thử nhũ tương, hiện tượng nào sau đây cho thấy mẫu thử có chứa lipid?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Dung dịch chuyển sang màu xanh tím",
+    "Hỗn hợp xuất hiện huyền phù màu trắng sữa",
+    "Dung dịch xuất hiện kết tủa màu đỏ gạch",
+    "Dung dịch chuyển sang màu vàng nâu"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B06-NLC-03",
+   "loai": "nlc",
+   "q": "Khi thực hiện phép thử Biuret để nhận biết protein, dung dịch chuyển sang màu xanh tím chủ yếu do nguyên nhân nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Protein phản ứng với nước tạo thành chất màu tím",
+    "Protein bị phân giải hoàn toàn thành các amino acid",
+    "Các liên kết peptide trong protein tạo phức màu với ion Cu²⁺ trong môi trường kiềm",
+    "Protein bị kết tủa hoàn toàn khi tiếp xúc với dung dịch NaOH"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B06-NLC-05",
+   "loai": "nlc",
+   "q": "Trong phép thử nhũ tương nhận biết lipid, vì sao cần hòa tan dầu ăn trong ethanol trước khi thêm nước?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Vì ethanol phản ứng với lipid tạo thành chất màu đỏ",
+    "Vì ethanol làm lipid chuyển thành protein",
+    "Vì ethanol làm lipid kết tủa ngay lập tức",
+    "Vì lipid tan trong ethanol nhưng không tan trong nước, từ đó có thể tạo huyền phù trắng sữa khi thêm nước"
+   ],
+   "d": 3
+  },
+  {
+   "id": "S10_B06-NLC-06",
+   "loai": "nlc",
+   "q": "Trong thí nghiệm nhận biết protein bằng phép thử Biuret, dung dịch NaOH được sử dụng nhằm mục đích nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Tạo môi trường kiềm thích hợp để ion Cu²⁺ phản ứng với các liên kết peptide",
+    "Phân giải hoàn toàn protein thành glucose",
+    "Làm protein chuyển thành lipid",
+    "Tạo kết tủa màu đỏ gạch với protein"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B06-NLC-08",
+   "loai": "nlc",
+   "q": "Một học sinh thực hiện ba phép thử và thu được kết quả như sau:\nMẫu X: Xuất hiện kết tủa đỏ gạch khi đun nóng với thuốc thử Benedict.\nMẫu Y: Xuất hiện huyền phù màu trắng sữa trong phép thử nhũ tương.\nMẫu Z: Chuyển sang màu xanh tím trong phép thử Biuret.\nNhận định nào sau đây đúng về thành phần của ba mẫu?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 8 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "X chứa protein, Y chứa glucose, Z chứa lipid",
+    "X chứa glucose, Y chứa lipid, Z chứa protein",
+    "X chứa lipid, Y chứa protein, Z chứa glucose",
+    "X chứa glucose, Y chứa protein, Z chứa lipid"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B06-NLC-09",
+   "loai": "nlc",
+   "q": "Trong giờ thực hành, một nhóm học sinh muốn kiểm tra sự có mặt của glucose trong nước ép trái cây. Nhóm đã trộn nước ép với thuốc thử Benedict nhưng không đun nóng. Sau vài phút, dung dịch vẫn có màu xanh.\nĐể kiểm tra chính xác hơn sự có mặt của glucose, nhóm học sinh nên thực hiện thao tác nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 9 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Bổ sung ethanol vào hỗn hợp rồi lắc mạnh",
+    "Thêm dung dịch NaOH và CuSO₄ vào hỗn hợp",
+    "Đun nóng hỗn hợp đúng quy trình thí nghiệm và quan sát sự xuất hiện của kết tủa đỏ gạch",
+    "Thêm nước cất vào hỗn hợp để làm loãng thuốc thử"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B06-DS-01",
+   "loai": "ds",
+   "q": "Nhận biết glucose và lipid trong mẫu thực phẩm\nTrong giờ thực hành Sinh học 10, một nhóm học sinh tiến hành hai thí nghiệm:\nThí nghiệm 1: Cho dung dịch glucose vào ống nghiệm chứa thuốc thử Benedict, sau đó đun nóng hỗn hợp.\nThí nghiệm 2: Hòa tan một lượng nhỏ dầu ăn trong ethanol, sau đó thêm nước và quan sát hiện tượng.\nDựa vào kiến thức và kết quả dự kiến của các thí nghiệm, hãy xác định các nhận định sau là đúng hay sai.",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 1 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Khi đun nóng dung dịch glucose với thuốc thử Benedict, sự xuất hiện kết tủa màu đỏ gạch là dấu hiệu cho thấy mẫu có chứa đường khử.",
+    "Nếu dung dịch Benedict vẫn có màu xanh sau khi trộn với glucose ở nhiệt độ thường, có thể kết luận chắc chắn mẫu không chứa glucose.",
+    "Trong phép thử nhũ tương, lipid tan trong ethanol nhưng không tan trong nước, vì vậy khi thêm nước có thể xuất hiện huyền phù màu trắng sữa.",
+    "Khi thực hiện phép thử nhũ tương, nếu dung dịch chuyển sang màu xanh tím thì có thể kết luận mẫu chứa lipid."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B06-DS-02",
+   "loai": "ds",
+   "q": "Nhận biết protein bằng phép thử Biuret\nMột nhóm học sinh tiến hành thí nghiệm nhận biết protein trong lòng trắng trứng pha loãng bằng phép thử Biuret. Nhóm cho dung dịch NaOH và một lượng thích hợp dung dịch CuSO₄ vào mẫu, sau đó lắc nhẹ và quan sát sự thay đổi màu sắc.\nDựa vào nguyên lí của phép thử Biuret, hãy xác định các nhận định sau là đúng hay sai.",
+   "muc": "nhận biết",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 2 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Sự xuất hiện màu xanh tím trong mẫu thử là dấu hiệu cho thấy có các liên kết peptide đặc trưng của protein.",
+    "Dung dịch NaOH được sử dụng nhằm tạo môi trường kiềm thích hợp cho phản ứng tạo phức màu giữa ion Cu²⁺ và các liên kết peptide.",
+    "Khi dung dịch chuyển sang màu xanh tím, có thể kết luận rằng protein đã bị phân giải hoàn toàn thành các amino acid.",
+    "Nếu thay mẫu lòng trắng trứng bằng nước cất và thực hiện đúng phép thử Biuret, nước cất cũng sẽ xuất hiện màu xanh tím đặc trưng như mẫu chứa protein."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "S10_B06-TLN-05",
+   "loai": "tln",
+   "q": "Trong giờ thực hành, một nhóm học sinh tiến hành thí nghiệm nhận biết glucose bằng thuốc thử Benedict.\nNhóm chuẩn bị ba ống nghiệm:\nỐng 1: Chứa dung dịch glucose và thuốc thử Benedict.\nỐng 2: Chứa nước cất và thuốc thử Benedict.\nỐng 3: Chứa dung dịch glucose nhưng không thêm thuốc thử Benedict.\nCả ba ống nghiệm được đun nóng trong cùng điều kiện.Có bao nhiêu ống nghiệm dự kiến xuất hiện kết tủa đỏ gạch đặc trưng của phản ứng Benedict?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B06 · câu 5 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "1"
+  }
+ ]
+}

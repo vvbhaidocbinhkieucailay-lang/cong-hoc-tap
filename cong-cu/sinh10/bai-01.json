@@ -1,0 +1,92 @@
+{
+ "so": 1,
+ "ten": "Giới thiệu khái quát môn Sinh học",
+ "chuong": "Phần mở đầu",
+ "tiet": 2,
+ "tuan": "1",
+ "goi_mo": "Vaccine, giống lúa mới và nước rửa tay khô có điểm gì chung? Tất cả đều bắt đầu từ hiểu biết về sự sống.",
+ "muc_tieu": [
+  "Em nói được Sinh học nghiên cứu gì và gồm những lĩnh vực nào.",
+  "Em nêu được học Sinh học để làm gì, và Sinh học giúp ích gì cho đời sống, kinh tế – xã hội.",
+  "Em kể được vài ngành nghề gắn với Sinh học cùng thành tựu của chúng.",
+  "Em giải thích được phát triển bền vững là gì và Sinh học liên quan thế nào đến đạo đức, kinh tế, công nghệ."
+ ],
+ "doc_nhanh": [
+  "Đối tượng của Sinh học là **các sinh vật và các cấp độ tổ chức của thế giới sống**.",
+  "Sinh học giúp ta hiểu sự sống, chăm sóc sức khoẻ, tạo lương thực – thực phẩm và bảo vệ môi trường.",
+  "**Phát triển bền vững**: đáp ứng nhu cầu hiện tại mà không làm tổn hại khả năng đáp ứng nhu cầu của thế hệ tương lai.",
+  "Ứng dụng sinh học phải đi cùng **đạo đức sinh học**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Đối tượng, lĩnh vực và mục tiêu",
+   "y": [
+    "Lĩnh vực nghiên cứu rất rộng: di truyền học, sinh học tế bào, vi sinh vật học, sinh lí học, sinh thái học, tiến hoá…",
+    "Mục tiêu học tập: hiểu thế giới sống, hình thành cách nghĩ khoa học, biết vận dụng vào đời sống và định hướng nghề nghiệp."
+   ]
+  },
+  {
+   "tieu_de": "Vai trò và ngành nghề",
+   "bang": {
+    "cot": [
+     "Nhóm ngành",
+     "Ví dụ ứng dụng"
+    ],
+    "dong": [
+     [
+      "Y – dược học",
+      "Vaccine, thuốc, xét nghiệm, liệu pháp mới"
+     ],
+     [
+      "Pháp y",
+      "Xác định danh tính bằng DNA"
+     ],
+     [
+      "Công nghệ thực phẩm",
+      "Lên men, bảo quản, thực phẩm chức năng"
+     ],
+     [
+      "Nông – lâm – ngư nghiệp",
+      "Giống cây trồng, vật nuôi năng suất cao, chống chịu tốt"
+     ],
+     [
+      "Bảo vệ môi trường",
+      "Xử lí chất thải bằng vi sinh vật, bảo tồn đa dạng sinh học"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Sinh học và phát triển bền vững",
+   "y": [
+    "Sinh học cung cấp cơ sở khoa học để khai thác hợp lí tài nguyên, giảm ô nhiễm, bảo tồn đa dạng sinh học.",
+    "Mối quan hệ hai chiều: công nghệ giúp sinh học tiến nhanh; thành tựu sinh học tạo ra giá trị kinh tế; mọi nghiên cứu trên người và sinh vật phải theo chuẩn mực đạo đức."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Phát triển bền vững **không** có nghĩa là ngừng khai thác tài nguyên, mà là khai thác trong giới hạn để thế hệ sau vẫn còn dùng được.",
+  "Đạo đức sinh học **không** cấm nghiên cứu; nó đặt ra quy tắc để nghiên cứu an toàn và tôn trọng con người, sinh vật."
+ ],
+ "thuat_ngu": [
+  [
+   "Phát triển bền vững",
+   "Phát triển đáp ứng nhu cầu hiện tại mà không làm tổn hại khả năng đáp ứng nhu cầu của các thế hệ tương lai."
+  ],
+  [
+   "Đạo đức sinh học",
+   "Các quy tắc ứng xử trong nghiên cứu và ứng dụng sinh học."
+  ],
+  [
+   "Công nghệ sinh học",
+   "Dùng sinh vật hoặc quá trình sinh học để tạo sản phẩm phục vụ con người."
+  ]
+ ],
+ "tu_giai_thich": "Chọn một đồ vật hoặc món ăn trong nhà em (ví dụ sữa chua). Em hãy nói trong 3 câu: thành tựu sinh học nào đứng sau nó và ngành nghề nào làm ra nó.",
+ "van_dung": {
+  "cau": "Địa phương em định mở rộng diện tích nuôi thuỷ sản. Theo em, cần cân nhắc điều gì để việc này phù hợp với phát triển bền vững?",
+  "goi_y": "Nghĩ theo ba mặt: kinh tế (thu nhập), xã hội (việc làm, sức khoẻ) và môi trường (nước thải, rừng ngập mặn, đa dạng sinh học)."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

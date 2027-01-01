@@ -1,0 +1,109 @@
+{
+ "so": 2,
+ "ten": "Trao đổi nước và khoáng ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 4,
+ "goi_mo": "Trưa nắng gắt, lá bí héo rũ dù đất vẫn ẩm; chiều mát lá lại tươi. Cây đang 'tính toán' điều gì?",
+ "muc_tieu": [
+  "Em nêu được vai trò của nước và mô tả ba khâu trao đổi nước: hấp thụ ở rễ, vận chuyển ở thân, thoát hơi nước ở lá.",
+  "Em giải thích được cơ chế hút nước, khoáng ở lông hút và cơ chế đóng mở khí khổng.",
+  "Em nêu được vai trò của một số nguyên tố khoáng, nguồn nitrogen và sự biến đổi nitrate, ammonium trong cây.",
+  "Em vận dụng được vào tưới nước, bón phân hợp lí."
+ ],
+ "doc_nhanh": [
+  "Nước vào rễ **thụ động (thẩm thấu)**; ion khoáng vào rễ **thụ động hoặc chủ động**.",
+  "**Mạch gỗ** đưa nước, khoáng từ rễ lên; **mạch rây** đưa chất hữu cơ từ lá đến nơi cần.",
+  "Ba động lực của dòng mạch gỗ: **áp suất rễ** (đẩy), **thoát hơi nước** (kéo – chính), **lực liên kết** giữa các phân tử nước và với thành mạch.",
+  "Khí khổng mở khi tế bào khí khổng **trương nước**, đóng khi mất nước."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Hai dòng vận chuyển",
+   "bang": {
+    "cot": [
+     "",
+     "Dòng mạch gỗ",
+     "Dòng mạch rây"
+    ],
+    "dong": [
+     [
+      "Cấu tạo mạch",
+      "Tế bào chết: quản bào, mạch ống",
+      "Tế bào sống: ống rây, tế bào kèm"
+     ],
+     [
+      "Thành phần dịch",
+      "Nước, ion khoáng, một số chất hữu cơ tổng hợp ở rễ",
+      "Chủ yếu saccharose, amino acid, hormone…"
+     ],
+     [
+      "Chiều",
+      "Rễ → thân → lá",
+      "Từ cơ quan nguồn (lá) đến cơ quan chứa (rễ, củ, quả, hạt)"
+     ],
+     [
+      "Động lực",
+      "Áp suất rễ, lực kéo do thoát hơi nước, lực liên kết",
+      "Chênh lệch áp suất thẩm thấu giữa nguồn và nơi chứa"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Thoát hơi nước",
+   "y": [
+    "Hai con đường: qua **khí khổng** (chủ yếu, điều chỉnh được) và qua **cutin** (ít, không điều chỉnh).",
+    "Vai trò: tạo lực kéo nước lên, giúp khí khổng mở cho CO₂ vào, làm mát lá.",
+    "Khí khổng mở khi có ánh sáng (tế bào khí khổng tích luỹ chất tan, hút nước); đóng khi cây thiếu nước, có abscisic acid."
+   ]
+  },
+  {
+   "tieu_de": "Dinh dưỡng khoáng và nitrogen",
+   "y": [
+    "Nguyên tố khoáng thiết yếu gồm đa lượng (N, P, K, Ca, Mg, S) và vi lượng (Fe, Mn, Zn, Cu, B, Mo, Cl, Ni). Thiếu khoáng, lá thường đổi màu, cây còi cọc.",
+    "Cây hấp thụ nitrogen ở dạng **NO₃⁻ và NH₄⁺**. Nguồn: đất (phân giải xác sinh vật), cố định N₂ nhờ vi khuẩn, phân bón.",
+    "Trong cây: **khử nitrate** (NO₃⁻ → NO₂⁻ → NH₄⁺), sau đó **đồng hoá ammonium** thành amino acid, amide."
+   ]
+  },
+  {
+   "tieu_de": "Yếu tố ảnh hưởng và ứng dụng",
+   "y": [
+    "Ánh sáng, nhiệt độ, độ ẩm đất và không khí, độ thoáng khí, pH đất ảnh hưởng đến hút nước và khoáng.",
+    "**Cân bằng nước**: lượng hút vào tương đương lượng thoát ra. Tưới đúng lúc, đúng lượng, đúng cách; bón phân đúng loại, đúng liều, đúng lúc, đúng cách."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Thoát hơi nước **không phải là lãng phí**: đó là động lực chính kéo nước và khoáng lên lá.",
+  "Bón thừa phân **không** làm cây tốt hơn: nồng độ ngoài đất cao khiến rễ khó hút nước, gây ô nhiễm."
+ ],
+ "thuat_ngu": [
+  [
+   "Áp suất rễ",
+   "Lực đẩy nước từ rễ lên thân."
+  ],
+  [
+   "Khí khổng",
+   "Lỗ nhỏ trên biểu bì lá, do hai tế bào hình hạt đậu tạo thành."
+  ],
+  [
+   "Mạch gỗ",
+   "Mô dẫn nước và khoáng."
+  ],
+  [
+   "Mạch rây",
+   "Mô dẫn chất hữu cơ."
+  ],
+  [
+   "Khử nitrate",
+   "Biến NO₃⁻ thành NH₄⁺ trong cây."
+  ]
+ ],
+ "tu_giai_thich": "Giải thích hiện tượng ứ giọt ở mép lá cỏ buổi sáng sớm: lực nào đẩy nước lên, vì sao nước không bay hơi?",
+ "van_dung": {
+  "cau": "Vì sao không nên tưới nước cho cây vào giữa trưa nắng gắt, và vì sao cây trồng trên đất ngập úng lâu ngày lại héo?",
+  "goi_y": "Trưa nắng: khí khổng, nhiệt độ của giọt nước và đất. Ngập úng: rễ thiếu O₂ thì hô hấp và hút nước ra sao?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

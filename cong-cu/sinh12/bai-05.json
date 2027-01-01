@@ -1,0 +1,87 @@
+{
+ "so": 5,
+ "ten": "Công nghệ di truyền",
+ "chuong": "Phần bốn · Chương 1. Di truyền phân tử",
+ "trang": [
+  27,
+  31
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Làm thế nào các nhà khoa học chuyển được gene từ loài này sang loài khác?",
+ "muc_tieu": [
+  "Em nêu được khái niệm, nguyên lí và một số thành tựu của công nghệ DNA tái tổ hợp.",
+  "Em nêu được khái niệm, nguyên lí và một số thành tựu tạo thực vật, động vật biến đổi gene.",
+  "Em tranh luận, phản biện được về việc sản xuất, sử dụng sản phẩm biến đổi gene và đạo đức sinh học."
+ ],
+ "doc_nhanh": [
+  "**Công nghệ DNA tái tổ hợp**: tạo phân tử DNA từ hai nguồn khác nhau (thường từ hai loài) rồi chuyển vào tế bào nhận để thu nhiều sản phẩm của gene chuyển.",
+  "**Sinh vật biến đổi gene**: sinh vật có hệ gene đã được biến đổi, chủ yếu là có thêm gene từ loài khác.",
+  "Tạo **động vật** chuyển gene cần thêm thụ tinh nhân tạo; tạo **cây** chuyển gene cần thêm nuôi cấy tế bào để tái sinh cây.",
+  "Công nghệ gene có nhiều lợi ích nhưng gây quan ngại về sức khoẻ, môi trường và đạo đức sinh học."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Công nghệ DNA tái tổ hợp",
+   "trang": "27–28",
+   "y": [
+    "DNA tái tổ hợp gồm **gene chuyển** và DNA làm **vector** (ví dụ plasmid); vector phải tái bản được và giúp gene chuyển được phiên mã, dịch mã trong tế bào nhận.",
+    "Nguyên lí: tách chiết gene khỏi tế bào → nhân bản gene → cắt và ghép nối các đoạn DNA với nhau → đưa vào tế bào nhận sao cho gene tạo ra sản phẩm có chức năng.",
+    "Thành tựu: vi khuẩn sản xuất **insulin người** (bán ra thị trường từ 1979); vi sinh vật biến đổi gene dùng sản xuất ethanol, xử lí nước thải, hoá chất độc; vi khuẩn giúp cây tăng hấp thụ nitrogen."
+   ],
+   "hinh": "Hình 5.1",
+   "hoi": [
+    [
+     "Vì sao gene insulin của người phải được loại bỏ intron trước khi chuyển vào vi khuẩn?",
+     "Vi khuẩn không có bộ máy cắt intron, nối exon; nếu còn intron thì sản phẩm dịch mã sẽ sai."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Tạo động vật và thực vật biến đổi gene",
+   "trang": "28–30",
+   "y": [
+    "**Động vật**: tiêm gene chuyển vào trứng vừa thụ tinh, khi nhân tinh trùng và nhân trứng chưa hoà nhập → nuôi thành phôi → cấy vào tử cung mẹ nuôi → sàng lọc con mang gene chuyển.",
+    "**Thực vật**: đưa DNA tái tổ hợp vào tế bào bằng súng bắn gene hoặc virus → nuôi cấy tế bào → tái sinh thành cây chuyển gene.",
+    "Thành tựu: “lúa vàng” có gene tổng hợp tiền chất vitamin A; bông mang gene vi khuẩn tạo độc tố kháng sâu; cừu tiết antithrombin của người vào sữa; cá hồi lớn nhanh."
+   ],
+   "hinh": "Hình 5.2"
+  },
+  {
+   "tieu_de": "Lợi ích, rủi ro và đạo đức sinh học",
+   "trang": "30",
+   "y": [
+    "Lợi ích: tăng năng suất, chất lượng cây trồng, vật nuôi; tạo thuốc.",
+    "Quan ngại: gene chuyển phát tán sang cây hoang dại tạo “siêu cỏ dại”; nguy cơ dị ứng; nhiều nước yêu cầu **ghi nhãn** thực phẩm biến đổi gene.",
+    "Chỉnh sửa hệ gene người bị coi là vi phạm đạo đức và bị cấm nghiên cứu ở nhiều quốc gia."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Sinh vật biến đổi gene không nhất thiết là “sinh vật lai”: nó chỉ thêm (hoặc thay đổi) một vài gene, không trộn hai bộ NST.",
+  "Vector (thể truyền) chỉ là phương tiện mang gene; sản phẩm mong muốn là do **gene chuyển** quy định."
+ ],
+ "thuat_ngu": [
+  [
+   "DNA tái tổ hợp",
+   "Phân tử DNA được tạo từ các đoạn DNA của hai nguồn khác nhau."
+  ],
+  [
+   "Thể truyền (vector)",
+   "Phân tử DNA (plasmid, virus) dùng để mang gene vào tế bào nhận."
+  ],
+  [
+   "Sinh vật biến đổi gene",
+   "Sinh vật có hệ gene đã được biến đổi, chủ yếu là có thêm gene từ loài khác."
+  ],
+  [
+   "Đạo đức sinh học",
+   "Các chuẩn mực về việc được làm và không được làm khi nghiên cứu, ứng dụng sinh học."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Theo em, có nên sử dụng thực phẩm biến đổi gene không? Hãy nêu ít nhất hai lí lẽ ủng hộ và hai lí lẽ thận trọng, dựa trên nội dung bài.",
+  "goi_y": "Nghĩ về lợi ích dinh dưỡng, năng suất; và về phát tán gene, dị ứng, quyền được biết của người tiêu dùng."
+ }
+}

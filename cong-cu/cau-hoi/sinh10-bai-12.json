@@ -1,0 +1,175 @@
+{
+ "lop": "10",
+ "bai": 12,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B12-NLC-01",
+  "S10_B12-NLC-02",
+  "S10_B12-NLC-03",
+  "S10_B12-NLC-04",
+  "S10_B12-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B12-NLC-01",
+   "loai": "nlc",
+   "q": "Thông tin giữa các tế bào được định nghĩa chính xác là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Thông tin giữa các tế bào là sự truyền tín hiệu từ tế bào này sang tế bào khác thông qua phân tử tín hiệu để tạo ra các đáp ứng nhất định, giúp phối hợp hoạt động sống trong cơ thể.",
+   "a": [
+    "Quá trình nhân đôi phân tử DNA diễn ra bên trong nhân tế bào ở pha S của chu kì tế bào",
+    "Quá trình phân giải hoàn toàn phân tử glucose thành khí CO₂ và nước trong ti thể để giải phóng ATP",
+    "Sự truyền tín hiệu từ tế bào này sang tế bào khác thông qua các phân tử tín hiệu để tạo ra các đáp ứng nhất định",
+    "Sự di chuyển ngẫu nhiên của nước qua màng sinh chất từ nơi có thế nước cao đến nơi có thế nước thấp"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B12-NLC-02",
+   "loai": "nlc",
+   "q": "Quá trình truyền thông tin bên trong tế bào đích diễn ra theo đúng trình tự 3 giai đoạn nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Quá trình truyền tin tế bào gồm 3 giai đoạn nối tiếp theo trình tự: (1) Tiếp nhận tín hiệu → (2) Truyền tin nội bào → (3) Đáp ứng tế bào.",
+   "a": [
+    "Tiếp nhận tín hiệu → Truyền tin nội bào → Đáp ứng tế bào",
+    "Tiếp nhận tín hiệu → Đáp ứng tế bào → Truyền tin nội bào",
+    "Đáp ứng tế bào → Tiếp nhận tín hiệu → Truyền tin nội bào",
+    "Truyền tin nội bào → Tiếp nhận tín hiệu → Đáp ứng tế bào"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B12-NLC-03",
+   "loai": "nlc",
+   "q": "Thành phần trực tiếp liên kết đặc hiệu với phân tử truyền tin (ligand) ở tế bào đích trong giai đoạn tiếp nhận có bản chất hóa học là gì?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Thụ thể tiếp nhận tín hiệu ở tế bào đích có bản chất là các phân tử protein đặc hiệu (thụ thể màng hoặc thụ thể nội bào).",
+   "a": [
+    "Các phân tử cellulose cấu tạo nên thành tế bào thực vật",
+    "Các phân tử tinh bột dự trữ trong hạt lạp thể",
+    "Các ion muối khoáng vô cơ hòa tan tự do trong dịch ngoại bào",
+    "Protein thụ thể (nằm trên màng sinh chất hoặc bên trong tế bào chất/nhân)"
+   ],
+   "d": 3
+  },
+  {
+   "id": "S10_B12-NLC-04",
+   "loai": "nlc",
+   "q": "Trong cơ thể sinh vật đa bào, các tế bào ở cách xa nhau (như tế bào tuyến yên tiết hormone tác động lên tế bào thận hoặc tuyến giáp) truyền thông tin cho nhau chủ yếu nhờ con đường nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Các tế bào ở xa nhau truyền tin bằng hormone tiết vào máu và vận chuyển qua hệ tuần hoàn đến tế bào đích (truyền tin khoảng cách xa / nội tiết).",
+   "a": [
+    "Truyền qua cầu sinh chất nối liền tế bào chất giữa hai tế bào nằm sát cạnh nhau",
+    "Truyền tin qua khoảng cách xa (truyền tin nội tiết), các phân tử tín hiệu (hormone) được vận chuyển qua hệ tuần hoàn (mạch máu) đến tế bào đích",
+    "Khuếch tán trực tiếp qua không khí bên ngoài cơ thể sinh vật",
+    "Tiếp xúc trực tiếp thông qua sự chạm vào nhau của hai màng sinh chất"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B12-NLC-05",
+   "loai": "nlc",
+   "q": "Ở thực vật, các tế bào nằm sát cạnh nhau có thể trao đổi trực tiếp các phân tử tín hiệu nhỏ từ tế bào chất của tế bào này sang tế bào chất của tế bào kế bên thông qua cấu trúc nào?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Thực vật truyền tin trực tiếp giữa các tế bào liền kề qua cầu sinh chất (ở động vật là mối nối hở / gap junction).",
+   "a": [
+    "Cầu sinh chất",
+    "Lưới nội chất hạt nằm sâu trong nhân",
+    "Mạch máu của hệ tuần hoàn",
+    "Khe synapse hóa học"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B12-NLC-11",
+   "loai": "nlc",
+   "q": "Vì sao các phân tử tín hiệu có kích thước lớn hoặc ưa nước (như hormone insulin, kháng thể, ion Ca²⁺) phải gắn vào thụ thể nằm trên MÀNG SINH CHẤT, còn các hormone steroid kị nước (như estrogen, testosterone) lại gắn vào thụ thể NỘI BÀO (trong tế bào chất hoặc nhân)?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 11 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "Lớp kép phospholipid có lõi kị nước nên các phân tử kị nước kích thước nhỏ (như estrogen, testosterone) khuếch tán dễ dàng qua màng vào gắn thụ thể nội bào; còn phân tử lớn/ưa nước phải gắn thụ thể trên màng sinh chất.",
+   "a": [
+    "Vì lớp kép phospholipid chỉ cho phép các phân tử protein lớn đi qua tự do mà ngăn cản mọi phân tử lipid",
+    "Vì trong tế bào chất không có bất kì loại protein nào có khả năng làm thụ thể",
+    "Vì các hormone steroid có kích thước quá lớn nên không thể bám vào mặt ngoài màng sinh chất",
+    "Vì phân tử lớn/ưa nước không thể tự khuếch tán qua lớp kép phospholipid kị nước của màng sinh chất, còn hormone steroid kị nước kích thước nhỏ dễ dàng đi xuyên qua màng vào bên trong tế bào"
+   ],
+   "d": 3
+  },
+  {
+   "id": "S10_B12-DS-03",
+   "loai": "ds",
+   "q": "Hình 3 (giữ nguyên từ tài liệu gốc) mô tả quá trình truyền tin qua thụ thể bên trong tế bào (như cơ chế hoạt động của hormone steroid estrogen hoặc testosterone), với các thành phần và quá trình được đánh số (1), (3), (4), (5), (6). Mỗi nhận định sau đây là đúng hay sai?\n\nHình 3. Sơ đồ truyền tin qua thụ thể bên trong tế bào (nguồn: Câu hỏi ngắn Truyền tin giữa các tế bào).",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 3 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "hinh": [
+    "S10-B12-DS-03-image3.png"
+   ],
+   "y": [
+    "Thành phần (5) là các phân tử tín hiệu đi qua màng sinh chất vào tế bào chất, còn (6) là phức hợp phân tử tín hiệu – thụ thể nội bào.",
+    "Quá trình (1) diễn ra trong nhân tế bào là quá trình phiên mã tổng hợp phân tử mRNA (3) từ khuôn DNA.",
+    "Quá trình (4) diễn ra trong tế bào chất là quá trình nhân đôi phân tử DNA để tạo ra chuỗi lipid mới.",
+    "Đáp ứng cuối cùng của tế bào đích trong sơ đồ Hình 3 là điều khiển sự biểu hiện gene (phiên mã và dịch mã) để tạo ra loại protein đặc hiệu thực hiện chức năng sinh học."
+   ],
+   "d": [
+    true,
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "S10_B12-DS-04",
+   "loai": "ds",
+   "q": "Ở cơ thể người, sau bữa ăn giàu tinh bột nồng độ glucose trong máu tăng cao; tế bào tuyến tụy tiết hormone insulin theo máu đến gắn vào thụ thể trên màng tế bào gan và tế bào cơ. Khi tín hiệu được truyền vào trong tế bào, tế bào gan và cơ tăng cường hấp thu glucose từ máu và hoạt hóa enzyme tổng hợp glycogen, giúp đưa đường huyết trở về mức bình thường.",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 4 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Trong ví dụ trên, hormone insulin đóng vai trò là phân tử tín hiệu, còn tế bào gan và tế bào cơ là các tế bào đích.",
+    "Phương thức truyền tin của hormone insulin từ tuyến tụy đến tế bào gan và cơ là truyền tin trực tiếp qua cầu sinh chất.",
+    "Việc tế bào gan tăng hấp thu glucose và hoạt hóa enzyme tổng hợp glycogen thuộc giai đoạn đáp ứng (điều hòa hoạt động trao đổi chất của tế bào).",
+    "Nếu protein thụ thể insulin trên màng tế bào đích bị mất khả năng liên kết với insulin thì tế bào gan vẫn nhận được đầy đủ tín hiệu nội bào để tổng hợp glycogen bình thường."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B12-TLN-02",
+   "loai": "tln",
+   "q": "Cho 5 cấu trúc sau đây trong tế bào nhân thực: (1) Nhân tế bào; (2) Ti thể; (3) Lục lạp; (4) Tế bào chất; (5) Bộ máy Golgi. Trong giai đoạn đáp ứng của quá trình truyền thông tin giữa các tế bào, sự đáp ứng (điều khiển phiên mã, dịch mã hoặc hoạt hóa enzyme) chủ yếu diễn ra ở bao nhiêu nơi trong số 5 cấu trúc trên?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 2 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  },
+  {
+   "id": "S10_B12-TLN-04",
+   "loai": "tln",
+   "q": "Cho 4 loại phân tử tín hiệu sau đây: ion Ca²⁺, hormone estrogen, hormone testosterone và kháng thể (bản chất protein). Có bao nhiêu loại phân tử tín hiệu trong số trên đi qua được lớp kép phospholipid của màng sinh chất để liên kết với thụ thể nằm bên trong tế bào (trong tế bào chất hoặc nhân)?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B12 · câu 4 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "2"
+  }
+ ]
+}

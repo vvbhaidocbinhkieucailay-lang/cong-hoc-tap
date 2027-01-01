@@ -1,0 +1,76 @@
+{
+ "so": 11,
+ "loai": "th",
+ "ten": "Thực hành: Một số thí nghiệm về hệ tuần hoàn",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 1,
+ "goi_mo": "Đo huyết áp lúc ngồi yên và ngay sau khi chạy lên cầu thang: em đoán hai kết quả khác nhau thế nào?",
+ "muc_tieu": [
+  "Em đo được huyết áp, nhịp tim ở các trạng thái hoạt động khác nhau và giải thích được kết quả.",
+  "Em tìm hiểu được tính tự động của tim, vai trò của thần kinh giao cảm, đối giao cảm và tác động của adrenaline lên tim ếch."
+ ],
+ "doc_nhanh": [
+  "Đo nhịp tim: đặt ba ngón tay lên rãnh cổ tay, đếm mạch trong 1 phút.",
+  "Huyết áp ghi dạng **tâm thu/tâm trương** (mmHg).",
+  "Tim ếch tách rời vẫn đập một thời gian trong dung dịch sinh lí → **tính tự động**.",
+  "Adrenaline, thần kinh giao cảm làm tim đập **nhanh, mạnh**; thần kinh đối giao cảm làm tim đập **chậm**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Đo nhịp tim và huyết áp",
+   "y": [
+    "Ngồi nghỉ 3–5 phút trước khi đo lần đầu.",
+    "Đo ở ba trạng thái: nghỉ ngơi, ngay sau vận động, sau khi nghỉ 5 phút.",
+    "Khi đo huyết áp: ngồi thẳng lưng, tay đặt ngang tim, không nói chuyện."
+   ]
+  },
+  {
+   "tieu_de": "Thí nghiệm trên tim ếch",
+   "y": [
+    "Huỷ tuỷ, mổ lộ tim, giữ tim ẩm bằng dung dịch sinh lí.",
+    "Quan sát nhịp tim trước và sau khi kích thích dây thần kinh hoặc nhỏ adrenaline."
+   ]
+  }
+ ],
+ "thuc_hanh": {
+  "muc_dich": "Đo huyết áp, nhịp tim ở người; tìm hiểu tính tự động của tim và sự điều hoà hoạt động tim.",
+  "bien": [
+   "Yếu tố thay đổi: trạng thái hoạt động (nghỉ, sau vận động); với tim ếch: có hay không có adrenaline, kích thích thần kinh.",
+   "Yếu tố theo dõi: nhịp tim (lần/phút), huyết áp (mmHg).",
+   "Giữ nguyên: người được đo, tư thế đo, dụng cụ, thời gian đếm."
+  ],
+  "doc_bang": "Lập bảng: trạng thái – nhịp tim – huyết áp tâm thu – huyết áp tâm trương. So sánh từng cột giữa các trạng thái; việc nhận định sức khoẻ từ kết quả đo làm theo bảng phân loại trong sách và hướng dẫn của giáo viên.",
+  "du_doan": "Ngay sau vận động, nhịp tim và huyết áp tâm thu tăng hay giảm? Sau 5 phút nghỉ thì sao?",
+  "sai_so": [
+   "Chưa nghỉ đủ trước khi đo.",
+   "Vòng bít quấn lỏng hoặc đặt sai vị trí.",
+   "Đếm mạch chỉ 15 giây rồi nhân 4.",
+   "Người được đo hồi hộp, cử động."
+  ],
+  "gv": "Mổ ếch, dùng adrenaline và kích thích điện là phần bắt buộc có giáo viên hướng dẫn và giám sát. Trang này không cung cấp số liệu đo; em dùng số liệu thật của nhóm."
+ },
+ "de_nham": [
+  "Huỷ tuỷ ếch **không** làm tim ngừng đập, vì tim có hệ dẫn truyền tự phát nhịp.",
+  "Một lần đo huyết áp cao sau vận động **chưa** nói lên bệnh tăng huyết áp."
+ ],
+ "thuat_ngu": [
+  [
+   "Huyết áp tâm thu",
+   "Huyết áp cao nhất, khi tâm thất co."
+  ],
+  [
+   "Huyết áp tâm trương",
+   "Huyết áp thấp nhất, khi tâm thất giãn."
+  ],
+  [
+   "Tính tự động của tim",
+   "Khả năng tự co giãn nhịp nhàng nhờ hệ dẫn truyền tim."
+  ]
+ ],
+ "tu_giai_thich": "Giải thích vì sao phải cho người được đo ngồi nghỉ vài phút trước khi đo huyết áp cơ sở.",
+ "van_dung": {
+  "cau": "Một người có nhịp tim lúc nghỉ 75 lần/phút. Một chu kì tim của người đó dài bao nhiêu giây?",
+  "goi_y": "60 giây chia cho số nhịp trong một phút."
+ },
+ "hoc_ki": 1
+}

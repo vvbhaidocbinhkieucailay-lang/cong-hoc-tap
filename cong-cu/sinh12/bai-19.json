@@ -1,0 +1,109 @@
+{
+ "so": 19,
+ "ten": "Các bằng chứng tiến hoá",
+ "chuong": "Phần năm · Chương 5. Bằng chứng và các học thuyết tiến hoá",
+ "trang": [
+  97,
+  100
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Làm thế nào các nhà khoa học biết được một loài đã xuất hiện và phân bố ở đâu cách đây hàng triệu năm?",
+ "muc_tieu": [
+  "Em trình bày được các bằng chứng tiến hoá: hoá thạch, giải phẫu so sánh, tế bào học và sinh học phân tử."
+ ],
+ "doc_nhanh": [
+  "**Hoá thạch** là bằng chứng **trực tiếp** về sự tồn tại và tiến hoá của sinh vật.",
+  "**Cấu trúc tương đồng** (kể cả cấu trúc thoái hoá) chứng tỏ các loài tiến hoá từ tổ tiên chung; **cấu trúc tương tự** giống nhau do môi trường sống.",
+  "Mọi sinh vật đều cấu tạo từ tế bào, dùng DNA, chung mã di truyền, protein từ 20 loại amino acid.",
+  "Loài càng gần nhau thì trình tự nucleotide, amino acid càng giống nhau."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Bằng chứng hoá thạch",
+   "trang": "97–98",
+   "y": [
+    "Hoá thạch là tàn tích (xương, xác trong hổ phách, băng tuyết), dấu vết sinh vật trong đá hoặc sinh vật đã hoá đá.",
+    "Địa tầng ổn định: hoá thạch nằm càng sâu tuổi càng cao. Tuổi được xác định nhờ **đồng vị phóng xạ**.",
+    "Dạng trung gian: chim cổ *Archaeopteryx* còn răng và đuôi có đốt sống như bò sát.",
+    "Hoá thạch cho thấy cá voi, cá heo tiến hoá từ động vật móng guốc sống trên cạn."
+   ],
+   "hinh": "Hình 19.1"
+  },
+  {
+   "tieu_de": "Bằng chứng giải phẫu so sánh",
+   "trang": "98–99",
+   "y": [],
+   "hinh": "Hình 19.2",
+   "bang": {
+    "cot": [
+     "Loại cấu trúc",
+     "Nguồn gốc",
+     "Ví dụ trong SGK"
+    ],
+    "dong": [
+     [
+      "Tương đồng",
+      "Cùng thừa hưởng gene từ tổ tiên chung",
+      "Xương chi trước của người, mèo, cá voi, ngựa, dơi, chim"
+     ],
+     [
+      "Thoái hoá",
+      "Là cấu trúc tương đồng, không còn chức năng rõ",
+      "Ruột thừa ở người; dấu vết xương chi sau ở cá voi"
+     ],
+     [
+      "Tương tự",
+      "Không chung nguồn gốc, giống nhau do môi trường sống",
+      "Cánh chim và cánh chuồn chuồn"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Hươu cao cổ cũng chỉ có 7 đốt sống cổ như các loài thú khác. Điều đó nói lên điều gì?",
+     "Các loài thú tiến hoá từ một tổ tiên chung có 7 đốt sống cổ."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Bằng chứng tế bào học và sinh học phân tử",
+   "trang": "99–100",
+   "y": [
+    "Mọi tế bào đều có màng tế bào, tế bào chất, nhân hoặc vùng nhân; chuyển hoá cơ bản giống nhau.",
+    "Cytochrome c của tinh tinh không khác người amino acid nào; khỉ Rhesus khác 1; nấm men khác 40.",
+    "Cá băng Nam Cực không có hemoglobin nhưng vẫn mang gene hemoglobin đã mất chức năng → tiến hoá từ loài cá có hemoglobin.",
+    "So sánh DNA ti thể cho thấy loài người phát sinh ở châu Phi."
+   ],
+   "hinh": "Bảng 19.1"
+  }
+ ],
+ "de_nham": [
+  "Cấu trúc **tương tự** không chứng minh chung tổ tiên gần; chỉ cấu trúc **tương đồng** mới phản ánh nguồn gốc chung.",
+  "Cấu trúc thoái hoá là một loại cấu trúc tương đồng."
+ ],
+ "thuat_ngu": [
+  [
+   "Hoá thạch",
+   "Tàn tích hoặc dấu vết của sinh vật để lại trong các lớp đất đá, hổ phách, băng."
+  ],
+  [
+   "Cấu trúc tương đồng",
+   "Đặc điểm giống nhau giữa các loài do thừa hưởng gene từ tổ tiên chung."
+  ],
+  [
+   "Cấu trúc tương tự",
+   "Đặc điểm giống nhau do tác động của môi trường sống, không do chung tổ tiên."
+  ],
+  [
+   "Cấu trúc thoái hoá",
+   "Cấu trúc không còn chức năng rõ nhưng giống cấu trúc có chức năng ở loài tổ tiên."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Bằng chứng tiến hoá nào giúp xác định quan hệ họ hàng giữa các loài cũng như giữa các chủng trong cùng một loài? Vì sao? (Dựa theo câu 2, SGK trang 100)",
+  "goi_y": "Loại bằng chứng nào so sánh được cả khi hình thái gần như giống hệt nhau?"
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 30,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B30-NLC-01",
+  "S12_B30-NLC-02",
+  "S12_B30-NLC-03",
+  "S12_B30-NLC-04",
+  "S12_B30-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B30-NLC-01",
+   "loai": "nlc",
+   "q": "Quần xã tương đối ổn định hình thành ở giai đoạn cuối của diễn thế gọi là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 161.",
+   "a": [
+    "quần xã tiên phong",
+    "quần xã trung gian",
+    "quần xã đỉnh cực",
+    "quần xã suy thoái"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S12_B30-NLC-02",
+   "loai": "nlc",
+   "q": "Diễn thế diễn ra trên vùng nham thạch đã nguội sau khi núi lửa phun là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 162.",
+   "a": [
+    "diễn thế nguyên sinh",
+    "diễn thế thứ sinh",
+    "diễn thế suy thoái",
+    "không phải diễn thế"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B30-NLC-03",
+   "loai": "nlc",
+   "q": "Sinh vật tiên phong trong diễn thế nguyên sinh thường là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 162.",
+   "a": [
+    "cây gỗ lớn",
+    "địa y, tảo, rêu",
+    "thú ăn thịt",
+    "cây bụi ưa bóng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B30-NLC-04",
+   "loai": "nlc",
+   "q": "Địa y sống trên đá tạo dần lớp mùn, rêu đến định cư rồi thay thế địa y. Đây là ví dụ về",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 163.",
+   "a": [
+    "nguyên nhân bên ngoài của diễn thế",
+    "nguyên nhân bên trong của diễn thế",
+    "phì dưỡng",
+    "sa mạc hoá"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B30-NLC-05",
+   "loai": "nlc",
+   "q": "Một hồ nhận nhiều nước thải chăn nuôi, tảo nở dày đặc rồi cá chết hàng loạt. Nguyên nhân trực tiếp làm cá chết là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 163.",
+   "a": [
+    "nước quá lạnh",
+    "thiếu oxygen và chất độc do tảo, vi khuẩn lam phát triển quá mức",
+    "thiếu thức ăn",
+    "nước quá trong"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B30-NLC-06",
+   "loai": "nlc",
+   "q": "Vì sao phải đánh giá tác động môi trường trước khi xây đập thuỷ điện?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 163.",
+   "a": [
+    "Để dự đoán biến đổi của hệ sinh thái và có biện pháp ứng phó",
+    "Để tăng sản lượng điện",
+    "Để rút ngắn thời gian thi công",
+    "Để giảm chi phí"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S12_B30-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về diễn thế sinh thái, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 30, trang 161–164; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Diễn thế có tính quy luật.",
+    "Diễn thế thứ sinh luôn kết thúc bằng quần xã đỉnh cực.",
+    "Con người có thể rút ngắn thời gian phục hồi rừng nhờ hiểu quy luật diễn thế.",
+    "Hoạt động của con người có thể là nguyên nhân gây diễn thế."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 161.",
+    "Có thể thành quần xã suy thoái.",
+    "SGK trang 163.",
+    "SGK trang 162."
+   ]
+  }
+ ]
+}

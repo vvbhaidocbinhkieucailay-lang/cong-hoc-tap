@@ -1,0 +1,175 @@
+{
+ "lop": "10",
+ "bai": 4,
+ "phien_ban": 1,
+ "nhanh": [
+  "S10_B04-NLC-01",
+  "S10_B04-NLC-02",
+  "S10_B04-NLC-03",
+  "S10_B04-NLC-04",
+  "S10_B04-NLC-05"
+ ],
+ "cau": [
+  {
+   "id": "S10_B04-NLC-01",
+   "loai": "nlc",
+   "q": "Hai nhà sinh học người Đức đưa ra học thuyết tế bào đầu tiên vào năm 1839 là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 1 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Charles Darwin và Alfred Wallace.",
+    "Matthias Schleiden và Theodor Schwann.",
+    "Gregor Mendel và Thomas Morgan.",
+    "James Watson và Francis Crick"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B04-NLC-02",
+   "loai": "nlc",
+   "q": "Bốn nguyên tố hóa học chính chiếm khoảng 96% khối lượng vật chất sống của hầu hết các cơ thể sinh vật là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 2 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "C, H, O, N.",
+    "C, H, O, P.",
+    "C, O, N, S.",
+    "H, O, N, Ca"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B04-NLC-03",
+   "loai": "nlc",
+   "q": "Vai trò chủ yếu của các nguyên tố đa lượng trong tế bào là",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 3 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "tham gia hoạt hóa các loại enzyme xúc tác phản ứng.",
+    "cấu tạo nên mọi phân tử sinh học và mọi thành phần hoá học của tế bào.",
+    "điều hòa quá trình thẩm thấu qua màng sinh chất.",
+    "làm giảm nhiệt độ cơ thể khi môi trường quá nóng"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B04-NLC-04",
+   "loai": "nlc",
+   "q": "Nguyên tố vi lượng có vai trò quan trọng đối với tế bào vì chúng thường",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 4 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "chiếm tỉ lệ rất lớn trong khối lượng khô của tế bào.",
+    "cấu tạo nên các enzyme, nhiều hợp chất quan trọng",
+    "tạo nên bộ khung cho các đại phân tử hữu cơ.",
+    "cung cấp nguồn năng lượng chủ yếu cho tế bào"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S10_B04-NLC-05",
+   "loai": "nlc",
+   "q": "Nguyên tử carbon có vai trò đặc biệt quan trọng trong việc tạo nên sự đa dạng của các hợp chất hữu cơ là nhờ",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 5 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "có 4 electron hóa trị ở lớp ngoài cùng tạo 4 liên kết cộng hóa trị.",
+    "chiếm tỉ lệ phần trăm lớn nhất về khối lượng trong tế bào.",
+    "có khả năng hòa tan dễ dàng mọi chất phân cực trong tế bào.",
+    "luôn tồn tại ở dạng ion tự do để tham gia phản ứng sinh hóa"
+   ],
+   "d": 0
+  },
+  {
+   "id": "S10_B04-NLC-06",
+   "loai": "nlc",
+   "q": "Trong phân tử nước (H₂O), các nguyên tử liên kết với nhau bằng loại liên kết nào sau đây?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 6 phần I",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "a": [
+    "Liên kết ion",
+    "Liên kết hydrogen.",
+    "Liên kết cộng hóa trị",
+    "Liên kết peptide"
+   ],
+   "d": 2
+  },
+  {
+   "id": "S10_B04-DS-01",
+   "loai": "ds",
+   "q": "Khi tìm hiểu về học thuyết tế bào hiện đại và cấu trúc cơ thể sống, một học sinh đã đưa ra các nhận định sau đây. Hãy cho biết mỗi nhận định dưới đây là Đúng hay Sai?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 13 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Tất cả mọi sinh vật đều được cấu tạo từ một tế bào.",
+    "Tế bào mới chỉ được sinh ra từ sự phân chia của các tế bào có trước.",
+    "Virus chưa có cấu tạo tế bào nên không được xem là đơn vị cấu trúc cơ bản của sinh giới.",
+    "Mọi hoạt động sinh trưởng, cảm ứng của cơ thể đa bào đều dựa trên hoạt động của các tế bào."
+   ],
+   "d": [
+    false,
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "S10_B04-DS-02",
+   "loai": "ds",
+   "q": "Dựa vào kiến thức về các nguyên tố hóa học trong tế bào và biểu đồ thành phần nguyên tố ở cơ thể người (Hình 4.1 SGK), hãy xác định tính đúng/sai của các phát biểu sau:",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 14 phần II",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "hinh": [
+    "S10-B04-DS-02-image1.png"
+   ],
+   "y": [
+    "Các nguyên tố C, H, O, N, S, P đều là những nguyên tố hóa học chính cấu tạo nên tế bào.",
+    "Thiếu nguyên tố vi lượng iodine trong khẩu phần ăn hằng ngày có thể dẫn đến bệnh bướu cổ.",
+    "Các loài sinh vật khác nhau có thành phần nguyên tố hóa học cơ bản giống nhau chứng tỏ chúng có chung nguồn gốc tiến hóa.",
+    "Vì nguyên tố vi lượng chiếm tỉ lệ cực nhỏ (< 0,01%) nên nếu thiếu hụt cũng không ảnh hưởng nghiêm trọng đến tế bào."
+   ],
+   "d": [
+    true,
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "S10_B04-TLN-01",
+   "loai": "tln",
+   "q": "Học thuyết tế bào hiện đại bao gồm bao nhiêu nội dung cơ bản?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 17 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "3"
+  },
+  {
+   "id": "S10_B04-TLN-02",
+   "loai": "tln",
+   "q": "Trong tự nhiên có khoảng 92 nguyên tố hóa học, nhưng cơ thể người chỉ cần bao nhiêu loại nguyên tố hóa học khác nhau để tồn tại và phát triển bình thường?",
+   "muc": "chưa ghi",
+   "nguon": "Ngân hàng tham khảo của giáo viên · tệp SH10_B04 · câu 18 phần III",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "d": "25"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "so": 6,
+ "ten": "Hô hấp ở thực vật",
+ "chuong": "Chương 1. Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+ "tiet": 2,
+ "goi_mo": "Thóc mới gặt chất đống vài ngày, thọc tay vào thấy nóng. Hạt thóc đâu có 'thở' bằng mũi?",
+ "muc_tieu": [
+  "Em nêu được khái niệm và phân tích được vai trò của hô hấp ở thực vật.",
+  "Em trình bày được sơ đồ các giai đoạn hô hấp hiếu khí và lên men.",
+  "Em phân tích được các yếu tố môi trường ảnh hưởng đến hô hấp và áp dụng vào bảo quản nông sản.",
+  "Em chỉ ra được mối quan hệ giữa quang hợp và hô hấp."
+ ],
+ "doc_nhanh": [
+  "Hô hấp phân giải chất hữu cơ thành chất đơn giản, giải phóng năng lượng: một phần tích trong **ATP**, phần còn lại thành **nhiệt**.",
+  "Phương trình hiếu khí: **C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + năng lượng (ATP + nhiệt)**.",
+  "Hô hấp diễn ra ở **mọi tế bào sống, cả ngày lẫn đêm**.",
+  "Bảo quản nông sản = **giảm hô hấp** đến mức thấp nhất."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Hai con đường hô hấp",
+   "bang": {
+    "cot": [
+     "",
+     "Hô hấp hiếu khí",
+     "Lên men (kị khí)"
+    ],
+    "dong": [
+     [
+      "Điều kiện",
+      "Có O₂",
+      "Thiếu O₂ (rễ ngập úng, hạt ngâm nước)"
+     ],
+     [
+      "Nơi diễn ra",
+      "Tế bào chất và ti thể",
+      "Tế bào chất"
+     ],
+     [
+      "Các giai đoạn",
+      "Đường phân → oxi hoá pyruvate và chu trình Krebs → chuỗi truyền electron",
+      "Đường phân → lên men"
+     ],
+     [
+      "Sản phẩm",
+      "CO₂, H₂O",
+      "Ethanol + CO₂ hoặc lactate"
+     ],
+     [
+      "Năng lượng",
+      "Nhiều ATP (khoảng 30–32 ATP/glucose)",
+      "2 ATP/glucose"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Vai trò",
+   "y": [
+    "Cung cấp ATP cho mọi hoạt động sống: hút khoáng chủ động, sinh trưởng, vận chuyển chất.",
+    "Tạo các sản phẩm trung gian làm nguyên liệu tổng hợp chất khác.",
+    "Nhiệt sinh ra giúp duy trì nhiệt độ thuận lợi cho phản ứng trong cây."
+   ]
+  },
+  {
+   "tieu_de": "Yếu tố ảnh hưởng và bảo quản",
+   "bang": {
+    "cot": [
+     "Yếu tố",
+     "Ảnh hưởng đến hô hấp",
+     "Cách bảo quản tương ứng"
+    ],
+    "dong": [
+     [
+      "Nước",
+      "Hàm lượng nước cao → hô hấp mạnh",
+      "Phơi, sấy khô hạt"
+     ],
+     [
+      "Nhiệt độ",
+      "Tăng nhiệt độ trong giới hạn → hô hấp tăng",
+      "Bảo quản lạnh rau, quả"
+     ],
+     [
+      "O₂",
+      "Giảm O₂ → hô hấp hiếu khí giảm",
+      "Kho kín, giảm O₂ (không xuống quá thấp để tránh lên men)"
+     ],
+     [
+      "CO₂",
+      "CO₂ cao ức chế hô hấp",
+      "Bảo quản trong khí quyển giàu CO₂ hoặc N₂"
+     ]
+    ]
+   }
+  }
+ ],
+ "so_do": "quang_hop_ho_hap",
+ "de_nham": [
+  "Cây **không chỉ hô hấp ban đêm**. Ban ngày cây vẫn hô hấp, nhưng quang hợp mạnh hơn nên cây thải O₂ ra ngoài.",
+  "Hô hấp **không đối nghịch** theo nghĩa có hại: không có hô hấp thì cây không có ATP để sống."
+ ],
+ "thuat_ngu": [
+  [
+   "Hô hấp hiếu khí",
+   "Phân giải chất hữu cơ khi có O₂, tạo CO₂ và H₂O."
+  ],
+  [
+   "Lên men",
+   "Phân giải kị khí ở tế bào chất, cho ít ATP."
+  ],
+  [
+   "Cường độ hô hấp",
+   "Lượng O₂ hấp thụ hoặc CO₂ thải ra trên một đơn vị khối lượng trong một đơn vị thời gian."
+  ]
+ ],
+ "tu_giai_thich": "Dùng sơ đồ quang hợp – hô hấp bên dưới, em giải thích cho bạn vì sao nói 'sản phẩm của quá trình này là nguyên liệu của quá trình kia'.",
+ "van_dung": {
+  "cau": "Vì sao cây trồng trên cạn bị ngập úng lâu ngày sẽ chết?",
+  "goi_y": "Rễ thiếu O₂ → kiểu hô hấp nào? Lượng ATP và sản phẩm tạo ra ảnh hưởng gì đến tế bào lông hút và việc hút nước, khoáng?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

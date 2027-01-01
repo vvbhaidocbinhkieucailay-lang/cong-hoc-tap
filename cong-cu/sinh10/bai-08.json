@@ -1,0 +1,159 @@
+{
+ "so": 8,
+ "ten": "Tế bào nhân thực",
+ "chuong": "Chương 2. Cấu trúc tế bào",
+ "tiet": 4,
+ "tuan": "10–11",
+ "goi_mo": "Tế bào cơ tim đập suốt đời, còn tế bào mỡ gần như nằm yên. Theo em, loại nào có nhiều ti thể hơn?",
+ "muc_tieu": [
+  "Em chỉ ra được cấu tạo phù hợp với chức năng của màng sinh chất và thành tế bào thực vật.",
+  "Em nêu được cấu tạo, chức năng của nhân, tế bào chất và từng bào quan.",
+  "Em lập được bảng so sánh tế bào thực vật với tế bào động vật.",
+  "Em lập được bảng so sánh tế bào nhân sơ với tế bào nhân thực."
+ ],
+ "doc_nhanh": [
+  "Tế bào nhân thực có **nhân hoàn chỉnh** (màng nhân kép) và **hệ thống bào quan có màng**.",
+  "**Màng sinh chất** theo mô hình **khảm động**: lớp kép phospholipid, protein xen kẽ và di chuyển được.",
+  "Chỉ tế bào thực vật có **thành cellulose, lục lạp, không bào trung tâm lớn**; tế bào động vật có **trung thể, lysosome**."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Nhân và các bào quan",
+   "bang": {
+    "cot": [
+     "Cấu trúc",
+     "Đặc điểm",
+     "Chức năng"
+    ],
+    "dong": [
+     [
+      "Nhân",
+      "Màng kép có lỗ nhân; chứa chất nhiễm sắc và nhân con",
+      "Lưu giữ thông tin di truyền, điều khiển hoạt động tế bào"
+     ],
+     [
+      "Ribosome",
+      "Không có màng; gồm rRNA và protein",
+      "Tổng hợp protein"
+     ],
+     [
+      "Lưới nội chất hạt",
+      "Hệ thống túi dẹp, có ribosome bám",
+      "Tổng hợp protein tiết, protein màng"
+     ],
+     [
+      "Lưới nội chất trơn",
+      "Hệ thống ống, không có ribosome",
+      "Tổng hợp lipid, chuyển hoá đường, khử độc"
+     ],
+     [
+      "Bộ máy Golgi",
+      "Chồng túi dẹp",
+      "Biến đổi, đóng gói, phân phối sản phẩm"
+     ],
+     [
+      "Ti thể",
+      "Màng kép, màng trong gấp nếp; có DNA và ribosome riêng",
+      "Hô hấp tế bào, tạo phần lớn ATP"
+     ],
+     [
+      "Lục lạp",
+      "Màng kép; chứa thylakoid có diệp lục; có DNA riêng",
+      "Quang hợp"
+     ],
+     [
+      "Lysosome",
+      "Màng đơn, chứa enzyme thuỷ phân",
+      "Phân giải bào quan già, chất thải, vật lạ"
+     ],
+     [
+      "Không bào",
+      "Màng đơn; rất lớn ở tế bào thực vật",
+      "Chứa nước, chất dự trữ, sắc tố; giữ sức trương"
+     ],
+     [
+      "Peroxisome",
+      "Màng đơn, chứa enzyme",
+      "Phân giải H₂O₂, chuyển hoá lipid, khử độc"
+     ],
+     [
+      "Bộ khung tế bào",
+      "Vi ống, vi sợi, sợi trung gian",
+      "Nâng đỡ, giữ hình dạng, neo bào quan, giúp vận động"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Màng sinh chất và cấu trúc ngoài màng",
+   "y": [
+    "Lớp kép phospholipid có đầu ưa nước quay ra ngoài, đuôi kị nước quay vào trong → màng cho chất tan trong lipid đi qua dễ, chặn chất phân cực và ion.",
+    "Protein màng làm kênh vận chuyển, thụ thể nhận tín hiệu, 'dấu chuẩn' nhận biết tế bào. Cholesterol (tế bào động vật) giúp ổn định màng.",
+    "Thành tế bào thực vật bằng **cellulose**, nấm bằng **chitin**: bảo vệ, giữ hình dạng."
+   ]
+  },
+  {
+   "tieu_de": "Tế bào thực vật và tế bào động vật",
+   "bang": {
+    "cot": [
+     "Đặc điểm",
+     "Thực vật",
+     "Động vật"
+    ],
+    "dong": [
+     [
+      "Thành tế bào",
+      "Có (cellulose)",
+      "Không"
+     ],
+     [
+      "Lục lạp",
+      "Có",
+      "Không"
+     ],
+     [
+      "Không bào",
+      "Một không bào trung tâm lớn",
+      "Nhỏ hoặc không có"
+     ],
+     [
+      "Trung thể",
+      "Không",
+      "Có"
+     ],
+     [
+      "Lysosome",
+      "Thường không",
+      "Có"
+     ]
+    ]
+   }
+  }
+ ],
+ "so_do": "nhan_so_thuc",
+ "de_nham": [
+  "Tế bào thực vật **có cả ti thể lẫn lục lạp**; lục lạp không thay thế ti thể.",
+  "'Khảm động' nghĩa là các phân tử trên màng **di chuyển được**, màng không phải một lớp vỏ cứng."
+ ],
+ "thuat_ngu": [
+  [
+   "Mô hình khảm động",
+   "Màng gồm lớp kép phospholipid với protein xen kẽ, các phân tử có thể di chuyển."
+  ],
+  [
+   "Bào quan",
+   "Cấu trúc trong tế bào chất đảm nhận chức năng riêng."
+  ],
+  [
+   "Chất nền ngoại bào",
+   "Mạng lưới protein, carbohydrate bên ngoài tế bào động vật, giúp các tế bào liên kết và truyền tín hiệu."
+  ]
+ ],
+ "tu_giai_thich": "Hãy kể 'hành trình' của một phân tử protein tiết (ví dụ enzyme tiêu hoá) từ lúc được tổng hợp đến khi ra khỏi tế bào, đi qua những bào quan nào.",
+ "van_dung": {
+  "cau": "Vì sao tế bào bạch cầu có nhiều lysosome, còn tế bào tuyến tuỵ có lưới nội chất hạt và Golgi rất phát triển?",
+  "goi_y": "Mỗi loại tế bào làm việc gì nhiều nhất? Bào quan nào phục vụ việc đó?"
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

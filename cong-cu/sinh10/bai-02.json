@@ -1,0 +1,87 @@
+{
+ "so": 2,
+ "ten": "Phương pháp nghiên cứu và học tập môn Sinh học",
+ "chuong": "Phần mở đầu",
+ "tiet": 2,
+ "tuan": "2",
+ "goi_mo": "Em thấy cây ở bệ cửa sổ mọc nghiêng ra ngoài. Làm sao để biết chắc đó là do ánh sáng chứ không phải do gió?",
+ "muc_tieu": [
+  "Em phân biệt và dùng được ba phương pháp: quan sát, làm việc trong phòng thí nghiệm, thực nghiệm khoa học.",
+  "Em kể được một số dụng cụ, thiết bị dùng khi học Sinh học.",
+  "Em nêu được các bước của tiến trình nghiên cứu, từ quan sát đến báo cáo.",
+  "Em biết tin sinh học là gì và dùng để làm gì."
+ ],
+ "doc_nhanh": [
+  "Tiến trình nghiên cứu: **quan sát → đặt câu hỏi → xây dựng giả thuyết → thiết kế và tiến hành thí nghiệm → phân tích kết quả → kết luận, báo cáo**.",
+  "Thí nghiệm tốt chỉ **thay đổi một yếu tố** và luôn có **lô đối chứng**.",
+  "**Tin sinh học** dùng máy tính và phần mềm để lưu trữ, phân tích dữ liệu sinh học."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Ba phương pháp nghiên cứu",
+   "bang": {
+    "cot": [
+     "Phương pháp",
+     "Làm gì",
+     "Ví dụ"
+    ],
+    "dong": [
+     [
+      "Quan sát",
+      "Dùng giác quan hoặc thiết bị để thu thập thông tin, ghi chép, chụp ảnh, vẽ",
+      "Theo dõi tập tính kiến tha mồi"
+     ],
+     [
+      "Làm việc trong phòng thí nghiệm",
+      "Dùng dụng cụ, hoá chất theo quy tắc an toàn",
+      "Làm tiêu bản, quan sát tế bào dưới kính hiển vi"
+     ],
+     [
+      "Thực nghiệm khoa học",
+      "Chủ động thay đổi điều kiện để kiểm tra giả thuyết",
+      "Trồng cây ở các mức ánh sáng khác nhau"
+     ]
+    ]
+   }
+  },
+  {
+   "tieu_de": "Thiết bị và an toàn",
+   "y": [
+    "Dụng cụ thường gặp: kính hiển vi, kính lúp, ống nghiệm, pipet, lam kính, lamen, cân, máy li tâm, tủ cấy.",
+    "Trước khi làm: đọc kĩ hướng dẫn, mặc áo bảo hộ, biết vị trí thiết bị an toàn. Sau khi làm: vệ sinh dụng cụ, rửa tay."
+   ]
+  },
+  {
+   "tieu_de": "Tin sinh học",
+   "y": [
+    "Kết hợp sinh học, tin học và thống kê để xử lí lượng dữ liệu lớn như trình tự DNA, protein.",
+    "Ứng dụng: so sánh trình tự gene giữa các loài, tìm gene gây bệnh, hỗ trợ thiết kế thuốc."
+   ]
+  }
+ ],
+ "de_nham": [
+  "**Giả thuyết** là câu trả lời dự đoán, còn phải kiểm chứng; nó chưa phải là kết luận.",
+  "**Lô đối chứng** không phải lô 'không làm gì', mà là lô giữ nguyên mọi điều kiện, chỉ thiếu yếu tố đang được kiểm tra."
+ ],
+ "thuat_ngu": [
+  [
+   "Giả thuyết",
+   "Câu trả lời dự đoán cho câu hỏi nghiên cứu, có thể kiểm chứng bằng thí nghiệm."
+  ],
+  [
+   "Đối chứng",
+   "Lô thí nghiệm dùng để so sánh, không chịu tác động của yếu tố nghiên cứu."
+  ],
+  [
+   "Tin sinh học",
+   "Lĩnh vực dùng công cụ tin học để thu thập, lưu trữ và phân tích dữ liệu sinh học."
+  ]
+ ],
+ "tu_giai_thich": "Với hiện tượng cây nghiêng ra cửa sổ, em hãy viết một giả thuyết và mô tả hai chậu cây (thí nghiệm và đối chứng) khác nhau ở đúng một điểm nào.",
+ "van_dung": {
+  "cau": "Một bạn kết luận 'phân bón X làm cây cao hơn' sau khi bón cho một chậu cây đặt ngoài nắng và so với một chậu không bón đặt trong nhà. Kết luận này đã đáng tin chưa? Vì sao?",
+  "goi_y": "Đếm xem hai chậu khác nhau ở mấy yếu tố, và mỗi lô có bao nhiêu cây."
+ },
+ "hoc_ki": 1,
+ "loai": "lt"
+}

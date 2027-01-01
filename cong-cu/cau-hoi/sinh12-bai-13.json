@@ -1,0 +1,137 @@
+{
+ "lop": "12",
+ "bai": 13,
+ "phien_ban": 1,
+ "nhanh": [
+  "S12_B13-NLC-01",
+  "S12_B13-NLC-02",
+  "S12_B13-NLC-03",
+  "S12_B13-NLC-04",
+  "S12_B13-DS-01"
+ ],
+ "cau": [
+  {
+   "id": "S12_B13-NLC-01",
+   "loai": "nlc",
+   "q": "Phương pháp nào theo dõi sự di truyền của một tính trạng qua các thế hệ trong một dòng họ?",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 69.",
+   "a": [
+    "Di truyền tế bào",
+    "Nghiên cứu phả hệ",
+    "Giải trình tự hệ gene",
+    "Nuôi cấy mô"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-NLC-02",
+   "loai": "nlc",
+   "q": "Trong phả hệ, nam giới mang đặc điểm đang nghiên cứu được kí hiệu bằng",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 69.",
+   "a": [
+    "hình tròn tô đen",
+    "hình vuông tô đen",
+    "hình vuông để trắng",
+    "hình tam giác"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-NLC-03",
+   "loai": "nlc",
+   "q": "Khi lập NST đồ, người ta dùng colchicine để",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 70.",
+   "a": [
+    "nhuộm màu NST",
+    "giữ tế bào dừng ở kì giữa",
+    "phá màng nhân",
+    "tách DNA khỏi protein"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-NLC-04",
+   "loai": "nlc",
+   "q": "Hai vợ chồng đều mang một allele lặn gây bệnh tan máu bẩm sinh (dị hợp). Xác suất sinh con bị bệnh là",
+   "muc": "vận dụng",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 71.",
+   "a": [
+    "1/2",
+    "1/4",
+    "1/8",
+    "3/4"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-NLC-05",
+   "loai": "nlc",
+   "q": "Vì sao nên tránh kết hôn giữa những người có họ hàng gần?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 72.",
+   "a": [
+    "Vì làm tăng đột biến NST",
+    "Vì xác suất các gene lặn gây bệnh trở về trạng thái đồng hợp cao",
+    "Vì con sinh ra luôn bị bệnh",
+    "Vì làm thay đổi giới tính của con"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-NLC-06",
+   "loai": "nlc",
+   "q": "Liệu pháp gene là",
+   "muc": "nhận biết",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "SGK trang 73.",
+   "a": [
+    "dùng thuốc kháng sinh chữa bệnh nhiễm khuẩn",
+    "thay thế gene bệnh bằng gene bình thường hoặc chỉnh sửa gene bệnh",
+    "ghép tạng từ người khác",
+    "chọc lấy dịch ối"
+   ],
+   "d": 1
+  },
+  {
+   "id": "S12_B13-DS-01",
+   "loai": "ds",
+   "q": "Khi nói về liệu pháp gene, mỗi ý sau đúng hay sai?",
+   "muc": "thông hiểu",
+   "nguon": "Câu do trợ lí soạn theo SGK Sinh học 12 (Kết nối tri thức với cuộc sống), Bài 13, trang 68–74; không phải câu gốc từ ngân hàng của giáo viên",
+   "tt": "chờ giáo viên duyệt",
+   "gt": "",
+   "y": [
+    "Hiện chủ yếu hướng đến bệnh do một gene quy định.",
+    "Đã được áp dụng rộng rãi, không còn rào cản nào.",
+    "Tế bào gốc tuỷ xương là đối tượng thích hợp.",
+    "Có quan ngại đạo đức về việc chỉnh sửa hệ gene người."
+   ],
+   "d": [
+    true,
+    false,
+    true,
+    true
+   ],
+   "gty": [
+    "SGK trang 73.",
+    "Còn ở giai đoạn thử nghiệm.",
+    "Vì phân chia suốt đời.",
+    "SGK trang 73."
+   ]
+  }
+ ]
+}

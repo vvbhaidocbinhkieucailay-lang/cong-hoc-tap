@@ -1,0 +1,89 @@
+{
+ "so": 11,
+ "ten": "Liên kết gene và hoán vị gene",
+ "chuong": "Phần bốn · Chương 2. Di truyền nhiễm sắc thể",
+ "trang": [
+  54,
+  59
+ ],
+ "hoc_ki": 1,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Có những phép lai hai tính trạng không cho tỉ lệ 9 : 3 : 3 : 1 mà kiểu hình giống bố mẹ chiếm đa số. Điều gì gây ra sự khác biệt đó?",
+ "muc_tieu": [
+  "Em trình bày được thí nghiệm của Morgan, phát biểu được khái niệm liên kết gene và hoán vị gene.",
+  "Em phân tích được cơ sở tế bào học và ý nghĩa của liên kết gene, hoán vị gene.",
+  "Em nêu được ý nghĩa của việc lập bản đồ di truyền.",
+  "Em nêu được quan điểm của Mendel và Morgan về tính quy luật của hiện tượng di truyền."
+ ],
+ "doc_nhanh": [
+  "**Liên kết gene**: các gene trên cùng một NST di truyền cùng nhau.",
+  "**Hoán vị gene**: các allele tương ứng đổi chỗ cho nhau trên cặp NST tương đồng do **trao đổi chéo** ở kì đầu giảm phân I, tạo tổ hợp gene mới.",
+  "**Tần số hoán vị gene** = tỉ lệ % giao tử tái tổ hợp, luôn **≤ 50 %**.",
+  "**Bản đồ di truyền** cho biết trật tự và khoảng cách tương đối giữa các gene trên NST."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Liên kết gene",
+   "trang": "54–55",
+   "y": [
+    "Ruồi giấm: gene màu thân và gene kích thước cánh cùng nằm trên một NST thường.",
+    "Lai phân tích ruồi **đực** F₁ thân xám, cánh dài → đời con chỉ có hai kiểu hình giống bố mẹ, tỉ lệ 1 : 1, không phải 1 : 1 : 1 : 1.",
+    "Vai trò: giữ các nhóm gene có lợi di truyền cùng nhau; là cơ sở dùng **chỉ thị phân tử** liên kết chặt với gene mong muốn trong chọn giống."
+   ],
+   "hinh": "Hình 11.1"
+  },
+  {
+   "tieu_de": "Hoán vị gene",
+   "trang": "56–57",
+   "y": [
+    "Lai phân tích ruồi **cái** F₁ → 41,5 % xám, dài : 41,5 % đen, cụt : 8,5 % xám, cụt : 8,5 % đen, dài.",
+    "Hai kiểu hình mới (kiểu tái tổ hợp) chiếm tỉ lệ nhỏ hơn kiểu bố mẹ.",
+    "Tần số hoán vị = 8,5 % + 8,5 % = **17 %**.",
+    "Ý nghĩa: tạo giao tử mang tổ hợp gene mới, tăng biến dị di truyền cho tiến hoá và chọn giống."
+   ],
+   "hinh": "Hình 11.2, 11.3",
+   "hoi": [
+    [
+     "Theo Hình 11.3, 34 % số tế bào có trao đổi chéo nhưng tần số hoán vị chỉ 17 %. Vì sao?",
+     "Mỗi tế bào có trao đổi chéo chỉ tạo một nửa số giao tử là tái tổ hợp (2 trong 4 chromatid), nên tần số hoán vị bằng một nửa tỉ lệ tế bào có trao đổi chéo."
+    ]
+   ]
+  },
+  {
+   "tieu_de": "Bản đồ di truyền; Mendel và Morgan",
+   "trang": "58",
+   "y": [
+    "**Bản đồ liên kết**: khoảng cách tính bằng tần số hoán vị gene. **Bản đồ vật lí**: khoảng cách tính bằng số cặp nucleotide.",
+    "Ý nghĩa: dự đoán tần số tổ hợp gene mới trong phép lai, xác định vị trí gene gây bệnh.",
+    "Mendel: nhân tố di truyền tồn tại riêng rẽ, phân li độc lập. Morgan: gene nằm trên NST; gene cùng NST di truyền cùng nhau nhưng liên kết có thể bị phá vỡ."
+   ]
+  }
+ ],
+ "de_nham": [
+  "Tần số hoán vị tính trên **giao tử tái tổ hợp**, không phải trên giao tử liên kết.",
+  "Hoán vị gene xảy ra giữa hai chromatid **khác nguồn** của cặp NST tương đồng, không phải giữa hai chromatid chị em."
+ ],
+ "thuat_ngu": [
+  [
+   "Liên kết gene",
+   "Hiện tượng các gene trên cùng một NST di truyền cùng nhau."
+  ],
+  [
+   "Hoán vị gene",
+   "Hiện tượng các allele tương ứng trao đổi vị trí trên cặp NST tương đồng, tạo tổ hợp gene mới."
+  ],
+  [
+   "Tần số hoán vị gene",
+   "Tỉ lệ phần trăm giao tử tái tổ hợp; không vượt quá 50 %."
+  ],
+  [
+   "Bản đồ di truyền",
+   "Sơ đồ trật tự và khoảng cách tương đối giữa các gene trên NST."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Một cơ thể có kiểu gene AB/ab, tần số hoán vị 20 %. Em hãy viết các loại giao tử và tỉ lệ của chúng.",
+  "goi_y": "Giao tử tái tổ hợp là loại nào? Tổng tỉ lệ của chúng bằng tần số hoán vị."
+ }
+}

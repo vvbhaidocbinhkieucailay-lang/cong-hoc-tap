@@ -1,0 +1,118 @@
+{
+ "so": 33,
+ "ten": "Sinh thái học phục hồi và bảo tồn đa dạng sinh vật",
+ "chuong": "Phần sáu · Chương 8. Sinh thái học phục hồi, bảo tồn và phát triển bền vững",
+ "trang": [
+  175,
+  179
+ ],
+ "hoc_ki": 2,
+ "loai": "lt",
+ "theo_sgk": true,
+ "goi_mo": "Vì sao con người phải bảo vệ và trồng lại các rạn san hô đã chết hoặc suy thoái?",
+ "muc_tieu": [
+  "Em nêu được khái niệm sinh thái học phục hồi và sinh thái học bảo tồn.",
+  "Em giải thích được vì sao cần bảo tồn và phục hồi các hệ sinh thái tự nhiên.",
+  "Em trình bày được một số phương pháp phục hồi hệ sinh thái và biện pháp bảo tồn đa dạng sinh vật."
+ ],
+ "doc_nhanh": [
+  "**Sinh thái học phục hồi**: ứng dụng nguyên lí sinh thái học để đưa hệ sinh thái đã suy thoái về gần nhất với trạng thái tự nhiên.",
+  "**Sinh thái học bảo tồn**: tìm cách bảo tồn loài, môi trường sống, cảnh quan, hệ sinh thái nhanh chóng, hiệu quả, tiết kiệm.",
+  "Phục hồi: **cải tạo sinh học** (loại bỏ yếu tố gây hại) và **gia tăng sinh học** (bổ sung thành phần cần thiết).",
+  "Bảo tồn: **nguyên vị** (tại chỗ) và **chuyển vị** (ngoài nơi cư trú tự nhiên)."
+ ],
+ "phan": [
+  {
+   "tieu_de": "Khái niệm",
+   "trang": "175–176",
+   "y": [
+    "Phục hồi sinh thái là hoạt động có chủ đích nhằm khởi xướng hoặc thúc đẩy sự khôi phục hệ sinh thái.",
+    "Hệ sinh thái được phục hồi không nhất thiết trở lại hoàn toàn như ban đầu; không thể phục hồi lại rừng nguyên sinh đã bị phá huỷ.",
+    "Bảo tồn đa dạng sinh vật: bảo vệ hệ sinh thái tự nhiên quan trọng, môi trường sống của loài hoang dã; nuôi trồng loài nguy cấp, quý, hiếm; lưu giữ mẫu vật di truyền."
+   ]
+  },
+  {
+   "tieu_de": "Vì sao cần bảo tồn và phục hồi",
+   "trang": "176–177",
+   "y": [
+    "Giá trị trực tiếp: cung cấp vật chất (lương thực, nguồn nước, dược liệu, nguồn gene, vật liệu, chất đốt).",
+    "Giá trị gián tiếp (dịch vụ sinh thái): điều hoà và lọc nước, phân giải chất thải, hấp thụ khí nhà kính, hỗ trợ thụ phấn, giảm nhẹ thiên tai, giá trị văn hoá.",
+    "Hệ sinh thái đang suy thoái nhanh: bị thu hẹp, chia cắt; cấu trúc bị phá huỷ; khai thác cạn kiệt loài bản địa; nhập loài ngoại lai.",
+    "Mất môi trường sống là nguyên nhân hàng đầu gây tuyệt chủng → muốn bảo vệ loài phải bảo vệ cả hệ sinh thái."
+   ],
+   "hinh": "Hình 33.1"
+  },
+  {
+   "tieu_de": "Biện pháp phục hồi và bảo tồn",
+   "trang": "177–179",
+   "y": [],
+   "hinh": "Hình 33.2–33.4",
+   "bang": {
+    "cot": [
+     "Biện pháp",
+     "Nội dung",
+     "Ví dụ trong SGK"
+    ],
+    "dong": [
+     [
+      "Cải tạo sinh học",
+      "Loại bỏ yếu tố gây hại: chất thải, chất độc, kim loại nặng, loài ngoại lai",
+      "Thả bèo hoa dâu hấp thụ chất độc trong ao; phá bỏ cây mai dương"
+     ],
+     [
+      "Gia tăng sinh học",
+      "Bổ sung sinh vật hoặc vật liệu cần thiết",
+      "Trồng cây họ Đậu trên đất nghèo đạm; trồng cây mắm trên bãi bồi; tạo giá thể trồng san hô"
+     ],
+     [
+      "Bảo tồn nguyên vị",
+      "Bảo tồn loài tại nơi cư trú tự nhiên",
+      "Khu bảo tồn thiên nhiên; voọc Chà vá chân nâu ở Sơn Trà"
+     ],
+     [
+      "Bảo tồn chuyển vị",
+      "Bảo tồn ngoài nơi cư trú tự nhiên",
+      "Vườn thú, vườn thực vật, ngân hàng gene, Trung tâm Cứu hộ Gấu Việt Nam"
+     ]
+    ]
+   },
+   "bang_sau": true,
+   "hoi": [
+    [
+     "Thả bèo hoa dâu để hút kim loại nặng trong ao là cải tạo hay gia tăng sinh học?",
+     "SGK xếp vào cải tạo sinh học, vì mục đích là loại bỏ yếu tố gây hại (chất độc) khỏi hệ sinh thái."
+    ]
+   ]
+  }
+ ],
+ "de_nham": [
+  "Phục hồi **không** có nghĩa là đưa hệ sinh thái về đúng nguyên trạng ban đầu; chỉ về gần nhất với trạng thái tự nhiên.",
+  "Phân loại cải tạo hay gia tăng dựa vào **mục đích** (loại bỏ cái hại hay bổ sung cái thiếu), không dựa vào việc có đưa sinh vật vào hay không."
+ ],
+ "thuat_ngu": [
+  [
+   "Sinh thái học phục hồi",
+   "Khoa học ứng dụng nguyên lí sinh thái học để đưa hệ sinh thái suy thoái về gần trạng thái tự nhiên."
+  ],
+  [
+   "Cải tạo sinh học",
+   "Nhóm biện pháp loại bỏ yếu tố gây hại cho hệ sinh thái."
+  ],
+  [
+   "Gia tăng sinh học",
+   "Nhóm biện pháp bổ sung thành phần cần thiết cho hệ sinh thái."
+  ],
+  [
+   "Bảo tồn nguyên vị",
+   "Bảo tồn loài tại nơi cư trú tự nhiên của nó."
+  ],
+  [
+   "Bảo tồn chuyển vị",
+   "Bảo tồn loài ở bên ngoài nơi cư trú tự nhiên."
+  ]
+ ],
+ "van_dung": {
+  "cau": "Theo em, mỗi học sinh cần làm gì để góp phần bảo tồn và phục hồi sinh thái? (Câu 2, SGK trang 179)",
+  "goi_y": "Nghĩ về việc tiêu dùng, trồng cây, tuyên truyền và không dùng sản phẩm từ loài hoang dã."
+ }
+}
