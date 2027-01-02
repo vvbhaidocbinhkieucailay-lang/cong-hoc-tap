@@ -1,0 +1,19 @@
+{
+ "ghi_chu": "Bảng quy về một cách viết trước khi máy chấm tự luận so ý. Chữ đã đổi về thường, bỏ dấu; mỗi dòng [cách viết khác, cách viết chuẩn]. Dùng chung cho tao_hsg.py và assets/hsg.js.",
+ "cap": [
+  ["glucose", "glucozo"], ["glucoza", "glucozo"], ["gluco", "glucozo"], ["enzyme", "enzim"], ["enzym", "enzim"], ["lipid", "lipit"],
+  ["photpholipit", "phospholipid"], ["phospholipit", "phospholipid"], ["photpholipid", "phospholipid"], ["phosphat", "photphat"], ["phosphate", "photphat"],
+  ["protit", "protein"], ["acid", "axit"], ["amino axit", "axit amin"], ["dna", "adn"], ["rna", "arn"],
+  ["nhiem sac the", "nst"], ["nhiem sac tu", "cromatit"], ["chromatid", "cromatit"], ["cromatid", "cromatit"], ["chromatit", "cromatit"],
+  ["ty the", "ti the"], ["ribosome", "riboxom"], ["ribosom", "riboxom"], ["lysosome", "lizoxom"], ["lysosom", "lizoxom"], ["lizosom", "lizoxom"],
+  ["golgi", "gongi"], ["calvin", "canvin"], ["crep", "krebs"], ["kreb", "krebs"], ["oxy", "oxi"], ["o2", "oxi"], ["oxygen", "oxi"], ["h2o", "nuoc"],
+  ["hydro", "hidro"], ["ky", "ki"], ["ly", "li"], ["cellulose", "xenlulozo"], ["xenluloza", "xenlulozo"], ["xenlulo", "xenlulozo"], ["chitin", "kitin"],
+  ["carbon", "cacbon"], ["cac bon", "cacbon"], ["carbohydrate", "cacbohidrat"], ["cacbohydrat", "cacbohidrat"], ["carbohydrat", "cacbohidrat"],
+  ["amylaza", "amilaza"], ["dien tu", "electron"], ["bao tuong", "te bao chat"], ["mang te bao", "mang sinh chat"], ["thoi vo sac", "thoi phan bao"],
+  ["lnc", "luoi noi chat"], ["np", "nguyen phan"], ["gp", "giam phan"], ["tb", "te bao"], ["cltn", "chon loc tu nhien"], ["tham thau", "tham thau"],
+  ["pyruvat", "piruvat"], ["pyruvic", "piruvic"], ["pyruvate", "piruvat"], ["axit piruvic", "piruvat"], ["lactat", "lactic"], ["lactate", "lactic"],
+  ["tilacoid", "tilacoit"], ["thylakoid", "tilacoit"], ["chlorophyll", "diep luc"], ["chlorophyl", "diep luc"], ["clorophyl", "diep luc"],
+  ["histone", "histon"], ["peptidoglycan", "peptidoglican"], ["sucrose", "saccarozo"], ["hoocmon", "hormone"], ["hoc mon", "hormone"], ["hormon", "hormone"],
+  ["khong phan cuc", "khongphancuc"], ["khong no", "khongno"], ["khong canh tranh", "khongcanhtranh"], ["khong can", "khongcan"], ["khong tao", "khongtao"], ["khong vo", "khongvo"]
+ ]
+}

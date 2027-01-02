@@ -1,0 +1,170 @@
+{
+ "cau": [
+  {
+   "ma": "TL07-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Trình bày ba giai đoạn của quá trình truyền tin tế bào. Vì sao phân tử tín hiệu ưa nước gắn với thụ thể trên màng sinh chất, còn testosteron gắn với thụ thể bên trong tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "Tiếp nhận: phân tử tín hiệu gắn đặc hiệu vào thụ thể và làm thụ thể thay đổi hình dạng.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 1",
+     "tk": [
+      "tiếp nhận",
+      "thụ thể+gắn|thụ thể+liên kết|đổi hình dạng|thay đổi hình dạng"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-1a"
+    },
+    {
+     "nd": "Truyền tin: sự thay đổi ở thụ thể được chuyển qua một chuỗi phân tử trong tế bào, thường bằng cách hoạt hóa lần lượt các protein.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 1",
+     "tk": [
+      "truyền tin",
+      "chuỗi|lần lượt|hoạt hóa+protein"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-1b"
+    },
+    {
+     "nd": "Đáp ứng: tế bào thay đổi hoạt động, ví dụ hoạt hóa một enzim trong tế bào chất hoặc bật, tắt gen trong nhân.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 1",
+     "tk": [
+      "đáp ứng",
+      "enzim|gen|phiên mã|thay đổi hoạt động"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-1c"
+    },
+    {
+     "nd": "Lõi của lớp kép phospholipid kị nước: phân tử tín hiệu ưa nước không tự khuếch tán qua được nên gắn vào thụ thể trên màng; testosteron nhỏ, kị nước nên đi qua được màng và gắn với thụ thể bên trong tế bào.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 1, 4",
+     "tk": [
+      "ưa nước+không+qua|ưa nước+khó+qua|lõi kị nước|lớp kép+kị nước",
+      "testosteron+kị nước|testosteron+qua được màng|testosteron+đi qua màng|testosteron+tan trong lipit|steroit|kị nước+qua được màng|kị nước+đi qua"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-1d"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL07-2",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Trình bày các bước hoạt động của thụ thể tyrosine kinase, từ khi chưa có tín hiệu đến khi khởi động được con đường truyền tin trong tế bào.",
+   "tieu_chi": [
+    {
+     "nd": "Khi chưa có tín hiệu, thụ thể là các chuỗi riêng lẻ, vùng kinase chưa hoạt động.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 3, 4",
+     "tk": [
+      "riêng lẻ|đơn phân|riêng rẽ|tách rời|chưa ghép|chưa hoạt động|bất hoạt"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-2a"
+    },
+    {
+     "nd": "Phân tử tín hiệu gắn vào làm hai chuỗi thụ thể ghép cặp với nhau.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 3, 4",
+     "tk": [
+      "ghép cặp|ghép đôi|bắt cặp|kết cặp|dime|nhị phân"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-2b"
+    },
+    {
+     "nd": "Vùng kinase của mỗi chuỗi lấy nhóm phosphate từ ATP gắn vào các gốc tyrosine ở đuôi của chuỗi kia (phosphoryl hóa chéo).",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 3, 4",
+     "tk": [
+      "tyrosine|tirozin",
+      "ATP|phosphoryl hóa|photphoryl hóa|nhóm photphat"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-2c"
+    },
+    {
+     "nd": "Các protein truyền tin nhận ra và gắn vào tyrosine đã phosphoryl hóa, được hoạt hóa và khởi động các con đường dẫn tới đáp ứng.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 3, 4",
+     "tk": [
+      "protein truyền tin|protein chuyển tiếp|các protein+gắn",
+      "hoạt hóa|khởi động"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL07-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Ở tế bào gan, một lượng rất nhỏ adrenalin có thể làm giải phóng một lượng rất lớn glucôzơ từ glicogen. Giải thích hiện tượng này. cAMP được tạo ra và bị phân giải như thế nào? Vì sao cùng một tín hiệu có thể gây đáp ứng khác nhau ở các loại tế bào khác nhau?",
+   "tieu_chi": [
+    {
+     "nd": "Adrenalin gắn vào thụ thể kết cặp G-protein trên màng; G-protein hoạt hóa enzim adenylyl cyclase, enzim này chuyển ATP thành cAMP.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 5, 6",
+     "tk": [
+      "G-protein|protein G",
+      "adenylyl cyclaza|adenylat cyclaza|adenylyl xiclaza|ATP thành cAMP|ATP+cAMP"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-3a"
+    },
+    {
+     "nd": "cAMP là chất truyền tin thứ hai, hoạt hóa kinase A; tín hiệu được truyền tiếp qua chuỗi phosphoryl hóa.",
+     "diem": 0.25,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 5, 6",
+     "tk": [
+      "chất truyền tin thứ hai|kinaza A|protein kinaza A|truyền tin thứ 2"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-3b"
+    },
+    {
+     "nd": "Khuếch đại: ở mỗi bước xúc tác, một phân tử đã hoạt hóa lại hoạt hóa được nhiều phân tử của bước sau, nên số phân tử tham gia tăng dần qua từng bước.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 6, 8",
+     "tk": [
+      "khuếch đại",
+      "nhiều phân tử|tăng dần|mỗi bước|từng bước"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-3c"
+    },
+    {
+     "nd": "Tắt tín hiệu: enzim phosphodiesterase chuyển cAMP thành AMP; G-protein thủy phân GTP thành GDP; phosphatase gỡ nhóm phosphate.",
+     "diem": 0.25,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 5, 8",
+     "tk": [
+      "phosphodiesteraza|photphodiesteraza|cAMP thành AMP|cAMP+AMP|phosphataza|photphataza"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-3d"
+    },
+    {
+     "nd": "Tính đặc hiệu: mỗi loại tế bào có bộ thụ thể và bộ protein truyền tin riêng nên cùng một tín hiệu có thể gây đáp ứng khác nhau.",
+     "diem": 0.5,
+     "can_cu": "Chương 11. Truyền tin tế bào, tr. 6, 8",
+     "tk": [
+      "thụ thể|protein truyền tin",
+      "riêng|khác nhau"
+     ],
+     "buoc": 0.25,
+     "y": "TL07-3e"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "so": 9,
+ "ten": "Giảm phân, thụ tinh và biến dị tổ hợp",
+ "tom_tat": "Diễn biến giảm phân, ba sự kiện tạo đa dạng di truyền, bảng đếm NST – cromatit – tâm động, so sánh với nguyên phân, công thức giao tử, thụ tinh và bài tập kết hợp nguyên phân – giảm phân.",
+ "sinh10": [
+  {
+   "url": "10/bai-17/",
+   "ten": "Sinh học 10 · Bài 17. Giảm phân"
+  },
+  {
+   "url": "10/bai-16/",
+   "ten": "Sinh học 10 · Bài 16. Chu kì tế bào và nguyên phân"
+  }
+ ],
+ "muc_tieu": [
+  "Mô tả được diễn biến chính của giảm phân I và giảm phân II; nêu được kết quả ở giới đực và giới cái.",
+  "So sánh được nguyên phân với giảm phân.",
+  "Đếm được số NST, số cromatit, số tâm động của một tế bào ở các kì.",
+  "**Nâng cao:** giải thích được ba sự kiện tạo đa dạng di truyền, vai trò của cohesin; giải được bài tập số loại giao tử, hiệu suất thụ tinh và bài tập kết hợp nguyên phân – giảm phân."
+ ],
+ "cot_loi": [
+  {
+   "ma": "dien-bien",
+   "td": "1. Giảm phân: nhân đôi một lần, phân bào hai lần",
+   "muc": "cb",
+   "y": [
+    "NST nhân đôi một lần ở kì trung gian, sau đó tế bào phân chia hai lần liên tiếp.",
+    "**Giảm phân I:** ở kì đầu I các NST tương đồng tiếp hợp và có thể trao đổi chéo; kì giữa I các NST kép xếp **2 hàng**; kết thúc tạo 2 tế bào con mang **n NST kép**.",
+    "**Giảm phân II:** NST không nhân đôi, diễn biến như nguyên phân; kết thúc tạo 4 tế bào con mang **n NST đơn**.",
+    "Ở giới đực, 1 tế bào sinh tinh cho 4 tinh trùng; ở giới cái, 1 tế bào sinh trứng chỉ cho 1 trứng và 3 thể cực."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 41"
+  },
+  {
+   "ma": "so-sanh",
+   "td": "2. So sánh nguyên phân và giảm phân",
+   "muc": "cb",
+   "y": [
+    "Giống nhau: ADN đều nhân đôi 1 lần.",
+    "Số lần phân bào: nguyên phân 1 lần; giảm phân 2 lần liên tiếp.",
+    "Tiếp hợp, trao đổi chéo: nguyên phân không có; giảm phân có ở kì đầu I.",
+    "Kì giữa: nguyên phân NST kép xếp 1 hàng; giảm phân I NST kép xếp 2 hàng.",
+    "Kết quả: nguyên phân tạo 2 tế bào con 2n; giảm phân tạo 4 tế bào con n.",
+    "Ý nghĩa: nguyên phân giúp sinh trưởng, tái sinh, sinh sản vô tính; giảm phân tạo giao tử, cùng thụ tinh duy trì bộ NST của loài và tạo biến dị tổ hợp."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43"
+  },
+  {
+   "ma": "bang-dem",
+   "td": "3. Đếm NST, cromatit, tâm động (1 tế bào)",
+   "muc": "cb",
+   "y": [
+    "Kì giữa nguyên phân: 2n NST kép, 4n cromatit, 2n tâm động.",
+    "Kì sau nguyên phân: 4n NST đơn, 0 cromatit, 4n tâm động.",
+    "Kì giữa giảm phân I: 2n NST kép, 4n cromatit, 2n tâm động.",
+    "Kì giữa giảm phân II: n NST kép, 2n cromatit, n tâm động.",
+    "Kì cuối giảm phân II: n NST đơn, 0 cromatit, n tâm động.",
+    "Quy tắc: số tâm động = số NST; số cromatit = 2 × số NST kép; cromatit chỉ có ở NST kép."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42"
+  },
+  {
+   "ma": "da-dang",
+   "td": "4. Ba sự kiện tạo đa dạng di truyền",
+   "muc": "nc",
+   "y": [
+    "**Trao đổi chéo** giữa các cromatit của cặp NST tương đồng ở kì đầu I.",
+    "**Phân li độc lập** của các cặp NST tương đồng ở kì sau I.",
+    "**Phân li của các cromatit chị em** ở kì sau II.",
+    "Cohesin gắn hai cromatit chị em với nhau; cohesin ở vai NST bị loại bỏ ở kì sau I, còn cohesin ở tâm động được protein shugoshin bảo vệ nên đến kì sau II mới bị phân hủy."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 41",
+   "luu_y": "Ý về cohesin và shugoshin bài giảng ghi theo Campbell; chưa đối chiếu lại với tệp Campbell trong bộ nguồn."
+  },
+  {
+   "ma": "nhan-dien",
+   "td": "5. Nhận diện kì và loại phân bào",
+   "muc": "nc",
+   "y": [
+    "Hình có các NST kép xếp **2 hàng** và có trao đổi chéo: kì giữa giảm phân I. Ở nguyên phân các NST kép nằm trên một mặt phẳng duy nhất.",
+    "Tế bào mẹ 2n có 6 pg ADN, phân bào 1 lần cho 2 tế bào con mỗi tế bào vẫn 6 pg: nếu NST trong tế bào con ở trạng thái đơn, tháo xoắn thì đó là nguyên phân; nếu NST vẫn kép, còn đóng xoắn thì đó là sau giảm phân I.",
+    "Cho phân bào tiếp: ADN vẫn 6 pg là nguyên phân; ADN giảm còn 3 pg là giảm phân."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 41, 43"
+  },
+  {
+   "ma": "cong-thuc",
+   "td": "6. Công thức giao tử và thụ tinh",
+   "muc": "nc",
+   "y": [
+    "Số loại giao tử của loài khi không trao đổi chéo: 2ⁿ (n là số cặp NST tương đồng). Một tế bào sinh tinh thực tế cho 2 loại; một tế bào sinh trứng cho 1 loại.",
+    "Số tinh trùng = 4 × số tế bào sinh tinh; số trứng = số tế bào sinh trứng; số thể cực = 3 × số tế bào sinh trứng.",
+    "a tế bào sơ khai nguyên phân x lần tạo a × 2ˣ tế bào sinh giao tử.",
+    "NST môi trường cung cấp cho giảm phân: a × 2n × 2ˣ; cho cả nguyên phân và giảm phân: a × 2n × (2ˣ⁺¹ − 1).",
+    "Hiệu suất thụ tinh = số giao tử được thụ tinh ÷ tổng số giao tử hình thành × 100%."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 45",
+   "luu_y": "Phân biệt “số loại giao tử của loài” với “số loại giao tử của một tế bào”: đây là chỗ sai phổ biến nhất (ghi chú slide 45)."
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Giảm phân có hai lần nhân đôi NST.",
+   "dung": "NST chỉ nhân đôi **một lần** ở kì trung gian trước giảm phân I; trước giảm phân II không nhân đôi."
+  },
+  {
+   "sai": "Kì giữa giảm phân I các NST kép xếp 1 hàng như nguyên phân.",
+   "dung": "Kì giữa I các NST kép xếp **2 hàng** (theo từng cặp tương đồng)."
+  },
+  {
+   "sai": "Một tế bào sinh tinh có n cặp NST cho 2ⁿ loại tinh trùng.",
+   "dung": "2ⁿ là số loại giao tử **của loài**; một tế bào sinh tinh (không trao đổi chéo) chỉ cho **2 loại**, một tế bào sinh trứng cho 1 loại."
+  },
+  {
+   "sai": "Sau giảm phân I tế bào con có n NST nên ADN đã giảm còn một nửa so với tế bào giao tử.",
+   "dung": "Sau giảm phân I mỗi tế bào con có **n NST kép**; hàm lượng ADN chỉ về mức của giao tử sau giảm phân II."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 41–45",
+   "noi_dung": "Diễn biến giảm phân, bảng đếm, so sánh, công thức (mục 1–6)"
+  },
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 49–54",
+   "noi_dung": "Bài tập kết hợp nguyên phân – giảm phân và bài tự luyện (câu tự luận)"
+  },
+  {
+   "tep": "Chương 12 (bộ tài liệu của tổ)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

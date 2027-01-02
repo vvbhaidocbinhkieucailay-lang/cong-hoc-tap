@@ -1,0 +1,136 @@
+{
+ "so": 3,
+ "ten": "Cấu trúc màng, vận chuyển và thẩm thấu",
+ "tom_tat": "Mô hình khảm – động, tính lỏng của màng, thẩm thấu, khuếch tán tăng cường, vận chuyển chủ động, bơm Na–K, đồng vận chuyển, xuất bào và nhập bào.",
+ "sinh10": [
+  {
+   "url": "10/bai-10/",
+   "ten": "Sinh học 10 · Bài 10. Trao đổi chất qua màng tế bào"
+  }
+ ],
+ "muc_tieu": [
+  "Mô tả được mô hình khảm – động và vai trò của phospholipid, protein, cholesterol, glicôprôtêin.",
+  "Dự đoán được trạng thái của tế bào động vật và tế bào thực vật trong môi trường đẳng trương, ưu trương, nhược trương.",
+  "Phân biệt được vận chuyển thụ động, vận chuyển chủ động, xuất bào và nhập bào.",
+  "**Nâng cao:** giải thích được các yếu tố quyết định tính lỏng của màng, hoạt động của bơm Na–K, đồng vận chuyển và nhập bào nhờ thụ thể."
+ ],
+ "cot_loi": [
+  {
+   "ma": "kham-dong",
+   "td": "1. Mô hình khảm – động",
+   "muc": "cb",
+   "y": [
+    "Màng gồm **lớp kép phospholipid** với các phân tử protein khảm vào; các phân tử chuyển động được trong màng (Singer và Nicolson, 1972).",
+    "Màng tế bào động vật có thêm **cholesterol** giúp ổn định màng.",
+    "**Glicôprôtêin** trên bề mặt là “dấu chuẩn” giúp các tế bào nhận biết nhau (HSG quốc gia 2014).",
+    "Màng có **tính thấm chọn lọc**: kiểm soát các chất ra vào tế bào."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21; Chương 7. Cấu trúc và chức năng của màng, tr. 1, 3"
+  },
+  {
+   "ma": "tham-thau",
+   "td": "2. Thẩm thấu và ba loại môi trường",
+   "muc": "cb",
+   "y": [
+    "**Thẩm thấu** là sự khuếch tán của nước qua màng có tính thấm chọn lọc, từ nơi có nồng độ chất tan thấp đến nơi có nồng độ chất tan cao.",
+    "**Ưu trương:** nồng độ chất tan ngoài môi trường cao hơn trong tế bào; nước đi ra. Tế bào động vật teo lại; tế bào thực vật co nguyên sinh (màng sinh chất tách khỏi thành tế bào).",
+    "**Nhược trương:** nồng độ chất tan ngoài môi trường thấp hơn; nước đi vào. Tế bào động vật trương lên và có thể tan vỡ; tế bào thực vật căng lên nhưng không vỡ nhờ thành tế bào.",
+    "**Đẳng trương:** nồng độ chất tan hai bên bằng nhau; tế bào động vật bình thường."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25; Chương 7. Cấu trúc và chức năng của màng, tr. 4, 5",
+   "luu_y": "Chỉ chất tan **không đi qua được màng** mới tạo nên áp suất thẩm thấu (Chương 7, tr. 5)."
+  },
+  {
+   "ma": "thu-dong-chu-dong",
+   "td": "3. Vận chuyển thụ động và vận chuyển chủ động",
+   "muc": "cb",
+   "y": [
+    "**Khuếch tán trực tiếp** qua lớp kép: các phân tử không phân cực, kị nước, tan trong lipit.",
+    "**Khuếch tán tăng cường:** các ion và phân tử phân cực đi qua **protein kênh** hoặc **protein mang**, xuôi chiều gradien nồng độ, không tiêu tốn năng lượng.",
+    "**Vận chuyển chủ động:** nhờ protein mang, **ngược chiều** gradien nồng độ và **tiêu tốn năng lượng** (ATP).",
+    "Protein vận chuyển có tính đặc hiệu: mỗi loại chỉ cho một hoặc một số chất đi qua."
+   ],
+   "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 4, 5, 6"
+  },
+  {
+   "ma": "xuat-nhap-bao",
+   "td": "4. Xuất bào và nhập bào",
+   "muc": "cb",
+   "y": [
+    "**Xuất bào:** túi tiết dung hợp với màng sinh chất, đưa chất ra ngoài.",
+    "**Thực bào:** màng bao lấy vật thể lớn (ví dụ bạch cầu bắt vi khuẩn), tạo túi thực bào; túi dung hợp với lizôxôm để tiêu hủy.",
+    "**Ẩm bào:** màng lõm vào, lấy các giọt dịch ngoại bào."
+   ],
+   "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 8; Bài giảng Bồi dưỡng HSG Tế bào học, slide 25"
+  },
+  {
+   "ma": "tinh-long",
+   "td": "5. Điều gì quyết định tính lỏng của màng",
+   "muc": "nc",
+   "y": [
+    "Phospholipid chuyển động ngang trong một lớp rất nhanh; lật từ lớp này sang lớp kia (flip-flop) rất hiếm. Protein chuyển động chậm hơn lipit.",
+    "Đuôi axit béo **no** (không có liên kết đôi) bó chặt vào nhau, màng rắn hơn; đuôi **không no** (có liên kết đôi) không bó chặt được nên màng lỏng hơn.",
+    "**Cholesterol** nằm xen vào vùng kị nước: ở nhiệt độ cao nó cản trở chuyển động của phospholipid (giảm độ lỏng); ở nhiệt độ thấp nó ngăn các đuôi bó chặt (màng vẫn lỏng).",
+    "Sinh vật đới lạnh có màng giàu phospholipid không no; sinh vật đới nóng có màng giàu phospholipid no."
+   ],
+   "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 1"
+  },
+  {
+   "ma": "bom-na-k",
+   "td": "6. Bơm Na–K và điện thế màng",
+   "muc": "nc",
+   "y": [
+    "Mỗi lần hoạt động, bơm dùng năng lượng ATP đưa **3 ion Na⁺ ra ngoài** và **2 ion K⁺ vào trong** tế bào.",
+    "Vì không đổi 1 lấy 1, mỗi lần bơm có một điện tích dương được chuyển ra ngoài: bơm góp phần tạo chênh lệch điện tích giữa hai bên màng (**bơm sinh điện**).",
+    "Bơm sinh điện chính ở động vật là bơm Na–K; ở thực vật, nấm và vi khuẩn là bơm H⁺ (bơm proton)."
+   ],
+   "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 6, 7"
+  },
+  {
+   "ma": "dong-van-chuyen",
+   "td": "7. Đồng vận chuyển và nhập bào nhờ thụ thể",
+   "muc": "nc",
+   "y": [
+    "**Đồng vận chuyển:** một chất đã được bơm qua màng khuếch tán trở lại và kéo theo chất khác đi ngược gradien của chất đó. Ví dụ ở thực vật: H⁺ được bơm ra ngoài, rồi đi vào cùng sucrose qua một protein đồng vận chuyển.",
+    "Ứng dụng: bù nước khi tiêu chảy bằng dung dịch chứa glucôzơ và muối, dựa trên protein đồng vận chuyển muối – glucôzơ ở tế bào ruột non.",
+    "**Nhập bào nhờ thụ thể:** chất cần lấy (ligand) gắn với thụ thể trên màng rồi được đưa vào trong túi. Tế bào người lấy cholesterol trong các hạt LDL theo cách này; thụ thể LDL hỏng thì cholesterol tích tụ trong máu, gây xơ vữa động mạch."
+   ],
+   "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 7, 8"
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Tế bào đặt trong dung dịch ưu trương sẽ trương lên.",
+   "dung": "Trong dung dịch ưu trương, nước thẩm thấu **từ tế bào ra ngoài**; tế bào mất nước và co lại."
+  },
+  {
+   "sai": "Tế bào thực vật trong dung dịch nhược trương sẽ trương lên và vỡ tan.",
+   "dung": "Tế bào thực vật hút nước, trương lên nhưng **không vỡ** nhờ thành xenlulozơ vững chắc."
+  },
+  {
+   "sai": "Khuếch tán tăng cường là vận chuyển chủ động vì cần protein.",
+   "dung": "Khuếch tán tăng cường vẫn là vận chuyển **thụ động**: xuôi chiều gradien nồng độ, không tiêu tốn năng lượng. Vận chuyển chủ động mới ngược gradien và cần ATP."
+  },
+  {
+   "sai": "Cholesterol luôn làm màng cứng lại.",
+   "dung": "Cholesterol làm giảm độ lỏng ở nhiệt độ cao nhưng giữ cho màng **không đông cứng** ở nhiệt độ thấp."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 21, 23, 25",
+   "noi_dung": "Mô hình khảm – động, glicôprôtêin, câu đúng/sai về ưu trương, nhược trương, thực bào"
+  },
+  {
+   "tep": "Chương 7. Cấu trúc và chức năng của màng.pdf",
+   "vi_tri": "Trang 1–8",
+   "noi_dung": "Tính lỏng, protein màng, thẩm thấu, khuếch tán tăng cường, vận chuyển chủ động, bơm Na–K, đồng vận chuyển, xuất bào, nhập bào"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

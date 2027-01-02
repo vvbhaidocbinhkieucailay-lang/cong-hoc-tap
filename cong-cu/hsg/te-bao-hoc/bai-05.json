@@ -1,0 +1,136 @@
+{
+ "so": 5,
+ "ten": "Hô hấp tế bào và lên men",
+ "tom_tat": "Bốn giai đoạn của hô hấp tế bào, chuỗi chuyền electron và hóa thẩm, hiệu suất năng lượng, điều hòa đường phân, hô hấp kị khí và lên men.",
+ "sinh10": [
+  {
+   "url": "10/bai-14/",
+   "ten": "Sinh học 10 · Bài 14. Phân giải và tổng hợp các chất trong tế bào"
+  }
+ ],
+ "muc_tieu": [
+  "Trình bày được nơi diễn ra và sản phẩm chính của từng giai đoạn hô hấp tế bào.",
+  "Giải thích được vì sao tế bào cơ lên men lactic khi thiếu oxi và vì sao cơ bị mỏi.",
+  "**Nâng cao:** trình bày được cơ chế hóa thẩm, tính hiệu suất năng lượng, giải thích điều hòa đường phân qua photphofructokinase và so sánh hô hấp hiếu khí, hô hấp kị khí, lên men."
+ ],
+ "cot_loi": [
+  {
+   "ma": "tong-quat",
+   "td": "1. Bốn giai đoạn của hô hấp tế bào",
+   "muc": "cb",
+   "y": [
+    "Phương trình tổng quát: C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O + năng lượng (ATP và nhiệt).",
+    "**Đường phân** (tế bào chất): 1 glucôzơ → 2 axit piruvic, thu 2 ATP và 2 NADH; không cần O₂, không thải CO₂.",
+    "**Axit piruvic → axetyl-CoA** (chất nền ti thể): 2 axetyl-CoA, 2 NADH, 2 CO₂.",
+    "**Chu trình Krebs** (chất nền ti thể): 2 ATP, 6 NADH, 2 FADH₂, 4 CO₂.",
+    "**Chuỗi chuyền electron** (màng trong ti thể): tạo phần lớn ATP và H₂O; O₂ là chất nhận electron cuối cùng.",
+    "Ở tế bào nhân sơ (không có ti thể): chu trình Krebs diễn ra ở tế bào chất, chuỗi chuyền electron ở màng sinh chất."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30; Chương 9. Hô hấp tế bào, tr. 2, 4, 5",
+   "luu_y": "**Thầy cần chọn một con số:** bài giảng ghi tổng cộng 38 ATP (2 + 2 + 34); Chương 9, tr. 8 ghi “khoảng 36–38 ATP”. Trang này ghi theo bài giảng và nêu rõ chỗ khác nhau."
+  },
+  {
+   "ma": "len-men",
+   "td": "2. Lên men và hiện tượng mỏi cơ",
+   "muc": "cb",
+   "y": [
+    "Khi thiếu O₂, tế bào cơ **lên men lactic**: glucôzơ bị phân giải thành axit lactic, chỉ thu 2 ATP.",
+    "Lên men (rượu hoặc lactic) **tái sinh NAD⁺** để đường phân tiếp tục.",
+    "Axit lactic tích lũy làm giảm pH, ức chế enzim và hệ thống co cơ; ATP và glycogen dự trữ cạn dần nên cơ mỏi.",
+    "Khi nghỉ, axit lactic được máu đưa về gan và chuyển hóa trở lại."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30; Chương 9. Hô hấp tế bào, tr. 8",
+   "luu_y": "Đáp án câu “mỏi cơ” không có trong tài liệu gốc của tổ; bài giảng của thầy đã bổ sung theo Campbell và SGK Sinh học 10."
+  },
+  {
+   "ma": "y-nghia",
+   "td": "3. Bản chất của hô hấp tế bào",
+   "muc": "cb",
+   "y": [
+    "Hô hấp tế bào là chuỗi phản ứng **oxi hóa – khử**: chất hữu cơ bị oxi hóa, electron được NAD⁺ nhận và mang tới chuỗi chuyền electron.",
+    "Năng lượng của glucôzơ được giải phóng **từng phần nhỏ** qua nhiều bước, một phần tích lũy trong ATP, phần còn lại tỏa nhiệt."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 33; Chương 9. Hô hấp tế bào, tr. 1"
+  },
+  {
+   "ma": "hoa-tham",
+   "td": "4. Chuỗi chuyền electron và hóa thẩm",
+   "muc": "nc",
+   "y": [
+    "Electron từ NADH và FADH₂ đi qua các phức hệ trên màng trong ti thể đến O₂; năng lượng giải phóng dùng để **bơm H⁺ từ chất nền ra xoang gian màng**.",
+    "Chênh lệch nồng độ H⁺ hai bên màng trong là **lực vận động proton**.",
+    "H⁺ chỉ quay trở lại chất nền qua **ATP synthase**; dòng H⁺ cung cấp năng lượng để enzim này tổng hợp ATP từ ADP và Pi. Đó là cơ chế **hóa thẩm** (phosphoryl hóa oxi hóa).",
+    "Theo Chương 9: 1 NADH cho khoảng 3 ATP, 1 FADH₂ cho khoảng 2 ATP."
+   ],
+   "nguon": "Chương 9. Hô hấp tế bào, tr. 5, 6, 7"
+  },
+  {
+   "ma": "hieu-suat",
+   "td": "5. Hiệu suất năng lượng",
+   "muc": "nc",
+   "y": [
+    "Oxi hóa hoàn toàn 1 mol glucôzơ giải phóng 686 kcal; 1 mol ATP tích 7,3 kcal.",
+    "Với 38 ATP: hiệu suất = 7,3 × 38 ÷ 686 × 100 ≈ 40,43%; phần còn lại mất dưới dạng nhiệt.",
+    "NADH tạo ra ở đường phân phải vào ti thể nhờ con thoi chuyền electron; loại con thoi là một lí do khiến tổng số ATP dao động 36–38."
+   ],
+   "nguon": "Chương 9. Hô hấp tế bào, tr. 7, 8"
+  },
+  {
+   "ma": "dieu-hoa",
+   "td": "6. Điều hòa đường phân",
+   "muc": "nc",
+   "y": [
+    "Enzim then chốt là **photphofructokinase**.",
+    "Enzim này bị **ức chế** khi nồng độ ATP và axit citric cao; được **kích thích** khi AMP cao.",
+    "Nhờ vậy tốc độ đường phân chậm lại khi tế bào đủ ATP và tăng lên khi tế bào thiếu ATP."
+   ],
+   "nguon": "Chương 9. Hô hấp tế bào, tr. 3"
+  },
+  {
+   "ma": "ki-khi",
+   "td": "7. Hô hấp kị khí và lên men khác nhau thế nào",
+   "muc": "nc",
+   "y": [
+    "**Hô hấp kị khí** vẫn có chuỗi chuyền electron, nhưng chất nhận electron cuối cùng không phải O₂ (ví dụ SO₄²⁻, NO₃⁻).",
+    "**Lên men** không có chuỗi chuyền electron; ATP chỉ tạo ra ở đường phân (2 ATP cho 1 glucôzơ).",
+    "Ngoài glucôzơ, tế bào còn phân giải lipit (oxi hóa beta axit béo) và protein (khử nhóm amin) để lấy năng lượng."
+   ],
+   "nguon": "Chương 9. Hô hấp tế bào, tr. 8, 9"
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Đường phân diễn ra trong ti thể và cần O₂.",
+   "dung": "Đường phân diễn ra ở **tế bào chất** và **không cần O₂**."
+  },
+  {
+   "sai": "Phần lớn ATP được tạo ra ở chu trình Krebs.",
+   "dung": "Chu trình Krebs chỉ tạo 2 ATP trực tiếp; phần lớn ATP tạo ra ở **chuỗi chuyền electron và hóa thẩm**."
+  },
+  {
+   "sai": "Lên men lactic tạo nhiều ATP nên cơ dùng khi vận động mạnh.",
+   "dung": "Lên men chỉ thu **2 ATP**/glucôzơ; ưu thế của nó là tạo ATP nhanh mà **không cần O₂**."
+  },
+  {
+   "sai": "Hô hấp kị khí và lên men là một.",
+   "dung": "Hô hấp kị khí **có** chuỗi chuyền electron với chất nhận cuối cùng khác O₂; lên men **không có** chuỗi chuyền electron."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 30, 31, 33, 34",
+   "noi_dung": "Bốn giai đoạn, mỏi cơ, bản chất hô hấp, hô hấp kị khí ở cơ, glucôzơ và mỡ (mục 1–3, câu tự luận)"
+  },
+  {
+   "tep": "Chương 9. Hô hấp tế bào.pdf",
+   "vi_tri": "Trang 1–9",
+   "noi_dung": "Oxi hóa khử, đường phân, điều hòa, Krebs, chuỗi chuyền electron, hóa thẩm, hiệu suất, kị khí, lên men (mục 3–7)"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

@@ -245,7 +245,7 @@
     t.appendChild(tb); return h('div', { class: 'bang' }, [t]);
   }
   function tkKyNang(loc) { return Object.keys(D.kn).map(function (k) { return { ten: k + '. ' + D.kn[k], k: k, r: thongKe(function (q) { return q.kn === k && (!loc || loc(q)); }), href: luyen().some(function (q) { return q.kn === k; }) ? url('kn=' + k + '&n=5') : null, nut: 'Luyện kỹ năng ' + k }; }); }
-  function tkBai() { return D.bai.map(function (b) { return { ten: 'Bài ' + (b.so < 10 ? '0' : '') + b.so + '. ' + b.ten, r: thongKe(function (q) { return q.bai === b.so; }), href: b.co ? url('bai=' + b.so) : null, nut: 'Luyện bài này' }; }); }
+  function tkBai() { return D.bai.map(function (b) { return { ten: 'Bài ' + (b.so < 10 ? '0' : '') + b.so + '. ' + b.ten, r: thongKe(function (q) { return q.bai === b.so; }), href: b.tn ? url('bai=' + b.so) : b.tl ? urlTl('bai-' + b.so) : null, nut: b.tn ? 'Luyện bài này' : 'Tự luận bài này' }; }); }
   // Nhận xét cụ thể theo kỹ năng con: chỉ tạo khi có dữ liệu thật.
   function phanHoi() {
     var ds = Object.keys(D.ky || {}).map(function (k) { var r = thongKe(function (q) { return q.ky === k; }); return { k: k, ten: D.ky[k], r: r, dung: D.cau.filter(function (q) { var x = S.kq[q.id]; return q.ky === k && x && !x.h && !x.tr && x.f >= x.m - 1e-9; }).length }; }).filter(function (x) { return x.r.n >= 3; });
@@ -381,67 +381,204 @@
     if (!TH.luuDuoc()) sec.appendChild(h('p', { class: 'thu-nghiem', text: 'Trình duyệt đang chặn lưu dữ liệu: nếu đóng thẻ, bài đang làm và kết quả sẽ mất. Em vẫn làm được và nên in phiếu kết quả ngay sau khi nộp.' }));
     var nut = h('div', { class: 'cau-nut' });
     nut.appendChild(h('button', { type: 'button', class: 'nut chinh', text: S.dang[de.ma] ? 'Làm tiếp bài đang dở' : cu.length ? 'Làm lại từ đầu' : 'Bắt đầu', onclick: function () { if (!S.dang[de.ma]) { S.dang[de.ma] = { bd: Date.now(), tl: {} }; luu(); } veLamBai(de, goc); } }));
-    if (de.tu_luan) nut.appendChild(h('a', { class: 'nut phu', href: url('de=' + de.ma + '&kieu=tl'), text: 'Làm bản tự luận' }));
+    if (de.co_tl && TL[de.ma]) nut.appendChild(h('a', { class: 'nut phu', href: urlTl(de.ma), text: 'Làm bản tự luận (máy chấm theo ý)' }));
     if (cu.length) nut.appendChild(h('button', { type: 'button', class: 'nut phu', text: 'Xem kết quả lần gần nhất', onclick: function () { veKetQua(de, goc, cu[cu.length - 1]); } }));
     sec.appendChild(nut);
     if (cu.length) sec.appendChild(h('p', { class: 'nho', text: 'Em đã nộp ' + cu.length + ' lượt. Điểm kỹ năng chỉ tính lần làm đầu tiên của mỗi câu; làm lại được ghi ở phần “sau khi ôn”.' }));
     goc.appendChild(sec);
   }
 
-  // ----- Thi thử bản tự luận: viết, lưu, xuất, tự đối chiếu theo tiêu chí -----
-  function veTuLuan(de, goc) {
-    var K = de.ma, T = de.tu_luan, st = S.tl[K]; goc.innerHTML = '';
-    function taiVe() {
-      var v = ['BÀI TỰ LUẬN · ' + de.ten, 'Mã bài: ' + K.toUpperCase() + ' · bắt đầu ' + ngay(st.bd) + (st.nop ? ' · nộp ' + ngay(st.nop) : ' · chưa nộp'), 'Họ tên (tự ghi): ', ''];
-      T.cau.forEach(function (c) { v.push(c.ten + ' (' + vn(c.diem) + ' điểm)', c.de, '', 'BÀI LÀM:', st.bai[c.ma] || '(bỏ trống)', ''); });
-      if (st.nop) v.push('Điểm tự đối chiếu: ' + vn(tuCham()) + ' / 10 · Điểm giáo viên xác nhận: ........ / 10');
-      var a = h('a', { href: URL.createObjectURL(new Blob(['\ufeff' + v.join('\r\n')], { type: 'text/plain;charset=utf-8' })), download: 'bai-tu-luan-' + K + '.txt' }); document.body.appendChild(a); a.click(); a.remove();
+  // ----- Máy chấm tự luận theo ý. Phải cho cùng kết quả với cong-cu/hsg_cham.py (kiểm ở hsg/kt/hsg_e2e.js). -----
+  // Mỗi tiêu chí có tk: danh sách nhóm ý; một nhóm gồm các cách diễn đạt thay thế ngăn bằng "|"; dấu "+" nối các cụm phải cùng nằm trong một câu hoặc hai câu liền nhau.
+  var DN = D.dn || [], SUB = '₀₁₂₃₄₅₆₇₈₉', SUP = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', 'ⁿ': 'n', 'ˣ': 'x', 'ᵏ': 'k', 'ᵃ': 'a', '⁺': '', '⁻': '' }, nhoChuan = {};
+  function chuan(s) {
+    s = String(s == null ? '' : s).toLowerCase(); var o = '', i, c, k;
+    for (i = 0; i < s.length; i++) { c = s.charAt(i); k = SUB.indexOf(c); o += k >= 0 ? k : SUP.hasOwnProperty(c) ? ' ' + SUP[c] : c; }
+    s = o.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
+    s = ' ' + s.replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+    s = s.replace(/([a-z]{3,})ase /g, '$1aza ');
+    DN.forEach(function (p) { var a = ' ' + p[0] + ' ', b = ' ' + p[1] + ' '; if (a === b) return; while (s.indexOf(a) >= 0) s = s.split(a).join(b); });
+    return s;
+  }
+  function chuanNho(s) { return nhoChuan.hasOwnProperty(s) ? nhoChuan[s] : (nhoChuan[s] = chuan(s)); }
+  function tach(b) { return String(b == null ? '' : b).split(/[.;!?]+(?=\s|$)|\n+/).map(chuan).filter(function (c) { return c.trim() !== ''; }); }
+  // Trả {d: điểm máy chấm, y: [nhóm ý nào đã thấy]}. Câu nào của bài làm chỉ chép lại đề thì không được tính.
+  function chamTl(tc, bai, de) {
+    var DE = tach(de).map(function (x) { return x.trim(); }).join(' '); DE = DE ? ' ' + DE + ' ' : '';
+    var C = tach(bai).filter(function (c) { return !(DE && c.length > 12 && DE.indexOf(c) >= 0); });
+    function co(alt) {
+      var ps = alt.split('+').map(chuanNho).filter(function (p) { return p.trim() !== ''; }), i, j, v;
+      if (!ps.length) return false;
+      for (i = 0; i < C.length; i++) for (j = 0; j < 2; j++) { v = j ? C[i] + (i + 1 < C.length ? C[i + 1] : '') : C[i]; if (ps.every(function (p) { return v.indexOf(p) >= 0; })) return true; }
+      return false;
     }
-    function tuCham() { var t = 0; T.cau.forEach(function (c) { c.tieu_chi.forEach(function (tc) { t += +(st.tu[tc.y] || 0); }); }); return t; }
+    var kq = tc.tk.map(function (g) { return g.split('|').some(co); }), buoc = tc.buoc || 0.25, n = kq.filter(Boolean).length;
+    return { d: Math.floor(tc.diem * n / kq.length / buoc + 1e-9) * buoc, y: kq };
+  }
+  window.THAYHAI_HSG_CHAM = { chuan: chuan, tach: tach, cham: chamTl };
+
+  // ----- Tự luận: bộ theo bài (chấm từng câu, không tính giờ) và đề (tính giờ, nộp một lần) -----
+  var TL = {}; (D.tl || []).forEach(function (b) { TL[b.ma] = b; });
+  var MUC = { cb: 'Cơ bản', nc: 'Nâng cao' };
+  var GHI_MAY = 'Máy chấm theo ý: máy dò các ý và từ khóa cần đạt trong bài viết rồi cho điểm từng ý. Máy có thể bỏ sót khi em diễn đạt theo cách khác, và không nhận ra câu phủ định hay lập luận sai có chứa đúng từ khóa. Em đọc đáp án để tự chấm lại; điểm chính thức do giáo viên xác nhận.';
+  function urlTl(ma) { return GOC + 'tu-luan/' + (ma ? '?de=' + ma : ''); }
+  function trangThaiTl(st) { if (st) { if (!st.bai) st.bai = {}; if (!st.tu) st.tu = {}; if (!st.cham) st.cham = {}; } return st; }
+  function daCham(bo, st, c) { return !!st && (bo.loai === 'de' ? !!st.nop : !!st.cham[c.ma]); }
+  function vietGi(st, c) { return String((st && st.bai[c.ma]) || '').trim() !== ''; }
+  // Điểm một bộ: chỉ tính các câu đã chấm (bộ theo bài) hoặc cả đề sau khi nộp.
+  function diemBo(bo) {
+    var st = trangThaiTl(S.tl[bo.ma]), r = { may: 0, tu: 0, m: 0, n: 0, tong: bo.cau.length, toiDa: 0, sua: 0 };
+    bo.cau.forEach(function (c) {
+      r.toiDa += c.diem; if (!daCham(bo, st, c)) return;
+      r.n++; r.m += c.diem;
+      c.tieu_chi.forEach(function (tc) { var d = chamTl(tc, st.bai[c.ma], c.de).d, t = st.tu[tc.y]; r.may += d; if (t == null) t = d; else if (Math.abs(t - d) > 1e-9) r.sua++; r.tu += +t; });
+    });
+    return r;
+  }
+  function moTaTrangThai(bo) {
+    var st = S.tl[bo.ma], r = diemBo(bo);
+    if (bo.loai === 'de') return !st ? 'Chưa làm' : !st.nop ? 'Đang viết' : 'Đã nộp · máy chấm ' + vn(r.may, 2) + '/' + vn(r.m);
+    return r.n ? 'Đã chấm ' + r.n + '/' + r.tong + ' câu · máy chấm ' + vn(r.may, 2) + '/' + vn(r.m) : st && bo.cau.some(function (c) { return vietGi(st, c); }) ? 'Đang viết' : 'Chưa làm';
+  }
+  function nhanNhom(g) { return g.split('|')[0].split('+').map(function (x) { return x.trim(); }).join(' … '); }
+  // Kết quả một câu: mỗi ý một thẻ gồm trạng thái, điểm máy chấm, nội dung cần đạt, ý máy thấy hoặc chưa thấy, căn cứ và ô tự chấm lại.
+  function veChamCau(c, st, cap) {
+    var khung = h('div', { class: 'hsg-tc-ds' });
+    c.tieu_chi.forEach(function (tc) {
+      var kq = chamTl(tc, st.bai[c.ma], c.de), du = kq.d >= tc.diem - 1e-9, tt = du ? 'dat' : kq.y.some(Boolean) ? 'phan' : 'chua';
+      var sel = h('select', { 'aria-label': 'Em tự chấm lại ý ' + tc.y, onchange: function () { st.tu[tc.y] = +sel.value; luu(); cap(); } }), hien = st.tu[tc.y] == null ? kq.d : +st.tu[tc.y], v;
+      for (v = 0; v <= tc.diem + 1e-9; v += (tc.buoc || 0.25)) sel.appendChild(h('option', { value: v, selected: Math.abs(hien - v) < 1e-9, text: vn(v, 2) }));
+      var ul = h('ul', { class: 'hsg-tc-y' });
+      tc.tk.forEach(function (g, i) { ul.appendChild(h('li', { class: kq.y[i] ? 'co' : 'thieu' }, [h('b', { text: kq.y[i] ? 'Đã thấy: ' : 'Chưa thấy: ' }), nhanNhom(g)])); });
+      khung.appendChild(h('div', { class: 'hsg-tc-the ' + tt, 'data-y': tc.y }, [
+        h('div', { class: 'hsg-tc-dau' }, [h('b', { text: 'Ý ' + tc.y }), h('span', { class: 'hsg-tc-tt', text: tt === 'dat' ? 'Đạt' : tt === 'phan' ? 'Đạt một phần' : 'Chưa thấy' }), h('span', { class: 'hsg-tc-diem', text: 'Máy chấm ' + vn(kq.d, 2) + '/' + vn(tc.diem, 2) })]),
+        h('p', {}, [h('b', { text: 'Đáp án cần đạt: ' }), tc.nd]), ul, h('p', { class: 'nguon', text: 'Căn cứ: ' + tc.can_cu }),
+        h('label', { class: 'hsg-tc-tu' }, ['Em tự chấm lại ', sel, ' / ' + vn(tc.diem, 2) + ' điểm'])]));
+    });
+    return khung;
+  }
+  function taiBaiTl(bo) {
+    var st = trangThaiTl(S.tl[bo.ma]) || { bai: {}, tu: {}, cham: {} }, r = diemBo(bo);
+    var v = ['BÀI TỰ LUẬN · ' + bo.ten, 'Mã: ' + bo.ma.toUpperCase() + (st.bd ? ' · bắt đầu ' + ngay(st.bd) : '') + (bo.loai === 'de' ? (st.nop ? ' · nộp ' + ngay(st.nop) : ' · chưa nộp') : ''), 'Họ tên (tự ghi): ', ''];
+    bo.cau.forEach(function (c) { v.push(c.ten + ' (' + vn(c.diem) + ' điểm)', c.de, '', 'BÀI LÀM:', st.bai[c.ma] || '(bỏ trống)', ''); });
+    if (r.n) v.push('Máy chấm theo ý (tạm tính): ' + vn(r.may, 2) + ' / ' + vn(r.m) + ' · Em tự chấm lại: ' + vn(r.tu, 2) + ' / ' + vn(r.m) + ' · Điểm giáo viên xác nhận: ........ / ' + vn(r.m));
+    var a = h('a', { href: URL.createObjectURL(new Blob(['\ufeff' + v.join('\r\n')], { type: 'text/plain;charset=utf-8' })), download: 'bai-tu-luan-' + bo.ma + '.txt' }); document.body.appendChild(a); a.click(); a.remove();
+  }
+  function nutCuoiTl(bo, goc, ve) {
+    return h('div', { class: 'cau-nut hsg-nop' }, [h('button', { type: 'button', class: 'nut chinh', text: 'In hoặc lưu PDF để gửi thầy', onclick: function () { window.print(); } }), h('button', { type: 'button', class: 'nut phu', text: 'Tải bài làm (.txt)', onclick: function () { taiBaiTl(bo); } }),
+      h('button', { type: 'button', class: 'nut phu', text: 'Xóa bài và viết lại từ đầu', onclick: function () { if (window.confirm('Xóa bài viết của bộ này trên máy và viết lại từ đầu?')) { delete S.tl[bo.ma]; luu(); ve(); window.scrollTo(0, 0); } } }),
+      h('a', { class: 'nut phu', href: urlTl(), text: 'Các đề tự luận' })]);
+  }
+  // Bộ theo bài: viết từng câu, bấm chấm từng câu, sửa và chấm lại được.
+  function veBoBai(bo, goc) {
+    var st = trangThaiTl(S.tl[bo.ma]); if (!st) st = { bd: Date.now(), bai: {}, tu: {}, cham: {} };
+    function giu() { if (!S.tl[bo.ma]) S.tl[bo.ma] = st; luu(); }
+    goc.innerHTML = '';
+    var b = tenBai(bo.bai), tong = h('p', { class: 'hsg-tl-tong', role: 'status' });
+    goc.appendChild(h('p', { class: 'thu-nghiem', text: GHI_MAY }));
+    function cap() { var r = diemBo(bo); tong.textContent = r.n ? 'Đã chấm ' + r.n + '/' + r.tong + ' câu · máy chấm ' + vn(r.may, 2) + '/' + vn(r.m) + ' điểm · em tự chấm lại ' + vn(r.tu, 2) + '/' + vn(r.m) + ' · điểm giáo viên xác nhận: chưa có.' : 'Em chưa chấm câu nào. Bài viết tự lưu trên máy này.'; }
+    bo.cau.forEach(function (c) {
+      var sec = h('section', { class: 'khoi hsg-tl-cau', 'data-cau': c.ma }); goc.appendChild(sec);
+      function ve() {
+        sec.innerHTML = '';
+        sec.appendChild(h('h2', { text: c.ten + ' · ' + (MUC[c.muc] || '') + ' · ' + vn(c.diem) + ' điểm' })); sec.appendChild(h('p', { class: 'cau-de', text: c.de }));
+        if (st.cham[c.ma]) {
+          var d = 0; c.tieu_chi.forEach(function (tc) { d += chamTl(tc, st.bai[c.ma], c.de).d; });
+          sec.appendChild(h('h3', { text: 'Bài làm của em' })); sec.appendChild(h('p', { class: 'hsg-bai-viet', text: st.bai[c.ma] || '(bỏ trống)' }));
+          sec.appendChild(h('p', { class: 'hsg-tl-diem', tabindex: '-1' }, ['Máy chấm theo ý: ', h('b', { text: vn(d, 2) }), ' / ' + vn(c.diem) + ' điểm']));
+          sec.appendChild(veChamCau(c, st, cap));
+          sec.appendChild(h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut phu', text: 'Sửa bài và chấm lại', onclick: function () { delete st.cham[c.ma]; c.tieu_chi.forEach(function (tc) { delete st.tu[tc.y]; }); giu(); ve(); cap(); var ta = sec.querySelector('textarea'); if (ta) ta.focus(); } })]));
+          return;
+        }
+        var bao = h('p', { class: 'nho', role: 'status' }), ta = h('textarea', { rows: 8, 'aria-label': 'Bài làm ' + c.ten, placeholder: 'Viết bài làm của em ở đây…', oninput: function () { st.bai[c.ma] = ta.value; bao.textContent = ''; giu(); } }); ta.value = st.bai[c.ma] || '';
+        sec.appendChild(ta);
+        sec.appendChild(h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Chấm câu này', onclick: function () {
+          if (!vietGi(st, c)) { bao.textContent = 'Em chưa viết gì. Em viết bài làm rồi mới chấm.'; ta.focus(); return; }
+          st.cham[c.ma] = Date.now(); giu(); ve(); cap(); var k = sec.querySelector('.hsg-tl-diem'); if (k) k.focus({ preventScroll: true }); sec.scrollIntoView({ block: 'start' });
+        } })])); sec.appendChild(bao);
+      }
+      ve();
+    });
+    goc.appendChild(h('section', { class: 'khoi hsg-kq' }, [h('h2', { text: 'Tổng kết bộ này' }), tong, h('p', { class: 'nho', text: 'Kết quả lưu trên máy này, chưa tự gửi cho thầy.' })]));
+    goc.appendChild(nutCuoiTl(bo, goc, function () { veBoBai(bo, goc); }));
+    if (b) goc.appendChild(h('div', { class: 'cau-nut' }, [h('a', { class: 'nut phu', href: GOC + b.url, text: 'Xem lại lí thuyết Bài ' + (b.so < 10 ? '0' : '') + b.so })]));
+    cap();
+  }
+  // Đề tính giờ: mở đề → viết → nộp một lần → máy chấm từng ý.
+  function veDeTl(bo, goc) {
+    var K = bo.ma, st = trangThaiTl(S.tl[K]); goc.innerHTML = ''; if (dongHo) { clearInterval(dongHo); dongHo = null; }
     if (!st) {
-      var mo = h('section', { class: 'khoi' }, [h('h2', { text: de.ten + ' · bản tự luận' }),
-        h('p', { text: 'Em viết lập luận đầy đủ cho 2 câu trong ' + de.phut + ' phút. Bài viết được lưu trên máy này. Sau khi nộp, em thấy bảng tiêu chí để tự đối chiếu và có thể in hoặc tải bài để gửi thầy.' }),
-        h('p', { text: 'Máy không chấm bài tự luận và không dò từ khóa. Điểm em tự đối chiếu chỉ để tham khảo; điểm chính thức do giáo viên xác nhận.' }),
-        h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Bắt đầu viết', onclick: function () { S.tl[K] = { bd: Date.now(), bai: {}, tu: {} }; luu(); veTuLuan(de, goc); } }), h('a', { class: 'nut phu', href: url('de=' + K), text: 'Làm bản tự luyện (chấm tự động)' })])]);
+      var mo = h('section', { class: 'khoi' }, [h('h2', { text: bo.ten }), bo.tom_tat ? h('p', { text: bo.tom_tat }) : null,
+        h('p', { text: 'Em viết lập luận đầy đủ cho ' + bo.cau.length + ' câu trong ' + bo.phut + ' phút, tính từ lúc bấm bắt đầu; hết giờ bài tự nộp một lần. Bài viết tự lưu trên máy này. Sau khi nộp, máy chấm từng ý, cho xem đáp án và căn cứ; em tự chấm lại được và có thể in hoặc tải bài để gửi thầy.' }),
+        bo.ghi_phut ? h('p', { class: 'nhan-gv', text: bo.ghi_phut }) : null, h('p', { class: 'thu-nghiem', text: GHI_MAY }),
+        !TH.luuDuoc() ? h('p', { class: 'thu-nghiem', text: 'Trình duyệt đang chặn lưu dữ liệu: nếu đóng thẻ, bài đang viết sẽ mất. Em nên tải bài về ngay sau khi nộp.' }) : null,
+        h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Bắt đầu viết', onclick: function () { S.tl[K] = { bd: Date.now(), bai: {}, tu: {}, cham: {} }; luu(); veDeTl(bo, goc); } }), h('a', { class: 'nut phu', href: urlTl(), text: 'Chọn đề khác' })])]);
       goc.appendChild(mo); return;
     }
-    var han = st.bd + de.phut * 60000;
+    var han = st.bd + bo.phut * 60000;
     if (!st.nop && Date.now() >= han) { st.nop = han; st.het = 1; luu(); }
-    if (de.nc && D.nc[de.nc]) { var nc = h('section', { class: 'khoi hsg-de-nc' }, [h('h2', { text: 'Tình huống' })]); veDuLieu(D.nc[de.nc], nc); goc.appendChild(nc); }
+    if (bo.nc && D.nc[bo.nc]) { var nc = h('section', { class: 'khoi hsg-de-nc' }, [h('h2', { text: 'Tình huống' })]); veDuLieu(D.nc[bo.nc], nc); goc.appendChild(nc); }
     if (!st.nop) {
       var thanh = h('div', { class: 'hsg-thanh', role: 'timer' }), dh = h('b', { class: 'hsg-dh' }); thanh.appendChild(dh); thanh.appendChild(h('span', { class: 'nho', text: 'Bài viết tự lưu trên máy' })); goc.insertBefore(thanh, goc.firstChild);
-      T.cau.forEach(function (c) {
+      bo.cau.forEach(function (c) {
         var ta = h('textarea', { rows: 10, 'aria-label': 'Bài làm ' + c.ten, placeholder: 'Viết bài làm của em ở đây…', oninput: function () { st.bai[c.ma] = ta.value; luu(); } }); ta.value = st.bai[c.ma] || '';
-        goc.appendChild(h('section', { class: 'khoi' }, [h('h2', { text: c.ten + ' (' + vn(c.diem) + ' điểm)' }), h('p', { class: 'cau-de', text: c.de }), ta]));
+        goc.appendChild(h('section', { class: 'khoi hsg-tl-cau', 'data-cau': c.ma }, [h('h2', { text: c.ten + ' (' + vn(c.diem) + ' điểm)' }), h('p', { class: 'cau-de', text: c.de }), ta]));
       });
-      var xong = function (het) { if (st.nop) return; st.nop = Date.now(); if (het) st.het = 1; luu(); if (dongHo) { clearInterval(dongHo); dongHo = null; } veTuLuan(de, goc); window.scrollTo(0, 0); };
-      var hoi = h('div', { class: 'xac-nhan hsg-xn', hidden: true, role: 'alertdialog', 'aria-label': 'Xác nhận nộp bài' }, [h('p', {}, [h('b', { text: 'Em chắc chắn nộp bài?' }), ' Sau khi nộp không sửa được bài viết.']), h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Nộp bài', onclick: function () { xong(false); } }), h('button', { type: 'button', class: 'nut phu', text: 'Viết tiếp', onclick: function () { hoi.hidden = true; } })])]);
-      goc.appendChild(h('div', { class: 'cau-nut hsg-nop' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Nộp bài', onclick: function () { hoi.hidden = false; hoi.querySelector('button').focus(); } }), h('button', { type: 'button', class: 'nut phu', text: 'Tải bài đang viết (.txt)', onclick: taiVe })]));
+      var xong = function (het) { if (st.nop) return; st.nop = Date.now(); if (het) st.het = 1; luu(); if (dongHo) { clearInterval(dongHo); dongHo = null; } veDeTl(bo, goc); window.scrollTo(0, 0); };
+      var hoi = h('div', { class: 'xac-nhan hsg-xn', hidden: true, role: 'alertdialog', 'aria-label': 'Xác nhận nộp bài' }), nutNop = h('button', { type: 'button', class: 'nut chinh', text: 'Nộp bài', onclick: function () {
+        var con = bo.cau.filter(function (c) { return !vietGi(st, c); }).length; hoi.innerHTML = '';
+        hoi.appendChild(h('p', {}, [h('b', { text: 'Em chắc chắn nộp bài?' }), ' ' + (con ? 'Còn ' + con + ' câu chưa viết; câu bỏ trống nhận 0 điểm. ' : '') + 'Sau khi nộp không sửa được bài viết.']));
+        hoi.appendChild(h('div', { class: 'cau-nut' }, [h('button', { type: 'button', class: 'nut chinh', text: 'Nộp bài', onclick: function () { xong(false); } }), h('button', { type: 'button', class: 'nut phu', text: 'Viết tiếp', onclick: function () { hoi.hidden = true; nutNop.focus(); } })]));
+        hoi.hidden = false; hoi.querySelector('button').focus();
+      } });
+      goc.appendChild(h('div', { class: 'cau-nut hsg-nop' }, [nutNop, h('button', { type: 'button', class: 'nut phu', text: 'Tải bài đang viết (.txt)', onclick: function () { taiBaiTl(bo); } })]));
       goc.appendChild(hoi);
       var tik = function () { var s = Math.ceil(Math.max(0, han - Date.now()) / 1000), p = Math.floor(s / 60), g = s % 60; dh.textContent = 'Còn ' + (p < 10 ? '0' : '') + p + ':' + (g < 10 ? '0' : '') + g; thanh.classList.toggle('gap', s <= 60); if (s <= 0) xong(true); };
       tik(); dongHo = setInterval(tik, 500); return;
     }
-    var tong = h('b', { text: '' }), dau = h('section', { class: 'khoi hsg-kq' }, [h('h2', { text: 'Đã nộp · ' + de.ten + ' · bản tự luận' }),
+    var may = h('b', { text: '' }), tu = h('b', { text: '' }), dau = h('section', { class: 'khoi hsg-kq', tabindex: '-1' }, [h('h2', { text: 'Kết quả · ' + bo.ten }),
+      h('p', { class: 'hsg-diem' }, [may, ' / 10 điểm · máy chấm theo ý (tạm tính)']),
       st.het ? h('p', { class: 'thu-nghiem', text: 'Hết giờ: bài được nộp tự động một lần với phần em đã viết.' }) : null,
-      h('p', {}, ['Điểm tự đối chiếu: ', tong, ' / 10 · Điểm giáo viên xác nhận: chưa có (thầy chấm trên bản in hoặc tệp em gửi).']),
-      h('p', { class: 'nho', text: 'Nộp lúc ' + ngay(st.nop) + '. Em đọc từng tiêu chí, so với bài viết rồi tự chọn mức điểm. Máy không đọc bài viết của em.' })]);
+      h('p', {}, ['Em tự chấm lại: ', tu, ' / 10 · Điểm giáo viên xác nhận: chưa có (thầy chấm trên bản in hoặc tệp em gửi).']),
+      h('p', { class: 'nho', text: 'Nộp lúc ' + ngay(st.nop) + '. Kết quả lưu trên máy này, chưa tự gửi cho thầy.' }), h('p', { class: 'thu-nghiem', text: GHI_MAY })]);
     goc.insertBefore(dau, goc.firstChild);
-    function cap() { tong.textContent = vn(tuCham(), 2); }
-    T.cau.forEach(function (c) {
-      var sec = h('section', { class: 'khoi' }, [h('h2', { text: c.ten + ' (' + vn(c.diem) + ' điểm)' }), h('p', { class: 'cau-de', text: c.de }), h('h3', { text: 'Bài làm của em' }), h('p', { class: 'hsg-bai-viet', text: st.bai[c.ma] || '(bỏ trống)' }), h('h3', { text: 'Bảng tiêu chí' })]);
-      var t = h('table', { class: 'hsg-tk hsg-tc' }), hd = h('tr'); ['Ý', 'Nội dung cần đạt', 'Điểm', 'Căn cứ', 'Em tự đối chiếu'].forEach(function (x) { hd.appendChild(h('th', { scope: 'col', text: x })); });
-      t.appendChild(h('thead', {}, [hd])); var tb = h('tbody');
-      c.tieu_chi.forEach(function (tc) {
-        var sel = h('select', { 'aria-label': 'Điểm tự đối chiếu ý ' + tc.y, onchange: function () { st.tu[tc.y] = +sel.value; luu(); cap(); } });
-        for (var v = 0; v <= tc.diem + 1e-9; v += (tc.buoc || 0.25)) sel.appendChild(h('option', { value: v, selected: +(st.tu[tc.y] || 0) === v, text: vn(v, 2) }));
-        tb.appendChild(h('tr', {}, [h('th', { scope: 'row', text: tc.y }), h('td', { text: tc.nd }), h('td', { text: vn(tc.diem, 2) }), h('td', { text: tc.can_cu }), h('td', {}, [sel])]));
-      });
-      t.appendChild(tb); sec.appendChild(h('div', { class: 'bang' }, [t])); goc.appendChild(sec);
+    function cap() { var r = diemBo(bo); may.textContent = vn(r.may, 2); tu.textContent = vn(r.tu, 2); }
+    bo.cau.forEach(function (c) {
+      var d = 0; c.tieu_chi.forEach(function (tc) { d += chamTl(tc, st.bai[c.ma], c.de).d; });
+      goc.appendChild(h('section', { class: 'khoi hsg-tl-cau', 'data-cau': c.ma }, [h('h2', { text: c.ten + ' · máy chấm ' + vn(d, 2) + '/' + vn(c.diem) + ' điểm' }), h('p', { class: 'cau-de', text: c.de }), h('h3', { text: 'Bài làm của em' }), h('p', { class: 'hsg-bai-viet', text: st.bai[c.ma] || '(bỏ trống)' }), h('h3', { text: 'Chấm theo từng ý' }), veChamCau(c, st, cap)]));
     });
-    goc.appendChild(h('div', { class: 'cau-nut hsg-nop' }, [h('button', { type: 'button', class: 'nut chinh', text: 'In hoặc lưu PDF để gửi thầy', onclick: function () { window.print(); } }), h('button', { type: 'button', class: 'nut phu', text: 'Tải bài làm (.txt)', onclick: taiVe }),
-      h('button', { type: 'button', class: 'nut phu', text: 'Viết lại từ đầu', onclick: function () { if (window.confirm('Xóa bài viết này trên máy và viết lại từ đầu?')) { delete S.tl[K]; luu(); veTuLuan(de, goc); } } }), h('a', { class: 'nut phu', href: GOC, text: 'Về chuyên đề' })]));
+    goc.appendChild(nutCuoiTl(bo, goc, function () { veDeTl(bo, goc); }));
+    goc.appendChild(h('div', { class: 'cau-nut' }, [h('a', { class: 'nut phu', href: GOC + 'tien-bo/', text: 'Xem tiến bộ' }), h('a', { class: 'nut phu', href: GOC, text: 'Về chuyên đề' })]));
     cap();
   }
+  function theTl(bo, ten, phu) {
+    return h('li', { 'data-bo': bo.ma }, [h('a', { class: 'the-hl', href: urlTl(bo.ma) }, [h('span', {}, [h('b', { text: ten }), h('small', { text: phu })]), h('span', { class: 'hsg-tt', text: moTaTrangThai(bo) })])]);
+  }
+  function khoiTuLuan(goc) {
+    var ten = document.getElementById('hsg-ten'), phu = document.getElementById('hsg-phu'), ma = TH.tham('de');
+    function dat(a, b) { if (ten) ten.textContent = a; if (phu) phu.textContent = b || ''; document.title = a + ' · Học sinh giỏi · Cổng học tập Sinh học Thầy Hai'; }
+    goc.innerHTML = '';
+    if (ma) {
+      var bo = TL[ma];
+      if (!bo) { dat('Chưa có đề này', ''); goc.appendChild(h('div', { class: 'trong' }, [h('b', { text: 'Đang soạn' }), 'Đề này chưa có trong ngân hàng. ', h('a', { href: urlTl(), text: 'Xem các đề tự luận' })])); return; }
+      var diem = 0; bo.cau.forEach(function (c) { diem += c.diem; });
+      dat(bo.ten, bo.cau.length + ' câu · ' + vn(diem) + ' điểm' + (bo.loai === 'de' ? ' · ' + bo.phut + ' phút' : ' · không tính giờ'));
+      if (bo.loai === 'de') veDeTl(bo, goc); else veBoBai(bo, goc); return;
+    }
+    goc.appendChild(h('p', { class: 'thu-nghiem', html: '<b>Bản thử nghiệm, chờ giáo viên duyệt.</b> Đề, đáp án và nhóm ý máy chấm do trợ lí soạn theo bài giảng của thầy; thầy chưa duyệt.' }));
+    goc.appendChild(h('section', { class: 'khoi' }, [h('h2', { text: 'Cách làm' }), h('ol', {}, [h('li', { text: 'Chọn một bài hoặc một đề, viết bài làm vào ô (nên viết thành câu đầy đủ, mỗi ý một câu).' }), h('li', { text: 'Bấm chấm: máy cho điểm từng ý, chỉ ra ý đã thấy và ý chưa thấy, kèm đáp án và căn cứ.' }), h('li', { text: 'Đọc đáp án, tự chấm lại nếu máy bỏ sót, rồi in hoặc tải bài để gửi thầy khi cần.' })]), h('p', { class: 'nho', text: GHI_MAY })]));
+    var s1 = h('section', { class: 'khoi', id: 'theo-bai' }, [h('h2', { text: 'Luyện theo bài' }), h('p', { class: 'nho', text: 'Không tính giờ, chấm từng câu, sửa và chấm lại được.' })]), u1 = h('ul', { class: 'ds' });
+    var s2 = h('section', { class: 'khoi', id: 'de-tong-hop' }, [h('h2', { text: 'Đề tự luận tổng hợp' }), h('p', { class: 'nho', text: 'Tính giờ, nộp một lần, thang 10 điểm.' })]), u2 = h('ul', { class: 'ds' });
+    (D.tl || []).forEach(function (bo) {
+      var diem = 0; bo.cau.forEach(function (c) { diem += c.diem; });
+      if (bo.loai === 'bai') u1.appendChild(theTl(bo, bo.ten.replace(/^Tự luận /, ''), bo.cau.length + ' câu · ' + vn(diem) + ' điểm · ' + bo.cau.map(function (c) { return MUC[c.muc] || ''; }).filter(function (x, i, a) { return x && a.indexOf(x) === i; }).join(' và ').toLowerCase()));
+      else u2.appendChild(theTl(bo, bo.ten, (bo.tom_tat ? bo.tom_tat + ' ' : '') + bo.phut + ' phút.'));
+    });
+    if (u1.children.length) { s1.appendChild(u1); goc.appendChild(s1); }
+    if (u2.children.length) { s2.appendChild(u2); goc.appendChild(s2); }
+    goc.appendChild(h('div', { class: 'cau-nut' }, [h('a', { class: 'nut phu', href: GOC, text: 'Về lí thuyết' }), h('a', { class: 'nut phu', href: GOC + 'tien-bo/', text: 'Xem tiến bộ' })]));
+  }
+  HSG.TL = TL; HSG.diemBo = diemBo;
 
   // ----- Phòng luyện HSG -----
   function khoiPhong(goc) {
@@ -452,7 +589,7 @@
       var d = D.de[de];
       if (!d) { dat('Chưa có bài này', ''); goc.appendChild(h('div', { class: 'trong' }, [h('b', { text: 'Đang soạn' }), 'Bài này chưa có trong ngân hàng. ', h('a', { href: GOC, text: 'Về chuyên đề' })])); return; }
       dat(d.ten, d.phut ? d.phut + ' phút · 10 điểm' : 'Không tính giờ');
-      if (TH.tham('kieu') === 'tl' && d.tu_luan) { veTuLuan(d, goc); return; }
+      if (TH.tham('kieu') === 'tl' && TL[de]) { location.replace(urlTl(de)); return; } // đường dẫn cũ của bản tự luận
       if (S.dang[de]) veLamBai(d, goc); else veMoDe(d, goc); return;
     }
     var bai = parseInt(TH.tham('bai'), 10), kn = TH.tham('kn'), ky = TH.tham('ky'), ids = TH.tham('ids'), n = parseInt(TH.tham('n'), 10) || 0;
@@ -463,10 +600,16 @@
     else if (bai && tenBai(bai)) { ds = luyen().filter(function (q) { return q.bai === bai; }); td = 'Luyện Bài ' + (bai < 10 ? '0' : '') + bai; mt = tenBai(bai).ten; }
     else { veChonKyNang(goc); dat('Luyện theo kỹ năng', 'Chọn một kỹ năng hoặc một bài'); return; }
     dat(td, mt); goc.appendChild(h('p', { class: 'thu-nghiem', html: '<b>Bản thử nghiệm.</b> Câu hỏi và lời giải do trợ lí soạn, đang chờ thầy duyệt.' }));
-    dsLuyen(goc, ds, TH.tham('che') === 'sai' ? 'Em không còn câu nào trong danh sách ôn. ' : null);
+    dsLuyen(goc, ds, TH.tham('che') === 'sai' ? 'Em không còn câu nào trong danh sách ôn. ' : bai && !ds.length && TL['bai-' + bai] ? h('span', {}, ['Bài này chưa có câu trắc nghiệm, mới có lí thuyết và câu tự luận. ', h('a', { href: urlTl('bai-' + bai), text: 'Làm câu tự luận của bài' }), '.']) : null);
     goc.appendChild(h('div', { class: 'cau-nut' }, [h('a', { class: 'nut phu', href: GOC, text: 'Về chuyên đề' }), h('a', { class: 'nut phu', href: GOC + 'tien-bo/', text: 'Xem tiến bộ' })]));
   }
   function veChonKyNang(goc) {
+    var coTn = D.bai.filter(function (b) { return b.tn; }), chuaTn = D.bai.filter(function (b) { return b.co && !b.tn; });
+    goc.appendChild(h('p', { class: 'thu-nghiem', html: '<b>Bản thử nghiệm.</b> Câu hỏi và lời giải do trợ lí soạn, đang chờ thầy duyệt.' + (chuaTn.length ? ' Hiện có câu trắc nghiệm theo bài cho ' + (coTn.length ? 'bài ' + coTn.map(function (b) { return (b.so < 10 ? '0' : '') + b.so; }).join(', ') : '0 bài') + '; ' + chuaTn.length + ' bài còn lại mới có lí thuyết và câu tự luận.' : '') }));
+    var s0 = h('section', { class: 'khoi', id: 'thi-thu' }, [h('h2', { text: 'Kiểm tra đầu vào và thi thử' })]), u0 = h('ul', { class: 'ds' });
+    ['dau-vao', 'thi-1', 'thi-2'].forEach(function (k) { var d = D.de[k]; if (!d) return; var n = S.luot.filter(function (l) { return l.ma === k; }).length;
+      u0.appendChild(h('li', {}, [h('a', { class: 'the-hl', href: url('de=' + k) }, [h('span', {}, [h('b', { text: d.ten }), h('small', { text: dsCauDe(d).length + ' ý tự chấm · ' + (d.phut ? d.phut + ' phút' : 'không tính giờ') + (k === 'dau-vao' ? ' · kết quả gợi ý bài nên học đầu tiên' : ' · đáp án hiện sau khi nộp') })]), h('span', { class: 'hsg-tt', text: S.dang[k] ? 'Đang làm' : n ? 'Đã nộp ' + n + ' lượt' : 'Chưa làm' })])])); });
+    if (u0.children.length) { s0.appendChild(u0); goc.appendChild(s0); }
     var sec = h('section', { class: 'khoi' }, [h('h2', { text: 'Bốn nhóm kỹ năng' })]), ul = h('ul', { class: 'ds' });
     Object.keys(D.kn).forEach(function (k) { var n = luyen().filter(function (q) { return q.kn === k; }).length; ul.appendChild(h('li', {}, [n ? h('a', { class: 'the-hl', href: url('kn=' + k + '&n=5') }, [h('span', {}, [h('b', { text: k + '. ' + D.kn[k] }), h('small', { text: n + ' câu trong ngân hàng · mỗi lượt 5 câu, ưu tiên câu chưa làm' })])]) : h('div', { class: 'the-hl' }, [h('span', {}, [h('b', { text: k + '. ' + D.kn[k] }), h('small', { text: 'Chưa có câu' })])])])); });
     sec.appendChild(ul); goc.appendChild(sec);
@@ -478,18 +621,25 @@
   // ----- Trang tiến bộ -----
   function khoiTienBo(goc) {
     goc.innerHTML = '';
-    var tat = thongKe(), coDl = tat.lam > 0;
+    var tat = thongKe(), coDl = tat.lam > 0, boTl = (D.tl || []).filter(function (bo) { return diemBo(bo).n > 0; });
     goc.appendChild(h('p', { class: 'thu-nghiem', text: 'Đây là kết quả trên các bài em đã làm trên máy này, không phải xếp loại năng lực và không dự đoán kết quả thi. Kết quả chưa tự gửi cho thầy.' }));
     if (!TH.luuDuoc()) goc.appendChild(h('p', { class: 'thu-nghiem', text: 'Trình duyệt đang chặn lưu dữ liệu: số liệu dưới đây sẽ mất khi đóng thẻ. Em nên in phiếu kết quả ngay.' }));
-    if (!coDl) { goc.appendChild(h('div', { class: 'trong' }, [h('b', { text: 'Chưa có dữ liệu' }), 'Em chưa làm câu nào trong chuyên đề này. ', h('a', { href: url('de=dau-vao'), text: 'Làm bài kiểm tra đầu vào' }), ' hoặc ', h('a', { href: GOC, text: 'chọn một bài để học' }), '.'])); return; }
+    if (!coDl && !boTl.length) { goc.appendChild(h('div', { class: 'trong' }, [h('b', { text: 'Chưa có dữ liệu' }), 'Em chưa làm câu nào trong chuyên đề này. ', h('a', { href: urlTl(), text: 'Làm câu tự luận' }), ', ', h('a', { href: url('de=dau-vao'), text: 'làm bài kiểm tra đầu vào' }), ' hoặc ', h('a', { href: GOC, text: 'chọn một bài để học' }), '.'])); return; }
+    var stl = h('section', { class: 'khoi', id: 'tb-tu-luan' }, [h('h2', { text: 'Tự luận' })]);
+    if (boTl.length) {
+      var bt = h('table', { class: 'hsg-tk' }), hd0 = h('tr'); ['Bộ', 'Đã chấm', 'Máy chấm (tạm tính)', 'Em tự chấm lại', 'Giáo viên xác nhận'].forEach(function (c) { hd0.appendChild(h('th', { scope: 'col', text: c })); }); bt.appendChild(h('thead', {}, [hd0])); var tb0 = h('tbody');
+      boTl.forEach(function (bo) { var r = diemBo(bo), st = S.tl[bo.ma]; tb0.appendChild(h('tr', { 'data-bo': bo.ma }, [h('th', { scope: 'row' }, [h('a', { href: urlTl(bo.ma), text: bo.ten })]), h('td', { text: r.n + '/' + r.tong + ' câu' + (st.nop ? ' · nộp ' + ngay(st.nop) + (st.het ? ' (tự nộp khi hết giờ)' : '') : '') }), h('td', { text: vn(r.may, 2) + ' / ' + vn(r.m) }), h('td', { text: vn(r.tu, 2) + ' / ' + vn(r.m) + (r.sua ? ' (đã sửa ' + r.sua + ' ý)' : '') }), h('td', { text: 'Chưa có' })])); });
+      bt.appendChild(tb0); stl.appendChild(h('div', { class: 'bang' }, [bt])); stl.appendChild(h('p', { class: 'nho', text: GHI_MAY }));
+    } else stl.appendChild(h('p', { class: 'nho' }, ['Em chưa chấm câu tự luận nào. ', h('a', { href: urlTl(), text: 'Mở các đề tự luận' }), '.']));
+    goc.appendChild(stl);
+    if (!coDl) { goc.appendChild(h('section', { class: 'khoi' }, [h('h2', { text: 'Trắc nghiệm' }), h('p', { class: 'nho' }, ['Em chưa làm câu trắc nghiệm nào. ', h('a', { href: GOC + 'luyen/', text: 'Mở phần trắc nghiệm' }), '.'])])); goc.appendChild(h('div', { class: 'cau-nut' }, [h('a', { class: 'nut phu', href: GOC, text: 'Về chuyên đề' })])); return; }
     var ph = phanHoi();
     if (ph) { var s0 = h('section', { class: 'khoi hsg-ph' }, [h('h2', { text: 'Nhận xét từ bài em đã làm' }), h('p', { text: ph.van })]); if (ph.ids.length) s0.appendChild(h('p', {}, [h('a', { class: 'nut chinh', href: url('ids=' + ph.ids.map(function (q) { return q.id; }).join(',')), text: 'Làm ' + ph.ids.length + (ph.ids.every(function (q) { return q.ky === ph.ids[0].ky; }) ? ' câu về ' + ph.ten : ' câu được gợi ý') })])); goc.appendChild(s0); }
     var kyDs = tkKyNang();
     goc.appendChild(h('section', { class: 'khoi' }, [h('h2', { text: 'Theo bốn kỹ năng' }), h('p', { class: 'nho', text: 'Điểm kỹ năng tính theo lần trả lời đầu tiên của mỗi câu, sau khi nộp, khi em chưa xem gợi ý. Làm lại không cộng thêm. Ngưỡng tham khảo: dưới ' + D.nguong.toi_thieu + ' câu là chưa đủ dữ liệu; dưới ' + D.nguong.muc[0] + '% cần ôn nền tảng; dưới ' + D.nguong.muc[1] + '% đang củng cố; dưới ' + D.nguong.muc[2] + '% vận dụng được; từ ' + D.nguong.muc[2] + '% thử sức nâng cao.' }), bangTk(kyDs, 'Kỹ năng')]));
-    goc.appendChild(h('section', { class: 'khoi' }, [h('h2', { text: 'Theo từng bài' }), bangTk(tkBai(), 'Bài')]));
+    goc.appendChild(h('section', { class: 'khoi', id: 'tb-bai' }, [h('h2', { text: 'Theo từng bài' }), h('p', { class: 'nho', text: 'Bảng này tính câu trắc nghiệm. Bài chưa có trắc nghiệm riêng thì nút dẫn tới câu tự luận của bài.' }), bangTk(tkBai(), 'Bài')]));
     var lt = h('section', { class: 'khoi' }, [h('h2', { text: 'Các lượt đã nộp' })]);
     if (S.luot.length) { var ul = h('ul'); S.luot.slice().reverse().forEach(function (l) { var d = D.de[l.ma]; ul.appendChild(h('li', { text: ngay(l.t) + ' · ' + (d ? d.ten : l.ma) + ' · ' + vn(l.m ? 10 * l.d / l.m : 0, 2) + '/10' + (l.het ? ' · tự nộp khi hết giờ' : '') })); }); lt.appendChild(ul); } else lt.appendChild(h('p', { class: 'nho', text: 'Em chưa nộp bài đầu vào hay đề thi thử nào.' }));
-    Object.keys(S.tl).forEach(function (k) { var st = S.tl[k], d = D.de[k]; if (!st.nop || !d || !d.tu_luan) return; var t = 0; d.tu_luan.cau.forEach(function (c) { c.tieu_chi.forEach(function (tc) { t += +(st.tu[tc.y] || 0); }); }); lt.appendChild(h('p', { text: ngay(st.nop) + ' · ' + d.ten + ' · bản tự luận · điểm tự đối chiếu ' + vn(t, 2) + '/10 · điểm giáo viên xác nhận: chưa có' })); });
     goc.appendChild(lt);
     var onN = Object.keys(S.on).filter(function (i) { return Q[i]; }).length;
     var goiY = []; if (ph) goiY.push(ph.van); if (onN) goiY.push('Còn ' + onN + ' câu trong danh sách ôn câu sai.');
@@ -503,15 +653,19 @@
   // ----- Trang chuyên đề và trang bài -----
   function khoiChuyenDe() {
     var g = document.getElementById('hsg-goi'); if (!g) return;
-    var coDv = S.luot.some(function (l) { return l.ma === 'dau-vao'; }), lam = thongKe().lam, onN = Object.keys(S.on).filter(function (i) { return Q[i]; }).length;
-    var tiep = null; D.bai.forEach(function (b) { if (tiep || !b.co) return; var ds = luyen().filter(function (q) { return q.bai === b.so; }); if (!ds.length || ds.some(function (q) { return !S.kq[q.id]; })) tiep = b; });
+    var lam = thongKe().lam, onN = Object.keys(S.on).filter(function (i) { return Q[i]; }).length, nTl = 0;
+    function tienBai(b) { // số câu đã làm của một bài: tự luận đã chấm và trắc nghiệm đã trả lời
+      var ds = luyen().filter(function (q) { return q.bai === b.so; }), bo = TL['bai-' + b.so], r = bo ? diemBo(bo) : { n: 0, tong: 0 };
+      return { tl: r.n, tlTong: r.tong, tn: ds.filter(function (q) { return S.kq[q.id]; }).length, tnTong: ds.length };
+    }
+    var tiep = null; D.bai.forEach(function (b) { if (!b.co) return; var t = tienBai(b); nTl += t.tl; if (!tiep && (t.tl < t.tlTong || t.tn < t.tnTong)) tiep = b; });
     g.innerHTML = '';
-    if (!lam && !coDv) g.appendChild(h('p', {}, [h('b', { text: 'Em mới vào chuyên đề này? ' }), D.de['dau-vao'] ? 'Em nên làm bài kiểm tra đầu vào 16 câu trước; kết quả sẽ gợi ý bài nên học đầu tiên. Nếu muốn học ngay, em chọn “Học tiếp”.' : 'Em chọn “Học tiếp” để vào bài đầu tiên đã có.']));
-    else g.appendChild(h('p', { text: 'Em đã làm ' + lam + ' câu khác nhau trong chuyên đề này' + (onN ? ', còn ' + onN + ' câu cần ôn lại' : '') + '.' + (tiep ? ' Bài nên học tiếp: Bài ' + (tiep.so < 10 ? '0' : '') + tiep.so + '.' : '') }));
+    if (!lam && !nTl) g.appendChild(h('p', {}, [h('b', { text: 'Em mới vào chuyên đề này? ' }), 'Em chọn “Học tiếp” để vào bài đầu tiên: học lí thuyết cơ bản trước, rồi làm câu tự luận của bài để máy chấm theo ý.' + (D.de['dau-vao'] ? ' Muốn biết nên bắt đầu từ bài nào, em làm bài kiểm tra đầu vào 16 câu trong tab Trắc nghiệm.' : '')]));
+    else g.appendChild(h('p', { text: 'Em đã chấm ' + nTl + ' câu tự luận và làm ' + lam + ' câu trắc nghiệm trong chuyên đề này' + (onN ? ', còn ' + onN + ' câu trắc nghiệm cần ôn lại' : '') + '.' + (tiep ? ' Bài nên học tiếp: Bài ' + (tiep.so < 10 ? '0' : '') + tiep.so + '.' : '') }));
     var ht = document.getElementById('hsg-hoc-tiep'); if (ht && tiep) { ht.href = GOC + tiep.url; var sm = ht.querySelector('small'); if (sm) sm.textContent = 'Bài ' + (tiep.so < 10 ? '0' : '') + tiep.so + '. ' + tiep.ten; }
     document.querySelectorAll('[data-hsg-bai]').forEach(function (el) {
-      var so2 = +el.dataset.hsgBai, ds = luyen().filter(function (q) { return q.bai === so2; }), l = ds.filter(function (q) { return S.kq[q.id]; }).length, tt = el.querySelector('.hsg-tt');
-      if (tt && ds.length) tt.textContent = l ? 'Đã làm ' + l + '/' + ds.length + ' câu' : ds.length + ' câu luyện';
+      var b = tenBai(+el.dataset.hsgBai), tt = el.querySelector('.hsg-tt'); if (!b || !tt) return; var t = tienBai(b);
+      if (t.tl || t.tn) tt.textContent = [t.tlTong ? 'Tự luận ' + t.tl + '/' + t.tlTong : '', t.tnTong ? 'Trắc nghiệm ' + t.tn + '/' + t.tnTong : ''].filter(Boolean).join(' · ');
     });
   }
   function khoiBai(goc) {
@@ -521,7 +675,9 @@
 
   function khoi() {
     var m = document.querySelector('main[data-trang]'), t = m && m.dataset.trang, g;
+    if (location.search) { var tabHt = document.querySelector('.hsg-tab a[aria-current]'); if (tabHt) tabHt.removeAttribute('aria-current'); } // đang ở trang con của tab
     if (t === 'hsg-cd') khoiChuyenDe();
+    else if (t === 'hsg-tl' && (g = document.getElementById('hsg-tl'))) khoiTuLuan(g);
     else if (t === 'hsg-luyen' && (g = document.getElementById('hsg-pl'))) khoiPhong(g);
     else if (t === 'hsg-tb' && (g = document.getElementById('hsg-tb'))) khoiTienBo(g);
     else if (t === 'hsg-bai' && (g = document.getElementById('hsg-luyen'))) khoiBai(g);

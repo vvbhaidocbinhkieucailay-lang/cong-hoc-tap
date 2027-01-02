@@ -1,0 +1,178 @@
+{
+ "cau": [
+  {
+   "ma": "TL09-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "So sánh nguyên phân với giảm phân về: số lần phân bào, hiện tượng tiếp hợp – trao đổi chéo, cách xếp NST ở kì giữa và kết quả. Nêu ba sự kiện trong giảm phân tạo ra sự đa dạng di truyền.",
+   "tieu_chi": [
+    {
+     "nd": "Nguyên phân gồm 1 lần phân bào; giảm phân gồm 2 lần phân bào liên tiếp (ADN đều nhân đôi 1 lần).",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "2 lần phân bào|hai lần phân bào|2 lần phân chia|hai lần phân chia|phân bào 2 lần|phân bào hai lần|phân chia 2 lần|phân chia hai lần"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-1a"
+    },
+    {
+     "nd": "Nguyên phân không có tiếp hợp, trao đổi chéo; giảm phân có tiếp hợp và trao đổi chéo ở kì đầu I.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "trao đổi chéo+kì đầu I|tiếp hợp+kì đầu I|trao đổi chéo+kì đầu 1|tiếp hợp+kì đầu 1|trao đổi chéo+kì đầu giảm phân I|trao đổi chéo+kì đầu của giảm phân I"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-1b"
+    },
+    {
+     "nd": "Kì giữa nguyên phân các NST kép xếp 1 hàng; kì giữa giảm phân I các NST kép xếp 2 hàng.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "2 hàng|hai hàng"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-1c"
+    },
+    {
+     "nd": "Nguyên phân tạo 2 tế bào con có bộ NST 2n; giảm phân tạo 4 tế bào con có bộ NST n.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "2 tế bào con|hai tế bào con",
+      "4 tế bào con|bốn tế bào con"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-1d"
+    },
+    {
+     "nd": "Ba sự kiện: trao đổi chéo ở kì đầu I; phân li độc lập của các cặp NST tương đồng ở kì sau I; phân li của các cromatit chị em ở kì sau II.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 41",
+     "tk": [
+      "trao đổi chéo",
+      "phân li độc lập+kì sau I|phân li độc lập+kì sau 1|phân li độc lập",
+      "kì sau II|kì sau 2|kì sau giảm phân II|kì sau của giảm phân II"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-1e"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL09-2",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Một tế bào sinh dục sơ khai qua các giai đoạn từ vùng sinh sản đến vùng chín đòi hỏi môi trường cung cấp 240 NST đơn. Số NST đơn trong một giao tử bằng 2 lần số tế bào tham gia đợt phân bào cuối cùng tại vùng sinh sản. Tổng số giao tử tạo ra bằng 1/2048 tổng số kiểu tổ hợp giao tử có thể hình thành của loài.\na) Xác định bộ NST 2n của loài.\nb) Tính số NST và số cromatit trong một tế bào ở kì giữa giảm phân I và kì giữa giảm phân II.\nc) Xác định số lần nguyên phân của tế bào sơ khai và giới tính của cá thể.",
+   "tieu_chi": [
+    {
+     "nd": "Gọi x là số lần nguyên phân: số tế bào tham gia đợt phân bào cuối là 2ˣ⁻¹ nên n = 2 × 2ˣ⁻¹ = 2ˣ, 2n = 2ˣ⁺¹. NST môi trường cung cấp cho cả nguyên phân và giảm phân: 2n × (2ˣ⁺¹ − 1) = 240.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 50",
+     "tk": [
+      "2n (2|2n × (2|2n x (2|2n.(2|2n(2|m(m|m (m|m × (m|16 × 15|16 x 15|16.15"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-2a"
+    },
+    {
+     "nd": "Giải ra 2n = 16 (x = 3).",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 50",
+     "tk": [
+      "2n = 16|2n=16|2n bằng 16|2n là 16"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-2b"
+    },
+    {
+     "nd": "Kì giữa giảm phân I: 16 NST kép, 32 cromatit. Kì giữa giảm phân II: 8 NST kép, 16 cromatit.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 50",
+     "tk": [
+      "32 cromatit",
+      "8 NST kép|8 nhiễm sắc thể kép+16 cromatit|8 NST+16 cromatit"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-2c"
+    },
+    {
+     "nd": "Số kiểu tổ hợp giao tử của loài = 2ⁿ × 2ⁿ = 2¹⁶ = 65 536; số giao tử tạo ra = 65 536 ÷ 2 048 = 32.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 51",
+     "tk": [
+      "32 giao tử|= 32|bằng 32|là 32"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-2d"
+    },
+    {
+     "nd": "Tế bào sơ khai nguyên phân 3 lần tạo 8 tế bào sinh giao tử; mỗi tế bào cho 32 ÷ 8 = 4 giao tử nên cá thể thuộc giới đực.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 51",
+     "tk": [
+      "3 lần|ba lần|x = 3|x=3",
+      "giới đực|con đực|cá thể đực|đực"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-2e"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL09-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Một tế bào lưỡng bội (2n) có hàm lượng ADN trong nhân là 6 pg. Qua một lần phân bào, tế bào này tạo ra 2 tế bào con, mỗi tế bào con vẫn có 6 pg ADN. Làm thế nào để biết đó là nguyên phân hay giảm phân I? Nếu cho các tế bào con phân bào tiếp thì kết quả về hàm lượng ADN khác nhau thế nào?",
+   "tieu_chi": [
+    {
+     "nd": "Trước phân bào ADN đã nhân đôi (12 pg) nên sau một lần phân chia mỗi tế bào con có 6 pg ở cả hai trường hợp; phải dựa vào trạng thái NST trong tế bào con.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "nhân đôi|12 pg",
+      "trạng thái|NST đơn|NST kép|hình thái"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-3a"
+    },
+    {
+     "nd": "Nếu NST trong tế bào con ở trạng thái đơn, tháo xoắn thì đó là nguyên phân.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "NST đơn+nguyên phân|trạng thái đơn+nguyên phân|đơn+tháo xoắn|dãn xoắn+nguyên phân|tháo xoắn+nguyên phân"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-3b"
+    },
+    {
+     "nd": "Nếu NST trong tế bào con vẫn ở trạng thái kép, còn đóng xoắn thì đó là kết thúc giảm phân I.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "NST kép+giảm phân|trạng thái kép+giảm phân|kép+đóng xoắn|kép+co xoắn"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-3c"
+    },
+    {
+     "nd": "Phân bào tiếp: nếu là nguyên phân, mỗi tế bào con vẫn có 6 pg; nếu là giảm phân II, mỗi tế bào con chỉ còn 3 pg.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 43",
+     "tk": [
+      "3 pg",
+      "6 pg|không đổi|giữ nguyên"
+     ],
+     "buoc": 0.25,
+     "y": "TL09-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

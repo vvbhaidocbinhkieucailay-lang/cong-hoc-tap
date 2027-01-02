@@ -44,7 +44,8 @@
      }
     ]
    },
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 5–6 (trang PDF gốc 254–255); Bài luyện Tế bào 0001, slide 3."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 5–6 (trang PDF gốc 254–255); Bài luyện Tế bào 0001, slide 3.",
+   "muc": "cb"
   },
   {
    "ma": "thu-the",
@@ -91,7 +92,8 @@
      }
     ]
    },
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 1–4; Campbell 13, tệp Ch11-12, trang tệp 6–10 (trang PDF gốc 255–259), mục 11.2; Bài luyện Tế bào 0001, slide 2."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 1–4; Campbell 13, tệp Ch11-12, trang tệp 6–10 (trang PDF gốc 255–259), mục 11.2; Bài luyện Tế bào 0001, slide 2.",
+   "muc": "cb"
   },
   {
    "ma": "rtk",
@@ -111,7 +113,8 @@
     ]
    },
    "luu_y": "Thụ thể bất thường hoạt động cả khi không có phân tử tín hiệu có liên quan tới một số dạng ung thư. Không phải mọi thụ thể đều có hoạt tính kinase.",
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8; Bài luyện Tế bào 0001, slide 3–4."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258), Hình 11.8; Bài luyện Tế bào 0001, slide 3–4.",
+   "muc": "nc"
   },
   {
    "ma": "chuoi-phosphoryl",
@@ -131,7 +134,8 @@
      }
     ]
    },
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 10–12 (trang PDF gốc 259–261), mục 11.3, Hình 11.10."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 10–12 (trang PDF gốc 259–261), mục 11.3, Hình 11.10.",
+   "muc": "nc"
   },
   {
    "ma": "truyen-tin-thu-hai",
@@ -144,7 +148,8 @@
     "**Ca²⁺ và IP₃:** một enzim trên màng cắt PIP₂ thành DAG và IP₃; IP₃ mở kênh trên lưới nội chất, Ca²⁺ đi ra tế bào chất và hoạt hóa các protein tiếp theo.",
     "Độc tố của vi khuẩn tả làm G-protein mất khả năng thủy phân GTP, nên adenylyl cyclase hoạt động liên tục, cAMP luôn cao, tế bào ruột tiết nhiều muối và nước theo ra."
    ],
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 5–6; Campbell 13, tệp Ch11-12, trang tệp 12–14 (trang PDF gốc 261–263)."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 5–6; Campbell 13, tệp Ch11-12, trang tệp 12–14 (trang PDF gốc 261–263).",
+   "muc": "nc"
   },
   {
    "ma": "dap-ung",
@@ -155,7 +160,8 @@
     "**Đặc hiệu:** cùng một tín hiệu có thể gây đáp ứng khác nhau vì mỗi loại tế bào có bộ thụ thể và protein truyền tin riêng.",
     "**Kết thúc:** tín hiệu rời thụ thể, G-protein thủy phân GTP, phosphodiesterase phân giải cAMP, phosphatase gỡ nhóm phosphate. Nhờ vậy tế bào sẵn sàng nhận tín hiệu mới."
    ],
-   "nguon": "Chương 11. Truyền tin tế bào, tr. 6–8; Campbell 13, tệp Ch11-12, trang tệp 15–18 (trang PDF gốc 264–267), mục 11.4."
+   "nguon": "Chương 11. Truyền tin tế bào, tr. 6–8; Campbell 13, tệp Ch11-12, trang tệp 15–18 (trang PDF gốc 264–267), mục 11.4.",
+   "muc": "cb"
   }
  ],
  "phan_tich": [

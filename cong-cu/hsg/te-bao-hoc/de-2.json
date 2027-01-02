@@ -292,42 +292,68 @@
       "nd": "Nêu vai trò của thoi phân bào: vi ống gắn vào thể động, xếp NST kép ở mặt phẳng xích đạo và kéo nhiễm sắc tử về hai cực.",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40; Chương 12. Chu kì tế bào, tr. 1–3",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "thoi phân bào|vi ống",
+       "thể động|tâm động|hai cực|xích đạo"
+      ]
      },
      {
       "y": "1.2",
       "nd": "V ngăn vi ống hình thành nên thể động không được gắn với thoi.",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (ghi chú)",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "ngăn+vi ống|ngăn+thoi|ức chế+thoi|ức chế+vi ống|không hình thành|không có thoi|phá+thoi",
+       "thể động|tâm động|không được gắn|không gắn"
+      ]
      },
      {
       "y": "1.3",
       "nd": "Điểm kiểm soát M chỉ cho sang kì sau khi mọi thể động đã gắn với thoi; tế bào bị giữ lại, nhiễm sắc tử chị em không tách.",
       "diem": 0.5,
       "can_cu": "Chương 12. Chu kì tế bào, tr. 4; Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285)",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "điểm kiểm soát",
+       "không tách|bị giữ|dừng lại|dừng ở|giữ lại|không sang kì sau|không chuyển sang kì sau"
+      ]
      },
      {
       "y": "1.4",
       "nd": "Tế bào vẫn tiếp tục đi vào pha M nên tích lũy ở dòng “kì giữa”; kì sau và kì cuối bằng 0.",
       "diem": 0.5,
       "can_cu": "Bảng của đề; Chương 12. Chu kì tế bào, tr. 4",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "tích lũy|dồn lại|tích tụ|tăng dần|tiếp tục đi vào",
+       "bằng 0|không có tế bào|không tế bào nào|0 tế bào"
+      ]
      },
      {
       "y": "1.5",
       "nd": "Kì giữa: 16 NST kép, 32 cromatit, 16 tâm động.",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "16 NST kép",
+       "32 cromatit",
+       "16 tâm động"
+      ]
      },
      {
       "y": "1.6",
       "nd": "Kì sau: 32 NST đơn, 0 cromatit, 32 tâm động.",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 42",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "32 NST đơn",
+       "0 cromatit|không có cromatit|không còn cromatit",
+       "32 tâm động"
+      ]
      }
     ]
    },
@@ -342,98 +368,151 @@
       "nd": "Chỉ số phân bào: nhóm 1 là 80 ÷ 1 000 = 8%; nhóm 2 là 150 ÷ 1 000 = 15%.",
       "diem": 0.5,
       "can_cu": "Bảng và định nghĩa trong đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "8",
+       "15"
+      ]
      },
      {
       "y": "2a.2",
       "nd": "Tỉ lệ “kì giữa” trong số tế bào đang phân bào: nhóm 1 là 20 ÷ 80 = 25%; nhóm 2 là 120 ÷ 150 = 80%.",
       "diem": 0.5,
       "can_cu": "Bảng của đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "25",
+       "80"
+      ]
      },
      {
       "y": "2a.3",
       "nd": "Chênh lệch: 80 − 25 = 55 điểm phần trăm.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "55"
+      ]
      },
      {
       "y": "2a.4",
       "nd": "Ghi đúng mẫu số cho từng tỉ lệ và phân biệt % với điểm phần trăm.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "điểm phần trăm|điểm %",
+       "mẫu số|20 ÷ 80|120 ÷ 150|trong số tế bào đang phân bào|số tế bào đang phân bào|tổng số tế bào"
+      ]
      },
      {
       "y": "2b.1",
       "nd": "Nêu phần đúng của số liệu: chỉ số phân bào tăng từ 8% lên 15% (tăng 7 điểm phần trăm).",
       "diem": 0.5,
       "can_cu": "Bảng của đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "8+15|tăng 7|7 điểm phần trăm|chỉ số phân bào tăng"
+      ]
      },
      {
       "y": "2b.2",
       "nd": "Chỉ ra chỉ số phân bào là tỉ lệ tế bào đang ở pha M tại một thời điểm, không đo số tế bào con tạo ra.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 12",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "tại một thời điểm|pha M|đang phân bào",
+       "không đo|không phải|không cho biết|chưa cho biết|không phản ánh"
+      ]
      },
      {
       "y": "2b.3",
       "nd": "Dùng bằng chứng: kì sau và kì cuối ở nhóm 2 bằng 0, không tế bào nào hoàn thành phân chia.",
       "diem": 0.5,
       "can_cu": "Bảng của đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "kì sau|kì cuối",
+       "bằng 0|không có tế bào|không tế bào nào|không hoàn thành|0 tế bào"
+      ]
      },
      {
       "y": "2b.4",
       "nd": "Nêu giải thích thay thế: tế bào lưu lại lâu ở pha M do thiếu thoi nên tích lũy.",
       "diem": 0.5,
       "can_cu": "Chương 12. Chu kì tế bào, tr. 4; Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (ghi chú)",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "lưu lại|dừng lại|bị giữ|tích lũy|dồn lại|tích tụ|kéo dài|mắc kẹt",
+       "thoi|pha M|kì giữa"
+      ]
      },
      {
       "y": "2b.5",
       "nd": "Kết luận có giới hạn: nhận định chưa được ủng hộ; số liệu phù hợp với việc V làm dừng phân bào trước kì sau.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 11–12",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "chưa được ủng hộ|không được ủng hộ|chưa ủng hộ|không ủng hộ|chưa đúng|không đúng",
+       "dừng|ngừng|chặn|không hoàn thành"
+      ]
      },
      {
       "y": "2c.1",
       "nd": "Biến thay đổi rõ ràng: thời gian ngâm V, hoặc có rửa V hay không; mỗi lần chỉ đổi một yếu tố.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "thời gian ngâm|rửa V|biến thay đổi|biến độc lập|một yếu tố|nồng độ V"
+      ]
      },
      {
       "y": "2c.2",
       "nd": "Biến đo: số tế bào ở từng kì trong một số tế bào đếm cố định (ví dụ 1 000).",
       "diem": 0.5,
       "can_cu": "Bảng của đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "từng kì|mỗi kì|các kì",
+       "1 000|1000|cố định"
+      ]
      },
      {
       "y": "2c.3",
       "nd": "Đối chứng: nhóm ngâm nước (và dung môi nếu có) tại cùng thời điểm.",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36; Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "đối chứng",
+       "nước|dung môi|không có V|không ngâm V"
+      ]
      },
      {
       "y": "2c.4",
       "nd": "Giữ cố định: cùng củ, cùng độ dài rễ, nhiệt độ, cách nhuộm và cách đếm; lặp lại nhiều rễ.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "giữ cố định|cố định|giữ nguyên|như nhau|giống nhau|đồng nhất|cùng",
+       "lặp lại|nhiều rễ|nhiệt độ|cách nhuộm|cách đếm|độ dài rễ"
+      ]
      },
      {
       "y": "2c.5",
       "nd": "Dự đoán nêu trước và có thể bị bác bỏ: “kì giữa” tăng dần theo thời gian ngâm, kì sau vẫn bằng 0; hoặc sau khi rửa V, kì sau xuất hiện trở lại.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "dự đoán|nếu+thì",
+       "tăng dần|bằng 0|xuất hiện trở lại|bác bỏ"
+      ]
      }
     ]
    }

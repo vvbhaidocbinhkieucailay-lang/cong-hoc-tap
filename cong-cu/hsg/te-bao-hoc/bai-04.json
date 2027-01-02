@@ -1,0 +1,139 @@
+{
+ "so": 4,
+ "ten": "Chuyển hóa, ATP, enzyme và điều hòa hoạt tính",
+ "tom_tat": "ATP và kết cặp năng lượng; cấu trúc, cơ chế tác động của enzim; các yếu tố ảnh hưởng; ức chế cạnh tranh, không cạnh tranh, điều hòa dị lập thể và ức chế ngược.",
+ "sinh10": [
+  {
+   "url": "10/bai-13/",
+   "ten": "Sinh học 10 · Bài 13. Khái quát về chuyển hoá vật chất và năng lượng"
+  }
+ ],
+ "muc_tieu": [
+  "Mô tả được cấu tạo của ATP và giải thích vì sao ATP là “đồng tiền năng lượng” của tế bào.",
+  "Trình bày được cấu trúc, cơ chế tác động của enzim và các yếu tố ảnh hưởng đến hoạt tính enzim.",
+  "Thiết kế và giải thích được thí nghiệm đơn giản về ảnh hưởng của pH đến enzim amilaza.",
+  "**Nâng cao:** phân biệt được ức chế cạnh tranh với không cạnh tranh qua KM và Vmax; giải thích điều hòa dị lập thể và ức chế ngược."
+ ],
+ "cot_loi": [
+  {
+   "ma": "atp",
+   "td": "1. ATP: đồng tiền năng lượng",
+   "muc": "cb",
+   "y": [
+    "ATP gồm **1 bazơ ađênin, 1 đường ribôzơ và 3 nhóm photphat**.",
+    "Hai liên kết giữa các nhóm photphat cuối là liên kết cao năng; thủy phân nhóm photphat cuối tạo ADP và giải phóng khoảng **7,3 kcal/mol**.",
+    "ATP truyền năng lượng cho chất khác bằng cách chuyển nhóm photphat cuối (phosphoryl hóa).",
+    "ATP liên tục được tái tạo từ ADP và Pi nhờ năng lượng của hô hấp và quang hợp (chu trình ATP ⇄ ADP)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 27; Chương 8. Chuyển hóa – Enzim, tr. 2, 3"
+  },
+  {
+   "ma": "enzim",
+   "td": "2. Enzim: chất xúc tác sinh học",
+   "muc": "cb",
+   "y": [
+    "Enzim có bản chất là protein; làm tăng tốc độ phản ứng mà không bị biến đổi sau phản ứng.",
+    "Vùng liên kết với cơ chất gọi là **trung tâm hoạt động**. Enzim một thành phần chỉ gồm protein; enzim hai thành phần có thêm cofactor (cofactor là chất hữu cơ gọi là coenzim).",
+    "Enzim **làm giảm năng lượng hoạt hóa** của phản ứng nên phản ứng xảy ra nhanh ở điều kiện sinh lí bình thường.",
+    "Enzim liên kết với cơ chất tạo phức hệ enzim – cơ chất; trung tâm hoạt động thay đổi hình dạng đôi chút để ôm khít cơ chất (khớp cảm ứng)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 4"
+  },
+  {
+   "ma": "yeu-to",
+   "td": "3. Các yếu tố ảnh hưởng đến hoạt tính enzim",
+   "muc": "cb",
+   "y": [
+    "**Nhiệt độ:** mỗi enzim có một nhiệt độ tối ưu; quá nhiệt độ tối ưu enzim bị biến tính, trung tâm hoạt động thay đổi hình dạng.",
+    "**pH:** mỗi enzim có một pH tối ưu; pH cao hơn hay thấp hơn đều làm hoạt tính giảm.",
+    "**Nồng độ cơ chất:** tốc độ phản ứng tăng theo nồng độ cơ chất đến khi mọi trung tâm hoạt động đều bị chiếm (bão hòa cơ chất); khi đó lượng enzim quyết định tốc độ.",
+    "Ngoài ra còn nồng độ enzim, chất ức chế và chất hoạt hóa."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 6"
+  },
+  {
+   "ma": "uc-che-nguoc",
+   "td": "4. Ức chế ngược",
+   "muc": "cb",
+   "y": [
+    "Trong một chuỗi phản ứng, sản phẩm của phản ứng trước là cơ chất của phản ứng sau.",
+    "Khi sản phẩm cuối cùng dư thừa, nó quay lại **ức chế enzim đầu tiên** của chuỗi; lượng sản phẩm được giữ phù hợp với nhu cầu của tế bào."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 8"
+  },
+  {
+   "ma": "ket-cap",
+   "td": "5. Kết cặp năng lượng nhờ ATP",
+   "muc": "nc",
+   "y": [
+    "**Đồng hóa** tổng hợp chất phức tạp và thu năng lượng; **dị hóa** phân giải chất phức tạp và giải phóng năng lượng.",
+    "Phản ứng thu năng lượng được **kết cặp** với phản ứng thủy phân ATP; khi năng lượng ATP giải phóng lớn hơn năng lượng cần thu, cả quá trình trở thành tự phát (ΔG < 0).",
+    "Enzim không làm thay đổi ΔG của phản ứng; enzim chỉ hạ hàng rào năng lượng hoạt hóa."
+   ],
+   "nguon": "Chương 8. Chuyển hóa – Enzim, tr. 1, 2, 3, 5"
+  },
+  {
+   "ma": "chat-uc-che",
+   "td": "6. Ức chế cạnh tranh và không cạnh tranh",
+   "muc": "nc",
+   "y": [
+    "**Chất ức chế cạnh tranh** liên kết vào trung tâm hoạt động, cạnh tranh với cơ chất. Dấu hiệu: **KM tăng** (ái lực với cơ chất giảm), **Vmax không đổi**.",
+    "**Chất ức chế không cạnh tranh** liên kết với enzim ở vị trí khác trung tâm hoạt động, làm enzim mất hoạt tính xúc tác. Dấu hiệu: **KM không đổi, Vmax giảm**.",
+    "Chất ức chế hỗn hợp: KM tăng đồng thời Vmax giảm."
+   ],
+   "nguon": "Chương 8. Chuyển hóa – Enzim, tr. 7"
+  },
+  {
+   "ma": "di-lap-the",
+   "td": "7. Enzim dị lập thể",
+   "muc": "nc",
+   "y": [
+    "Enzim dị lập thể ngoài trung tâm hoạt động còn có một hoặc vài **vị trí dị lập thể**.",
+    "Yếu tố hoạt hóa gắn vào vị trí dị lập thể làm enzim hoạt động mạnh hơn; yếu tố ức chế gắn vào thì enzim bị ức chế.",
+    "Enzim dị lập thể thường gồm nhiều tiểu đơn vị: chỉ cần một phân tử chất hoạt hóa hoặc chất ức chế gắn vào vị trí điều hòa của một tiểu đơn vị là tác động đến các tiểu đơn vị còn lại.",
+    "Chất ức chế dị lập thể đặc hiệu hơn chất ức chế cạnh tranh, vì vị trí điều hòa của các enzim khác nhau rất khác nhau."
+   ],
+   "nguon": "Chương 8. Chuyển hóa – Enzim, tr. 4, 8"
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Năng lượng của ATP nằm trong toàn bộ phân tử.",
+   "dung": "Năng lượng dễ sử dụng nằm ở **liên kết giữa các nhóm photphat cuối**."
+  },
+  {
+   "sai": "Enzim cung cấp năng lượng cho phản ứng.",
+   "dung": "Enzim **không cung cấp năng lượng** và không làm thay đổi ΔG; enzim làm giảm năng lượng hoạt hóa."
+  },
+  {
+   "sai": "Nhiệt độ càng cao thì enzim hoạt động càng mạnh.",
+   "dung": "Chỉ đúng đến nhiệt độ tối ưu; cao hơn nữa enzim (bản chất protein) **bị biến tính**, mất hoạt tính."
+  },
+  {
+   "sai": "Ức chế cạnh tranh làm giảm Vmax.",
+   "dung": "Ức chế cạnh tranh làm **KM tăng, Vmax không đổi**; ức chế không cạnh tranh mới làm Vmax giảm."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 27, 28",
+   "noi_dung": "ATP, enzim, yếu tố ảnh hưởng, ức chế ngược (mục 1–4)"
+  },
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 35, 36",
+   "noi_dung": "Thí nghiệm amilaza nước bọt với ba ống nghiệm (câu tự luận)"
+  },
+  {
+   "tep": "Chương 8. Chuyển hóa - Enzim.pdf",
+   "vi_tri": "Trang 1–8",
+   "noi_dung": "Đồng hóa, dị hóa, kết cặp năng lượng, cofactor, khớp cảm ứng, nhiệt độ, pH, bão hòa cơ chất, chất ức chế, dị lập thể (mục 2, 3, 5–7)"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

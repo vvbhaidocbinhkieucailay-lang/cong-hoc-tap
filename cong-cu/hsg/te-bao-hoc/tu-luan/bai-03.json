@@ -1,0 +1,144 @@
+{
+ "cau": [
+  {
+   "ma": "TL03-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "(HSG quốc gia 2006) Mỗi nhận định sau đúng hay sai? Nếu sai, hãy sửa lại.\na) Tế bào để trong dung dịch ưu trương sẽ bị trương lên.\nb) Tế bào thực vật để trong dung dịch nhược trương sẽ bị trương lên và vỡ tan.\nc) Vi khuẩn bị tế bào bạch cầu thực bào và tiêu hủy trong lizôxôm.",
+   "tieu_chi": [
+    {
+     "nd": "a) Sai. Trong dung dịch ưu trương, nước thẩm thấu từ tế bào ra ngoài nên tế bào mất nước và co lại (tế bào thực vật co nguyên sinh).",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "a+sai",
+      "nước+ra ngoài|mất nước",
+      "co lại|co nguyên sinh|teo lại|teo"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-1a"
+    },
+    {
+     "nd": "b) Sai ở ý “vỡ tan”. Tế bào thực vật hút nước và trương lên nhưng không vỡ nhờ có thành tế bào (xenlulozơ) vững chắc.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "b+sai",
+      "không vỡ|không bị vỡ|không tan|không vỡ tan",
+      "thành tế bào|thành xenlulozơ|vách tế bào"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-1b"
+    },
+    {
+     "nd": "c) Đúng. Bạch cầu thực bào tạo túi thực bào; túi dung hợp với lizôxôm chứa enzim thủy phân để tiêu hủy vi khuẩn.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "c+đúng",
+      "túi thực bào|enzim thủy phân|enzim tiêu hóa|dung hợp+lizôxôm"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-1c"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL03-2",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Những yếu tố nào quyết định tính lỏng của màng sinh chất? Vì sao màng của sinh vật sống ở đới lạnh thường giàu phospholipid không no?",
+   "tieu_chi": [
+    {
+     "nd": "Tính lỏng phụ thuộc nhiệt độ và loại lipit cấu tạo màng. Phospholipid có đuôi no bó chặt vào nhau làm màng rắn hơn.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 1",
+     "tk": [
+      "nhiệt độ",
+      "đuôi no+bó chặt|no+rắn|no+xếp chặt|no+xếp sít"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-2a"
+    },
+    {
+     "nd": "Phospholipid có đuôi không no (có liên kết đôi) không bó chặt được vào nhau nên màng lỏng hơn.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 1",
+     "tk": [
+      "không no+liên kết đôi|không no+không bó chặt|không no+lỏng|không no+gấp khúc"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-2b"
+    },
+    {
+     "nd": "Cholesterol nằm xen giữa các phospholipid: ở nhiệt độ cao nó cản trở chuyển động của phospholipid, làm giảm độ lỏng; ở nhiệt độ thấp nó ngăn các đuôi bó chặt nên màng vẫn giữ được tính lỏng.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 1",
+     "tk": [
+      "cholesterol|colesterol|cholesteron",
+      "nhiệt độ cao+giảm độ lỏng|nhiệt độ cao+cản trở|nhiệt độ thấp+ngăn|nhiệt độ thấp+vẫn lỏng|nhiệt độ thấp+tính lỏng|ổn định màng"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-2c"
+    },
+    {
+     "nd": "Ở nhiệt độ thấp màng dễ rắn lại và thay đổi tính thấm. Màng giàu phospholipid không no vẫn giữ được tính lỏng ở nhiệt độ thấp nên hoạt động bình thường.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 1",
+     "tk": [
+      "nhiệt độ thấp+rắn|lạnh+rắn|lạnh+đông cứng|nhiệt độ thấp+đông cứng|nhiệt độ thấp+giữ được tính lỏng|lạnh+vẫn lỏng|lạnh+tính lỏng",
+      "tính thấm|hoạt động bình thường|thực hiện chức năng|hoạt động chức năng"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL03-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Trình bày hoạt động của bơm Na–K. Vì sao bơm Na–K được gọi là bơm sinh điện? Phân biệt vận chuyển chủ động với khuếch tán tăng cường.",
+   "tieu_chi": [
+    {
+     "nd": "Bơm Na–K là protein mang, dùng năng lượng ATP để vận chuyển ion ngược chiều gradien nồng độ: mỗi lần đưa 3 ion Na⁺ ra ngoài tế bào và 2 ion K⁺ vào trong tế bào.",
+     "diem": 0.75,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 6, 7",
+     "tk": [
+      "ATP|năng lượng",
+      "3 Na|ba ion natri|3 ion Na|ba Na|3 ion natri",
+      "2 K|hai ion kali|2 ion K|hai K|2 ion kali"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-3a"
+    },
+    {
+     "nd": "Vì 3 điện tích dương đi ra mà chỉ 2 điện tích dương đi vào, mỗi lần bơm có một điện tích dương được chuyển ra ngoài, tạo chênh lệch điện tích (điện thế) giữa hai bên màng.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 7",
+     "tk": [
+      "điện tích dương+ra ngoài|một điện tích dương|1 điện tích dương",
+      "điện thế|điện áp|chênh lệch điện tích|hiệu điện thế"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-3b"
+    },
+    {
+     "nd": "Khuếch tán tăng cường: xuôi chiều gradien nồng độ, không tiêu tốn năng lượng, qua protein kênh hoặc protein mang. Vận chuyển chủ động: ngược chiều gradien nồng độ, tiêu tốn năng lượng, chỉ qua protein mang.",
+     "diem": 0.75,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 5, 6",
+     "tk": [
+      "xuôi chiều|cùng chiều gradien|theo chiều gradien|từ nơi có nồng độ cao",
+      "ngược chiều|ngược gradien|từ nơi có nồng độ thấp",
+      "không tiêu tốn năng lượng|không tốn năng lượng|không cần năng lượng|không tiêu tốn ATP|không cần ATP"
+     ],
+     "buoc": 0.25,
+     "y": "TL03-3c"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

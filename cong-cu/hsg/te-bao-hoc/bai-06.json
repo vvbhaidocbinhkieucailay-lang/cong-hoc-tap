@@ -1,0 +1,144 @@
+{
+ "so": 6,
+ "ten": "Quang hợp và các cơ chế cố định carbon",
+ "tom_tat": "Pha sáng và pha tối, quang phân li nước, chu trình Calvin, hóa thẩm ở lục lạp, hô hấp sáng, con đường C4 và CAM, hiệu quả năng lượng của chu trình C3.",
+ "sinh10": [
+  {
+   "url": "10/bai-14/",
+   "ten": "Sinh học 10 · Bài 14. Phân giải và tổng hợp các chất trong tế bào"
+  }
+ ],
+ "muc_tieu": [
+  "Phân biệt được pha sáng và pha tối về điều kiện, nơi diễn ra, nguyên liệu, sản phẩm.",
+  "Giải thích được nguồn gốc O₂ thải ra trong quang hợp và vai trò của quang phân li nước.",
+  "So sánh được quang hợp với hô hấp tế bào.",
+  "**Nâng cao:** trình bày được dòng electron không vòng và vòng, ba pha của chu trình Calvin, hô hấp sáng, sự thích nghi của thực vật C4 và CAM; tính được hiệu quả năng lượng của chu trình C3."
+ ],
+ "cot_loi": [
+  {
+   "ma": "hai-pha",
+   "td": "1. Hai pha của quang hợp",
+   "muc": "cb",
+   "y": [
+    "Phương trình tổng quát: CO₂ + H₂O → (ánh sáng, diệp lục) (CH₂O) + O₂.",
+    "**Pha sáng** cần ánh sáng trực tiếp, diễn ra ở **màng tilacôit**; nguyên liệu H₂O, NADP⁺, ADP, Pi; sản phẩm **ATP, NADPH, O₂**.",
+    "**Pha tối (chu trình Calvin)** không cần ánh sáng trực tiếp, diễn ra ở **chất nền lục lạp**; nguyên liệu CO₂, ATP, NADPH; sản phẩm là chất hữu cơ (đường).",
+    "Pha sáng chuyển năng lượng ánh sáng thành hóa năng trong ATP và NADPH; pha tối dùng **cả ATP và NADPH** để khử CO₂."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 29, 33"
+  },
+  {
+   "ma": "quang-phan-li",
+   "td": "2. Quang phân li nước",
+   "muc": "cb",
+   "y": [
+    "O₂ thải ra có nguồn gốc **từ nước**, không phải từ CO₂.",
+    "Quang phân li nước cung cấp O₂ cho môi trường, cung cấp H⁺ để tạo NADPH và bù electron cho diệp lục."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 29; Chương 10. Quang hợp, tr. 7"
+  },
+  {
+   "ma": "so-sanh",
+   "td": "3. Quang hợp và hô hấp tế bào",
+   "muc": "cb",
+   "y": [
+    "Hô hấp phân giải chất hữu cơ, giải phóng năng lượng, diễn ra ở ti thể của mọi tế bào sống, không cần ánh sáng.",
+    "Quang hợp tổng hợp chất hữu cơ từ chất vô cơ, tích lũy năng lượng, diễn ra ở lục lạp của tế bào thực vật, tảo (và ở một số vi khuẩn), cần ánh sáng và sắc tố quang hợp.",
+    "Điểm chung: cả hai đều tổng hợp ATP nhờ chênh lệch nồng độ H⁺ qua màng và enzim ATP synthase (hóa thẩm)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 31"
+  },
+  {
+   "ma": "c3-c4-cam",
+   "td": "4. Thực vật C3, C4 và CAM sống ở đâu",
+   "muc": "cb",
+   "y": [
+    "Thực vật **C3** phổ biến ở vùng ôn đới, ánh sáng và nhiệt độ trung bình.",
+    "Ở vùng khô, nóng, ánh sáng mạnh, thực vật cố định CO₂ theo kiểu **C4** (ngô, mía) hoặc **CAM** (xương rồng, dứa) để tránh hô hấp sáng và tiết kiệm nước."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 33"
+  },
+  {
+   "ma": "dong-electron",
+   "td": "5. Dòng electron không vòng và vòng",
+   "muc": "nc",
+   "y": [
+    "Quang hệ II có trung tâm phản ứng **P680**, quang hệ I có **P700**.",
+    "**Dòng electron không vòng:** electron từ nước → quang hệ II → chuỗi chuyền electron (phức hệ cytochrome) → quang hệ I → NADP⁺; tạo ATP, NADPH và O₂.",
+    "**Dòng electron vòng:** chỉ dùng quang hệ I và **chỉ tạo ATP**, không tạo NADPH, không giải phóng O₂.",
+    "Ở lục lạp, H⁺ được bơm vào xoang tilacôit rồi đi qua ATP synthase ra chất nền; ở ti thể, H⁺ được bơm ra xoang gian màng rồi trở lại chất nền. Nguồn năng lượng tạo gradien H⁺: ánh sáng (lục lạp), oxi hóa chất hữu cơ (ti thể)."
+   ],
+   "nguon": "Chương 10. Quang hợp, tr. 6, 7, 8, 9; Bài giảng Bồi dưỡng HSG Tế bào học, slide 31"
+  },
+  {
+   "ma": "calvin",
+   "td": "6. Chu trình Calvin",
+   "muc": "nc",
+   "y": [
+    "Ba pha: **cố định CO₂** (CO₂ gắn vào RuBP nhờ enzim rubisco), **khử** (dùng ATP và NADPH tạo G3P), **tái sinh chất nhận RuBP** (dùng ATP).",
+    "Để tạo 1 phân tử G3P: cần 3 CO₂, 9 ATP và 6 NADPH.",
+    "Suy ra 1 glucôzơ cần 6 CO₂, 18 ATP và 12 NADPH.",
+    "Rubisco là enzim quan trọng nhất của chu trình C3 vì xúc tác phản ứng gắn CO₂ đầu tiên."
+   ],
+   "nguon": "Chương 10. Quang hợp, tr. 10; Bài giảng Bồi dưỡng HSG Tế bào học, slide 31, 37"
+  },
+  {
+   "ma": "ho-hap-sang",
+   "td": "7. Hô hấp sáng, C4 và CAM",
+   "muc": "nc",
+   "y": [
+    "**Hô hấp sáng:** quá trình hấp thụ O₂ và thải CO₂ ngoài sáng ở thực vật C3; không tạo ATP và làm hao hụt sản phẩm quang hợp.",
+    "Nguyên nhân: ngày khô nóng, khí khổng đóng, CO₂ trong lá thấp và O₂ cao; **rubisco chuyển sang hoạt tính oxygenase**, oxi hóa RuBP.",
+    "**Thực vật C4:** ở tế bào thịt lá, enzim **PEP cacboxylase** (ái lực cao với CO₂, không có ái lực với O₂) cố định CO₂ thành hợp chất 4C; chất này chuyển vào **tế bào bao bó mạch**, giải phóng CO₂ cho rubisco và chu trình Calvin. Nồng độ CO₂ quanh rubisco luôn cao nên hô hấp sáng giảm.",
+    "**Thực vật CAM:** mở khí khổng ban đêm để cố định CO₂ và dự trữ trong không bào; ban ngày khí khổng đóng, CO₂ được giải phóng cho chu trình Calvin. C4 tách hai giai đoạn theo không gian, CAM tách theo thời gian."
+   ],
+   "nguon": "Chương 10. Quang hợp, tr. 10, 11, 12, 13"
+  },
+  {
+   "ma": "hieu-qua-c3",
+   "td": "8. Hiệu quả năng lượng của chu trình C3",
+   "muc": "nc",
+   "y": [
+    "Năng lượng đầu tư cho 1 glucôzơ: 18 ATP × 7,3 + 12 NADPH × 52,7 = 131,4 + 632,4 = 763,8 kcal.",
+    "Năng lượng tích lũy trong 1 glucôzơ theo bài giảng: 674 kcal; hiệu quả ≈ 674 ÷ 763,8 × 100% ≈ 88,24%."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 37",
+   "luu_y": "**Thầy cần chọn một con số:** bài giảng dùng 674 kcal cho 1 glucôzơ, còn Chương 9, tr. 8 ghi oxi hóa 1 mol glucôzơ giải phóng 686 kcal. Trang này giữ số của bài giảng cho bài tập này và nêu rõ chỗ khác nhau."
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Pha tối chỉ dùng ATP của pha sáng.",
+   "dung": "Pha tối dùng **cả ATP và NADPH** của pha sáng để khử CO₂."
+  },
+  {
+   "sai": "O₂ do quang hợp thải ra có nguồn gốc từ CO₂.",
+   "dung": "O₂ có nguồn gốc **từ nước** (quang phân li nước ở pha sáng)."
+  },
+  {
+   "sai": "Pha tối diễn ra vào ban đêm.",
+   "dung": "Pha tối chỉ **không cần ánh sáng trực tiếp**; nó cần ATP và NADPH do pha sáng tạo ra."
+  },
+  {
+   "sai": "Thực vật C3 phổ biến ở vùng khô, nóng, sáng.",
+   "dung": "Vùng khô, nóng, ánh sáng mạnh phổ biến thực vật **C4 và CAM**; C3 phổ biến ở vùng ôn đới."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 29, 31, 32, 33, 37",
+   "noi_dung": "Hai pha, quang phân li nước, so sánh với hô hấp, ba nhận định đúng/sai, hiệu quả C3 (mục 1–4, 8)"
+  },
+  {
+   "tep": "Chương 10. Quang hợp.pdf",
+   "vi_tri": "Trang 6–13",
+   "noi_dung": "Quang hệ, dòng electron vòng và không vòng, hóa thẩm, chu trình Calvin, hô hấp sáng, C4, CAM (mục 5–7)"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

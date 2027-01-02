@@ -1,0 +1,284 @@
+{
+ "ten": "Đề tự luận tổng hợp 1",
+ "tom_tat": "5 câu, 10 điểm: phân tử sinh học, hệ thống nội màng, vận chuyển qua màng, enzim, bài tập giảm phân – thụ tinh.",
+ "phut": 45,
+ "ghi_phut": "Thời lượng 45 phút do trợ lí đặt, chờ thầy điều chỉnh.",
+ "cau": [
+  {
+   "ma": "DTL1-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "a) Vì sao thực vật dự trữ năng lượng dưới dạng tinh bột mà không dự trữ dưới dạng glucôzơ?\nb) Một polisaccarit mạch thẳng gồm các đơn phân nối với nhau bằng liên kết β-1,4-glicozit, cấu tạo nên thành tế bào thực vật. Đó là chất gì? Ở nấm, chất nào giữ vai trò cấu tạo thành tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "Tinh bột là đại phân tử không tan nên không làm tăng áp suất thẩm thấu của tế bào.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "không tan",
+      "áp suất thẩm thấu"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-1a"
+    },
+    {
+     "nd": "Nếu tích lũy nhiều glucôzơ (tan trong nước), áp suất thẩm thấu tăng mạnh, nước bị kéo vào làm tế bào trương lên, rối loạn hoạt động.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "kéo nước|hút nước|nước+vào|trương|rối loạn|tăng mạnh+áp suất thẩm thấu|tăng áp suất thẩm thấu"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-1b"
+    },
+    {
+     "nd": "Glucôzơ có tính khử, dễ bị oxi hóa; tinh bột bền vững, gọn và dễ thủy phân trở lại thành glucôzơ khi tế bào cần.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "tính khử|dễ bị oxi hóa|bền|thủy phân"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-1c"
+    },
+    {
+     "nd": "Chất đó là xenlulozơ, đơn phân là β-glucôzơ.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 14",
+     "tk": [
+      "xenlulozơ"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-1d"
+    },
+    {
+     "nd": "Ở nấm, thành tế bào cấu tạo từ kitin.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 14",
+     "tk": [
+      "kitin"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-1e"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "DTL1-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "a) Insulin là protein do tế bào β của tuyến tụy tổng hợp rồi tiết vào máu. Mô tả con đường của insulin từ nơi tổng hợp đến khi ra khỏi tế bào.\nb) Một vi khuẩn hình que bị phá bỏ thành tế bào rồi đặt trong dung dịch đẳng trương. Tế bào có hình gì? Giải thích.",
+   "tieu_chi": [
+    {
+     "nd": "Insulin được tổng hợp ở ribôxôm trên lưới nội chất hạt.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19",
+     "tk": [
+      "lưới nội chất hạt|lưới nội chất có hạt|ribôxôm"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-2a"
+    },
+    {
+     "nd": "Túi vận chuyển đưa insulin sang bộ máy Gôngi để hoàn thiện cấu trúc và đóng gói vào túi tiết.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19",
+     "tk": [
+      "Gôngi",
+      "túi tiết|túi vận chuyển|túi xuất bào|túi tải|đóng gói|bao gói"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-2b"
+    },
+    {
+     "nd": "Túi tiết dung hợp với màng sinh chất, giải phóng insulin ra ngoài tế bào (xuất bào).",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19",
+     "tk": [
+      "xuất bào|dung hợp+màng"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-2c"
+    },
+    {
+     "nd": "Tế bào có hình cầu (tế bào trần).",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "hình cầu|tế bào trần|hình tròn"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-2d"
+    },
+    {
+     "nd": "Thành peptiđôglican giữ hình dạng của vi khuẩn. Mất thành chỉ còn màng sinh chất mềm dẻo; trong dung dịch đẳng trương tế bào không vỡ, không co, lực tác động đều lên mọi phía của màng nên tế bào có hình cầu.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "thành+hình dạng|peptiđôglican",
+      "mọi phía|sức căng|mềm dẻo|không vỡ|không co"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-2e"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "DTL1-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "a) Người bị tiêu chảy mất nước thường được cho uống dung dịch chứa glucôzơ và muối. Dựa vào hiểu biết về đồng vận chuyển và thẩm thấu, hãy giải thích cơ sở của cách làm này.\nb) Tế bào người lấy cholesterol từ máu bằng cách nào? Điều gì xảy ra khi thụ thể của các hạt LDL bị hỏng?",
+   "tieu_chi": [
+    {
+     "nd": "Ở tế bào ruột non có protein đồng vận chuyển muối – glucôzơ; nhờ đó glucôzơ được đưa vào tế bào ruột cùng với muối.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 7",
+     "tk": [
+      "đồng vận chuyển",
+      "ruột"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-3a"
+    },
+    {
+     "nd": "Glucôzơ từ tế bào ruột khuếch tán vào máu, làm nồng độ chất tan trong máu tăng; nước thẩm thấu theo vào máu, bù nước cho cơ thể.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 7",
+     "tk": [
+      "thẩm thấu|nước+vào máu|nước đi theo",
+      "nồng độ chất tan|bù nước|thế nước"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-3b"
+    },
+    {
+     "nd": "Cholesterol đi trong máu dưới dạng các hạt LDL; các hạt này gắn với thụ thể trên màng tế bào rồi được đưa vào tế bào trong túi (nhập bào nhờ thụ thể).",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 8",
+     "tk": [
+      "nhập bào|thực bào|ẩm bào",
+      "thụ thể"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-3c"
+    },
+    {
+     "nd": "Khi thụ thể LDL hỏng hoặc mất, các hạt LDL không vào được tế bào, cholesterol tích tụ trong máu, gây xơ vữa động mạch.",
+     "diem": 0.5,
+     "can_cu": "Chương 7. Cấu trúc và chức năng của màng, tr. 8",
+     "tk": [
+      "tích tụ|tích lũy|tăng cao|cao trong máu|ứ đọng",
+      "xơ vữa"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  },
+  {
+   "ma": "DTL1-4",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "a) Enzim làm tăng tốc độ phản ứng bằng cách nào? Enzim có làm thay đổi ΔG của phản ứng không?\nb) Vì sao khi nhiệt độ vượt quá nhiệt độ tối ưu thì hoạt tính của enzim giảm nhanh?\nc) Giữ nguyên lượng enzim và tăng dần nồng độ cơ chất thì tốc độ phản ứng thay đổi thế nào? Giải thích.",
+   "tieu_chi": [
+    {
+     "nd": "Enzim làm giảm năng lượng hoạt hóa của phản ứng.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 4",
+     "tk": [
+      "năng lượng hoạt hóa|hàng rào năng lượng|EA"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-4a"
+    },
+    {
+     "nd": "Enzim không làm thay đổi ΔG: nó chỉ làm tăng tốc những phản ứng vốn có thể xảy ra.",
+     "diem": 0.25,
+     "can_cu": "Chương 8. Chuyển hóa – Enzim, tr. 5",
+     "tk": [
+      "không làm thay đổi|không thay đổi|không đổi|giữ nguyên"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-4b"
+    },
+    {
+     "nd": "Enzim có bản chất là protein; vượt quá nhiệt độ tối ưu enzim bị biến tính, trung tâm hoạt động thay đổi hình dạng nên không còn khớp với cơ chất.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 6",
+     "tk": [
+      "biến tính",
+      "trung tâm hoạt động|cấu hình|hình dạng|không khớp|không phù hợp"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-4c"
+    },
+    {
+     "nd": "Khi nồng độ cơ chất còn thấp, tăng cơ chất làm tốc độ phản ứng tăng vì còn nhiều trung tâm hoạt động tự do.",
+     "diem": 0.25,
+     "can_cu": "Chương 8. Chuyển hóa – Enzim, tr. 6",
+     "tk": [
+      "tốc độ+tăng|vận tốc+tăng"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-4d"
+    },
+    {
+     "nd": "Khi nồng độ cơ chất cao, hầu hết trung tâm hoạt động đã bị chiếm (bão hòa cơ chất) nên thêm cơ chất tốc độ phản ứng không tăng nữa; lúc này lượng enzim quyết định tốc độ.",
+     "diem": 0.5,
+     "can_cu": "Chương 8. Chuyển hóa – Enzim, tr. 6",
+     "tk": [
+      "bão hòa|bị chiếm|chiếm hết|không còn trung tâm",
+      "không tăng|không đổi|đạt cực đại|tối đa|lượng enzim quyết định"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-4e"
+    }
+   ],
+   "ten": "Câu 4"
+  },
+  {
+   "ma": "DTL1-5",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Ruồi giấm có 2n = 8. Một số tinh bào bậc I giảm phân; các tinh trùng tạo ra chứa tổng cộng 320 NST và tất cả đều tham gia thụ tinh với hiệu suất 12,5%. Xác định số tinh trùng tạo ra, số tinh bào bậc I và số hợp tử tạo thành.",
+   "tieu_chi": [
+    {
+     "nd": "Mỗi tinh trùng mang n = 4 NST nên số tinh trùng = 320 ÷ 4 = 80.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 53",
+     "tk": [
+      "n = 4|n=4|4 NST|320 ÷ 4|320 : 4|320/4",
+      "80 tinh trùng|= 80|bằng 80|là 80"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-5a"
+    },
+    {
+     "nd": "Mỗi tinh bào bậc I giảm phân tạo 4 tinh trùng nên số tinh bào bậc I = 80 ÷ 4 = 20.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 53",
+     "tk": [
+      "20 tinh bào|= 20|bằng 20|là 20"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-5b"
+    },
+    {
+     "nd": "Số hợp tử = số tinh trùng được thụ tinh = 80 × 12,5% = 10 hợp tử.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 53",
+     "tk": [
+      "12,5",
+      "10 hợp tử|= 10|bằng 10|là 10"
+     ],
+     "buoc": 0.25,
+     "y": "DTL1-5c"
+    }
+   ],
+   "ten": "Câu 5"
+  }
+ ]
+}

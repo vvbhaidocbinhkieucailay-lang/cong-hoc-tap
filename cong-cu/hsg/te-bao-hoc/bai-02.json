@@ -1,0 +1,170 @@
+{
+ "so": 2,
+ "ten": "Tế bào nhân sơ, nhân thực, bào quan và bộ xương tế bào",
+ "tom_tat": "So sánh tế bào nhân sơ và nhân thực; nhân, ribôxôm, hệ thống nội màng, ti thể, lục lạp, khung xương tế bào; thuyết nội cộng sinh.",
+ "sinh10": [
+  {
+   "url": "10/bai-7/",
+   "ten": "Sinh học 10 · Bài 7. Tế bào nhân sơ"
+  },
+  {
+   "url": "10/bai-8/",
+   "ten": "Sinh học 10 · Bài 8. Tế bào nhân thực"
+  }
+ ],
+ "muc_tieu": [
+  "So sánh được tế bào nhân sơ với tế bào nhân thực theo sáu tiêu chí.",
+  "Gắn được cấu trúc với chức năng của nhân, ribôxôm, lưới nội chất, bộ máy Gôngi, lizôxôm, ti thể, lục lạp.",
+  "**Nâng cao:** trình bày được con đường tiết protein, bằng chứng của thuyết nội cộng sinh và ba loại sợi của khung xương tế bào."
+ ],
+ "cot_loi": [
+  {
+   "ma": "nhan-so",
+   "td": "1. Tế bào nhân sơ: nhỏ nhưng hiệu quả",
+   "muc": "cb",
+   "y": [
+    "Từ ngoài vào trong: lông, roi → màng nhầy → thành tế bào → màng sinh chất → tế bào chất → vùng nhân.",
+    "Vùng nhân chỉ có **1 phân tử ADN vòng, trần** (không màng bao, không liên kết histon); có thể có thêm plasmid.",
+    "Tế bào chất có **ribôxôm 70S**, không có bào quan có màng bao bọc.",
+    "Kích thước nhỏ (khoảng 1/10 tế bào nhân thực) nên **tỉ lệ S/V lớn**: trao đổi chất và khuếch tán nhanh, sinh trưởng và phân chia nhanh."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 16"
+  },
+  {
+   "ma": "gram",
+   "td": "2. Thành tế bào vi khuẩn và nhuộm Gram",
+   "muc": "cb",
+   "y": [
+    "**Gram dương:** thành peptiđôglican dày, giữ được phức tím kết tinh – Lugol khi tẩy bằng cồn nên có màu tím.",
+    "**Gram âm:** thành peptiđôglican mỏng, có thêm màng ngoài; tẩy cồn làm mất màu tím, bắt màu safranin nên có màu đỏ (hồng).",
+    "Thành tế bào giữ hình dạng và chống áp suất thẩm thấu. Vi khuẩn mất thành, đặt trong môi trường đẳng trương sẽ có hình cầu."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 17, 24"
+  },
+  {
+   "ma": "nhan",
+   "td": "3. Nhân và ribôxôm",
+   "muc": "cb",
+   "y": [
+    "**Nhân:** màng kép có lỗ nhân; chất nhiễm sắc gồm ADN liên kết với protein histon; số NST đặc trưng cho loài.",
+    "**Nhân con** tổng hợp rARN và lắp ráp các tiểu phần ribôxôm.",
+    "**Ribôxôm** không có màng bao, là nơi tổng hợp protein. Nhân sơ: 70S; nhân thực: 80S; ribôxôm trong ti thể và lục lạp là 70S."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 18"
+  },
+  {
+   "ma": "noi-mang",
+   "td": "4. Hệ thống nội màng",
+   "muc": "cb",
+   "y": [
+    "**Lưới nội chất hạt** (có ribôxôm): tổng hợp protein tiết ra ngoài, protein màng và protein của lizôxôm.",
+    "**Lưới nội chất trơn:** tổng hợp lipit, chuyển hóa đường, phân hủy chất độc.",
+    "**Bộ máy Gôngi:** thu gom, biến đổi (gắn thêm cacbohidrat vào protein), bao gói và phân phối sản phẩm; tạo túi tiết và lizôxôm.",
+    "**Lizôxôm:** túi chứa enzim thủy phân hoạt động ở pH khoảng 5, tiêu hóa nội bào."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19"
+  },
+  {
+   "ma": "ti-the-luc-lap",
+   "td": "5. Ti thể và lục lạp",
+   "muc": "cb",
+   "y": [
+    "**Ti thể:** màng kép; màng trong gấp nếp thành mào, là nơi có chuỗi chuyền electron hô hấp; chất nền chứa ADN vòng, trần và ribôxôm 70S.",
+    "**Lục lạp:** màng kép; các tilacôit xếp thành grana chứa diệp lục; chất nền (stroma) chứa ADN vòng và ribôxôm 70S. Chỉ có ở thực vật và tảo.",
+    "Cả hai bào quan tự tổng hợp được một số protein của mình."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 20"
+  },
+  {
+   "ma": "so-sanh",
+   "td": "6. Bảng so sánh nhân sơ – nhân thực",
+   "muc": "cb",
+   "y": [
+    "**Nhân:** vùng nhân, chưa có màng nhân / nhân hoàn chỉnh, màng kép có lỗ.",
+    "**Vật chất di truyền:** 1 ADN vòng, trần / nhiều phân tử ADN liên kết histon tạo NST.",
+    "**Kích thước:** nhỏ (khoảng 1–5 µm), S/V lớn / lớn hơn khoảng 10 lần.",
+    "**Bào quan có màng:** không có / có ti thể, lưới nội chất, Gôngi, lizôxôm…",
+    "**Ribôxôm:** 70S / 80S (trong ti thể, lục lạp là 70S).",
+    "**Thành tế bào:** peptiđôglican (vi khuẩn) / xenlulozơ (thực vật), kitin (nấm); động vật không có."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 22"
+  },
+  {
+   "ma": "con-duong-tiet",
+   "td": "7. Con đường tiết protein: ví dụ insulin",
+   "muc": "nc",
+   "y": [
+    "Ribôxôm trên **lưới nội chất hạt** tổng hợp chuỗi polipeptit.",
+    "Túi vận chuyển đưa protein sang **bộ máy Gôngi** để hoàn thiện cấu trúc và đóng gói.",
+    "**Túi tiết** dung hợp với màng sinh chất, giải phóng insulin ra dịch mô (xuất bào); insulin khuếch tán vào máu."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19",
+   "doan": [
+    "Câu hỏi “sản phẩm đi theo con đường nào” luôn trả lời theo thứ tự các bào quan, mỗi bào quan nêu một việc."
+   ]
+  },
+  {
+   "ma": "noi-cong-sinh",
+   "td": "8. Thuyết nội cộng sinh",
+   "muc": "nc",
+   "y": [
+    "Ti thể có nguồn gốc từ vi khuẩn hiếu khí, lục lạp từ vi khuẩn lam sống cộng sinh trong tế bào.",
+    "**Bốn bằng chứng:** ADN vòng, trần, không liên kết histon; ribôxôm 70S; màng kép (màng trong giống màng sinh chất vi khuẩn); tự nhân đôi ADN và phân đôi độc lập.",
+    "Mọi sinh vật nhân thực đều có ti thể nhưng chỉ tảo và thực vật có lạp thể, nên nhiều nhà khoa học cho rằng ti thể xuất hiện trước lạp thể (HSG quốc gia 2010)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 20, 25"
+  },
+  {
+   "ma": "khung-xuong",
+   "td": "9. Khung xương tế bào: ba loại sợi",
+   "muc": "nc",
+   "y": [
+    "**Vi ống** (25 nm, ống rỗng từ tubulin): chịu lực nén, giữ hình dạng; tạo lông, roi; di chuyển NST khi phân bào và di chuyển bào quan.",
+    "**Vi sợi** (7 nm, từ actin): chịu lực căng; thay đổi hình dạng tế bào, co cơ, dòng tế bào chất, chân giả, tạo rãnh phân cắt khi phân chia tế bào chất.",
+    "**Sợi trung gian** (8–12 nm, protein họ keratin): bền, cố định hơn hai loại kia; neo giữ nhân và một số bào quan.",
+    "Trung tử gồm 9 bộ ba vi ống; lông và roi của tế bào nhân thực có 9 cặp vi ống xếp vòng và 2 vi ống ở giữa (kiểu 9 + 2)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21; Chương 6. Chuyến du hành trong tế bào, tr. 12, 13, 14, 15"
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Tế bào nhân sơ không có ribôxôm vì không có bào quan.",
+   "dung": "Nhân sơ không có **bào quan có màng bao bọc**, nhưng có ribôxôm 70S (ribôxôm không có màng)."
+  },
+  {
+   "sai": "Lizôxôm do lưới nội chất trơn tạo ra.",
+   "dung": "Lizôxôm hình thành từ **bộ máy Gôngi**; enzim của lizôxôm được tổng hợp ở lưới nội chất hạt."
+  },
+  {
+   "sai": "Bằng chứng nội cộng sinh chỉ cần nêu “ti thể có ADN riêng”.",
+   "dung": "Cần nêu rõ ADN **vòng, trần** giống vi khuẩn, ribôxôm **70S**, **màng kép** và khả năng **tự phân đôi**."
+  },
+  {
+   "sai": "Ribôxôm của tế bào nhân thực đều là 80S.",
+   "dung": "Ribôxôm trong tế bào chất là 80S, nhưng ribôxôm trong **ti thể và lục lạp là 70S**."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 16–22",
+   "noi_dung": "Nhân sơ, nhuộm Gram, nhân, ribôxôm, nội màng, ti thể, lục lạp, bảng so sánh (mục 1–8)"
+  },
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 23–25",
+   "noi_dung": "Câu hỏi và hướng dẫn giải Phần 2: lưới nội chất, nội cộng sinh (câu tự luận)"
+  },
+  {
+   "tep": "Chương 6. Chuyến du hành trong tế bào.pdf",
+   "vi_tri": "Trang 12–15",
+   "noi_dung": "Bảng ba loại sợi của khung xương tế bào, trung tử, lông và roi (mục 9)"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

@@ -30,7 +30,8 @@
       "2": "Liên kết peptit nối các axit amin trong protein.",
       "3": "Lipit không cấu tạo theo nguyên tắc đa phân."
      },
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 7 và 11; Bài luyện Tế bào 0001, slide 2."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 7 và 11; Bài luyện Tế bào 0001, slide 2.",
+     "on": "bai-01/#lipit"
     },
     {
      "id": "HSG-TB-DV-02",
@@ -53,7 +54,8 @@
       "1": "Ti thể cung cấp ATP nhưng không phải nơi tổng hợp và bao gói protein tiết.",
       "2": "Lục lạp là nơi quang hợp."
      },
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 19.",
+     "on": "bai-02/#noi-mang"
     },
     {
      "id": "HSG-TB-DV-03",
@@ -128,7 +130,8 @@
       "76": "Em đã nhân 38 với 2. Mỗi glucôzơ chỉ cho 2 ATP nên phải chia.",
       "*": "Em lấy tổng ATP cần tạo chia cho số ATP thu được từ mỗi glucôzơ."
      },
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30 và 34."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30 và 34.",
+     "on": "bai-05/#len-men"
     },
     {
      "id": "HSG-TB-DV-06",
@@ -181,7 +184,8 @@
       "2": "Hoạt tính thấp (5%) cho thấy enzim hoạt động kém ở pH 3, bảng không đo lượng enzim còn lại.",
       "3": "pH 5 là 45%, thấp hơn 60% ở pH 9."
      },
-     "nguon": "Số liệu mô phỏng. Ảnh hưởng của pH đến enzim: Bài giảng Bồi dưỡng HSG Tế bào học, slide 28 và 36."
+     "nguon": "Số liệu mô phỏng. Ảnh hưởng của pH đến enzim: Bài giảng Bồi dưỡng HSG Tế bào học, slide 28 và 36.",
+     "on": "bai-04/#yeu-to"
     },
     {
      "id": "HSG-TB-DV-07",
@@ -222,7 +226,8 @@
       "4": "4 là số cặp NST; mỗi cặp cho 2 cách phân li nên có 2⁴ loại.",
       "*": "Em xác định n trước, rồi tính 2ⁿ."
      },
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 45."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 45.",
+     "on": "bai-09/#cong-thuc"
     }
    ]
   },
@@ -251,7 +256,8 @@
       "1": "Quan sát chỉ cho thấy nước đi ra; không có dữ kiện nào về vận chuyển chủ động chất tan.",
       "2": "Thành tế bào vẫn còn nên mới thấy màng tách khỏi thành."
      },
-     "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 21."
+     "nguon": "Chương 7. Cấu trúc và chức năng của màng, tr. 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 21.",
+     "on": "bai-03/#tham-thau"
     },
     {
      "id": "HSG-TB-DV-10",
@@ -281,7 +287,8 @@
      ],
      "gt": "Mỗi kết luận phải dựa vào một cặp ống chỉ khác nhau một yếu tố. Yếu tố không được thay đổi trong thí nghiệm thì không kết luận được.",
      "loi_chung": "Em xác định cặp ống chỉ khác một yếu tố cho từng nhận định, và nhớ rằng màu xanh tím với iốt nghĩa là tinh bột còn.",
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36.",
+     "on": "bai-04/#yeu-to"
     },
     {
      "id": "HSG-TB-DV-11",
@@ -360,7 +367,8 @@
       "2": "Ống 1 không có nước bọt.",
       "3": "Bỏ ống 1 thì không loại trừ được khả năng tinh bột tự biến đổi trong nước ấm."
      },
-     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36."
+     "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36.",
+     "on": "bai-04/#yeu-to"
     },
     {
      "id": "HSG-TB-DV-14",
@@ -383,7 +391,8 @@
       "1": "Đổi hai yếu tố cùng lúc thì không tách được tác động của ánh sáng.",
       "2": "Câu hỏi nghiên cứu là về cường độ ánh sáng, không phải về loài rong."
      },
-     "nguon": "Pha sáng cần ánh sáng và tạo O₂: Bài giảng Bồi dưỡng HSG Tế bào học, slide 29. Thiết kế thí nghiệm do trợ lí soạn."
+     "nguon": "Pha sáng cần ánh sáng và tạo O₂: Bài giảng Bồi dưỡng HSG Tế bào học, slide 29. Thiết kế thí nghiệm do trợ lí soạn.",
+     "on": "bai-06/#quang-phan-li"
     },
     {
      "id": "HSG-TB-DV-15",

@@ -1,0 +1,285 @@
+{
+ "ten": "Đề tự luận tổng hợp 2",
+ "tom_tat": "5 câu, 10 điểm: nước, không bào và màng sinh chất, quang hợp – hóa thẩm, hô hấp ở tế bào cơ, bài tập giảm phân tạo trứng.",
+ "phut": 45,
+ "ghi_phut": "Thời lượng 45 phút do trợ lí đặt, chờ thầy điều chỉnh.",
+ "cau": [
+  {
+   "ma": "DTL2-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "a) Vì sao rau quả nên bảo quản ở ngăn lạnh mà không để trong ngăn đá?\nb) Vì sao khi tìm kiếm sự sống ngoài Trái Đất, các nhà khoa học tìm nước trước tiên?",
+   "tieu_chi": [
+    {
+     "nd": "Khi đóng băng, mỗi phân tử nước tạo 4 liên kết hiđro thành mạng tinh thể rỗng nên thể tích nước đá lớn hơn nước lỏng.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 14",
+     "tk": [
+      "liên kết hiđro|mạng tinh thể|tinh thể",
+      "thể tích|giãn nở|dãn nở|nở ra"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-1a"
+    },
+    {
+     "nd": "Nước trong tế bào đóng băng giãn nở, tinh thể băng phá vỡ màng sinh chất và thành tế bào; khi rã đông rau quả nhũn nát, giảm chất lượng.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 14",
+     "tk": [
+      "phá vỡ|làm vỡ|vỡ tế bào|rách|phá hủy",
+      "nhũn|nát|dập|hỏng|giảm chất lượng"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-1b"
+    },
+    {
+     "nd": "Nước chiếm phần lớn khối lượng tế bào sống, là dung môi, là môi trường và nguyên liệu của các phản ứng sinh hóa.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 11",
+     "tk": [
+      "dung môi",
+      "phần lớn|môi trường+phản ứng|nguyên liệu"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-1c"
+    },
+    {
+     "nd": "Nước có nhiệt dung riêng và nhiệt hóa hơi cao nên giúp điều hòa nhiệt độ; không có nước lỏng thì tế bào chết, không thể có sự sống.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 11",
+     "tk": [
+      "nhiệt dung riêng|nhiệt hóa hơi|nhiệt bay hơi|điều hòa nhiệt|ổn định nhiệt",
+      "tế bào chết|không thể có sự sống|không có sự sống|không tồn tại"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-1d"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "DTL2-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "a) (HSG quốc gia 2004) Nêu chức năng của không bào ở: tế bào lông hút của rễ; tế bào cánh hoa; tế bào đỉnh sinh trưởng; tế bào lá của một số loài cây mà động vật không dám ăn.\nb) (HSG quốc gia 2014) Các tế bào động vật nhận biết nhau nhờ đặc điểm nào của màng sinh chất?",
+   "tieu_chi": [
+    {
+     "nd": "Tế bào lông hút: không bào chứa chất tan tạo áp suất thẩm thấu, giúp hút nước và muối khoáng.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "áp suất thẩm thấu|hút nước"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2a"
+    },
+    {
+     "nd": "Tế bào cánh hoa: không bào chứa sắc tố, thu hút côn trùng thụ phấn.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "sắc tố"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2b"
+    },
+    {
+     "nd": "Tế bào đỉnh sinh trưởng: không bào tích nước làm tế bào dài ra.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "tích nước|chứa nước|dài ra|lớn lên|giãn"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2c"
+    },
+    {
+     "nd": "Tế bào lá cây mà động vật không dám ăn: không bào chứa chất độc bảo vệ cây.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "chất độc|độc tố"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2d"
+    },
+    {
+     "nd": "Trên màng sinh chất có các chuỗi cacbohidrat ngắn, phần lớn liên kết với protein tạo thành glicôprôtêin.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "glicôprôtêin|glycoprotein|cacbohidrat+protein|chuỗi cacbohidrat|chuỗi đường"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2e"
+    },
+    {
+     "nd": "Tính đa dạng và vị trí của các chuỗi này là “dấu chuẩn” giúp tế bào nhận biết nhau.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 21",
+     "tk": [
+      "dấu chuẩn|đa dạng|đặc trưng|đặc hiệu|dấu hiệu nhận biết"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-2f"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "DTL2-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "a) O₂ thải ra trong quang hợp có nguồn gốc từ chất nào? Quang phân li nước có những vai trò gì?\nb) So sánh cơ chế hóa thẩm ở ti thể và ở lục lạp: nêu điểm giống nhau và hai điểm khác nhau.",
+   "tieu_chi": [
+    {
+     "nd": "O₂ có nguồn gốc từ nước (quang phân li nước ở pha sáng), không phải từ CO₂.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 29",
+     "tk": [
+      "nguồn gốc+nước|O2 từ nước|oxi từ nước|oxi+phân li nước|oxi+do nước|oxi+của nước"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-3a"
+    },
+    {
+     "nd": "Quang phân li nước cung cấp H⁺ để tạo NADPH và bù electron cho diệp lục.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 29",
+     "tk": [
+      "NADPH|H+",
+      "electron+diệp lục|bù electron|electron"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-3b"
+    },
+    {
+     "nd": "Giống nhau: chuỗi chuyền electron trên màng bơm H⁺ tạo gradien H⁺; ATP được tổng hợp nhờ dòng H⁺ qua ATP synthase.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 31; Chương 10. Quang hợp, tr. 9",
+     "tk": [
+      "gradien|chênh lệch nồng độ H|lực vận động proton|chênh lệch H",
+      "ATP synthaza|ATP sintetaza|ATPaza|enzim tổng hợp ATP"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-3c"
+    },
+    {
+     "nd": "Khác nhau: ở ti thể electron lấy từ chất hữu cơ, năng lượng do oxi hóa chất hữu cơ, H⁺ được bơm từ chất nền ra xoang gian màng; ở lục lạp electron lấy từ nước, năng lượng từ ánh sáng, H⁺ được bơm từ chất nền vào xoang tilacôit.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 31; Chương 10. Quang hợp, tr. 9",
+     "tk": [
+      "ánh sáng",
+      "xoang tilacôit|xoang gian màng|khoang tilacôit|gian màng|chất hữu cơ"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  },
+  {
+   "ma": "DTL2-4",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "a) Hô hấp kị khí (lên men lactic) giải phóng rất ít ATP nhưng vẫn được chọn lọc tự nhiên duy trì ở tế bào cơ của người. Vì sao?\nb) Khi vận động mạnh, vì sao tế bào cơ ưu tiên dùng glucôzơ trong hô hấp hiếu khí mà không dùng mỡ?",
+   "tieu_chi": [
+    {
+     "nd": "Khi vận động cường độ cao, nhu cầu ATP tăng đột biến trong khi hệ tuần hoàn chưa cung cấp kịp O₂ cho hô hấp hiếu khí.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 34",
+     "tk": [
+      "nhu cầu ATP|cần nhiều ATP",
+      "chưa kịp|không kịp|không đủ oxi|thiếu oxi|chưa cung cấp"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-4a"
+    },
+    {
+     "nd": "Lên men lactic chỉ tạo 2 ATP từ 1 glucôzơ nhưng tạo ATP tức thời và không cần O₂, giúp cơ tiếp tục hoạt động (chạy trốn, săn mồi), có lợi cho sinh tồn.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 34",
+     "tk": [
+      "không cần oxi|không cần O2|không dùng oxi",
+      "tức thời|nhanh|tiếp tục hoạt động|sinh tồn|sống sót"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-4b"
+    },
+    {
+     "nd": "Mỡ (axit béo) có tỉ lệ oxi trên cacbon rất thấp so với glucôzơ nên oxi hóa hoàn toàn axit béo tiêu tốn rất nhiều O₂.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 34",
+     "tk": [
+      "tỉ lệ oxi|O/C|ít oxi|nghèo oxi",
+      "nhiều oxi|tốn oxi|tiêu tốn+oxi|cần+oxi"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-4c"
+    },
+    {
+     "nd": "Khi vận động mạnh, lượng O₂ đưa tới cơ bị giới hạn nên tế bào cơ dùng glucôzơ để thu được nhiều ATP nhất trên mỗi đơn vị O₂ tiêu thụ (và huy động nhanh hơn).",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 34",
+     "tk": [
+      "giới hạn|hạn chế|có hạn|thiếu oxi",
+      "mỗi đơn vị oxi|trên một đơn vị oxi|mỗi phân tử oxi|huy động nhanh|nhanh hơn"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-4d"
+    }
+   ],
+   "ten": "Câu 4"
+  },
+  {
+   "ma": "DTL2-5",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Có 15 noãn bào bậc I giảm phân. Tổng số NST bị tiêu biến cùng các thể cực là 855. Xác định: a) số trứng và số thể cực tạo ra; b) bộ NST 2n của loài; c) số NST trong 15 noãn bào bậc I; d) số NST trong các trứng tạo ra.",
+   "tieu_chi": [
+    {
+     "nd": "Mỗi noãn bào bậc I giảm phân tạo 1 trứng và 3 thể cực: 15 noãn bào tạo 15 trứng và 45 thể cực.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 54",
+     "tk": [
+      "15 trứng",
+      "45 thể cực|45"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-5a"
+    },
+    {
+     "nd": "n = 855 ÷ 45 = 19, suy ra 2n = 38.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 54",
+     "tk": [
+      "2n = 38|2n=38|2n bằng 38|2n là 38"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-5b"
+    },
+    {
+     "nd": "Số NST trong 15 noãn bào bậc I: 15 × 38 = 570 NST.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 54",
+     "tk": [
+      "570"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-5c"
+    },
+    {
+     "nd": "Số NST trong 15 trứng: 15 × 19 = 285 NST.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 54",
+     "tk": [
+      "285"
+     ],
+     "buoc": 0.25,
+     "y": "DTL2-5d"
+    }
+   ],
+   "ten": "Câu 5"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "cau": [
+  {
+   "ma": "TL06-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Mỗi nhận định sau đúng hay sai? Giải thích.\n(1) Trong pha tối của quang hợp chỉ sử dụng ATP của pha sáng để khử CO₂ thành chất hữu cơ.\n(2) Con đường C3 là phổ biến cho thực vật ở vùng khô, nóng, sáng.\n(3) Hô hấp tế bào là quá trình chuyển năng lượng trong chất hữu cơ thành năng lượng ATP.",
+   "tieu_chi": [
+    {
+     "nd": "(1) Sai. Pha tối dùng cả ATP và NADPH do pha sáng tạo ra để khử CO₂ thành chất hữu cơ.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 33",
+     "tk": [
+      "1+sai",
+      "NADPH"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-1a"
+    },
+    {
+     "nd": "(2) Sai. Ở vùng khô, nóng, ánh sáng mạnh, thực vật cố định CO₂ theo con đường C4 (ngô, mía) hoặc CAM (xương rồng, dứa); C3 phổ biến ở vùng ôn đới.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 33",
+     "tk": [
+      "2+sai",
+      "C4|CAM"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-1b"
+    },
+    {
+     "nd": "(3) Đúng. Hô hấp tế bào phân giải chất hữu cơ qua các phản ứng oxi hóa – khử, chuyển năng lượng trong liên kết hóa học thành năng lượng dễ sử dụng trong ATP (một phần tỏa nhiệt).",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 33",
+     "tk": [
+      "3+đúng",
+      "phân giải|oxi hóa|liên kết hóa học|dễ sử dụng|tỏa nhiệt"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-1c"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL06-2",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Để tổng hợp 1 phân tử glucôzơ, chu trình C3 dùng 18 ATP và 12 NADPH. Biết 1 mol ATP tích 7,3 kcal, 1 mol NADPH tương ứng 52,7 kcal, 1 mol glucôzơ tích 674 kcal. Tính hiệu quả năng lượng của chu trình C3.",
+   "tieu_chi": [
+    {
+     "nd": "Năng lượng từ 18 ATP: 18 × 7,3 = 131,4 kcal.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 37",
+     "tk": [
+      "131,4"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-2a"
+    },
+    {
+     "nd": "Năng lượng từ 12 NADPH: 12 × 52,7 = 632,4 kcal.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 37",
+     "tk": [
+      "632,4"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-2b"
+    },
+    {
+     "nd": "Tổng năng lượng đầu tư: 131,4 + 632,4 = 763,8 kcal (≈ 764 kcal).",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 37",
+     "tk": [
+      "763,8|764"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-2c"
+    },
+    {
+     "nd": "Hiệu quả năng lượng = 674 ÷ 763,8 × 100% ≈ 88,24% (khoảng 88%).",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 37",
+     "tk": [
+      "88,24|88,2|88 %|88%|khoảng 88|≈ 88|xấp xỉ 88"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL06-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Hô hấp sáng là gì và xảy ra trong điều kiện nào? Vì sao thực vật C4 hầu như tránh được hô hấp sáng?",
+   "tieu_chi": [
+    {
+     "nd": "Hô hấp sáng là quá trình hấp thụ O₂ và thải CO₂ ngoài sáng ở thực vật C3; không tạo ATP và làm hao hụt sản phẩm quang hợp.",
+     "diem": 0.5,
+     "can_cu": "Chương 10. Quang hợp, tr. 10, 11",
+     "tk": [
+      "hấp thụ oxi|hấp thu oxi|sử dụng oxi|lấy oxi|tiêu thụ oxi",
+      "không tạo ATP|không tạo ra ATP|hao hụt|tiêu hao|lãng phí|mất+sản phẩm"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-3a"
+    },
+    {
+     "nd": "Khi trời khô nóng, khí khổng đóng, nồng độ CO₂ trong lá thấp và O₂ cao; rubisco chuyển sang hoạt tính oxygenase, gắn O₂ vào RuBP.",
+     "diem": 0.5,
+     "can_cu": "Chương 10. Quang hợp, tr. 10, 11",
+     "tk": [
+      "khí khổng đóng|đóng khí khổng|CO2 thấp|nồng độ CO2 thấp|CO2 giảm|thiếu CO2",
+      "rubisco+oxi|oxygenaza|oxigenaza"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-3b"
+    },
+    {
+     "nd": "Ở thực vật C4, tế bào thịt lá có enzim PEP cacboxylase (ái lực cao với CO₂, không có ái lực với O₂) cố định CO₂ thành hợp chất 4 cacbon.",
+     "diem": 0.5,
+     "can_cu": "Chương 10. Quang hợp, tr. 11, 12",
+     "tk": [
+      "PEP cacboxylaza|PEP carboxylaza|PEP-cacboxylaza|PEP cacboxilaza",
+      "4 cacbon|4C|C4|oxaloaxetat|axit oxaloaxetic|AOA|malat"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-3c"
+    },
+    {
+     "nd": "Hợp chất 4 cacbon được chuyển vào tế bào bao bó mạch và giải phóng CO₂ tại đó, giữ nồng độ CO₂ quanh rubisco luôn cao nên rubisco gắn CO₂ chứ không gắn O₂.",
+     "diem": 0.5,
+     "can_cu": "Chương 10. Quang hợp, tr. 12",
+     "tk": [
+      "bao bó mạch",
+      "nồng độ CO2+cao|CO2 cao|bơm CO2|tập trung CO2"
+     ],
+     "buoc": 0.25,
+     "y": "TL06-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

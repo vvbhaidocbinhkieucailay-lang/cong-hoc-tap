@@ -1,0 +1,146 @@
+{
+ "cau": [
+  {
+   "ma": "TL04-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Mô tả cấu tạo của ATP. Vì sao ATP được gọi là “đồng tiền năng lượng” của tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "ATP gồm 1 bazơ ađênin, 1 đường ribôzơ và 3 nhóm photphat.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 27",
+     "tk": [
+      "ađênin|adenine",
+      "ribôzơ|ribose|đường 5 cacbon|pentôzơ",
+      "3 nhóm photphat|ba nhóm photphat|3 gốc photphat|ba gốc photphat"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-1a"
+    },
+    {
+     "nd": "Liên kết giữa các nhóm photphat cuối là liên kết cao năng; khi thủy phân nhóm photphat cuối, ATP thành ADP và giải phóng khoảng 7,3 kcal/mol.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 27",
+     "tk": [
+      "cao năng|giàu năng lượng",
+      "ADP",
+      "7,3"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-1b"
+    },
+    {
+     "nd": "Mọi tế bào sống đều dùng ATP; ATP dễ dàng truyền năng lượng cho các chất khác bằng cách chuyển nhóm photphat cuối, và liên tục được tái tạo từ ADP và Pi.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 27",
+     "tk": [
+      "mọi+dùng ATP|tất cả+dùng ATP|mọi hoạt động sống|mọi tế bào|mọi cơ thể",
+      "chuyển nhóm photphat|truyền nhóm photphat|phosphoryl hóa|photphoryl hóa|truyền năng lượng",
+      "tái tạo|tái sinh|tổng hợp lại|quay vòng"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-1c"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL04-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Ba ống nghiệm đều chứa hồ tinh bột loãng. Ống 1 thêm nước cất; ống 2 thêm nước bọt; ống 3 thêm nước bọt và vài giọt HCl. Cả ba đặt trong nước ấm. Bạn An quên đánh dấu các ống. Hãy nêu cách giúp An tìm đúng từng ống. Trong ống nào tinh bột bị biến đổi, ống nào không? Vì sao?",
+   "tieu_chi": [
+    {
+     "nd": "Bước 1: nhỏ dung dịch iot vào cả ba ống. Ống không có màu xanh tím là ống 2 (tinh bột đã bị phân giải).",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 36",
+     "tk": [
+      "iot|iốt|i-ốt|lugol",
+      "không+xanh tím+ống 2|không đổi màu+ống 2|ống 2+không+xanh|không xanh tím"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-2a"
+    },
+    {
+     "nd": "Bước 2: dùng giấy quỳ tím thử hai ống còn lại. Ống làm quỳ tím hóa đỏ là ống 3 (có HCl); ống còn lại là ống 1.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 36",
+     "tk": [
+      "quỳ tím|giấy quỳ|đo pH|giấy pH",
+      "hóa đỏ|chuyển đỏ|màu đỏ|đổi màu đỏ|sang đỏ"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-2b"
+    },
+    {
+     "nd": "Ống 2: amilaza trong nước bọt hoạt động ở pH trung tính và nước ấm, thủy phân tinh bột thành đường nên tinh bột bị biến đổi.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 36",
+     "tk": [
+      "amilaza",
+      "thủy phân tinh bột|phân giải tinh bột|tinh bột thành đường|biến đổi tinh bột"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-2c"
+    },
+    {
+     "nd": "Ống 1 không có enzim nên tinh bột không bị biến đổi. Ống 3 có HCl tạo pH axit làm amilaza biến tính, mất hoạt tính nên tinh bột cũng không bị biến đổi.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 36",
+     "tk": [
+      "ống 1+không có enzim|nước cất+không có enzim|ống 1+không có amilaza",
+      "axit+biến tính|axit+mất hoạt tính|HCl+biến tính|HCl+mất hoạt tính|HCl+bất hoạt|pH+mất hoạt tính|pH+biến tính|pH+bất hoạt"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL04-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Phân biệt chất ức chế cạnh tranh với chất ức chế không cạnh tranh về vị trí liên kết với enzim và ảnh hưởng đến KM, Vmax. Ức chế ngược có ý nghĩa gì đối với tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "Chất ức chế cạnh tranh liên kết vào trung tâm hoạt động của enzim, tranh chỗ với cơ chất. KM tăng (ái lực của enzim với cơ chất giảm), Vmax không đổi.",
+     "diem": 0.75,
+     "can_cu": "Chương 8. Chuyển hóa – Enzim, tr. 7",
+     "tk": [
+      "cạnh tranh+trung tâm hoạt động",
+      "KM tăng|KM+tăng|ái lực+giảm",
+      "Vmax không đổi|Vmax+không đổi|Vmax không thay đổi|Vmax giữ nguyên"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-3a"
+    },
+    {
+     "nd": "Chất ức chế không cạnh tranh liên kết với enzim ở vị trí khác trung tâm hoạt động, làm enzim mất hoạt tính xúc tác. KM không đổi, Vmax giảm.",
+     "diem": 0.75,
+     "can_cu": "Chương 8. Chuyển hóa – Enzim, tr. 7",
+     "tk": [
+      "vị trí khác|ngoài trung tâm hoạt động|không phải trung tâm hoạt động|vị trí dị lập thể",
+      "Vmax giảm|Vmax+giảm",
+      "KM không đổi|KM+không đổi|KM không thay đổi|KM giữ nguyên"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-3b"
+    },
+    {
+     "nd": "Ức chế ngược: khi sản phẩm cuối cùng của chuỗi phản ứng dư thừa, nó ức chế enzim đầu tiên của chuỗi, nhờ đó lượng sản phẩm được giữ phù hợp với nhu cầu của tế bào, không tổng hợp thừa.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 28; Chương 8. Chuyển hóa – Enzim, tr. 8",
+     "tk": [
+      "sản phẩm cuối|sản phẩm dư thừa|sản phẩm+dư",
+      "enzim đầu tiên|enzim đầu chuỗi|enzim 1|enzim đầu"
+     ],
+     "buoc": 0.25,
+     "y": "TL04-3c"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

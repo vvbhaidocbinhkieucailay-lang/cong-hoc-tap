@@ -1,0 +1,156 @@
+{
+ "so": 1,
+ "ten": "Nước, nguyên tố hóa học và các phân tử sinh học",
+ "tom_tat": "Nguyên tố hóa học, tính phân cực của nước, cacbohidrat, lipit và protein; vận dụng giải thích tinh bột dự trữ, protein biến tính và nước đá.",
+ "sinh10": [
+  {
+   "url": "10/bai-4/",
+   "ten": "Sinh học 10 · Bài 4. Các nguyên tố hoá học và nước"
+  },
+  {
+   "url": "10/bai-5/",
+   "ten": "Sinh học 10 · Bài 5. Các phân tử sinh học"
+  }
+ ],
+ "muc_tieu": [
+  "Nêu được các nhóm nguyên tố của tế bào và vai trò của cacbon.",
+  "Giải thích được tính phân cực của nước và các hệ quả: dung môi, sức căng bề mặt, điều hòa nhiệt.",
+  "Phân biệt được đường đơn, đường đôi, đường đa; mỡ, phospholipid, steroit; bốn bậc cấu trúc của protein.",
+  "**Nâng cao:** vận dụng cấu trúc phân tử để giải thích hiện tượng thực tế (tinh bột dự trữ, canh cua đóng mảng, rau quả trong ngăn đá)."
+ ],
+ "cot_loi": [
+  {
+   "ma": "nguyen-to",
+   "td": "1. Nguyên tố hóa học của tế bào",
+   "muc": "cb",
+   "y": [
+    "Trong 92 nguyên tố tự nhiên, khoảng **25 nguyên tố** thiết yếu cho sự sống.",
+    "**C, H, O, N** chiếm khoảng 96% khối lượng chất khô của tế bào.",
+    "**Nguyên tố đa lượng** (trên 0,01%): C, H, O, N, Ca, S, Mg…; cấu tạo tế bào và các hợp chất hữu cơ.",
+    "**Nguyên tố vi lượng** (dưới 0,01%): Fe, Cu, Zn, Mn, Co…; cấu tạo enzim, hormone; lượng rất nhỏ nhưng không thể thiếu.",
+    "**Cacbon** có 4 electron lớp ngoài cùng, tạo được 4 liên kết cộng hóa trị; các nguyên tử C nối nhau thành mạch dài, mạch nhánh, vòng nên là khung của mọi chất hữu cơ."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 4"
+  },
+  {
+   "ma": "nuoc",
+   "td": "2. Nước: phân tử phân cực",
+   "muc": "cb",
+   "y": [
+    "Oxi có độ âm điện lớn hơn hiđro nên kéo đôi electron dùng chung về phía mình: đầu oxi mang điện âm, đầu hiđro mang điện dương. Phân tử nước **phân cực**.",
+    "Giữa các phân tử nước có **liên kết hiđro**: liên kết yếu, dễ hình thành và dễ phá vỡ.",
+    "**Dung môi tốt:** nước dễ liên kết và hòa tan các chất phân cực; là môi trường của các phản ứng sinh hóa.",
+    "Liên kết hiđro tạo **sức căng bề mặt** (nhện nước chạy được trên mặt nước); nước còn điều hòa nhiệt và chiếm phần lớn khối lượng tế bào."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 5"
+  },
+  {
+   "ma": "cacbohidrat",
+   "td": "3. Cacbohidrat: đường đơn, đường đôi, đường đa",
+   "muc": "cb",
+   "y": [
+    "**Đường đơn** (3–7 nguyên tử C): glucôzơ, fructôzơ; có tính khử, tạo kết tủa đỏ gạch với thuốc thử Pheling.",
+    "**Đường đôi:** 2 đường đơn nối bằng liên kết glicozit, loại 1 phân tử nước; ví dụ saccarôzơ, lactôzơ.",
+    "**Đường đa:** nhiều đơn phân; tinh bột, glycogen (dự trữ), xenlulozơ, kitin (cấu trúc); không tan trong nước.",
+    "**Xenlulozơ:** các β-glucôzơ nối bằng liên kết β-1,4-glicozit, mạch thẳng không phân nhánh, cấu tạo thành tế bào thực vật.",
+    "**Kitin:** đơn phân là N-axetylglucozamin; tạo thành tế bào nấm và bộ xương ngoài của chân khớp. **Glycogen** dự trữ ở gan và cơ động vật."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 6"
+  },
+  {
+   "ma": "lipit",
+   "td": "4. Lipit: kị nước, không theo nguyên tắc đa phân",
+   "muc": "cb",
+   "y": [
+    "Lipit cấu tạo từ C, H, O; các liên kết không phân cực nên **kị nước**; không cấu tạo theo nguyên tắc đa phân.",
+    "**Mỡ:** 1 glixêrol + 3 axit béo. Mỡ động vật nhiều axit béo no; dầu thực vật nhiều axit béo không no.",
+    "**Phospholipid:** 1 glixêrol + 2 axit béo + 1 nhóm photphat nối với ancol phức. Đầu có nhóm photphat ưa nước, hai đuôi axit béo kị nước nên phân tử **lưỡng cực**.",
+    "**Steroit:** cholesterol tham gia cấu tạo màng tế bào và là nguyên liệu tạo hormone sinh dục (testosteron, estrogen)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 7, 11"
+  },
+  {
+   "ma": "protein",
+   "td": "5. Protein: bốn bậc cấu trúc quyết định chức năng",
+   "muc": "cb",
+   "y": [
+    "Đơn phân là **axit amin** (nhóm –COOH, nhóm –NH₂ và gốc R; 20 loại), nối nhau bằng **liên kết peptit** thành chuỗi polipeptit.",
+    "**Bậc 1:** trình tự axit amin. **Bậc 2:** xoắn α hoặc gấp nếp β nhờ liên kết hiđro. **Bậc 3:** chuỗi cuộn thành khối không gian ba chiều. **Bậc 4:** nhiều chuỗi phối hợp.",
+    "Protein chỉ thực hiện chức năng khi ở cấu trúc không gian bậc 3 hoặc bậc 4.",
+    "Tám nhóm chức năng: cấu trúc (colagen), xúc tác (enzim), vận chuyển (hemoglobin), bảo vệ (kháng thể), vận động (actin, miozin), dự trữ, điều hòa (insulin), thụ thể."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 8"
+  },
+  {
+   "ma": "du-tru",
+   "td": "6. Vì sao tế bào thực vật dự trữ tinh bột, không dự trữ glucôzơ",
+   "muc": "nc",
+   "y": [
+    "**Áp suất thẩm thấu:** tinh bột là đại phân tử không tan nên không làm tăng áp suất thẩm thấu của tế bào; glucôzơ hòa tan, tích lũy nhiều sẽ làm tăng mạnh áp suất thẩm thấu, kéo nước vào tế bào.",
+    "**Độ bền hóa học:** glucôzơ có tính khử mạnh, dễ bị oxi hóa; tinh bột bền, gọn và dễ thủy phân trở lại thành glucôzơ khi tế bào cần năng lượng."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+   "doan": [
+    "Cách lập luận mẫu cho câu “vì sao chọn chất này mà không chọn chất kia”: so sánh hai chất theo từng tiêu chí, mỗi tiêu chí nêu đủ hai vế."
+   ]
+  },
+  {
+   "ma": "bien-tinh",
+   "td": "7. Biến tính protein và hiện tượng đông tụ",
+   "muc": "nc",
+   "y": [
+    "Trong nước, protein hòa tan cuộn lại sao cho các gốc R ưa nước quay ra ngoài, các gốc R kị nước nằm ở lõi.",
+    "Nhiệt độ cao (hoặc pH không phù hợp) phá vỡ các liên kết yếu giữ cấu trúc không gian: protein duỗi ra, **biến tính** và mất chức năng.",
+    "Khi duỗi ra, các vùng kị nước lộ ra ngoài; vùng kị nước của phân tử này liên kết với vùng kị nước của phân tử khác nên protein **kết thành mảng** (canh cua, HSG quốc gia 2006)."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 8, 13"
+  },
+  {
+   "ma": "nuoc-da",
+   "td": "8. Nước đá nở ra: hệ quả với tế bào",
+   "muc": "nc",
+   "y": [
+    "Khi đóng băng, mỗi phân tử nước tạo tối đa 4 liên kết hiđro bền với các phân tử bên cạnh, xếp thành mạng tinh thể rỗng nên **thể tích nước đá lớn hơn nước lỏng** (khoảng 9%).",
+    "Nước trong tế bào đóng băng sẽ giãn nở, tinh thể băng phá vỡ màng sinh chất và thành tế bào; rã đông thì rau quả nhũn, chảy nước.",
+    "Ngăn lạnh (2–8 °C) chỉ làm chậm hô hấp và vi sinh vật mà không làm tế bào đóng băng."
+   ],
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 14",
+   "luu_y": "**Chờ thầy bổ sung:** bài giảng nguồn chưa có slide riêng về axit nucleic nên mục này chưa soạn; trợ lí không tự viết thêm khi chưa có trang nguồn."
+  }
+ ],
+ "loi": [
+  {
+   "sai": "Liên kết hiđro là liên kết mạnh nên nước hòa tan tốt các chất.",
+   "dung": "Liên kết hiđro là liên kết **yếu**, dễ hình thành và dễ phá vỡ; chính vì vậy phân tử nước dễ liên kết với các phân tử phân cực khác để hòa tan chúng."
+  },
+  {
+   "sai": "Lipit là đại phân tử cấu tạo theo nguyên tắc đa phân như cacbohidrat và protein.",
+   "dung": "Lipit **không** cấu tạo theo nguyên tắc đa phân; mỡ gồm 1 glixêrol và 3 axit béo."
+  },
+  {
+   "sai": "Protein biến tính là protein bị cắt thành các axit amin.",
+   "dung": "Biến tính là cấu trúc **không gian** bị phá vỡ do các liên kết yếu bị đứt (nhiệt độ, pH); protein duỗi ra và mất chức năng."
+  },
+  {
+   "sai": "Trả lời “vì sao dự trữ tinh bột” chỉ bằng một ý: tinh bột không tan.",
+   "dung": "Cần đủ hai tiêu chí, mỗi tiêu chí hai vế: áp suất thẩm thấu (tinh bột không làm tăng, glucôzơ làm tăng) và độ bền hóa học (glucôzơ dễ bị oxi hóa, tinh bột bền)."
+  }
+ ],
+ "nguon": [
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 4–8",
+   "noi_dung": "Nguyên tố, nước, cacbohidrat, lipit, protein (mục 1–5)"
+  },
+  {
+   "tep": "Boi_duong_HSG_Te_bao_hoc_hoan_chinh.pptx",
+   "vi_tri": "Slide 9–14",
+   "noi_dung": "Câu hỏi ôn tập Phần 1 và hướng dẫn giải: nước là dung môi, tinh bột dự trữ, phospholipid, canh cua, ngăn đá, xenlulozơ và kitin (mục 6–8, câu tự luận)"
+  },
+  {
+   "tep": "Campbell 13 (các tệp tách)",
+   "vi_tri": "Chưa đối chiếu cho bài này",
+   "noi_dung": "Chờ thầy chỉ định trang cần đối chiếu thêm"
+  }
+ ]
+}

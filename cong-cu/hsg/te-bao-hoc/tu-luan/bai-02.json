@@ -1,0 +1,162 @@
+{
+ "cau": [
+  {
+   "ma": "TL02-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Kích thước nhỏ đem lại ưu thế gì cho tế bào nhân sơ? Vì sao vi khuẩn được dùng rộng rãi trong nghiên cứu di truyền (HSG quốc gia 2007)?",
+   "tieu_chi": [
+    {
+     "nd": "Kích thước nhỏ nên tỉ lệ diện tích bề mặt trên thể tích (S/V) lớn.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 16",
+     "tk": [
+      "S/V+lớn|diện tích bề mặt+thể tích|tỉ lệ S trên V"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-1a"
+    },
+    {
+     "nd": "Nhờ đó tế bào trao đổi chất với môi trường nhanh, các chất khuếch tán trong tế bào nhanh, nên sinh trưởng nhanh và phân chia nhanh.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 16",
+     "tk": [
+      "trao đổi chất+nhanh|khuếch tán+nhanh",
+      "sinh trưởng nhanh|sinh sản nhanh|phân chia nhanh|phân chia mạnh|nhân đôi nhanh|sinh trưởng và phân chia"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-1b"
+    },
+    {
+     "nd": "Vi khuẩn có bộ gen đơn giản, đơn bội; sinh sản nhanh nên cho số lượng cá thể lớn trong thời gian ngắn; dễ nuôi cấy; dễ tạo các dòng biến dị.",
+     "diem": 1.0,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 16",
+     "tk": [
+      "đơn bội|bộ gen đơn giản|hệ gen đơn giản",
+      "sinh sản nhanh|số lượng cá thể lớn|số lượng lớn+thời gian ngắn",
+      "dễ nuôi cấy|dễ nuôi",
+      "biến dị|đột biến"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-1c"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL02-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "(HSG quốc gia 2011) Nêu các chức năng chủ yếu của lưới nội chất. Cho ví dụ một loại tế bào người có lưới nội chất hạt phát triển và một loại tế bào có lưới nội chất trơn phát triển; giải thích.",
+   "tieu_chi": [
+    {
+     "nd": "Lưới nội chất hạt tổng hợp protein để tiết ra ngoài, protein màng và protein của lizôxôm.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "hạt+tổng hợp protein",
+      "tiết ra ngoài|protein tiết|protein màng|lizôxôm"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-2a"
+    },
+    {
+     "nd": "Lưới nội chất trơn tổng hợp lipit, chuyển hóa đường và phân hủy chất độc.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "trơn+tổng hợp lipit",
+      "chất độc|giải độc|khử độc|chuyển hóa đường"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-2b"
+    },
+    {
+     "nd": "Tế bào bạch cầu có lưới nội chất hạt phát triển vì tổng hợp và tiết nhiều kháng thể, mà kháng thể có bản chất là protein.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "bạch cầu|tương bào",
+      "kháng thể"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-2c"
+    },
+    {
+     "nd": "Tế bào gan có lưới nội chất trơn phát triển vì gan là cơ quan giải độc của cơ thể.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 24",
+     "tk": [
+      "tế bào gan|gan+trơn",
+      "gan+giải độc|gan+khử độc|gan+chất độc|gan+phân hủy"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL02-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "(HSG quốc gia 2010) Nêu các bằng chứng ủng hộ giả thuyết ti thể có nguồn gốc cộng sinh từ vi khuẩn. Vì sao nhiều nhà khoa học cho rằng ti thể xuất hiện trước lạp thể trong quá trình tiến hóa?",
+   "tieu_chi": [
+    {
+     "nd": "Ti thể chứa ADN dạng vòng, trần, không liên kết với protein histon, giống ADN của vi khuẩn.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "ADN+vòng",
+      "trần|không liên kết+histon|không có histon|giống ADN vi khuẩn|giống vi khuẩn"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-3a"
+    },
+    {
+     "nd": "Ti thể có ribôxôm 70S giống ribôxôm của vi khuẩn.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "70S"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-3b"
+    },
+    {
+     "nd": "Ti thể có màng kép; màng trong giống màng sinh chất của vi khuẩn, màng ngoài giống màng của túi thực bào.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "màng kép|hai lớp màng|2 lớp màng",
+      "màng trong+vi khuẩn|màng ngoài+thực bào|màng ngoài+tế bào chủ"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-3c"
+    },
+    {
+     "nd": "Ti thể tự nhân đôi ADN và tự phân đôi độc lập với sự phân chia của tế bào.",
+     "diem": 0.25,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 25",
+     "tk": [
+      "tự phân đôi|phân đôi độc lập|tự nhân đôi|tự sinh sản|trực phân"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-3d"
+    },
+    {
+     "nd": "Toàn bộ sinh vật nhân thực (nấm, động vật, thực vật) đều có ti thể, nhưng chỉ tảo và thực vật có lạp thể; vì vậy lạp thể xuất hiện sau ti thể.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 20",
+     "tk": [
+      "nhân thực+đều có ti thể|tất cả+đều có ti thể|mọi+đều có ti thể|nấm+động vật+ti thể",
+      "chỉ+thực vật+lạp thể|chỉ+tảo+lạp thể|chỉ+thực vật+lục lạp|chỉ một nhóm+lạp thể"
+     ],
+     "buoc": 0.25,
+     "y": "TL02-3e"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

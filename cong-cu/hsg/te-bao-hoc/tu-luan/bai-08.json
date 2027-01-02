@@ -1,0 +1,160 @@
+{
+ "cau": [
+  {
+   "ma": "TL08-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Cà chua có 2n = 24. Một tế bào nguyên phân liên tiếp 8 lần. Tính: a) số tế bào con; b) tổng số NST trong các tế bào con; c) số NST đơn môi trường nội bào cung cấp; d) số thoi phân bào xuất hiện trong cả quá trình.",
+   "tieu_chi": [
+    {
+     "nd": "a) Số tế bào con: 2⁸ = 256 tế bào.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 46, 47",
+     "tk": [
+      "256"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-1a"
+    },
+    {
+     "nd": "b) Tổng số NST trong các tế bào con: 24 × 256 = 6 144 NST.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 46, 47",
+     "tk": [
+      "6 144|6144"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-1b"
+    },
+    {
+     "nd": "c) Số NST đơn môi trường cung cấp: 24 × (2⁸ − 1) = 24 × 255 = 6 120 NST.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 46, 47",
+     "tk": [
+      "6 120|6120"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-1c"
+    },
+    {
+     "nd": "d) Số thoi phân bào: 2⁸ − 1 = 255 thoi.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 46, 47",
+     "tk": [
+      "255 thoi|= 255|bằng 255|là 255|255"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-1d"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL08-2",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Ba hợp tử A, B, C của cùng một loài nguyên phân trong 2 giờ. Chu kì nguyên phân của A dài gấp đôi của B; tốc độ phân bào của B bằng 2/3 của C. Tổng số NST đơn môi trường cung cấp là 648 và tổng số tế bào con sinh ra là 84. Xác định số lần nguyên phân của mỗi hợp tử, bộ NST 2n của loài và chu kì nguyên phân của từng hợp tử.",
+   "tieu_chi": [
+    {
+     "nd": "Chu kì của A gấp đôi của B nên số lần nguyên phân của B gấp 2 lần của A; tốc độ của B bằng 2/3 của C nên số lần của C bằng 3/2 của B. Đặt số lần của A là a thì B là 2a, C là 3a.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 48",
+     "tk": [
+      "2a",
+      "3a"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-2a"
+    },
+    {
+     "nd": "Tổng số tế bào con: 2ᵃ + 2²ᵃ + 2³ᵃ = 84, suy ra a = 2. A nguyên phân 2 lần, B 4 lần, C 6 lần.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 48",
+     "tk": [
+      "a = 2|a=2|4 + 16 + 64",
+      "4 lần",
+      "6 lần"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-2b"
+    },
+    {
+     "nd": "2n × [(2² − 1) + (2⁴ − 1) + (2⁶ − 1)] = 81 × 2n = 648, suy ra 2n = 8.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 48",
+     "tk": [
+      "2n = 8|2n=8|2n bằng 8|2n là 8"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-2c"
+    },
+    {
+     "nd": "Chu kì nguyên phân (120 phút chia cho số lần): A 60 phút, B 30 phút, C 20 phút.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 48",
+     "tk": [
+      "60 phút|1 giờ",
+      "30 phút",
+      "20 phút"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-2d"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL08-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Cyclin và Cdk phối hợp với nhau như thế nào để đưa tế bào từ pha G₂ vào pha M và ra khỏi pha M? Nêu ba điểm kiểm soát chính của chu kì tế bào và điều tế bào “kiểm tra” ở mỗi điểm.",
+   "tieu_chi": [
+    {
+     "nd": "Cdk là kinase chỉ hoạt động khi gắn với cyclin. Nồng độ Cdk gần như ổn định, còn cyclin được tổng hợp và tích lũy dần qua pha S và G₂.",
+     "diem": 0.5,
+     "can_cu": "Chương 12. Chu kì tế bào, tr. 4, 5",
+     "tk": [
+      "Cdk+gắn+cyclin|kinaza phụ thuộc cyclin|Cdk+phụ thuộc cyclin|Cdk+khi có cyclin",
+      "tích lũy|tăng dần|lên xuống|thay đổi theo chu kì|dao động"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-3a"
+    },
+    {
+     "nd": "Đủ cyclin gắn với Cdk tạo thành MPF hoạt động; MPF phosphoryl hóa nhiều protein, đưa tế bào qua điểm kiểm soát G₂/M vào pha M. Đến kì sau cyclin bị phân hủy, MPF mất hoạt tính.",
+     "diem": 0.5,
+     "can_cu": "Chương 12. Chu kì tế bào, tr. 4, 5",
+     "tk": [
+      "MPF",
+      "cyclin bị phân hủy|phân hủy cyclin|cyclin+phân giải|mất hoạt tính|cyclin giảm"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-3b"
+    },
+    {
+     "nd": "Điểm G₁/S: có tín hiệu tăng trưởng, đủ dinh dưỡng, ADN nguyên vẹn; nếu chưa đạt tế bào dừng ở G₁ hoặc vào G₀.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4, 6",
+     "tk": [
+      "G1",
+      "tín hiệu tăng trưởng|yếu tố tăng trưởng|dinh dưỡng|ADN nguyên vẹn|ADN+hỏng|kích thước|G0"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-3c"
+    },
+    {
+     "nd": "Điểm G₂/M: ADN đã nhân đôi xong và không sai hỏng. Điểm M (thoi phân bào): mọi thể động đã gắn với vi ống của thoi; nếu chưa, tế bào dừng ở kì giữa.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4, 6",
+     "tk": [
+      "G2+nhân đôi|G2+ADN",
+      "thể động|tâm động+thoi|NST+gắn+thoi|thoi phân bào"
+     ],
+     "buoc": 0.25,
+     "y": "TL08-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

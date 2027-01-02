@@ -291,42 +291,66 @@
       "nd": "G là protein ưa nước, không qua được lõi kị nước của màng; G gắn vào vùng ngoài của thụ thể trên màng (tiếp nhận).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 2–3; Chương 11. Truyền tin tế bào, tr. 1",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "ưa nước|không qua được|không đi qua|lõi kị nước",
+       "thụ thể+màng"
+      ]
      },
      {
       "y": "1.2",
       "nd": "G gắn vào làm hai chuỗi thụ thể ghép cặp; vùng kinase phosphoryl hóa tyrosine ở đuôi của nhau, dùng phosphate từ ATP.",
       "diem": 0.5,
       "can_cu": "Chương 11. Truyền tin tế bào, tr. 3–4; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258)",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "ghép cặp|ghép đôi|bắt cặp|kết cặp|dime",
+       "tyrosine|tirozin"
+      ]
      },
      {
       "y": "1.3",
       "nd": "Protein truyền tin gắn vào tyrosine đã phosphoryl hóa, được hoạt hóa; tín hiệu được truyền qua chuỗi phản ứng trong tế bào chất (truyền tin).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 3; Campbell 13, tệp Ch11-12, trang tệp 7–9 (trang PDF gốc 256–258)",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "protein truyền tin|chuỗi phản ứng|chuỗi truyền tin|con đường truyền tin",
+       "hoạt hóa"
+      ]
      },
      {
       "y": "1.4",
       "nd": "Con đường truyền tin dẫn tới hoạt hóa phức hệ cyclin – Cdk của G₁; Cdk phosphoryl hóa protein đích, tế bào vượt điểm kiểm soát G₁/S.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 5; Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "cyclin",
+       "G1/S|điểm kiểm soát|điểm R"
+      ]
      },
      {
       "y": "1.5",
       "nd": "Tế bào vào pha S và nhân đôi ADN, nên tỉ lệ tế bào đã tổng hợp ADN tăng (đáp ứng).",
       "diem": 0.5,
       "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Bài luyện Tế bào 0001, slide 5",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "pha S",
+       "nhân đôi ADN|tổng hợp ADN"
+      ]
      },
      {
       "y": "1.6",
       "nd": "K ức chế hoạt tính kinase: G vẫn gắn nhưng tyrosine không được phosphoryl hóa, chuỗi truyền tin không khởi động, tế bào không vượt G₁/S.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 4",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "ức chế+kinase",
+       "không được phosphoryl hóa|không phosphoryl hóa|không khởi động|không vượt|không hoạt hóa|không truyền"
+      ]
      }
     ]
    },
@@ -341,98 +365,150 @@
       "nd": "Số tế bào đã tổng hợp ADN ở đĩa 2: 30% × 500 = 150 tế bào.",
       "diem": 0.5,
       "can_cu": "Bảng của đề",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "150 tế bào|= 150|bằng 150|là 150"
+      ]
      },
      {
       "y": "2a.2",
       "nd": "Mức tăng tuyệt đối: 30 − 12 = 18 điểm phần trăm.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "18"
+      ]
      },
      {
       "y": "2a.3",
       "nd": "Tỉ số: 30 ÷ 12 = 2,5 lần (hoặc mức tăng tương đối 150%).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "2,5"
+      ]
      },
      {
       "y": "2a.4",
       "nd": "Ghi đúng và phân biệt đơn vị: tế bào, điểm phần trăm, lần hoặc %.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "điểm phần trăm|điểm %",
+       "lần"
+      ]
      },
      {
       "y": "2b.1",
       "nd": "Chọn đúng cặp đĩa 1–2 cho tác động của G; chênh 18 điểm phần trăm vượt sai số 2 điểm phần trăm.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10–11",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "đĩa 1–2|đĩa 1 và 2|đĩa 1 và đĩa 2|đĩa 2 và đĩa 1|đĩa 2 với đĩa 1|đĩa 1 với đĩa 2|đĩa 2 so với đĩa 1|đĩa 1, 2",
+       "sai số"
+      ]
      },
      {
       "y": "2b.2",
       "nd": "Chọn đúng cặp đĩa 2–3 cho vai trò của kinase: 30% còn 14%, xấp xỉ đĩa 1 (chênh 2 điểm phần trăm, trong sai số).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 10–11",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "đĩa 2–3|đĩa 2 và 3|đĩa 3",
+       "14"
+      ]
      },
      {
       "y": "2b.3",
       "nd": "Dùng đĩa 4: K không tự làm giảm tổng hợp ADN (11% so với 12%, trong sai số).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 11–12",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "đĩa 4",
+       "11|không tự làm giảm|không làm giảm|trong sai số"
+      ]
      },
      {
       "y": "2b.4",
       "nd": "Vế “cần hoạt tính kinase” được ủng hộ đối với chỉ tiêu tổng hợp ADN (vào pha S).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 11",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "kinase",
+       "được ủng hộ|ủng hộ|phù hợp|có cơ sở"
+      ]
      },
      {
       "y": "2b.5",
       "nd": "Vế “kích thích phân chia” chưa được ủng hộ: mật độ bốn đĩa chỉ khác nhau trong sai số ±10 tế bào/mm²; tổng hợp ADN chưa phải là phân chia.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 12–13",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "mật độ",
+       "chưa được ủng hộ|chưa ủng hộ|không được ủng hộ|chưa phải là phân chia|chưa chứng minh|chưa đủ|trong sai số"
+      ]
      },
      {
       "y": "2c.1",
       "nd": "Biến thay đổi: có hay không có G (và K); các đĩa chỉ khác nhau một yếu tố.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "biến thay đổi|biến độc lập|một yếu tố|có hay không có G|có G+không có G|có G+không G"
+      ]
      },
      {
       "y": "2c.2",
       "nd": "Biến đo phù hợp: mật độ hoặc số tế bào tại nhiều thời điểm, kéo dài hơn 16 giờ (ví dụ 0, 24, 48 giờ).",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "mật độ|số tế bào|đếm tế bào",
+       "nhiều thời điểm|24|48|kéo dài|theo thời gian|lâu hơn"
+      ]
      },
      {
       "y": "2c.3",
       "nd": "Có đối chứng: đĩa không G; đĩa G + K; nếu G hoặc K hòa trong dung môi thì có đĩa chỉ thêm dung môi.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14; Bài giảng Bồi dưỡng HSG Tế bào học, slide 35–36",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "đối chứng",
+       "không G|không có G|G + K|dung môi"
+      ]
      },
      {
       "y": "2c.4",
       "nd": "Giữ cố định: dòng tế bào, mật độ ban đầu, môi trường, nhiệt độ, cách đếm; lặp lại nhiều đĩa.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "giữ cố định|cố định|giữ nguyên|như nhau|giống nhau|đồng nhất|cùng",
+       "lặp lại|nhiều đĩa|nhiệt độ|môi trường|mật độ ban đầu"
+      ]
      },
      {
       "y": "2c.5",
       "nd": "Dự đoán nêu trước: nếu G kích thích phân chia qua kinase thì mật độ đĩa G cao hơn đĩa không G vượt sai số, đĩa G + K xấp xỉ đĩa không G; nếu không khác thì giả thuyết chưa được ủng hộ.",
       "diem": 0.5,
       "can_cu": "Bài luyện Tế bào 0001, slide 14",
-      "buoc": 0.25
+      "buoc": 0.25,
+      "tk": [
+       "dự đoán|nếu+thì",
+       "cao hơn|xấp xỉ|không khác|chưa được ủng hộ|bác bỏ"
+      ]
      }
     ]
    }

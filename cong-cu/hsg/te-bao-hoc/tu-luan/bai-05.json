@@ -1,0 +1,152 @@
+{
+ "cau": [
+  {
+   "ma": "TL05-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Hô hấp tế bào hiếu khí gồm những giai đoạn nào? Với mỗi giai đoạn, nêu nơi diễn ra và sản phẩm chính tính từ 1 phân tử glucôzơ.",
+   "tieu_chi": [
+    {
+     "nd": "Đường phân diễn ra ở tế bào chất, tạo 2 axit piruvic, 2 ATP và 2 NADH.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "đường phân+tế bào chất",
+      "2 piruvat|hai piruvat|2 phân tử piruvat|2 ATP+2 NADH"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-1a"
+    },
+    {
+     "nd": "Axit piruvic biến đổi thành axetyl-CoA ở chất nền ti thể, tạo 2 axetyl-CoA, 2 NADH và 2 CO₂.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "axetyl-CoA|acetyl CoA|axetyl coenzim A",
+      "chất nền ti thể|chất nền của ti thể|trong ti thể"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-1b"
+    },
+    {
+     "nd": "Chu trình Krebs diễn ra ở chất nền ti thể, tạo 2 ATP, 6 NADH, 2 FADH₂ và 4 CO₂.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "Krebs",
+      "6 NADH|2 FADH2|4 CO2"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-1c"
+    },
+    {
+     "nd": "Chuỗi chuyền electron diễn ra ở màng trong ti thể, tạo phần lớn ATP (34 ATP theo bài giảng) và nước.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "chuỗi chuyền electron|chuỗi truyền electron|chuỗi vận chuyển electron|chuỗi hô hấp",
+      "màng trong"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-1d"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL05-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Vì sao tế bào cơ nếu co liên tục sẽ bị “mỏi” và không thể tiếp tục co được nữa?",
+   "tieu_chi": [
+    {
+     "nd": "Khi cơ co liên tục, nhu cầu ATP tăng cao nhưng oxi đưa đến không kịp, tế bào cơ thiếu oxi.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "thiếu oxi|không đủ oxi|oxi+không kịp|không kịp+oxi|oxi không đủ"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-2a"
+    },
+    {
+     "nd": "Tế bào cơ chuyển sang lên men lactic: glucôzơ bị phân giải thành axit lactic và chỉ tạo 2 ATP.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "lên men lactic|lên men+lactic|hô hấp kị khí",
+      "axit lactic|lactic",
+      "2 ATP|ít ATP|hai ATP"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-2b"
+    },
+    {
+     "nd": "Axit lactic tích lũy làm giảm pH, ức chế hoạt động của enzim và của hệ thống co cơ; ATP và glycogen dự trữ cạn dần nên cơ mỏi.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 30",
+     "tk": [
+      "tích lũy|tích tụ|ứ đọng",
+      "giảm pH|pH giảm|ức chế enzim|ức chế+enzim|ức chế+co cơ",
+      "cạn|hết ATP|thiếu ATP|giảm ATP|glycogen"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-2c"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL05-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "Trình bày cơ chế hóa thẩm tổng hợp ATP ở ti thể. Biết oxi hóa hoàn toàn 1 mol glucôzơ giải phóng 686 kcal, 1 mol ATP tích 7,3 kcal; nếu 1 glucôzơ cho 38 ATP thì bao nhiêu phần trăm năng lượng được chuyển vào ATP?",
+   "tieu_chi": [
+    {
+     "nd": "Electron từ NADH và FADH₂ được chuyền qua chuỗi chuyền electron trên màng trong ti thể đến oxi; năng lượng giải phóng được dùng để bơm H⁺ từ chất nền ra xoang gian màng.",
+     "diem": 0.75,
+     "can_cu": "Chương 9. Hô hấp tế bào, tr. 5, 7",
+     "tk": [
+      "NADH|FADH2",
+      "bơm H|bơm proton|bơm ion H|vận chuyển H|đẩy H",
+      "xoang gian màng|khoang gian màng|khoảng gian màng|gian màng"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-3a"
+    },
+    {
+     "nd": "Nồng độ H⁺ ở xoang gian màng cao hơn trong chất nền, tạo gradien H⁺ (lực vận động proton).",
+     "diem": 0.25,
+     "can_cu": "Chương 9. Hô hấp tế bào, tr. 7",
+     "tk": [
+      "gradien|chênh lệch nồng độ|lực vận động proton|građien"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-3b"
+    },
+    {
+     "nd": "H⁺ khuếch tán trở lại chất nền qua ATP synthase; dòng H⁺ cung cấp năng lượng để enzim này tổng hợp ATP từ ADP và Pi.",
+     "diem": 0.5,
+     "can_cu": "Chương 9. Hô hấp tế bào, tr. 6, 7",
+     "tk": [
+      "ATP synthaza|ATP sintetaza|ATP syntaza|ATPaza|enzim tổng hợp ATP",
+      "ADP"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-3c"
+    },
+    {
+     "nd": "Hiệu suất = 7,3 × 38 ÷ 686 × 100 ≈ 40,43% (khoảng 40%); phần còn lại tỏa ra dưới dạng nhiệt.",
+     "diem": 0.5,
+     "can_cu": "Chương 9. Hô hấp tế bào, tr. 8",
+     "tk": [
+      "40,43|40,4|khoảng 40|≈ 40|xấp xỉ 40|40 %|40%"
+     ],
+     "buoc": 0.25,
+     "y": "TL05-3d"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "cau": [
+  {
+   "ma": "TL01-1",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Vì sao nói nước là dung môi tốt nhất trong tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "Phân tử nước phân cực: oxi có độ âm điện lớn hơn hiđro nên hút đôi electron dùng chung về phía mình; đầu oxi mang điện âm, đầu hiđro mang điện dương.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "phân cực",
+      "độ âm điện|hút đôi electron|hút electron|kéo đôi electron|kéo electron|electron lệch|lệch về phía oxi",
+      "mang điện âm|tích điện âm|điện tích âm|mang điện dương|tích điện dương|điện tích dương"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-1a"
+    },
+    {
+     "nd": "Giữa các phân tử nước có liên kết hiđro; đây là liên kết yếu, dễ hình thành và dễ phá vỡ.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "liên kết hiđro",
+      "liên kết yếu|dễ hình thành|dễ phá vỡ|dễ bị phá vỡ|dễ đứt|linh động"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-1b"
+    },
+    {
+     "nd": "Vì vậy các phân tử nước dễ bao quanh, liên kết với các phân tử phân cực và các ion (tạo lớp vỏ hydrat) để tách và hòa tan chúng.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 10",
+     "tk": [
+      "hòa tan",
+      "phân tử phân cực|chất phân cực|các ion|hợp chất ion|chất tan phân cực",
+      "bao quanh|vỏ hydrat|vỏ hidrat|liên kết với|bao bọc"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-1c"
+    }
+   ],
+   "ten": "Câu 1"
+  },
+  {
+   "ma": "TL01-2",
+   "muc": "cb",
+   "diem": 2.0,
+   "de": "Vì sao phospholipid có tính lưỡng cực? Tính chất này có ý nghĩa gì đối với màng tế bào?",
+   "tieu_chi": [
+    {
+     "nd": "Phospholipid gồm 1 glixêrol liên kết với 2 axit béo và 1 nhóm photphat nối với ancol phức.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 11",
+     "tk": [
+      "glixêrol|glycerol|glixerin",
+      "2 axit béo|hai axit béo",
+      "nhóm photphat|gốc photphat"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-2a"
+    },
+    {
+     "nd": "Đầu chứa nhóm photphat phân cực nên ưa nước; hai đuôi axit béo không phân cực nên kị nước. Một phân tử có cả phần ưa nước và phần kị nước nên lưỡng cực.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 11",
+     "tk": [
+      "đầu+ưa nước",
+      "đuôi+kị nước|đuôi+kỵ nước|đuôi+ghét nước"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-2b"
+    },
+    {
+     "nd": "Trong môi trường nước, các phân tử phospholipid tự xếp thành lớp kép: đầu ưa nước quay ra hai phía tiếp xúc với nước, đuôi kị nước quay vào nhau. Lớp kép này là khung của màng sinh chất.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 11",
+     "tk": [
+      "lớp kép|hai lớp|lớp đôi|2 lớp",
+      "quay vào nhau|quay vào trong|hướng vào nhau|hướng vào trong|quay ra ngoài|quay ra hai phía|hướng ra ngoài",
+      "khung của màng|nền cấu tạo của màng|cấu tạo màng|tạo nên màng|khung màng|màng sinh chất"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-2c"
+    }
+   ],
+   "ten": "Câu 2"
+  },
+  {
+   "ma": "TL01-3",
+   "muc": "nc",
+   "diem": 2.0,
+   "de": "(HSG quốc gia 2006) Khi nấu canh cua, protein của cua nổi lên thành từng mảng. Hãy giải thích hiện tượng này.",
+   "tieu_chi": [
+    {
+     "nd": "Trong nước lạnh, protein hòa tan cuộn lại: các gốc ưa nước quay ra ngoài, các gốc kị nước nằm ở bên trong.",
+     "diem": 0.5,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 12, 13",
+     "tk": [
+      "ưa nước+ngoài",
+      "kị nước+trong|kị nước+lõi"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-3a"
+    },
+    {
+     "nd": "Khi đun, nhiệt độ cao làm các phân tử chuyển động mạnh, phá vỡ các liên kết yếu; protein duỗi ra (biến tính), phần kị nước lộ ra ngoài.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 13",
+     "tk": [
+      "nhiệt độ cao|đun nóng|khi đun|nhiệt độ tăng",
+      "biến tính|duỗi ra|duỗi xoắn|mất cấu trúc không gian|phá vỡ cấu trúc",
+      "lộ ra|bộc lộ|quay ra ngoài|hướng ra ngoài"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-3b"
+    },
+    {
+     "nd": "Phần kị nước của phân tử này liên kết với phần kị nước của phân tử khác, các phân tử protein kết với nhau thành mảng lớn và nổi lên.",
+     "diem": 0.75,
+     "can_cu": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 13",
+     "tk": [
+      "kị nước+phân tử khác|kị nước+liên kết với nhau|kị nước+kết dính|kị nước+tương tác",
+      "thành mảng|đóng mảng|kết mảng|đông tụ|kết tủa|vón"
+     ],
+     "buoc": 0.25,
+     "y": "TL01-3c"
+    }
+   ],
+   "ten": "Câu 3"
+  }
+ ]
+}

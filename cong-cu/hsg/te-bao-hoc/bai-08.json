@@ -44,7 +44,8 @@
      }
     ]
    },
-   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 27 (trang PDF gốc 276)."
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 1; Campbell 13, tệp Ch11-12, trang tệp 27 (trang PDF gốc 276).",
+   "muc": "cb"
   },
   {
    "ma": "cyclin-cdk",
@@ -153,7 +154,8 @@
     ],
     "mo_phong": true
    },
-   "nguon": "Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285), Hình 12.16; Bài luyện Tế bào 0001, slide 5. Đồ thị do trợ lí vẽ lại bằng số mô phỏng."
+   "nguon": "Chương 12. Chu kì tế bào, tr. 4–5; Campbell 13, tệp Ch11-12, trang tệp 35–36 (trang PDF gốc 284–285), Hình 12.16; Bài luyện Tế bào 0001, slide 5. Đồ thị do trợ lí vẽ lại bằng số mô phỏng.",
+   "muc": "nc"
   },
   {
    "ma": "diem-kiem-soat",
@@ -193,7 +195,8 @@
     "Bài giảng của thầy còn nêu protein p53 và cơ chế chết theo chương trình (apoptosis) cùng tham gia điều hòa chu kì."
    ],
    "luu_y": "Bài giảng của thầy dùng tên “điểm R”; tài liệu Chương 12 gọi là điểm kiểm soát G₁ hoặc điểm START. Trong bài này ba tên chỉ cùng một điểm ở cuối G₁.",
-   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4 và 6; Campbell 13, tệp Ch11-12, trang tệp 34 (trang PDF gốc 283) và Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285); Bài luyện Tế bào 0001, slide 5."
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 39; Chương 12. Chu kì tế bào, tr. 4 và 6; Campbell 13, tệp Ch11-12, trang tệp 34 (trang PDF gốc 283) và Campbell 13, tệp Ch11-12, trang tệp 36 (trang PDF gốc 285); Bài luyện Tế bào 0001, slide 5.",
+   "muc": "nc"
   },
   {
    "ma": "tin-hieu-ngoai",
@@ -204,7 +207,8 @@
     "**Phụ thuộc neo bám:** phần lớn tế bào động vật phải bám vào giá thể mới phân chia.",
     "Tế bào ung thư không tuân theo các tín hiệu này: vẫn phân chia khi thiếu yếu tố tăng trưởng, khi mật độ đã cao và khi không neo bám."
    ],
-   "nguon": "Chương 12. Chu kì tế bào, tr. 5; Campbell 13, tệp Ch11-12, trang tệp 37–38 (trang PDF gốc 286–287), Hình 12.18 và 12.19."
+   "nguon": "Chương 12. Chu kì tế bào, tr. 5; Campbell 13, tệp Ch11-12, trang tệp 37–38 (trang PDF gốc 286–287), Hình 12.18 và 12.19.",
+   "muc": "nc"
   },
   {
    "ma": "nguyen-phan",
@@ -244,7 +248,8 @@
      }
     ]
    },
-   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (và ghi chú), slide 42; Chương 12. Chu kì tế bào, tr. 1–3; Campbell 13, tệp Ch11-12, trang tệp 28–33 (trang PDF gốc 277–282)."
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 40 (và ghi chú), slide 42; Chương 12. Chu kì tế bào, tr. 1–3; Campbell 13, tệp Ch11-12, trang tệp 28–33 (trang PDF gốc 277–282).",
+   "muc": "cb"
   },
   {
    "ma": "cong-thuc",
@@ -285,7 +290,8 @@
      }
     ]
    },
-   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 44."
+   "nguon": "Bài giảng Bồi dưỡng HSG Tế bào học, slide 44.",
+   "muc": "cb"
   }
  ],
  "phan_tich": [
